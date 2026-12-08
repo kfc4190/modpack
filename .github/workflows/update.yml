@@ -80,7 +80,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/status.json
           git diff --cached --quiet || git commit -m "Show that Modpack is being prepared"
-          git push
+          git pull --rebase -q origin main && git push
           npm run build
 
       # The banner site and the final site are separate artifacts: one run cannot hold two named "github-pages".
@@ -102,7 +102,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/runs.json src/data/status.json
           git diff --cached --quiet || git commit -m "Record a Modpack pipeline error"
-          git push
+          git pull --rebase -q origin main && git push
 
   publish:
     needs: detect
@@ -160,7 +160,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "Update Modpack to ${{ steps.build.outputs.version }}"
-          git push
+          git pull --rebase -q origin main && git push
           npm run build
 
       - uses: actions/upload-pages-artifact@v3
