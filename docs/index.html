@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modpack · Serveur Minecraft</title>
+<meta name="description" content="Le site du serveur Minecraft Modpack : rejoindre le serveur, télécharger le modpack, changelog et wiki des mods.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="banner" class="banner" hidden></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="logo" href="#/"><img src="assets/favicon.png" alt=""> MODPACK</a>
+    <nav>
+      <a href="#/">Accueil</a><a href="#/modpack">Modpack</a><a href="#/changelog">Changelog</a><a href="#/wiki">Wiki</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"><p class="loading">Chargement…</p></main>
+<footer class="bottom"><div class="wrap">
+  <span>Modpack · serveur entre potes · <a href="https://github.com/kfc4190/modpack">GitHub</a></span>
+  <span id="foot-updated"></span>
+</div></footer>
+<template id="tpl-join">
+  <div class="dialog-back" data-close>
+    <div class="dialog panel" role="dialog" aria-modal="true" aria-labelledby="join-title">
+      <button class="x" data-close aria-label="Fermer">✕</button>
+      <h2 id="join-title">Rejoindre le serveur</h2>
+      <ol class="steps">
+        <li><b>Installe un launcher qui gère les modpacks</b> : <a href="https://modrinth.com/app" target="_blank" rel="noopener">Modrinth App</a> (le plus simple) ou <a href="https://prismlauncher.org" target="_blank" rel="noopener">Prism Launcher</a>.</li>
+        <li><b>Télécharge le pack</b> : <a class="dl-link" href="#">Modpack.mrpack</a>.</li>
+        <li><b>Importe-le</b> :
+          <ul>
+            <li><i>Modrinth App</i> : bouton <b>+</b> (créer une instance) → <b>Importer depuis un fichier</b> → choisis le <code>.mrpack</code>.</li>
+            <li><i>Prism Launcher</i> : <b>Ajouter une instance</b> → <b>Importer</b> → choisis le <code>.mrpack</code>.</li>
+          </ul></li>
+        <li class="manual-step" hidden><b>Ajoute les mods à installer à la main</b> (leur licence interdit de les mettre dans le pack) : <span class="manual-list"></span>. Mets les fichiers <code>.jar</code> dans le dossier <code>mods</code> de l'instance (clic droit sur l'instance → <b>Ouvrir le dossier</b>).</li>
+        <li><b>Lance l'instance</b>, puis <b>Multijoueur</b> → <b>Ajouter un serveur</b> et colle l'adresse :
+          <div class="ip-row"><code class="ip big"></code><button class="btn small copy-ip">Copier</button></div></li>
+        <li>Pour le chat vocal, appuie sur <b>V</b> en jeu et vérifie ton micro.</li>
+      </ol>
+    </div>
+  </div>
+</template>
+<script src="assets/app.js"></script>
+</body>
+</html>

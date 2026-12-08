@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Coulisses · Modpack</title>
+<link rel="icon" href="../assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>.ok{color:#7fdc5a}.ko{color:#ff7b6b}.run td{font-size:14px}</style></head>
+<body><header class="top"><div class="wrap nav"><a class="logo" href="../#/"><img src="../assets/favicon.png" alt=""> COULISSES</a></div></header>
+<main class="wrap">
+<div class="panel"><h1>Routine de mise à jour</h1><p class="muted">Page non listée. Vérification du serveur toutes les 5 minutes (GitHub Actions, l'horaire réel dépend de GitHub). Heures affichées en heure de Bruxelles.</p><div id="sum"></div></div>
+<div class="panel section"><h2>Dernières exécutions</h2><div style="overflow-x:auto"><table id="runs"><tr><td>Chargement…</td></tr></table></div></div>
+<div class="panel section"><h2>Journal des mises à jour du pack</h2><div style="overflow-x:auto"><table id="log"></table></div></div>
+<div class="panel section"><h2>Vitesse de téléchargement mesurée</h2><div style="overflow-x:auto"><table id="speed"></table></div></div>
+</main>
+<script>
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const d=iso=>iso?new Intl.DateTimeFormat("fr-BE",{timeZone:"Europe/Brussels",dateStyle:"short",timeStyle:"medium"}).format(new Date(iso)):"—";
+const get=p=>fetch(p+"?t="+Date.now()).then(r=>r.json());
+(async()=>{
+  const [pack,log,speed,st]=await Promise.all([get("../data/pack.json"),get("../data/update-log.json"),get("../data/speed.json"),get("../data/status.json")]);
+  document.getElementById("sum").innerHTML=`<p>Pack <b>v${esc(pack.version)}</b> · publié ${d(pack.updated_at)} · source serveur : <b>${esc(pack.source)}</b> · état : ${st.updating?"<b>mise à jour en cours</b>":"au repos"}</p>`;
+  document.getElementById("log").innerHTML="<tr><th>Date</th><th>Version</th><th>Source</th><th>Fichiers</th><th>Changements</th></tr>"+log.entries.map(e=>`<tr><td>${d(e.at)}</td><td>${esc(e.version)}</td><td>${esc(e.source)}</td><td>${e.downloaded_files} (${(e.downloaded_bytes/1e6).toFixed(1)} Mo)</td><td>${[...e.added.map(x=>"+ "+x),...e.removed.map(x=>"− "+x),...e.updated.map(x=>"↻ "+x)].map(esc).join("<br>")||"—"}</td></tr>`).join("");
+  document.getElementById("speed").innerHTML="<tr><th>Date</th><th>Taille</th><th>Durée</th><th>Débit</th><th>Source</th></tr>"+speed.samples.slice().reverse().map(s=>`<tr><td>${d(s.at)}</td><td>${(s.bytes/1e6).toFixed(1)} Mo</td><td>${s.seconds}s</td><td>${(s.bps/1e6).toFixed(1)} Mo/s</td><td>${esc(s.source)}</td></tr>`).join("");
+  try{
+    const r=await (await fetch("https://api.github.com/repos/kfc4190/modpack/actions/workflows/modpack.yml/runs?per_page=40")).json();
+    document.getElementById("runs").innerHTML="<tr><th>Début</th><th>Déclencheur</th><th>Résultat</th><th>Durée</th><th></th></tr>"+r.workflow_runs.map(x=>`<tr class="run"><td>${d(x.run_started_at)}</td><td>${esc(x.event)}</td><td class="${x.conclusion==="success"?"ok":x.conclusion?"ko":""}">${esc(x.conclusion||x.status)}</td><td>${x.conclusion?Math.round((new Date(x.updated_at)-new Date(x.run_started_at))/1000)+" s":"…"}</td><td><a href="${esc(x.html_url)}">logs</a></td></tr>`).join("");
+  }catch(e){document.getElementById("runs").innerHTML="<tr><td>Impossible de lire l'API GitHub (limite atteinte ?).</td></tr>"}
+})();
+</script></body></html>
