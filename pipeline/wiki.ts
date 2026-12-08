@@ -14,6 +14,13 @@ export type WikiEntry = {
   icon: string | null;
   sheet: boolean;
   extra: string[];
+  /** Set by the jar-based builder. */
+  id?: string;
+  recipes?: import("./wikiresolve.ts").Recipe[];
+  facts?: { label: string; value: string }[];
+  image?: { src: string; kind: "render" | "wiki" | "egg"; credit: string | null } | null;
+  sheetImage?: string | null;
+  wiki?: { url: string; title: string; source: string; sourceId: string; license: string; licenseUrl: string } | null;
 };
 
 type Lang = Record<string, string>;
@@ -28,11 +35,11 @@ const SKILL_ALIAS: Record<string, string> = {
   "block.shooting_star_demo.shield_plate": "item.shooting_star_demo.shield_module.lore",
 };
 
-function clean(value: string): string {
+export function clean(value: string): string {
   return value.replace(/\s+/g, " ").trim();
 }
 
-function prose(lang: Lang, key: string): string | null {
+export function prose(lang: Lang, key: string): string | null {
   const lore = [lang[`${key}.lore`], lang[`${key}.lore2`]].filter(Boolean).join(" ");
   if (lore) return clean(lore);
   if (lang[`${key}.desc`]) return clean(lang[`${key}.desc`]);

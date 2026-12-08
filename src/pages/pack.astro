@@ -1,37 +1,20 @@
 ---
 import Base from "../layouts/Base.astro";
 import ModLinks from "../components/ModLinks.astro";
+import DownloadButtons from "../components/DownloadButtons.astro";
 import pack from "../data/pack.json";
 import mods from "../data/mods.json";
 
 const base = import.meta.env.BASE_URL;
-const manual = mods.mods.filter((mod) => mod.manual);
 const included = mods.mods.filter((mod) => mod.inPack);
 ---
 
 <Base title="Modpack" description="Download Modpack and see every mod on the server.">
   <p class="eyebrow">Pack {pack.version}</p>
   <h1 class="page-title">Download Modpack</h1>
-  <p class="lede">Updated {pack.updatedLabel}. The file is the latest GitHub Release of <code>Modpack.mrpack</code>.</p>
-  <p>
-    <a class="btn" href={pack.downloadUrl}>Download Modpack.mrpack</a>
-  </p>
-  <p class="muted">SHA1 {pack.mrpackSha1}</p>
-  <section class="callout">
-    <h2>Install these manually</h2>
-    <p>These mods are on the server, but their license does not let us put the jars in the pack. Download each one from its page and drop it in your instance's <code>mods</code> folder.</p>
-    <ul>
-      {
-        manual.map((mod) => (
-          <li>
-            <strong>{mod.name}</strong> {mod.version} by {mod.authors.join(", ") || "the author"}
-            {mod.links && (mod.links.modrinth || mod.links.curseforge) ? <ModLinks links={mod.links} /> : <span class="muted"> · no public download page found</span>}
-          </li>
-        ))
-      }
-    </ul>
-    <button class="btn" type="button" data-open-join>Join instructions</button>
-  </section>
+  <p class="lede">Mis à jour le {pack.updatedLabel}.</p>
+  <p><DownloadButtons big /></p>
+  <p><button class="btn secondary" type="button" data-open-join>Comment rejoindre</button></p>
   <section>
     <h2>Mods in the pack</h2>
     <label>

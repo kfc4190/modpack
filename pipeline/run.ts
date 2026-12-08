@@ -5,7 +5,7 @@ import { diffMods, type ModSnap } from "./changelog.ts";
 import { historyFromDownloadStats, mergeHistory, estimateEta, type EtaHistory } from "./eta.ts";
 import { decideMod } from "./license.ts";
 import { jarAssets } from "./jarassets.ts";
-import type { ModLinks } from "./links.ts";
+import { fetchGallery, type ModLinks } from "./links.ts";
 import { assertValidIndex, buildIndex, buildMrpack, overrideFiles } from "./mrpack.ts";
 import { redact, type SecretBag } from "./redact.ts";
 import type { ConfigFile, Decision, ScanResult, SiteConfig, SkinId } from "./types.ts";
@@ -13,6 +13,8 @@ import { SKINS } from "./types.ts";
 import { resolveTheme } from "./theme.ts";
 import { faviconPng, formatDate, formatEta, genericMobPng, includedPath, sha1, sha256, slugify } from "./util.ts";
 import { bump, classifyBump } from "./version.ts";
+import { buildJarWiki } from "./wikibuild.ts";
+import { loadSources } from "./extwiki.ts";
 import { loadLang, wikiFromLang, type TextureFile, type WikiEntry } from "./wiki.ts";
 import { unzipSync, strFromU8 } from "fflate";
 
@@ -118,6 +120,7 @@ function fingerprints(input: {
     wiki: input.wikiHash,
     extra: input.extra ?? null,
     fallback: input.config.fallbackAddress ?? null,
+    dl: input.config.downloadLinks ?? null,
     dnsWarning: input.config.dnsWarning ?? "auto",
   };
   return { pack: sha256(JSON.stringify(pack)), site: sha256(JSON.stringify(site)) };
@@ -139,7 +142,7 @@ function changedBytes(decisions: Decision[], previous: StateFile | null): number
   return bytes;
 }
 
-export function buildWikiEntries(scan: ScanResult, exportDir?: string): {
+export function buildWikiEntries(scan: ScanResult, exportDir?: string, modsOnly = false): {
   entries: WikiEntry[];
   textures: Map<string, Buffer>;
 } {
@@ -159,7 +162,8 @@ export function buildWikiEntries(scan: ScanResult, exportDir?: string): {
       extra: [],
     });
   }
-  const fromJars = scan.mods.some((mod) => mod.bytes);
+  const fromJars = !modsOnly && scan.mods.some((mod) => mod.bytes);
+  if (modsOnly) return { entries, textures };
   if (fromJars) {
     for (const mod of scan.mods) {
       if (!mod.bytes) continue;
@@ -246,6 +250,19 @@ export function buildWikiEntries(scan: ScanResult, exportDir?: string): {
     }
   }
   return { entries, textures };
+}
+
+/** Pack-page buttons, CurseForge first. Only verified pages: "auto" takes the identity lookup's checked URLs. */
+export function packLinks(
+  setting: { curseforge: string; modrinth: string } | undefined,
+  identity: { curseforgeUrl: string | null; modrinthUrl: string | null; verified: boolean } | null | undefined,
+): { curseforge: string | null; modrinth: string | null } {
+  const pick = (value: string | undefined, found: string | null | undefined) => {
+    if (value === "") return null;
+    if (value && value !== "auto") return /^https:\/\//.test(value) ? value : null;
+    return identity?.verified && found ? found : null;
+  };
+  return { curseforge: pick(setting?.curseforge, identity?.curseforgeUrl), modrinth: pick(setting?.modrinth, identity?.modrinthUrl) };
 }
 
 function loaderLabel(loader: string): string {
@@ -372,7 +389,29 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   const mrpackPath = join(out.releaseDir, config.packAssetName);
   writeFileSync(mrpackPath, mrpack);
 
-  const { entries, textures } = buildWikiEntries(scan, options.exportDir);
+  const hasJars = scan.mods.some((mod) => mod.bytes);
+  const wikiBase = buildWikiEntries(scan, options.exportDir, hasJars);
+  let entries = wikiBase.entries;
+  const textures = wikiBase.textures;
+  let modExternal = new Map<string, import("./extwiki.ts").ExtLookup>();
+  let wikiStats: import("./wikibuild.ts").WikiStats | null = null;
+  if (hasJars) {
+    // Real jars: rebuild the wiki from models, recipes and loot tables (see wikibuild.ts). Textures are written there.
+    textures.clear();
+    const oldEntries = readJson<{ entries: WikiEntry[] }>(join(out.dataDir, "wiki.json"), { entries: [] }).entries;
+    const built = await buildJarWiki({
+      mods: scan.mods,
+      minecraft: scan.minecraft,
+      publicDir: out.publicDir,
+      dataDir: out.dataDir,
+      sources: loadSources(join(out.dataDir, "wiki-sources.json")),
+      extCacheDir: join(out.dataDir, "wiki-ext"),
+      oldEntries,
+    });
+    entries = [...wikiBase.entries.filter((entry) => entry.kind === "mod"), ...built.entries];
+    modExternal = built.modExternal;
+    wikiStats = built.stats;
+  }
   for (const [path, bytes] of textures) {
     const dest = join(out.publicDir, path);
     mkdirSync(dirname(dest), { recursive: true });
@@ -418,6 +457,10 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     const verified = scan.mods.find((mod) => mod.modId === entry.modId);
     const summary = verified ? options.links?.get(verified.sha1)?.summary : null;
     if (summary) entry.description = summary;
+    const ext = modExternal.get(entry.slug);
+    if (ext) {
+      entry.wiki = { url: ext.page.url, title: ext.page.title, source: ext.source.name, sourceId: ext.source.id, license: ext.source.license, licenseUrl: ext.source.licenseUrl };
+    }
   }
   writeFileSync(join(out.publicDir, "favicon.png"), faviconPng());
   writeFileSync(join(out.publicDir, "icons", "generic-mob.png"), genericMobPng());
@@ -425,6 +468,10 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   const address = `${config.serverHost}:${config.serverPort}`;
   const downloadUrl = `https://github.com/${config.githubRepo}/releases/latest/download/${config.packAssetName}`;
   const packUpdatedAt = packChanged ? options.now.toISOString() : previous?.packUpdatedAt ?? options.now.toISOString();
+  const galleries = await fetchGallery(
+    decisions.map((decision) => ({ slug: slugify(decision.mod.name), gallery: options.links?.get(decision.mod.sha1)?.gallery ?? [] })).filter((item) => item.gallery.length),
+    out.publicDir,
+  );
   const modsOut = decisions
     .map((decision) => ({
       id: decision.mod.modId,
@@ -441,6 +488,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
       authors: decision.mod.authors,
       license: decision.mod.license,
       icon: iconFor.get(decision.mod.modId) ?? null,
+      gallery: galleries.get(slugify(decision.mod.name)) ?? [],
       categories: decision.mod.categories,
       clientSide: decision.mod.clientSide,
       serverSide: decision.mod.serverSide,
@@ -483,8 +531,9 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     m: entry.modName,
     h: `wiki/${entry.kind}/${entry.slug}/`,
     d: entry.description.slice(0, 110),
-    i: entry.icon,
-    s: entry.sheet ? 1 : 0,
+    i: entry.kind === "mob" ? entry.image?.src ?? null : entry.icon ?? entry.image?.src ?? null,
+    r: entry.recipes?.length ? 1 : 0,
+    x: entry.wiki ? 1 : 0,
   }));
 
   writeJson(join(out.dataDir, "pack.json"), {
@@ -518,6 +567,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     updatedAt: packUpdatedAt,
     updatedLabel: formatDate(packUpdatedAt),
     downloadUrl,
+    packLinks: packLinks(config.downloadLinks, options.identity),
     // Unchanged pack: keep the SHA1 of the published asset (zip timestamps differ between builds).
     mrpackSha1: packChanged ? sha1(mrpack) : readJson<{ mrpackSha1?: string }>(join(out.dataDir, "pack.json"), {}).mrpackSha1 ?? sha1(mrpack),
     modCountInPack: included.length,
@@ -541,6 +591,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   writeJson(join(out.dataDir, "mods.json"), { mods: modsOut });
   writeJson(join(out.dataDir, "changelog.json"), changelog);
   writeJson(join(out.dataDir, "wiki.json"), { entries });
+  if (wikiStats) writeJson(join(out.dataDir, "wiki-stats.json"), { ...wikiStats, generatedAt: new Date().toISOString() });
   writeJson(join(out.dataDir, "search-index.json"), search);
   writeJson(join(out.publicDir, "search-index.json"), search);
   writeJson(join(out.dataDir, "theme.json"), {

@@ -24,7 +24,7 @@ describe("install links", () => {
   });
 
   it("reuses cached links without network", async () => {
-    const cache = { bySha1: { s: { modrinth: "https://modrinth.com/mod/x", curseforge: null, wiki: null, wikiFrom: null, summary: null, iconUrl: null, metaSource: null, checkedAt: "2026-12-08T00:00:00.000Z", v: 2 } } };
+    const cache = { bySha1: { s: { modrinth: "https://modrinth.com/mod/x", curseforge: null, wiki: null, wikiFrom: null, summary: null, iconUrl: null, metaSource: null, checkedAt: "2026-12-08T00:00:00.000Z", v: 3 } } };
     const noNet = (async () => { throw new Error("no network in this test"); }) as typeof fetch;
     const links = await resolveLinks([{ sha1: "s", fileName: "x.jar", name: "X", modId: "x", modrinthSlug: "x" }], cache, new Date(), noNet);
     assert.equal(links.get("s")?.modrinth, "https://modrinth.com/mod/x");

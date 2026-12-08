@@ -1,0 +1,2196 @@
+{
+ "id": "farmers-delight",
+ "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titles": [
+  "Addon Mods",
+  "Advancements",
+  "Apple Cider",
+  "Apple Pie",
+  "Bacon Sandwich",
+  "Bacon and Eggs",
+  "Baked Cod Stew",
+  "Barbecue on a Stick",
+  "Basket",
+  "Beef Patty",
+  "Beef Stew",
+  "Blocks",
+  "Bone Broth",
+  "Burger",
+  "Cabbage",
+  "Cabbage Leaf",
+  "Cabbage Rolls",
+  "Cabinet",
+  "Canvas",
+  "Canvas Rug",
+  "Canvas Sign",
+  "Canvas Signs",
+  "Carrot",
+  "Chicken Sandwich",
+  "Chicken Soup",
+  "Chocolate Pie",
+  "Cod Roll",
+  "Comfort",
+  "Cooked Bacon",
+  "Cooked Chicken Cuts",
+  "Cooked Cod Slice",
+  "Cooked Mutton Chop",
+  "Cooked Mutton Chops",
+  "Cooked Rice",
+  "Cooked Salmon Slice",
+  "Cooking Pot",
+  "Crates",
+  "Crops",
+  "Cutting Board",
+  "Decomposition",
+  "Decorations",
+  "Dog Food",
+  "Drinks",
+  "Dumplings",
+  "Effects",
+  "Egg Sandwich",
+  "Ender's Delight",
+  "Farmer's Delight Wiki",
+  "Feast Food",
+  "Feasts",
+  "Finger Foods",
+  "Fish Stew",
+  "Food",
+  "Fried Egg",
+  "Fried Rice",
+  "Fruit Salad",
+  "Fruits Delight",
+  "Gleaming salad",
+  "Glow Berry Custard",
+  "Grilled Salmon",
+  "Ham",
+  "Hamburger",
+  "Honey Cookie",
+  "Honey Glazed Ham",
+  "Horse Feed",
+  "Hot Cocoa",
+  "Kelp Roll",
+  "Kelp Roll Slice",
+  "Knife",
+  "Main Page",
+  "Meals",
+  "Melon Juice",
+  "Melon Popsicle",
+  "Milk Bottle",
+  "Minced Beef",
+  "Mixed Salad",
+  "Mushroom Colony",
+  "Mushroom Rice",
+  "Mutton Chops",
+  "Mutton Wrap",
+  "Nether's Delight",
+  "Nether Salad",
+  "Noodle Soup",
+  "Nourishment",
+  "Onion",
+  "Onion soup",
+  "Organic Compost",
+  "Pantry",
+  "Pasta with Meatballs",
+  "Pasta with Mutton Chop",
+  "Pet Foods",
+  "Pie Crust",
+  "Potato",
+  "Pumpkin Slice",
+  "Pumpkin Slices",
+  "Pumpkin Soup",
+  "Ratatouille",
+  "Raw Bacon",
+  "Raw Chicken Cuts",
+  "Raw Cod Slice",
+  "Raw Mutton Chop",
+  "Raw Mutton Chops",
+  "Raw Pasta",
+  "Raw Salmon Slice",
+  "Raw Salmon Slices",
+  "Rice",
+  "Rice Roll Medley",
+  "Rich Soil",
+  "Roast Chicken",
+  "Roasted Mutton Chops",
+  "Rope",
+  "Rotten Tomato",
+  "Safety Net",
+  "Salmon Roll",
+  "Sea Beat",
+  "Sea Beet",
+  "Seeds",
+  "Shepherd's Pie",
+  "Shrimp fried rice",
+  "Skillet",
+  "Slice of Apple Pie",
+  "Slice of Cake",
+  "Slice of Chocolate Pie",
+  "Slice of Sweet Berry Cheesecake",
+  "Smoked Ham",
+  "Squid Ink Pasta",
+  "Steak and Potatoes",
+  "Stove",
+  "Straw",
+  "Stuffed Potato",
+  "Stuffed Pumpkin",
+  "Sweet Berry Cheescake",
+  "Sweet Berry Cheesecake",
+  "Sweet Berry Cookie",
+  "Sweets",
+  "Test",
+  "Tomato",
+  "Tomato Sauce",
+  "Tomato Vines",
+  "Trading",
+  "Tree Bark",
+  "Vegetable Noodles",
+  "Vegetable Soup",
+  "Wheat Dough",
+  "Wild Cabbage",
+  "Wild Carrot",
+  "Wild Crop",
+  "Wild Onion",
+  "Wild Potato",
+  "Wild Rice",
+  "Workstations"
+ ],
+ "pages": {
+  "Stove": {
+   "title": "Stove",
+   "url": "https://farmersdelight.fandom.com/wiki/Stove",
+   "extract": "The Stove is a utility block that acts like a Campfire with 6 slots.",
+   "facts": [],
+   "image": {
+    "file": "File:Stove_lit.png",
+    "local": "wiki-ext/farmers-delight/stove.webp",
+    "width": 453,
+    "height": 504,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AStove_lit.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooking Pot": {
+   "title": "Cooking Pot",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooking_Pot",
+   "extract": "The Cooking Pot is a utility block used for cooking items.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Station"
+    }
+   ],
+   "image": {
+    "file": "File:Cooking_pot.png",
+    "local": "wiki-ext/farmers-delight/cookingpot.webp",
+    "width": 339,
+    "height": 369,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooking_pot.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cutting Board": {
+   "title": "Cutting Board",
+   "url": "https://farmersdelight.fandom.com/wiki/Cutting_Board",
+   "extract": "The Cutting Board is a workstation where players can break down one item into many outputs, by using a valid tool on it.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Item"
+    }
+   ],
+   "image": {
+    "file": "File:Cutting_Board.png",
+    "local": "wiki-ext/farmers-delight/cuttingboard.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACutting_Board.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Skillet": {
+   "title": "Skillet",
+   "url": "https://farmersdelight.fandom.com/wiki/Skillet",
+   "extract": "The Skillet is a utility block used for cooking items, as well as a strong weapon.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Station"
+    }
+   ],
+   "image": {
+    "file": "File:Skillet.png",
+    "local": "wiki-ext/farmers-delight/skillet.webp",
+    "width": 482,
+    "height": 293,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASkillet.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Basket": {
+   "title": "Basket",
+   "url": "https://farmersdelight.fandom.com/wiki/Basket",
+   "extract": "A Basket is a decorative block that stores items like a chest. it can be orientated based on the angle the player is facing when placing the block, like a shulker.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Blocks"
+    }
+   ],
+   "image": {
+    "file": "File:Basket.png",
+    "local": "wiki-ext/farmers-delight/basket.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABasket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Rope": {
+   "title": "Rope",
+   "url": "https://farmersdelight.fandom.com/wiki/Rope",
+   "extract": "Rope is a placeable item and crafting material. It is crafted using 2 Straw, which can be harvested from Rice plants, or by cutting a Rice Panicle on a Cutting Board using a Knife.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Placeable item"
+    }
+   ],
+   "image": {
+    "file": "File:Rope.png",
+    "local": "wiki-ext/farmers-delight/rope.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARope.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Safety Net": {
+   "title": "Safety Net",
+   "url": "https://farmersdelight.fandom.com/wiki/Safety_Net",
+   "extract": "The safety net is a placeable block that will negate fall damage from any height when landed onto. Similar to a slime block but the player will not bounce up proportionally to the falling height.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Canvas Rug": {
+   "title": "Canvas Rug",
+   "url": "https://farmersdelight.fandom.com/wiki/Canvas_Rug",
+   "extract": "A canvas rug is a decorative block similar to wool rugs and can be placed down. It is crafted using a single canvas that will give 2 canvas rugs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Organic Compost": {
+   "title": "Organic Compost",
+   "url": "https://farmersdelight.fandom.com/wiki/Organic_Compost",
+   "extract": "Organic Compost is an intermediate block which is used to create Rich Soil using decomposition.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Block"
+    }
+   ],
+   "image": {
+    "file": "File:Organic_Compost.png",
+    "local": "wiki-ext/farmers-delight/organiccompost.webp",
+    "width": 375,
+    "height": 375,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AOrganic_Compost.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Rich Soil": {
+   "title": "Rich Soil",
+   "url": "https://farmersdelight.fandom.com/wiki/Rich_Soil",
+   "extract": "When used in place of soil, certain plants or crops planted on top of it will periodically receive extra growth stages, exactly as though grown with Bone Meal.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Common"
+    }
+   ],
+   "image": {
+    "file": "File:Rich_Soil.png",
+    "local": "wiki-ext/farmers-delight/richsoil.webp",
+    "width": 375,
+    "height": 375,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARich_Soil.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Canvas Sign": {
+   "title": "Canvas Sign",
+   "url": "https://farmersdelight.fandom.com/wiki/Canvas_Sign",
+   "extract": "\"Signs are a non-solid blocks that displays text and can be placed on the top or side of other blocks, hanging signs can be placed underneath blocks or with a solid self-supporting bracket.\"",
+   "facts": [],
+   "image": {
+    "file": "File:Canvas_Sign.png",
+    "local": "wiki-ext/farmers-delight/canvassign.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACanvas_Sign.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cabbage": {
+   "title": "Cabbage",
+   "url": "https://farmersdelight.fandom.com/wiki/Cabbage",
+   "extract": "A cabbage is a that can be eaten by the .",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cabbage.png",
+    "local": "wiki-ext/farmers-delight/cabbage.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACabbage.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Wild Cabbage": {
+   "title": "Wild Cabbage",
+   "url": "https://farmersdelight.fandom.com/wiki/Wild_Cabbage",
+   "extract": "Wild Cabbage are a new wild crop added by Farmer's Delight.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Crops"
+    }
+   ],
+   "image": {
+    "file": "File:Wild_Cabbages.png",
+    "local": "wiki-ext/farmers-delight/wildcabbage.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AWild_Cabbages.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Wild Onion": {
+   "title": "Wild Onion",
+   "url": "https://farmersdelight.fandom.com/wiki/Wild_Onion",
+   "extract": "Wild Onions are a new wild crop added by Farmer's Delight.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Crops"
+    }
+   ],
+   "image": {
+    "file": "File:Wild_Onions.png",
+    "local": "wiki-ext/farmers-delight/wildonion.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AWild_Onions.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Wild Carrot": {
+   "title": "Wild Carrot",
+   "url": "https://farmersdelight.fandom.com/wiki/Wild_Carrot",
+   "extract": "Wild Carrots are a new wild crop added by Farmer's Delight.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Common"
+    }
+   ],
+   "image": {
+    "file": "File:Wild_Carrots.png",
+    "local": "wiki-ext/farmers-delight/wildcarrot.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AWild_Carrots.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Wild Potato": {
+   "title": "Wild Potato",
+   "url": "https://farmersdelight.fandom.com/wiki/Wild_Potato",
+   "extract": "Wild Potatoes are a new wild crop added by Farmer's Delight.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Sea Beet": {
+   "title": "Sea Beet",
+   "url": "https://farmersdelight.fandom.com/wiki/Sea_Beet",
+   "extract": "Sea Beets (Wild Beetroot) are a new wild crop added by Farmer's Delight.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Crops"
+    }
+   ],
+   "image": {
+    "file": "File:Sea_Beet.png",
+    "local": "wiki-ext/farmers-delight/seabeet.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASea_Beet.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Wild Rice": {
+   "title": "Wild Rice",
+   "url": "https://farmersdelight.fandom.com/wiki/Wild_Rice",
+   "extract": "Wild Rice are a new wild food crop added by Farmer's Delight, which can be found in jungles and swamps. They appear as \"a thinner form of cultivated rice...",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Apple Pie": {
+   "title": "Apple Pie",
+   "url": "https://farmersdelight.fandom.com/wiki/Apple_Pie",
+   "extract": "The Apple Pie is a placeable food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Apple_Pie.png",
+    "local": "wiki-ext/farmers-delight/applepie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AApple_Pie.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Sweet Berry Cheesecake": {
+   "title": "Sweet Berry Cheesecake",
+   "url": "https://farmersdelight.fandom.com/wiki/Sweet_Berry_Cheesecake",
+   "extract": "The Sweet Berry Cheesecake is a place-able food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Sweet_Berry_Cheesecake.png",
+    "local": "wiki-ext/farmers-delight/sweetberrycheesecake.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASweet_Berry_Cheesecake.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Chocolate Pie": {
+   "title": "Chocolate Pie",
+   "url": "https://farmersdelight.fandom.com/wiki/Chocolate_Pie",
+   "extract": "The Chocolate Pie is a place-able food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Chocolate_Pie.png",
+    "local": "wiki-ext/farmers-delight/chocolatepie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AChocolate_Pie.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Tomato": {
+   "title": "Tomato",
+   "url": "https://farmersdelight.fandom.com/wiki/Tomato",
+   "extract": "A tomato is a that can be eaten by the .",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Tomato.png",
+    "local": "wiki-ext/farmers-delight/tomato.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ATomato.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Onion": {
+   "title": "Onion",
+   "url": "https://farmersdelight.fandom.com/wiki/Onion",
+   "extract": "Onions are a new crop and food item added by Farmer's Delight. They are used in multiple recipes.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Onion.png",
+    "local": "wiki-ext/farmers-delight/onion.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AOnion.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Rice": {
+   "title": "Rice",
+   "url": "https://farmersdelight.fandom.com/wiki/Rice",
+   "extract": "Rice can be found growing in swamp and jungle biomes as harvestable Wild Rice, but can also be found in minecart chests.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Crops"
+    }
+   ],
+   "image": {
+    "file": "File:Rice.png",
+    "local": "wiki-ext/farmers-delight/rice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Rotten Tomato": {
+   "title": "Rotten Tomato",
+   "url": "https://farmersdelight.fandom.com/wiki/Rotten_Tomato",
+   "extract": "A Rotten Tomato is an that can be thrown by the .",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Item"
+    }
+   ],
+   "image": {
+    "file": "File:Rotten_Tomato.png",
+    "local": "wiki-ext/farmers-delight/rottentomato.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARotten_Tomato.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Straw": {
+   "title": "Straw",
+   "url": "https://farmersdelight.fandom.com/wiki/Straw",
+   "extract": "e Rice). It can be used to craft several items.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Item"
+    }
+   ],
+   "image": {
+    "file": "File:Straw.png",
+    "local": "wiki-ext/farmers-delight/straw.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AStraw.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Canvas": {
+   "title": "Canvas",
+   "url": "https://farmersdelight.fandom.com/wiki/Canvas",
+   "extract": "Canvas is a item used to make several decorative blocks.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Common"
+    }
+   ],
+   "image": {
+    "file": "File:Canvas.png",
+    "local": "wiki-ext/farmers-delight/canvas.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACanvas.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Tree Bark": {
+   "title": "Tree Bark",
+   "url": "https://farmersdelight.fandom.com/wiki/Tree_Bark",
+   "extract": "Tree bark is an item obtained by stripping any compatible log or wood on a Cutting Board with an axe.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Common"
+    }
+   ],
+   "image": {
+    "file": "File:Tree_Bark.png",
+    "local": "wiki-ext/farmers-delight/treebark.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ATree_Bark.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Tomato Sauce": {
+   "title": "Tomato Sauce",
+   "url": "https://farmersdelight.fandom.com/wiki/Tomato_Sauce",
+   "extract": "Tomato Sauce is a food item that can be eaten by the player.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Tomato_Sauce.png",
+    "local": "wiki-ext/farmers-delight/tomatosauce.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ATomato_Sauce.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Fried Egg": {
+   "title": "Fried Egg",
+   "url": "https://farmersdelight.fandom.com/wiki/Fried_Egg",
+   "extract": "Fried Egg is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Fried_Egg.png",
+    "local": "wiki-ext/farmers-delight/friedegg.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AFried_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Milk Bottle": {
+   "title": "Milk Bottle",
+   "url": "https://farmersdelight.fandom.com/wiki/Milk_Bottle",
+   "extract": "A Milk Bottle is a drink item added by the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Drink"
+    }
+   ],
+   "image": {
+    "file": "File:Milk_Bottle.png",
+    "local": "wiki-ext/farmers-delight/milkbottle.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMilk_Bottle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Hot Cocoa": {
+   "title": "Hot Cocoa",
+   "url": "https://farmersdelight.fandom.com/wiki/Hot_Cocoa",
+   "extract": "Hot Cocoa is a drink item added by the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Drink"
+    }
+   ],
+   "image": {
+    "file": "File:Hot_Cocoa.png",
+    "local": "wiki-ext/farmers-delight/hotcocoa.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AHot_Cocoa.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Apple Cider": {
+   "title": "Apple Cider",
+   "url": "https://farmersdelight.fandom.com/wiki/Apple_Cider",
+   "extract": "Apple Cider is a drink item added by the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Drink"
+    }
+   ],
+   "image": {
+    "file": "File:Apple_Cider.png",
+    "local": "wiki-ext/farmers-delight/applecider.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AApple_Cider.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Melon Juice": {
+   "title": "Melon Juice",
+   "url": "https://farmersdelight.fandom.com/wiki/Melon_Juice",
+   "extract": "Melon Juice is crafted with Four Melon Slices, Sugar, and a Glass Bottle.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Drink"
+    }
+   ],
+   "image": {
+    "file": "File:Melon_Juice.png",
+    "local": "wiki-ext/farmers-delight/melonjuice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMelon_Juice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Wheat Dough": {
+   "title": "Wheat Dough",
+   "url": "https://farmersdelight.fandom.com/wiki/Wheat_Dough",
+   "extract": "Wheat Dough is an ingredient added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Ingredient"
+    }
+   ],
+   "image": {
+    "file": "File:Wheat_Dough.png",
+    "local": "wiki-ext/farmers-delight/wheatdough.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AWheat_Dough.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Raw Pasta": {
+   "title": "Raw Pasta",
+   "url": "https://farmersdelight.fandom.com/wiki/Raw_Pasta",
+   "extract": "Raw Pasta is an ingredient added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Ingredient"
+    }
+   ],
+   "image": {
+    "file": "File:Raw_Pasta.png",
+    "local": "wiki-ext/farmers-delight/rawpasta.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARaw_Pasta.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Pumpkin Slice": {
+   "title": "Pumpkin Slice",
+   "url": "https://farmersdelight.fandom.com/wiki/Pumpkin_Slice",
+   "extract": "Pumpkin Slices are ingredients added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Ingredient"
+    }
+   ],
+   "image": {
+    "file": "File:Pumpkin_Slice.png",
+    "local": "wiki-ext/farmers-delight/pumpkinslice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3APumpkin_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cabbage Leaf": {
+   "title": "Cabbage Leaf",
+   "url": "https://farmersdelight.fandom.com/wiki/Cabbage_Leaf",
+   "extract": "A Cabbage Leaf is a Chopped food item added by Farmer's Delight.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cabbage_Leaf.png",
+    "local": "wiki-ext/farmers-delight/cabbageleaf.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACabbage_Leaf.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Minced Beef": {
+   "title": "Minced Beef",
+   "url": "https://farmersdelight.fandom.com/wiki/Minced_Beef",
+   "extract": "Minced Beef is a food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Minced_Beef.png",
+    "local": "wiki-ext/farmers-delight/mincedbeef.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMinced_Beef.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Beef Patty": {
+   "title": "Beef Patty",
+   "url": "https://farmersdelight.fandom.com/wiki/Beef_Patty",
+   "extract": "Beef Patty is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Beef_Patty.png",
+    "local": "wiki-ext/farmers-delight/beefpatty.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABeef_Patty.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Raw Chicken Cuts": {
+   "title": "Raw Chicken Cuts",
+   "url": "https://farmersdelight.fandom.com/wiki/Raw_Chicken_Cuts",
+   "extract": "Raw Chicken Cuts are a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Chicken_Cuts.png",
+    "local": "wiki-ext/farmers-delight/rawchickencuts.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AChicken_Cuts.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooked Chicken Cuts": {
+   "title": "Cooked Chicken Cuts",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooked_Chicken_Cuts",
+   "extract": "Cooked Chicken Cuts are a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Chicken_Cuts.png",
+    "local": "wiki-ext/farmers-delight/cookedchickencuts.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooked_Chicken_Cuts.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Raw Bacon": {
+   "title": "Raw Bacon",
+   "url": "https://farmersdelight.fandom.com/wiki/Raw_Bacon",
+   "extract": "Raw Bacon is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Bacon.png",
+    "local": "wiki-ext/farmers-delight/rawbacon.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABacon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooked Bacon": {
+   "title": "Cooked Bacon",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooked_Bacon",
+   "extract": "Cooked Bacon is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Bacon.png",
+    "local": "wiki-ext/farmers-delight/cookedbacon.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooked_Bacon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Raw Cod Slice": {
+   "title": "Raw Cod Slice",
+   "url": "https://farmersdelight.fandom.com/wiki/Raw_Cod_Slice",
+   "extract": "Raw Cod Slice is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cod_Slice.png",
+    "local": "wiki-ext/farmers-delight/rawcodslice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACod_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooked Cod Slice": {
+   "title": "Cooked Cod Slice",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooked_Cod_Slice",
+   "extract": "Cooked Cod Slice is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Cod_Slice.png",
+    "local": "wiki-ext/farmers-delight/cookedcodslice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooked_Cod_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Raw Salmon Slice": {
+   "title": "Raw Salmon Slice",
+   "url": "https://farmersdelight.fandom.com/wiki/Raw_Salmon_Slice",
+   "extract": "Raw Salmon Slice is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Salmon_Slice.png",
+    "local": "wiki-ext/farmers-delight/rawsalmonslice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASalmon_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooked Salmon Slice": {
+   "title": "Cooked Salmon Slice",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooked_Salmon_Slice",
+   "extract": "Cooked Salmon Slice is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Salmon_Slice.png",
+    "local": "wiki-ext/farmers-delight/cookedsalmonslice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooked_Salmon_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Raw Mutton Chops": {
+   "title": "Mutton Chops",
+   "url": "https://farmersdelight.fandom.com/wiki/Mutton_Chops",
+   "extract": "A Raw Mutton Chop is a raw meat food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Mutton_Chops.png",
+    "local": "wiki-ext/farmers-delight/muttonchops.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMutton_Chops.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooked Mutton Chops": {
+   "title": "Cooked Mutton Chops",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooked_Mutton_Chops",
+   "extract": "A Cooked Mutton Chop is the smoked (cooked) version of a Raw Mutton Chop, added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Mutton_Chops.png",
+    "local": "wiki-ext/farmers-delight/cookedmuttonchops.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooked_Mutton_Chops.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Ham": {
+   "title": "Ham",
+   "url": "https://farmersdelight.fandom.com/wiki/Ham",
+   "extract": "Ham is a food and meat item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Ham.png",
+    "local": "wiki-ext/farmers-delight/ham.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AHam.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Smoked Ham": {
+   "title": "Smoked Ham",
+   "url": "https://farmersdelight.fandom.com/wiki/Smoked_Ham",
+   "extract": "Smoked Ham is the smoked (cooked) version of a ham, added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Smoked_Ham.png",
+    "local": "wiki-ext/farmers-delight/smokedham.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASmoked_Ham.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Pie Crust": {
+   "title": "Pie Crust",
+   "url": "https://farmersdelight.fandom.com/wiki/Pie_Crust",
+   "extract": "Pie Crust is an ingredient added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Ingredient"
+    }
+   ],
+   "image": {
+    "file": "File:Pie_Crust.png",
+    "local": "wiki-ext/farmers-delight/piecrust.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3APie_Crust.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Slice of Cake": {
+   "title": "Slice of Cake",
+   "url": "https://farmersdelight.fandom.com/wiki/Slice_of_Cake",
+   "extract": "A slice of cake is 1/7th of a whole cake, refills as much a regular bite of cake.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Sweets"
+    }
+   ],
+   "image": {
+    "file": "File:Cake_Slice.png",
+    "local": "wiki-ext/farmers-delight/sliceofcake.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACake_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Slice of Apple Pie": {
+   "title": "Slice of Apple Pie",
+   "url": "https://farmersdelight.fandom.com/wiki/Slice_of_Apple_Pie",
+   "extract": "It can be crafted by cutting an Apple Pie on a cutting board. It will drop 4 slices.",
+   "facts": [],
+   "image": {
+    "file": "File:Apple_pie_slice.png",
+    "local": "wiki-ext/farmers-delight/sliceofapplepie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AApple_pie_slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Slice of Sweet Berry Cheesecake": {
+   "title": "Slice of Sweet Berry Cheesecake",
+   "url": "https://farmersdelight.fandom.com/wiki/Slice_of_Sweet_Berry_Cheesecake",
+   "extract": "Can be obtained by placing a Sweet Berry Cheesecake on a cutting board and using a Knife. Drops 4 slices.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Sweets"
+    }
+   ],
+   "image": {
+    "file": "File:Slice_of_Sweetberrycheesecake.png",
+    "local": "wiki-ext/farmers-delight/sliceofsweetberrycheesecake.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASlice_of_Sweetberrycheesecake.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Slice of Chocolate Pie": {
+   "title": "Slice of Chocolate Pie",
+   "url": "https://farmersdelight.fandom.com/wiki/Slice_of_Chocolate_Pie",
+   "extract": "Obtained by placing a Chocolate pie on a cutting board and using a knife. Will Drop 4 slices.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Sweets"
+    }
+   ],
+   "image": {
+    "file": "File:Chocolate_pie_slice.png",
+    "local": "wiki-ext/farmers-delight/sliceofchocolatepie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AChocolate_pie_slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Fruit Salad": {
+   "title": "Fruit Salad",
+   "url": "https://farmersdelight.fandom.com/wiki/Fruit_Salad",
+   "extract": "Fruit Salad can be crafted with a Bowl, two Berries (either Glow Berries or Sweet Berries), two Melon Slices, one Pumpkin Slice, and an Apple.",
+   "facts": [],
+   "image": {
+    "file": "File:Fruit_Salad.png",
+    "local": "wiki-ext/farmers-delight/fruitsalad.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AFruit_Salad.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Sweet Berry Cookie": {
+   "title": "Sweet Berry Cookie",
+   "url": "https://farmersdelight.fandom.com/wiki/Sweet_Berry_Cookie",
+   "extract": "Can be crafted with 2 wheat and a sweet berry.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Sweets"
+    }
+   ],
+   "image": {
+    "file": "File:Sweet_Berry_Cookie.png",
+    "local": "wiki-ext/farmers-delight/sweetberrycookie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASweet_Berry_Cookie.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Honey Cookie": {
+   "title": "Honey Cookie",
+   "url": "https://farmersdelight.fandom.com/wiki/Honey_Cookie",
+   "extract": "Can be crafted with 2 wheat and a honey bottle. Crafts 8 cookies.",
+   "facts": [],
+   "image": {
+    "file": "File:Honey_Cookie.png",
+    "local": "wiki-ext/farmers-delight/honeycookie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AHoney_Cookie.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Melon Popsicle": {
+   "title": "Melon Popsicle",
+   "url": "https://farmersdelight.fandom.com/wiki/Melon_Popsicle",
+   "extract": "Melon Popsicles are a sweet which can be crafted using 4 melon slices, a stick and 2 ice.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Sweets"
+    }
+   ],
+   "image": {
+    "file": "File:Melon_Popsicle.png",
+    "local": "wiki-ext/farmers-delight/melonpopsicle.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMelon_Popsicle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Glow Berry Custard": {
+   "title": "Glow Berry Custard",
+   "url": "https://farmersdelight.fandom.com/wiki/Glow_Berry_Custard",
+   "extract": "Glow Berry Custard is a drink item added by the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Drink"
+    }
+   ],
+   "image": {
+    "file": "File:Glow_Berry_Custard.png",
+    "local": "wiki-ext/farmers-delight/glowberrycustard.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AGlow_Berry_Custard.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Barbecue on a Stick": {
+   "title": "Barbecue on a Stick",
+   "url": "https://farmersdelight.fandom.com/wiki/Barbecue_on_a_Stick",
+   "extract": "Barbecue on a Stick can be crafted with a Stick, Onion, Tomato, and any Cooked Meat. Can be crafted in Crafting Table.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Barbecue_on_a_Stick.webp",
+    "local": "wiki-ext/farmers-delight/barbecueonastick.webp",
+    "width": 160,
+    "height": 160,
+    "kind": "wiki",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABarbecue_on_a_Stick.webp"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Egg Sandwich": {
+   "title": "Egg Sandwich",
+   "url": "https://farmersdelight.fandom.com/wiki/Egg_Sandwich",
+   "extract": "Egg Sandwich is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Egg_Sandwich.png",
+    "local": "wiki-ext/farmers-delight/eggsandwich.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AEgg_Sandwich.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Chicken Sandwich": {
+   "title": "Chicken Sandwich",
+   "url": "https://farmersdelight.fandom.com/wiki/Chicken_Sandwich",
+   "extract": "Chicken Sandwich can be crafted with Bread, Cooked Chicken/Cooked Chicken Cuts, Cabbage, and Carrot in a crafting grid.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Chicken_Sandwich.png",
+    "local": "wiki-ext/farmers-delight/chickensandwich.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AChicken_Sandwich.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Hamburger": {
+   "title": "Hamburger",
+   "url": "https://farmersdelight.fandom.com/wiki/Hamburger",
+   "extract": "Hamburger is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Hamburger.png",
+    "local": "wiki-ext/farmers-delight/hamburger.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AHamburger.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Bacon Sandwich": {
+   "title": "Bacon Sandwich",
+   "url": "https://farmersdelight.fandom.com/wiki/Bacon_Sandwich",
+   "extract": "Bacon Sandwich is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Bacon_Sandwich.png",
+    "local": "wiki-ext/farmers-delight/baconsandwich.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABacon_Sandwich.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Mutton Wrap": {
+   "title": "Mutton Wrap",
+   "url": "https://farmersdelight.fandom.com/wiki/Mutton_Wrap",
+   "extract": "A Mutton Wrap is a food item, added by the Farmer's Delight mod. If you have Cultural or Corn Delight, the bread is replaced by a Tortilla.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Mutton_Wrap.png",
+    "local": "wiki-ext/farmers-delight/muttonwrap.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMutton_Wrap.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Dumplings": {
+   "title": "Dumplings",
+   "url": "https://farmersdelight.fandom.com/wiki/Dumplings",
+   "extract": "Dumplings can be made in a Cooking Pot with Wheat Dough, Cabbage or a Cabbage Leaf, Onion, and either Raw Chicken, Raw Beef, Raw Pork, or a Brown Mushroom.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Dumplings.png",
+    "local": "wiki-ext/farmers-delight/dumplings.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ADumplings.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Stuffed Potato": {
+   "title": "Stuffed Potato",
+   "url": "https://farmersdelight.fandom.com/wiki/Stuffed_Potato",
+   "extract": "Stuffed Potato can be crafted by placing a baked potato, steak/beef patty, and milk bucket/milk bottle in a crafting grid.",
+   "facts": [],
+   "image": {
+    "file": "File:Stuffed_Potato.png",
+    "local": "wiki-ext/farmers-delight/stuffedpotato.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AStuffed_Potato.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cabbage Rolls": {
+   "title": "Cabbage Rolls",
+   "url": "https://farmersdelight.fandom.com/wiki/Cabbage_Rolls",
+   "extract": "Cabbage Rolls are a new item added by the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cabbage_Rolls.png",
+    "local": "wiki-ext/farmers-delight/cabbagerolls.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACabbage_Rolls.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Salmon Roll": {
+   "title": "Salmon Roll",
+   "url": "https://farmersdelight.fandom.com/wiki/Salmon_Roll",
+   "extract": "Salmon Roll is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Salmon_Roll.png",
+    "local": "wiki-ext/farmers-delight/salmonroll.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASalmon_Roll.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cod Roll": {
+   "title": "Cod Roll",
+   "url": "https://farmersdelight.fandom.com/wiki/Cod_Roll",
+   "extract": "Cod Roll is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cod_Roll.png",
+    "local": "wiki-ext/farmers-delight/codroll.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACod_Roll.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Kelp Roll": {
+   "title": "Kelp Roll",
+   "url": "https://farmersdelight.fandom.com/wiki/Kelp_Roll",
+   "extract": "Kelp Roll is a food added by the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Kelp_Roll.png",
+    "local": "wiki-ext/farmers-delight/kelproll.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AKelp_Roll.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Kelp Roll Slice": {
+   "title": "Kelp Roll Slice",
+   "url": "https://farmersdelight.fandom.com/wiki/Kelp_Roll_Slice",
+   "extract": "Kelp Roll Slice is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Kelp_Roll_Slice.png",
+    "local": "wiki-ext/farmers-delight/kelprollslice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AKelp_Roll_Slice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Cooked Rice": {
+   "title": "Cooked Rice",
+   "url": "https://farmersdelight.fandom.com/wiki/Cooked_Rice",
+   "extract": "Cooked Rice is a food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Rice.png",
+    "local": "wiki-ext/farmers-delight/cookedrice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ACooked_Rice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Mixed Salad": {
+   "title": "Mixed Salad",
+   "url": "https://farmersdelight.fandom.com/wiki/Mixed_Salad",
+   "extract": "Mixed Salad is food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Mixed_Salad.png",
+    "local": "wiki-ext/farmers-delight/mixedsalad.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMixed_Salad.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Nether Salad": {
+   "title": "Nether Salad",
+   "url": "https://farmersdelight.fandom.com/wiki/Nether_Salad",
+   "extract": "Nether Salad can be crafted with a Bowl, Crimson Fungus, and Warped Fungus.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Nether_Salad.png",
+    "local": "wiki-ext/farmers-delight/nethersalad.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ANether_Salad.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Beef Stew": {
+   "title": "Beef Stew",
+   "url": "https://farmersdelight.fandom.com/wiki/Beef_Stew",
+   "extract": "Beef Stew is made by placing Minced Beef or Raw Beef, Carrot, and Potato in a Cooking Pot.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Beef_Stew.png",
+    "local": "wiki-ext/farmers-delight/beefstew.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABeef_Stew.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Chicken Soup": {
+   "title": "Chicken Soup",
+   "url": "https://farmersdelight.fandom.com/wiki/Chicken_Soup",
+   "extract": "Chicken Soup is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Chicken_Soup.png",
+    "local": "wiki-ext/farmers-delight/chickensoup.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AChicken_Soup.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Vegetable Soup": {
+   "title": "Vegetable Soup",
+   "url": "https://farmersdelight.fandom.com/wiki/Vegetable_Soup",
+   "extract": "Vegetable Soup is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Vegetable_Soup.png",
+    "local": "wiki-ext/farmers-delight/vegetablesoup.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AVegetable_Soup.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Fish Stew": {
+   "title": "Fish Stew",
+   "url": "https://farmersdelight.fandom.com/wiki/Fish_Stew",
+   "extract": "Fish stew is made by placing any raw fish, Tomato Sauce, and an Onion in a Cooking Pot.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Fish_Stew.png",
+    "local": "wiki-ext/farmers-delight/fishstew.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AFish_Stew.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Fried Rice": {
+   "title": "Fried Rice",
+   "url": "https://farmersdelight.fandom.com/wiki/Fried_Rice",
+   "extract": "Fried Rice is a food item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Fried_Rice.png",
+    "local": "wiki-ext/farmers-delight/friedrice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AFried_Rice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Pumpkin Soup": {
+   "title": "Pumpkin Soup",
+   "url": "https://farmersdelight.fandom.com/wiki/Pumpkin_Soup",
+   "extract": "Pumpkin Soup is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Pumpkin_Soup.png",
+    "local": "wiki-ext/farmers-delight/pumpkinsoup.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3APumpkin_Soup.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Baked Cod Stew": {
+   "title": "Baked Cod Stew",
+   "url": "https://farmersdelight.fandom.com/wiki/Baked_Cod_Stew",
+   "extract": "Baked Cod Stew is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Baked_Cod_Stew.png",
+    "local": "wiki-ext/farmers-delight/bakedcodstew.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABaked_Cod_Stew.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Noodle Soup": {
+   "title": "Noodle Soup",
+   "url": "https://farmersdelight.fandom.com/wiki/Noodle_Soup",
+   "extract": "Noodle Soup is a food added in the Farmer's. Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Noodle_Soup.png",
+    "local": "wiki-ext/farmers-delight/noodlesoup.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ANoodle_Soup.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Onion soup": {
+   "title": "Onion soup",
+   "url": "https://farmersdelight.fandom.com/wiki/Onion_soup",
+   "extract": "Onion Soup is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Onion_Soup.png",
+    "local": "wiki-ext/farmers-delight/onionsoup.webp",
+    "width": 160,
+    "height": 160,
+    "kind": "wiki",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AOnion_Soup.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Bone Broth": {
+   "title": "Bone Broth",
+   "url": "https://farmersdelight.fandom.com/wiki/Bone_Broth",
+   "extract": "Bone Broth is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Bone_Broth.png",
+    "local": "wiki-ext/farmers-delight/bonebroth.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABone_Broth.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Bacon and Eggs": {
+   "title": "Bacon and Eggs",
+   "url": "https://farmersdelight.fandom.com/wiki/Bacon_and_Eggs",
+   "extract": "Place two fried eggs, two cooked pieces of bacon and a bowl in a crafting grid.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Meal"
+    }
+   ],
+   "image": {
+    "file": "File:Bacon_and_Eggs.png",
+    "local": "wiki-ext/farmers-delight/baconandeggs.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ABacon_and_Eggs.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Pasta with Meatballs": {
+   "title": "Pasta with Meatballs",
+   "url": "https://farmersdelight.fandom.com/wiki/Pasta_with_Meatballs",
+   "extract": "Pasta with Meatballs can be made by placing Minced Beef, Raw Pasta, and Tomato Sauce in a Cooking Pot. It provides nourishment for 3:00.",
+   "facts": [],
+   "image": {
+    "file": "File:Pasta_with_Meatballs.png",
+    "local": "wiki-ext/farmers-delight/pastawithmeatballs.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3APasta_with_Meatballs.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Pasta with Mutton Chop": {
+   "title": "Pasta with Mutton Chop",
+   "url": "https://farmersdelight.fandom.com/wiki/Pasta_with_Mutton_Chop",
+   "extract": "Pasta with Mutton Chop can be made by placing Raw Mutton/Raw Mutton Chops, Raw Pasta, and Tomato Sauce in a Cooking Pot.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Meal"
+    }
+   ],
+   "image": {
+    "file": "File:Pasta_with_Mutton_Chop.png",
+    "local": "wiki-ext/farmers-delight/pastawithmuttonchop.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3APasta_with_Mutton_Chop.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Roasted Mutton Chops": {
+   "title": "Roasted Mutton Chops",
+   "url": "https://farmersdelight.fandom.com/wiki/Roasted_Mutton_Chops",
+   "extract": "Roasted Mutton Chops can be crafted with a Bowl, Tomato, Beetroot, Cooked Rice, and Cooked Mutton Chops.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Roasted_Mutton_Chops.png",
+    "local": "wiki-ext/farmers-delight/roastedmuttonchops.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARoasted_Mutton_Chops.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Steak and Potatoes": {
+   "title": "Steak and Potatoes",
+   "url": "https://farmersdelight.fandom.com/wiki/Steak_and_Potatoes",
+   "extract": "Steak and Potatoes can be crafted in a crafting table using",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Meal"
+    }
+   ],
+   "image": {
+    "file": "File:Steak_and_Potatoes.png",
+    "local": "wiki-ext/farmers-delight/steakandpotatoes.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASteak_and_Potatoes.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Vegetable Noodles": {
+   "title": "Vegetable Noodles",
+   "url": "https://farmersdelight.fandom.com/wiki/Vegetable_Noodles",
+   "extract": "Vegetable Noodles is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Vegetable_Noodles.png",
+    "local": "wiki-ext/farmers-delight/vegetablenoodles.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AVegetable_Noodles.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Ratatouille": {
+   "title": "Ratatouille",
+   "url": "https://farmersdelight.fandom.com/wiki/Ratatouille",
+   "extract": "Ratatouille can be made by placing a Beetroot, Onion, Tomato, and any Vegetable in a Cooking Pot.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Meal"
+    }
+   ],
+   "image": {
+    "file": "File:Ratatouille.png",
+    "local": "wiki-ext/farmers-delight/ratatouille.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARatatouille.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Squid Ink Pasta": {
+   "title": "Squid Ink Pasta",
+   "url": "https://farmersdelight.fandom.com/wiki/Squid_Ink_Pasta",
+   "extract": "Squid Ink Pasta is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Squid_Ink_Pasta.png",
+    "local": "wiki-ext/farmers-delight/squidinkpasta.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ASquid_Ink_Pasta.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Grilled Salmon": {
+   "title": "Grilled Salmon",
+   "url": "https://farmersdelight.fandom.com/wiki/Grilled_Salmon",
+   "extract": "Grilled Salmon is a food added in the Farmer's Delight Mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Grilled_Salmon.png",
+    "local": "wiki-ext/farmers-delight/grilledsalmon.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AGrilled_Salmon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Mushroom Rice": {
+   "title": "Mushroom Rice",
+   "url": "https://farmersdelight.fandom.com/wiki/Mushroom_Rice",
+   "extract": "Mushroom Rice is a food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Mushroom_Rice.png",
+    "local": "wiki-ext/farmers-delight/mushroomrice.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AMushroom_Rice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Roast Chicken": {
+   "title": "Roast Chicken",
+   "url": "https://farmersdelight.fandom.com/wiki/Roast_Chicken",
+   "extract": "The Roast Chicken is a place-able food item added by the Farmer's Delight mod. It is categorized as a feast item.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Roast_Chicken.png",
+    "local": "wiki-ext/farmers-delight/roastchicken.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARoast_Chicken.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Stuffed Pumpkin": {
+   "title": "Stuffed Pumpkin",
+   "url": "https://farmersdelight.fandom.com/wiki/Stuffed_Pumpkin",
+   "extract": "The Stuffed Pumpkin is a feast item added by the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Block"
+    }
+   ],
+   "image": {
+    "file": "File:Stuffed_Pumpkin_Block.png",
+    "local": "wiki-ext/farmers-delight/stuffedpumpkin.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AStuffed_Pumpkin_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Honey Glazed Ham": {
+   "title": "Honey Glazed Ham",
+   "url": "https://farmersdelight.fandom.com/wiki/Honey_Glazed_Ham",
+   "extract": "Honey Glazed Ham is a food item added by Farmer's Delight. It is categorized as a feast item.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Honey_Glazed_Ham.png",
+    "local": "wiki-ext/farmers-delight/honeyglazedham.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AHoney_Glazed_Ham.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Shepherd's Pie": {
+   "title": "Shepherd's Pie",
+   "url": "https://farmersdelight.fandom.com/wiki/Shepherd's_Pie",
+   "extract": "The Shepherd's Pie is a place-able food item added by the Farmer's Delight mod. It is categorized as a feast item.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Shepherd's_Pie.png",
+    "local": "wiki-ext/farmers-delight/shepherdspie.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AShepherd's_Pie.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Gleaming salad": {
+   "title": "Gleaming salad",
+   "url": "https://farmersdelight.fandom.com/wiki/Gleaming_salad",
+   "extract": "The Gleaming Salad is a place-able food item added by the Farmer's Delight mod. It is categorized as a feast item.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Gleaming_Salad_Block.png",
+    "local": "wiki-ext/farmers-delight/gleamingsalad.webp",
+    "width": 160,
+    "height": 160,
+    "kind": "wiki",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AGleaming_Salad_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Rice Roll Medley": {
+   "title": "Rice Roll Medley",
+   "url": "https://farmersdelight.fandom.com/wiki/Rice_Roll_Medley",
+   "extract": "The Rice Roll Medley is a place-able food item added by the Farmer's Delight mod. It is categorized as a feast item.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Food"
+    }
+   ],
+   "image": {
+    "file": "File:Rice_Roll_Medley_Block.png",
+    "local": "wiki-ext/farmers-delight/ricerollmedley.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ARice_Roll_Medley_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Dog Food": {
+   "title": "Dog Food",
+   "url": "https://farmersdelight.fandom.com/wiki/Dog_Food",
+   "extract": "Dog Food is an animal food added in the Farmer's Delight mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Animal Food"
+    }
+   ],
+   "image": {
+    "file": "File:Dog_Food.png",
+    "local": "wiki-ext/farmers-delight/dogfood.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3ADog_Food.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  },
+  "Horse Feed": {
+   "title": "Horse Feed",
+   "url": "https://farmersdelight.fandom.com/wiki/Horse_Feed",
+   "extract": "Horse feed is crafted by two Apples, a Golden Carrot, and a Rice Bale/Hay Bale.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Animal Food"
+    }
+   ],
+   "image": {
+    "file": "File:Horse_Feed.png",
+    "local": "wiki-ext/farmers-delight/horsefeed.webp",
+    "width": 512,
+    "height": 512,
+    "kind": "render",
+    "credit": "https://farmersdelight.fandom.com/wiki/File%3AHorse_Feed.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:33.505Z"
+  }
+ }
+}

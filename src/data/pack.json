@@ -27,6 +27,10 @@
   "updatedAt": "2026-12-08T11:03:42.390Z",
   "updatedLabel": "8 December 2026",
   "downloadUrl": "https://github.com/KFC4190/modpack/releases/latest/download/Modpack.mrpack",
+  "packLinks": {
+    "curseforge": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
+    "modrinth": "https://modrinth.com/modpack/cave-horror-project-modpack"
+  },
   "mrpackSha1": "d5d73ba421a2fee909c91c17e5f80c0eac39f29e",
   "modCountInPack": 107,
   "manualCount": 18,

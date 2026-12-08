@@ -1,0 +1,17 @@
+---
+import pack from "../data/pack.json";
+interface Props { big?: boolean; secondary?: boolean }
+const { big = false, secondary = false } = Astro.props;
+const links = ((pack as any).packLinks ?? {}) as { curseforge?: string | null; modrinth?: string | null };
+const buttons = [
+  links.curseforge ? { label: "Télécharger sur CurseForge", url: links.curseforge, kind: "cf" } : null,
+  links.modrinth ? { label: "Télécharger sur Modrinth", url: links.modrinth, kind: "mr" } : null,
+].filter(Boolean) as { label: string; url: string; kind: string }[];
+---
+<span class:list={["dl-buttons", { big }]}>
+  {
+    buttons.length > 0
+      ? buttons.map((b, i) => <a class:list={["btn", { "big-join": big, secondary: secondary && i > 0 }]} data-dl={b.kind} href={b.url} target="_blank" rel="noopener">{b.label} ↗</a>)
+      : <a class:list={["btn", { "big-join": big, secondary }]} data-dl="mrpack" href={(pack as any).downloadUrl}>Télécharger Modpack.mrpack</a>
+  }
+</span>

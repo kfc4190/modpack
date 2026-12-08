@@ -23,6 +23,22 @@ Minecraft **1.20.1**, Forge **47.4.29**, Java **17** (read from the server on ev
 4. Actions → Update Modpack → Run workflow (tick *force* for the first deploy).
 5. Check: `gh run list -R kfc4190/modpack --workflow update.yml`.
 
+## Wiki
+
+Rebuilt from the jars on every run that rebuilds the site (`pipeline/wikibuild.ts`):
+
+- **Images** come from the models each jar ships (`models/item`, `models/block`, blockstates), never from file-name guesses. A texture that only exists in vanilla Minecraft is not available, so those entries show the mod icon as a placeholder card. Animated strips are cropped to the first frame.
+- **Recipes** are drawn from the jar's own `data/<ns>/recipes/*.json` (crafting, smelting, blasting, smoking, campfire, stonecutting, smithing). Tags are expanded; an ingredient with no available texture shows its name.
+- **Mobs**: loot tables and `biome_modifier` spawns give drops and spawn biomes. Images: a 3D render from the mod's official wiki when it has one, else another image from that wiki page, else the mod's own spawn-egg texture, else the mod icon. Entity texture sheets are shown only on an exact name match.
+- **Official wikis** (`src/data/wiki-sources.json`): MediaWiki sites released under CC BY-SA. Pages are matched by title, text and images are reused with attribution, a licence link and a "Plus de détails" link on each page. Other sources (GitHub wikis, mod sites) are only linked.
+- **Cache**: `src/data/wiki-ext/<source>.json` plus `public/wiki-ext/` (committed). The title list is refreshed weekly, a page after 30 days, a miss after 7 days, so a normal 5-minute run makes no wiki requests.
+- Mod galleries: the author's own Modrinth gallery images (`public/wiki-gallery/`).
+- Counts for the last build: `src/data/wiki-stats.json`.
+
+## Download buttons
+
+`site.config.json` → `downloadLinks`: `{ "curseforge": "auto", "modrinth": "auto" }`. `auto` uses the pack pages found by the identity lookup (checked against CFWidget and the Modrinth API), a URL is used as is, `""` hides that button. CurseForge is shown first. With neither page, the `.mrpack` button stays. The `.mrpack` is still built and released on every pack change.
+
 ## Enable GitHub Pages
 
 This repo does not turn Pages on. When you are ready:

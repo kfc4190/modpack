@@ -1,0 +1,3861 @@
+{
+ "id": "arphex",
+ "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titles": [
+  "Abduct Mode",
+  "Abyss Ascendant",
+  "Abyss Atomiser",
+  "Abyssal Annihilator",
+  "Abyssal Axe",
+  "Abyssal Blade",
+  "Abyssal Crystal",
+  "Abyssal Crystal Block",
+  "Abyssal Crystal Shard",
+  "Abyssal Dagger",
+  "Abyssal Pickaxe",
+  "Abyssal Stew",
+  "Alloy Shards and Ingots",
+  "Ancient Tattered Robes",
+  "Ant Arsonist",
+  "Ant Commander",
+  "Antenna",
+  "Anthill",
+  "Arachnoid Trisector",
+  "Arachnoid Trisector Guide",
+  "Armour",
+  "Armour Shards",
+  "Arphex Command",
+  "Arthropleura Abomination",
+  "Arthropleura Abomination Guide",
+  "Arthropod Antenna",
+  "Ascendant Staff",
+  "Ascended Cube",
+  "Bane Blossom",
+  "Bane Of The Darkness",
+  "BeetleTickMite",
+  "Beetle Bulwark",
+  "Beetle Rhino",
+  "Behind Mode",
+  "Black Widow Bow",
+  "Blackened Sewer Mush",
+  "Blocks",
+  "Bloodworm",
+  "Boss",
+  "Boss Summoners",
+  "Boss Towers",
+  "Bosses",
+  "Bucket Of Bloodworms",
+  "Bucket Of Locusts",
+  "Bucket Of Maggots",
+  "Bucket Of Roaches",
+  "Bucket Of Worms",
+  "Bucket of Locusts",
+  "Bucket of Maggots",
+  "Bucket of Roaches",
+  "Bug Repellant",
+  "Bug Spray",
+  "Build Mode",
+  "Burning Glands",
+  "Butterfly Bewitcher",
+  "Carapace Amulet",
+  "Celestial Mirror",
+  "Centipede Evictor",
+  "Centipede Evictor Guide",
+  "Centipede Evictor Larvae",
+  "Centipede Stalker",
+  "Chaos",
+  "Chaos Gauntlet",
+  "Chitin",
+  "Chitin Armour",
+  "Chitin Block",
+  "Chitin Boots",
+  "Chitin Chestplate",
+  "Chitin Helmet",
+  "Chitin Leggings",
+  "Chrono Cannon",
+  "Configurations",
+  "Constricted",
+  "Core Of Eternal Suffering",
+  "Crab Constrictor",
+  "Crab Constrictor Guide",
+  "Crab Larvae",
+  "Crawler Mode",
+  "Crawling Barrier",
+  "Crawling Cake",
+  "Crawling Canopy",
+  "Crawling Castle",
+  "Crawling Compass",
+  "Crawling Compost",
+  "Crawling Compost Chunk",
+  "Crawling Container",
+  "Crawling Portal",
+  "Crushed Animal Remains",
+  "Crusher Claw",
+  "Cursed Plushie",
+  "Dagger of Dissolution",
+  "Debug Effect",
+  "Debug Sword",
+  "Decadent Dust",
+  "Decayed Animal Heart",
+  "Decaying Lump Of Flesh",
+  "Default Mode",
+  "Demon Aspect",
+  "Deposit Mode",
+  "Diabolos Decimator",
+  "Diabolos Decimator Guide",
+  "Diseased Ball Of Hair",
+  "Draconic Voidlasher",
+  "Draconic Voidlasher Guide",
+  "Dragonfly Dreadnought",
+  "Dungeon Loot Tables",
+  "Dusty Spider Egg",
+  "Ectoplasm",
+  "Effects",
+  "Elixir Of Splintered Sanity",
+  "Entropy Matrix",
+  "Entropy Matrix Block",
+  "Entropy Matrix Shard",
+  "Entropy Serum",
+  "Eternal Armour",
+  "Eternal Boots",
+  "Eternal Chestplate",
+  "Eternal Evasion",
+  "Eternal Helmet",
+  "Eternal Leggings",
+  "Ethereal Staff",
+  "Exquisite Ore",
+  "Facility Deposit Mode",
+  "Femur Fragment",
+  "Fire Opal",
+  "Fire Opal Block",
+  "Fire Opal Shard",
+  "Flee Mode",
+  "Fly Appendage",
+  "Fly Festerer",
+  "Flying Mobs",
+  "Flytrap Cutting",
+  "Follow Close Mode",
+  "Food Items",
+  "Force",
+  "Force Gauntlet",
+  "Formic Fireblaster",
+  "Genesis Rifle",
+  "Giant Spinneret",
+  "Giant Web",
+  "Ground Mobs",
+  "GrubLarvae",
+  "Grub Buckets",
+  "Grubs",
+  "Guides",
+  "Hallucination Modes",
+  "Hallucinations",
+  "Heavy Chitin",
+  "Heavy Chitin Block",
+  "Hedonic Gem",
+  "Hemolymph",
+  "Hemoplasm",
+  "Hornet Hailstorm",
+  "Hornet Harbinger",
+  "Hypnotic Hellblaster",
+  "Immortal Armour",
+  "Immortal Image",
+  "Infernal Armour",
+  "Infernal Shard",
+  "Infinite Torment",
+  "Intruder Mode",
+  "Items",
+  "Jealous Mode",
+  "Judgement Blaster",
+  "Juggernaut Armour",
+  "Juggernaut Helmet",
+  "Layer Bypass Dungeon",
+  "Layer Bypass Dungeons",
+  "Lenny Plushie",
+  "Locust Landscourge",
+  "Locust Larvae",
+  "Long Legs",
+  "Long Legs Fly",
+  "Lurker Mode",
+  "Maggot Grub",
+  "Maggot Larvae",
+  "Main Page",
+  "Mangled Fly Flesh Block",
+  "Mangled Scorpion Flesh Block",
+  "Mangled Spider Flesh Block",
+  "Mantis Machete",
+  "Mantis Mutilator",
+  "Mantle Of Vitality",
+  "Millipede Marauder",
+  "Mimic Mode",
+  "Mineral Shards",
+  "Minerals of Might",
+  "Miniboss",
+  "Minibosses",
+  "Mob Trophy",
+  "Mobs",
+  "Mosquito Morbidity",
+  "Moth Moontracker",
+  "Necrosis",
+  "Necrotic Fang",
+  "Oblivion Ray",
+  "Obsessed Advancements",
+  "Obsessed Blocks",
+  "Obsessed Chat Mechanics",
+  "Obsessed Commands",
+  "Obsessed Configurations",
+  "Obsessed Display",
+  "Obsessed Guide",
+  "Obsessed Items",
+  "Obsessed Lore",
+  "Obsessed Mechanics",
+  "Obsessed Modes",
+  "Obsessed Mood Mechanics",
+  "Obsessed Paintings",
+  "Obsessed Spawning Mechanics",
+  "Opportunistic Mode",
+  "Other Effects",
+  "Other Entities",
+  "Other Items",
+  "Oversized Stinger",
+  "Paralysis",
+  "Passable Cobweb",
+  "Patreon Perks",
+  "Protective Mode",
+  "Prowler Pack",
+  "Prowler Parachute",
+  "Random ArPhEx",
+  "Recommended Modpacks",
+  "Recommended Progression",
+  "Redstone Pointer",
+  "Roach Grub",
+  "Roach Riverspawn",
+  "Saviour Mode",
+  "Scarab Seal",
+  "Scarabs",
+  "Scorch",
+  "Scorch Charge",
+  "Scorch Torch",
+  "Scorched Glass",
+  "Scorched Sand",
+  "Scorched Soup",
+  "Scorpioid Bloodluster",
+  "Scorpioid Bloodluster Guide",
+  "Scorpion Larvae",
+  "Scorpion Striker",
+  "Seismic Pulse",
+  "Shards",
+  "Silk Slinger",
+  "Silk Wrapped Insect",
+  "Silverfish Spectre",
+  "Singularity Satchel",
+  "Singularity Scythe",
+  "Sleep Mode",
+  "Small Web",
+  "Solifuge Skulker",
+  "Solifuge Skulker Guide",
+  "Spacetime Armour",
+  "Spacetime Shard",
+  "Spear of Paralysis",
+  "Spectral Armour",
+  "Spectral Ingot",
+  "Spectral Shard",
+  "Spider Ambusher",
+  "Spider Brood",
+  "Spider Cave",
+  "Spider Ceiling Mode",
+  "Spider Crawler Mode",
+  "Spider Enraged Mode",
+  "Spider Flat",
+  "Spider Flee Mode",
+  "Spider Funnel",
+  "Spider Goliath",
+  "Spider Infestor",
+  "Spider Infestor Guide",
+  "Spider Jar",
+  "Spider Jealous Mode",
+  "Spider Jump",
+  "Spider Larvae",
+  "Spider Lunger",
+  "Spider Lurker",
+  "Spider Matriarch",
+  "Spider Matriarch Guide",
+  "Spider Moth",
+  "Spider Moth Guide",
+  "Spider Moth Larvae",
+  "Spider Moth Summon",
+  "Spider Moth Summoner",
+  "Spider Nightmare Mode",
+  "Spider Obstructer",
+  "Spider Prowler",
+  "Spider Prowler Guide",
+  "Spider Reaper",
+  "Spider Reaper Guide",
+  "Spider Recluse",
+  "Spider Sinker",
+  "Spider Snatcher",
+  "Spider Snatcher Guide",
+  "Spider Still Mode",
+  "Spider Supplement",
+  "Spider Threatening Mode",
+  "Sprint Mode",
+  "Staff Of Vitality",
+  "Stalker Armour",
+  "Stickbug",
+  "Still Mode",
+  "Supergravity",
+  "Supreme Repellant",
+  "Surprise Mode",
+  "Swim Mode",
+  "Swim mode",
+  "TORMENTOR",
+  "Tameable Mobs",
+  "Tamed Mode",
+  "Tarantula Tether",
+  "Targeter Mode",
+  "Tectonic Tunneler",
+  "Temporospatial Transmitter",
+  "Termite Mound",
+  "Termite Tunneler",
+  "Termite Tunneler Queen",
+  "Terror",
+  "Tesseract Teleporter",
+  "Tesseract Transporter",
+  "The Crawling",
+  "The Crawling Dimension",
+  "The Obsessed",
+  "The Obsessed Lore",
+  "Time Prism",
+  "Time Prism Block",
+  "Time Prism Shard",
+  "Time Syrup",
+  "Tormented Wrath",
+  "Tormentor",
+  "Tormentor Guide",
+  "Tormentor Summon",
+  "Tormentor Summoner",
+  "Totem Of Revulsion",
+  "Transcendental Tormentor",
+  "Trap Mode",
+  "Trap Roof",
+  "Tree Mode",
+  "Trisector",
+  "Umbral Armour",
+  "Umbral Ingot",
+  "Umbral Shard",
+  "Unhappy Default Mode",
+  "Vanilla Dimension Boss Summoners",
+  "Vengeful Voidseeker",
+  "Venom Typhoon",
+  "Venomous Appendage",
+  "Venus Flytrap",
+  "Visionary Spear",
+  "Vitality Armour",
+  "Vitality Viewfinder",
+  "Vllax",
+  "Void Geode",
+  "Void Geode Block",
+  "Void Geode Shard",
+  "Void Protection",
+  "Void Sherbet",
+  "Vortex Devastator",
+  "Warp Connector",
+  "Warp Staff",
+  "Warp Wayfinder",
+  "Wasp Nemesis",
+  "Wasp Nemesis Guide",
+  "Water Mobs",
+  "Weapons and Tools",
+  "Weather Requirement",
+  "Weather Sensor",
+  "Webbed",
+  "Withered Mushroom",
+  "Worm Grub",
+  "Zombie Nightmare Expansions"
+ ],
+ "pages": {
+  "Termite Mound": {
+   "title": "Termite Mound",
+   "url": "https://arphex.miraheze.org/wiki/Termite_Mound",
+   "extract": "The main structure for Termite Tunneler mobs (kings and queens spawn here exclusively). More information about the mobs available on the Termite Tunneler page.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Prowler Parachute": {
+   "title": "Prowler Parachute",
+   "url": "https://arphex.miraheze.org/wiki/Prowler_Parachute",
+   "extract": "The is a convenient portable mobility item.",
+   "facts": [],
+   "image": {
+    "file": "File:Prowler Parachute.png",
+    "local": "wiki-ext/arphex/prowlerparachute.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AProwler_Parachute.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Ant Arsonist": {
+   "title": "Ant Arsonist",
+   "url": "https://arphex.miraheze.org/wiki/Ant_Arsonist",
+   "extract": "There are five types of Ant Arsonist. Primarily, they are ground-based mobs.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "2 (1 x ) + 1 (regular), 35 (17.5 x ) + 1 (worker), 100 (50 x ) + 6 (soldier), 20 (10 x ) + 3 (drone), 50 (25 x ) + 6 (alate/queen)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Ant Arsonist"
+    },
+    {
+     "label": "Dégâts",
+     "value": "1 (regular), 4 (worker), 10 (soldier), 5 (drone), 8 (alate/queen)"
+    },
+    {
+     "label": "Butin",
+     "value": "Burning Glands (tiny regular variants and non-tamed workers only)"
+    }
+   ],
+   "image": {
+    "file": "File:AntArsonist.png",
+    "local": "wiki-ext/arphex/antarsonist.webp",
+    "width": 320,
+    "height": 248,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAntArsonist.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Burning Glands": {
+   "title": "Burning Glands",
+   "url": "https://arphex.miraheze.org/wiki/Burning_Glands",
+   "extract": "are useful crafting items dropped by Ant Arsonist mobs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Flat": {
+   "title": "Spider Flat",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Flat",
+   "extract": "The Spider Flat is a tameable ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "60 (30 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral + Tameable (Maggot Grub, Roach Grub, Locust Larvae) + Aggressive if fed wrong food"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Flat"
+    },
+    {
+     "label": "Butin",
+     "value": "Fermented Spider Eye"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderFlat.png",
+    "local": "wiki-ext/arphex/spiderflat.webp",
+    "width": 320,
+    "height": 214,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderFlat.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Stew": {
+   "title": "Abyssal Stew",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Stew",
+   "extract": "is a boss food item, providing multiple powerful buffs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Wasp Nemesis": {
+   "title": "Wasp Nemesis",
+   "url": "https://arphex.miraheze.org/wiki/Wasp_Nemesis",
+   "extract": "Click here for a guide on how to defeat this miniboss. Summary: Dodge when it swoops down, or move somewhere that it can't reach you due to its hitbox size.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "250 (125 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Wasp Nemesis"
+    },
+    {
+     "label": "Dégâts",
+     "value": "19 + Bonus subsequent paralysis damage"
+    },
+    {
+     "label": "Butin",
+     "value": "Oversized Stinger"
+    }
+   ],
+   "image": {
+    "file": "File:WaspNemesis.png",
+    "local": "wiki-ext/arphex/waspnemesis.webp",
+    "width": 720,
+    "height": 558,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AWaspNemesis.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Long Legs": {
+   "title": "Long Legs",
+   "url": "https://arphex.miraheze.org/wiki/Long_Legs",
+   "extract": "These spindly arthropods spawn occasionally, mostly underground. They are neutral mobs, becoming aggressive if attacked.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10 (5 x ) + 3 (tiny variant 3 x ) + 3 )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Long Legs"
+    },
+    {
+     "label": "Dégâts",
+     "value": "1 (tiny variant 0)"
+    },
+    {
+     "label": "Butin",
+     "value": "Spider Eye"
+    }
+   ],
+   "image": {
+    "file": "File:LongLegs.png",
+    "local": "wiki-ext/arphex/longlegs.webp",
+    "width": 320,
+    "height": 228,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ALongLegs.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bucket of Roaches": {
+   "title": "Grub Buckets",
+   "url": "https://arphex.miraheze.org/wiki/Grub_Buckets",
+   "extract": "- Bucket of Maggots grub bucket crafts from 8 maggot grubs around a bucket.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Warp Wayfinder": {
+   "title": "Warp Wayfinder",
+   "url": "https://arphex.miraheze.org/wiki/Warp_Wayfinder",
+   "extract": "The is a highly useful indestructible tool, simulating the waypoint mechanics of minimap mods within a single item.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Heavy Chitin": {
+   "title": "Heavy Chitin",
+   "url": "https://arphex.miraheze.org/wiki/Heavy_Chitin",
+   "extract": "Heavy Chitin is a crafting item dropped by Arthropleura Abomination.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Jump": {
+   "title": "Spider Jump",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Jump",
+   "extract": "The Spider Jump is a neutral, tameable ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40 (20 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral + Tameable (Maggot Grub, Roach Grub, Locust Larvae)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Jump"
+    },
+    {
+     "label": "Butin",
+     "value": "Fermented Spider Eye"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderJump.png",
+    "local": "wiki-ext/arphex/spiderjump.webp",
+    "width": 320,
+    "height": 204,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderJump.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Crystal": {
+   "title": "Abyssal Crystal",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Crystal",
+   "extract": "This valuable material item is one of the five Minerals of Might. Specifically, the mineral dropped by the overworld demonic overlord, Spider Moth, spawning exclusively in thunderstorms.",
+   "facts": [],
+   "image": {
+    "file": "File:Abyssal Crystal Block.png",
+    "local": "wiki-ext/arphex/abyssalcrystal.webp",
+    "width": 720,
+    "height": 832,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Crystal_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Staff Of Vitality": {
+   "title": "Staff Of Vitality",
+   "url": "https://arphex.miraheze.org/wiki/Staff_Of_Vitality",
+   "extract": "This highly useful staff gives you infinitely reusable healing abilities.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "4 if charging up, otherwise heals on hit"
+    }
+   ],
+   "image": {
+    "file": "File:Staff Of Vitality.png",
+    "local": "wiki-ext/arphex/staffofvitality.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AStaff_Of_Vitality.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spacetime Shard": {
+   "title": "Alloy Shards and Ingots",
+   "url": "https://arphex.miraheze.org/wiki/Alloy_Shards_and_Ingots",
+   "extract": "These items craft from combining different Minerals of Might together with various items. These powerful minerals are typically dropped by demonic boss entities, or can be obtained from mineral shards dropped by minibosses.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Heavy Chitin Block": {
+   "title": "Heavy Chitin Block",
+   "url": "https://arphex.miraheze.org/wiki/Heavy_Chitin_Block",
+   "extract": "The Heavy Chitin Block is a summoning structure item",
+   "facts": [],
+   "image": {
+    "file": "File:Heavy Chitin Block.png",
+    "local": "wiki-ext/arphex/heavychitinblock.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AHeavy_Chitin_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Snatcher": {
+   "title": "Spider Snatcher",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Snatcher",
+   "extract": "The Spider Snatcher is a miniboss entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "200 (100 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Snatcher"
+    },
+    {
+     "label": "Dégâts",
+     "value": "14 + ranged"
+    },
+    {
+     "label": "Butin",
+     "value": "Giant Spinneret"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderSnatcher.png",
+    "local": "wiki-ext/arphex/spidersnatcher.webp",
+    "width": 320,
+    "height": 240,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderSnatcher.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Diabolos Decimator": {
+   "title": "Diabolos Decimator",
+   "url": "https://arphex.miraheze.org/wiki/Diabolos_Decimator",
+   "extract": "The Diabolos Decimator is a BOSS entity - the strongest outside of the Tormentor. Click here for a guide on how to defeat this boss.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "750 (375 x ) + 30 (deceivingly low, it can't take more than five hearts (10hp) of damage from most attacks unless they exceeds a billion damage)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Stalking"
+    },
+    {
+     "label": "Apparition",
+     "value": "Crawling-specific Biomes for Diabolos Decimator"
+    },
+    {
+     "label": "Dégâts",
+     "value": "110"
+    },
+    {
+     "label": "Butin",
+     "value": "Entropy Matrix"
+    }
+   ],
+   "image": {
+    "file": "File:Diabolos_Decimator.png",
+    "local": "wiki-ext/arphex/diabolosdecimator.webp",
+    "width": 568,
+    "height": 439,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ADiabolos_Decimator.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Annihilator": {
+   "title": "Abyssal Annihilator",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Annihilator",
+   "extract": "The is a formidable indestructible weapon, serving as a Spider Moth boss upgrade to the weaker Formic Fireblaster.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": {
+    "file": "File:Abyssal Annihilator.png",
+    "local": "wiki-ext/arphex/abyssalannihilator.webp",
+    "width": 720,
+    "height": 720,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Annihilator.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Draconic Voidlasher": {
+   "title": "Draconic Voidlasher",
+   "url": "https://arphex.miraheze.org/wiki/Draconic_Voidlasher",
+   "extract": "The Draconic Voidlasher is a BOSS entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "500 (250 x ) + 10"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Stalking"
+    },
+    {
+     "label": "Apparition",
+     "value": "End-specific Biomes for Draconic Voidlasher"
+    },
+    {
+     "label": "Dégâts",
+     "value": "17"
+    },
+    {
+     "label": "Butin",
+     "value": "Void Geode"
+    }
+   ],
+   "image": {
+    "file": "File:DraconicVoidlasher.png",
+    "local": "wiki-ext/arphex/draconicvoidlasher.webp",
+    "width": 320,
+    "height": 288,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ADraconicVoidlasher.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Infestor": {
+   "title": "Spider Infestor",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Infestor",
+   "extract": "The Spider Infestor is a miniboss entity. Click here for a guide on how to defeat this miniboss. Summary: Use ranged weapons if possible and don't let it touch you, plus be wary when traversing the lower layers in the decadent desert Crawling biome.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "300 (150 x ) + 8"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile with ambush tactic"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Infestor"
+    },
+    {
+     "label": "Dégâts",
+     "value": "15 + Necrosis effect"
+    },
+    {
+     "label": "Butin",
+     "value": "Time Prism Shard"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderInfestor.png",
+    "local": "wiki-ext/arphex/spiderinfestor.webp",
+    "width": 720,
+    "height": 544,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderInfestor.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Lurker": {
+   "title": "Spider Lurker",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Lurker",
+   "extract": "These aggressive arthropods lurk in the depths of the oceans, ensuring that no matter where you go, there could be a spider nearby.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "15 (7.5 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Butin",
+     "value": "Pufferfish"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderLurker.png",
+    "local": "wiki-ext/arphex/spiderlurker.webp",
+    "width": 320,
+    "height": 243,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderLurker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Chitin": {
+   "title": "Chitin",
+   "url": "https://arphex.miraheze.org/wiki/Chitin",
+   "extract": "Chitin is a useful crafting item dropped by Beetle Bulwark (specific variants) and Millipede Marauder mobs. You can also obtain it via crafting it from more common Necrotic Fang items.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Decadent Dust": {
+   "title": "Decadent Dust",
+   "url": "https://arphex.miraheze.org/wiki/Decadent_Dust",
+   "extract": "Decadent Dust is a block found throughout the Crawling dimension Decadent Desert biome.",
+   "facts": [],
+   "image": {
+    "file": "File:Decadent Dust.png",
+    "local": "wiki-ext/arphex/decadentdust.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ADecadent_Dust.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Larvae": {
+   "title": "Spider Larvae",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Larvae",
+   "extract": "The Spider Larvae is a ground-based mob that comes in five colour variants and two size variants (regular and tiny).",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "2 (1 x ) (tiny variant 1)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Larvae"
+    },
+    {
+     "label": "Dégâts",
+     "value": "1 + face grab attack"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderLarvae.png",
+    "local": "wiki-ext/arphex/spiderlarvae.webp",
+    "width": 320,
+    "height": 206,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderLarvae.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Prowler Pack": {
+   "title": "Prowler Pack",
+   "url": "https://arphex.miraheze.org/wiki/Prowler_Pack",
+   "extract": "The is a convenient portable storage item.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Genesis Rifle": {
+   "title": "Genesis Rifle",
+   "url": "https://arphex.miraheze.org/wiki/Genesis_Rifle",
+   "extract": "The is a formidable indestructible weapon, serving as a superpowered upgrade to the weaker Judgement Blaster and Oblivion Ray weapons (however, it loses some AoE abilities in comparison to them).",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged (60 base damage, scaling to unlimited percentage-based damage for strong targets), and Melee (20)"
+    }
+   ],
+   "image": {
+    "file": "File:Genesis Rifle.png",
+    "local": "wiki-ext/arphex/genesisrifle.webp",
+    "width": 447,
+    "height": 447,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AGenesis_Rifle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Blade": {
+   "title": "Abyssal Blade",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Blade",
+   "extract": "The is a powerful indestructible melee weapon derived from the Spider Moth boss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "15"
+    }
+   ],
+   "image": {
+    "file": "File:Abyssal Blade.png",
+    "local": "wiki-ext/arphex/abyssalblade.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Blade.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Vortex Devastator": {
+   "title": "Vortex Devastator",
+   "url": "https://arphex.miraheze.org/wiki/Vortex_Devastator",
+   "extract": "The is a powerful indestructible tool, serving as a superpowered upgrade to the weaker Force Gauntlet.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": {
+    "file": "File:Vortex Devastator.png",
+    "local": "wiki-ext/arphex/vortexdevastator.webp",
+    "width": 219,
+    "height": 219,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AVortex_Devastator.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spectral Ingot": {
+   "title": "Alloy Shards and Ingots",
+   "url": "https://arphex.miraheze.org/wiki/Alloy_Shards_and_Ingots",
+   "extract": "These items craft from combining different Minerals of Might together with various items. These powerful minerals are typically dropped by demonic boss entities, or can be obtained from mineral shards dropped by minibosses.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Eternal Chestplate": {
+   "title": "Eternal Armour",
+   "url": "https://arphex.miraheze.org/wiki/Eternal_Armour",
+   "extract": "is one of the most powerful armour sets in ArPhEx. Indestructible like the other boss sets.",
+   "facts": [],
+   "image": {
+    "file": "File:Eternal_Armour.png",
+    "local": "wiki-ext/arphex/eternalarmour.webp",
+    "width": 720,
+    "height": 989,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AEternal_Armour.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyss Ascendant": {
+   "title": "Abyss Ascendant",
+   "url": "https://arphex.miraheze.org/wiki/Abyss_Ascendant",
+   "extract": "The is an extremely powerful melee weapon. Item is indestructible.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "30"
+    }
+   ],
+   "image": {
+    "file": "File:Abyss Ascendant.png",
+    "local": "wiki-ext/arphex/abyssascendant.webp",
+    "width": 720,
+    "height": 720,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyss_Ascendant.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Barrier": {
+   "title": "Crawling Barrier",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Barrier",
+   "extract": "The Crawling Barrier Block is a naturally generating material that separates pocket rooms of The Crawling dimension, along with appearing in the Crawling Castle.",
+   "facts": [],
+   "image": {
+    "file": "File:Crawling_Barrier.png",
+    "local": "wiki-ext/arphex/crawlingbarrier.webp",
+    "width": 226,
+    "height": 260,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACrawling_Barrier.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Centipede Evictor Larvae": {
+   "title": "Centipede Evictor Larvae",
+   "url": "https://arphex.miraheze.org/wiki/Centipede_Evictor_Larvae",
+   "extract": "The Centipede Evictor Larvae is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 (15 x ) (tiny floating variant 10, dark variant has extra resistance effect) + 5 (tiny floating variant has 3)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Centipede Evictor Larvae"
+    },
+    {
+     "label": "Dégâts",
+     "value": "3 (tiny floating variant 3, dark variant has extra strength effect)"
+    }
+   ],
+   "image": {
+    "file": "File:CentipedeEvictorLarvae.png",
+    "local": "wiki-ext/arphex/centipedeevictorlarvae.webp",
+    "width": 320,
+    "height": 204,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACentipedeEvictorLarvae.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Singularity Satchel": {
+   "title": "Singularity Satchel",
+   "url": "https://arphex.miraheze.org/wiki/Singularity_Satchel",
+   "extract": "The is a powerful portable storage item, serving as a major upgrade to the Prowler Pack.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mantis Mutilator": {
+   "title": "Mantis Mutilator",
+   "url": "https://arphex.miraheze.org/wiki/Mantis_Mutilator",
+   "extract": "The Mantis Mutilator is a tameable, rideable ground-based mob that comes in three texture variants.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "120 (60 x ) + 5"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Tameable with Iridescent Scarabs"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Mantis Mutilator Crawling-Exclusive"
+    },
+    {
+     "label": "Dégâts",
+     "value": "15"
+    },
+    {
+     "label": "Butin",
+     "value": "Mantis Machete"
+    }
+   ],
+   "image": {
+    "file": "File:Mantismutilator.png",
+    "local": "wiki-ext/arphex/mantismutilator.webp",
+    "width": 720,
+    "height": 478,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMantismutilator.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Termite Tunneler Queen": {
+   "title": "Termite Tunneler",
+   "url": "https://arphex.miraheze.org/wiki/Termite_Tunneler",
+   "extract": "There are five types of Termite Tunneler. Primarily, they are ground-based mobs.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20 (10 x ) (worker), 60 (30 x ) + 4 (soldier), 25 (17.5 x ) + 4 (alate), 250 (125 x ) + 5 (king), 350 (175 x ) + 5 (queen)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Termite Tunneler"
+    },
+    {
+     "label": "Dégâts",
+     "value": "3 (worker), 7 (soldier), 3 (alate), 9 (king), 9 (queen)"
+    },
+    {
+     "label": "Butin",
+     "value": "Queen drops Tectonic Tunneler"
+    }
+   ],
+   "image": {
+    "file": "File:TermiteWorker.png",
+    "local": "wiki-ext/arphex/termitetunneler.webp",
+    "width": 475,
+    "height": 303,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATermiteWorker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Beetle Bulwark": {
+   "title": "Beetle Bulwark",
+   "url": "https://arphex.miraheze.org/wiki/Beetle_Bulwark",
+   "extract": "The Beetle Bulwark is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 (15 x ) + 5 (plus some variants have a resistance effect)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Beetle Bulwark"
+    },
+    {
+     "label": "Dégâts",
+     "value": "2 (depends on variant)"
+    },
+    {
+     "label": "Butin",
+     "value": "Chitin from Rhino and Stag beetle variants, Red dye from ladybird variant. Scarab versions all drop themselves - Scarabs"
+    }
+   ],
+   "image": {
+    "file": "File:RhinoBeetle.png",
+    "local": "wiki-ext/arphex/beetlebulwark.webp",
+    "width": 320,
+    "height": 228,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ARhinoBeetle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Pickaxe": {
+   "title": "Abyssal Pickaxe",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Pickaxe",
+   "extract": "The is a powerful indestructible tool derived from the Spider Moth boss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "10"
+    }
+   ],
+   "image": {
+    "file": "File:Abyssal Pickaxe.png",
+    "local": "wiki-ext/arphex/abyssalpickaxe.webp",
+    "width": 276,
+    "height": 276,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Pickaxe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Venomous Appendage": {
+   "title": "Venomous Appendage",
+   "url": "https://arphex.miraheze.org/wiki/Venomous_Appendage",
+   "extract": "Venomous Appendages are crafting items dropped by regular Scorpion Striker mobs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Matriarch": {
+   "title": "Spider Matriarch",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Matriarch",
+   "extract": "Click here for a guide on how to defeat this side-boss. Summary: Move somewhere that it can't reach you due to its hitbox size, then use ranged weapons (beware, it is more mobile than it appears).",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "350 (175 x ) + 10"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Matriarch, larvaes, and spider cave structures"
+    },
+    {
+     "label": "Dégâts",
+     "value": "25"
+    },
+    {
+     "label": "Butin",
+     "value": "Entropy Matrix Shard"
+    }
+   ],
+   "image": {
+    "file": "File:Wolfspider.png",
+    "local": "wiki-ext/arphex/spidermatriarch.webp",
+    "width": 720,
+    "height": 440,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AWolfspider.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tarantula Tether": {
+   "title": "Tarantula Tether",
+   "url": "https://arphex.miraheze.org/wiki/Tarantula_Tether",
+   "extract": "The is a useful indestructible grappling hook tool, serving as an upgrade to the weaker Silk Slinger, derived from the dangerous Spider Snatcher miniboss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Brood": {
+   "title": "Spider Brood",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Brood",
+   "extract": "Creepy egg-carrying spiders that drop off tiny Spider Larvae when attacked or killed. Design based on wolf spiders.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "15 (7.5 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Brood"
+    },
+    {
+     "label": "Dégâts",
+     "value": "4 + ranged"
+    },
+    {
+     "label": "Butin",
+     "value": "Fermented Spider Eye"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderBrood.png",
+    "local": "wiki-ext/arphex/spiderbrood.webp",
+    "width": 320,
+    "height": 206,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderBrood.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Core Of Eternal Suffering": {
+   "title": "Core Of Eternal Suffering",
+   "url": "https://arphex.miraheze.org/wiki/Core_Of_Eternal_Suffering",
+   "extract": "is a crafting item dropped from the final TORMENTOR boss.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Roach Riverspawn": {
+   "title": "Roach Riverspawn",
+   "url": "https://arphex.miraheze.org/wiki/Roach_Riverspawn",
+   "extract": "The Roach Riverspawn is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "5 (2.5 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Roach Riverspawn"
+    },
+    {
+     "label": "Butin",
+     "value": "Roach Grub"
+    }
+   ],
+   "image": {
+    "file": "File:RoachRiverspawn.png",
+    "local": "wiki-ext/arphex/roachriverspawn.webp",
+    "width": 320,
+    "height": 178,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ARoachRiverspawn.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Void Geode Shard": {
+   "title": "Mineral Shards",
+   "url": "https://arphex.miraheze.org/wiki/Mineral_Shards",
+   "extract": "Mineral shards drop from certain minibosses, enabling a alternative (crafting) way to obtain the main Minerals of Might typically dropped by demonic boss entities - Some players may want to disable these entities due to their supernatural contrasts with all ot",
+   "facts": [],
+   "image": {
+    "file": "File:MineralShardsMerged.png",
+    "local": "wiki-ext/arphex/mineralshards.webp",
+    "width": 80,
+    "height": 16,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMineralShardsMerged.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Ethereal Staff": {
+   "title": "Ethereal Staff",
+   "url": "https://arphex.miraheze.org/wiki/Ethereal_Staff",
+   "extract": "The is a powerful indestructible tool derived from the Scorpioid Bloodluster boss.",
+   "facts": [],
+   "image": {
+    "file": "File:Ethereal Staff.png",
+    "local": "wiki-ext/arphex/etherealstaff.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AEthereal_Staff.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Beetle Rhino": {
+   "title": "Beetle Bulwark",
+   "url": "https://arphex.miraheze.org/wiki/Beetle_Bulwark",
+   "extract": "The Beetle Bulwark is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 (15 x ) + 5 (plus some variants have a resistance effect)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Beetle Bulwark"
+    },
+    {
+     "label": "Dégâts",
+     "value": "2 (depends on variant)"
+    },
+    {
+     "label": "Butin",
+     "value": "Chitin from Rhino and Stag beetle variants, Red dye from ladybird variant. Scarab versions all drop themselves - Scarabs"
+    }
+   ],
+   "image": {
+    "file": "File:RhinoBeetle.png",
+    "local": "wiki-ext/arphex/beetlebulwark.webp",
+    "width": 320,
+    "height": 228,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ARhinoBeetle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Arthropleura Abomination": {
+   "title": "Arthropleura Abomination",
+   "url": "https://arphex.miraheze.org/wiki/Arthropleura_Abomination",
+   "extract": "The Arthropleura Abomination is a miniboss entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "300 (150 x ) + 10"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Tameable"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Arthropleura Abomination"
+    },
+    {
+     "label": "Dégâts",
+     "value": "15"
+    },
+    {
+     "label": "Butin",
+     "value": "Heavy Chitin"
+    }
+   ],
+   "image": {
+    "file": "File:Arthropleura_combined.png",
+    "local": "wiki-ext/arphex/arthropleuraabomination.webp",
+    "width": 720,
+    "height": 380,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AArthropleura_combined.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Silverfish Spectre": {
+   "title": "Silverfish Spectre",
+   "url": "https://arphex.miraheze.org/wiki/Silverfish_Spectre",
+   "extract": "The Silverfish Spectre is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "12 (6 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Silverfish Spectre"
+    },
+    {
+     "label": "Butin",
+     "value": "Ectoplasm"
+    }
+   ],
+   "image": {
+    "file": "File:SilverfishSpectre.png",
+    "local": "wiki-ext/arphex/silverfishspectre.webp",
+    "width": 320,
+    "height": 179,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASilverfishSpectre.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Moth Larvae": {
+   "title": "Spider Moth Larvae",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Moth_Larvae",
+   "extract": "These creepy miniatures can spawn from the main Spider Moth entity any time it kills another mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25 (12.5 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Dégâts",
+     "value": "1 (rapid attacks piercing armour) + ranged"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderMothLarvae.png",
+    "local": "wiki-ext/arphex/spidermothlarvae.webp",
+    "width": 720,
+    "height": 464,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderMothLarvae.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Time Prism": {
+   "title": "Time Prism",
+   "url": "https://arphex.miraheze.org/wiki/Time_Prism",
+   "extract": "This valuable material item is one of the five Minerals of Might as well as one of the most powerful materials dropped by any boss.",
+   "facts": [],
+   "image": {
+    "file": "File:Time Prism Block.png",
+    "local": "wiki-ext/arphex/timeprism.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATime_Prism_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Stickbug": {
+   "title": "Stickbug",
+   "url": "https://arphex.miraheze.org/wiki/Stickbug",
+   "extract": "Stickbugs are an unusual mob that do not have any movement abilities or complex mechanics, added more as a novelty mob that may sometimes give a surprise (or even a potential scare) upon spawning.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "5 (2.5 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Passive"
+    },
+    {
+     "label": "Butin",
+     "value": "Stick"
+    }
+   ],
+   "image": {
+    "file": "File:Stickbug.png",
+    "local": "wiki-ext/arphex/stickbug.webp",
+    "width": 719,
+    "height": 459,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AStickbug.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mosquito Morbidity": {
+   "title": "Mosquito Morbidity",
+   "url": "https://arphex.miraheze.org/wiki/Mosquito_Morbidity",
+   "extract": "Weak, but don't ignore them as they have a chance to give you 30 seconds of poison on hit, like a cave spider. Abdomen visually fills with blood when attacking.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "2 (1 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Mosquito Morbidity"
+    }
+   ],
+   "image": {
+    "file": "File:MosquitoMorbidity.png",
+    "local": "wiki-ext/arphex/mosquitomorbidity.webp",
+    "width": 320,
+    "height": 257,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMosquitoMorbidity.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bucket of Maggots": {
+   "title": "Grub Buckets",
+   "url": "https://arphex.miraheze.org/wiki/Grub_Buckets",
+   "extract": "- Bucket of Maggots grub bucket crafts from 8 maggot grubs around a bucket.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Hornet Harbinger": {
+   "title": "Hornet Harbinger",
+   "url": "https://arphex.miraheze.org/wiki/Hornet_Harbinger",
+   "extract": "Realistic hornet/wasp mobs that spawn in packs to hunt you down and sting you with deadly effects. Additional giant variant is larger and stronger.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10 (5 x ) + 1 (giant version 90 (45 x ) + 1 )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Hornet Harbinger"
+    },
+    {
+     "label": "Dégâts",
+     "value": "2 + Necrosis damage (giant variant 3 + Necrosis)"
+    },
+    {
+     "label": "Butin",
+     "value": "Giant variant drops Necrotic Fang"
+    }
+   ],
+   "image": {
+    "file": "File:HornetHarbinger.png",
+    "local": "wiki-ext/arphex/hornetharbinger.webp",
+    "width": 320,
+    "height": 298,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AHornetHarbinger.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Moth Summon": {
+   "title": "Spider Moth Summon",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Moth_Summon",
+   "extract": "The Spider Moth Summon is a special ground-based summon entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "300 (150 x ) + 10"
+    },
+    {
+     "label": "Comportement",
+     "value": "Tamed by default"
+    },
+    {
+     "label": "Dégâts",
+     "value": "16"
+    }
+   ],
+   "image": {
+    "file": "File:Spider_Moth_Summon.png",
+    "local": "wiki-ext/arphex/spidermothsummon.webp",
+    "width": 720,
+    "height": 519,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpider_Moth_Summon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Infernal Shard": {
+   "title": "Alloy Shards and Ingots",
+   "url": "https://arphex.miraheze.org/wiki/Alloy_Shards_and_Ingots",
+   "extract": "These items craft from combining different Minerals of Might together with various items. These powerful minerals are typically dropped by demonic boss entities, or can be obtained from mineral shards dropped by minibosses.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Butterfly Bewitcher": {
+   "title": "Butterfly Bewitcher",
+   "url": "https://arphex.miraheze.org/wiki/Butterfly_Bewitcher",
+   "extract": "The Butterfly Bewitcher is a flying mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10 (5 x ), (giant variant 50 (25 x ))"
+    },
+    {
+     "label": "Comportement",
+     "value": "Passive + Tameable (with any vanilla flowers)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Butterfly Bewitcher"
+    },
+    {
+     "label": "Butin",
+     "value": "Fly Appendage (small variant only)"
+    }
+   ],
+   "image": {
+    "file": "File:ButterflyBewitcher.png",
+    "local": "wiki-ext/arphex/butterflybewitcher.webp",
+    "width": 320,
+    "height": 181,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AButterflyBewitcher.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tormentor": {
+   "title": "TORMENTOR",
+   "url": "https://arphex.miraheze.org/wiki/TORMENTOR",
+   "extract": "The TORMENTOR is a SUPERBOSS entity - the most powerful endgame boss of the mod. Original full name is the \"Transcendental Tormentor\", but the final name simplifies this.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "1024 (512 x ) + 100 (still deceivingly low, it can't take more than five hearts (10hp) of damage from an attack unless it exceeds a billion damage)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Alternates between \"Tormenting\" and aggression"
+    },
+    {
+     "label": "Dégâts",
+     "value": "Unlimited, varies based on target health and armour. 10,000 minimum damage in close proximity."
+    },
+    {
+     "label": "Butin",
+     "value": "Core Of Eternal Suffering (X2 if tier 2) Core item glows and Tormentor death enables Abyss Ascendant weapon full power for all nearby players on death. 100K XP points dro"
+    }
+   ],
+   "image": {
+    "file": "File:Tormentor.png",
+    "local": "wiki-ext/arphex/tormentor.webp",
+    "width": 720,
+    "height": 640,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATormentor.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorch Torch": {
+   "title": "Scorch Torch",
+   "url": "https://arphex.miraheze.org/wiki/Scorch_Torch",
+   "extract": "The Scorch Torch is a placeable item crafted from combining torches with a Scorch Charge",
+   "facts": [],
+   "image": {
+    "file": "File:Scorch Torch.png",
+    "local": "wiki-ext/arphex/scorchtorch.webp",
+    "width": 141,
+    "height": 520,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorch_Torch.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bug Repellant": {
+   "title": "Bug Repellant",
+   "url": "https://arphex.miraheze.org/wiki/Bug_Repellant",
+   "extract": "This page covers a utility item and entity (\"Repellant\") of similar name.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Lunger": {
+   "title": "Spider Lunger",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Lunger",
+   "extract": "The Spider Lunger is a ground-based mob that comes in four texture variants, spawning underground throughout the overworld.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "150 (75 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Tameable with Green Gold Scarabs"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Lunger"
+    },
+    {
+     "label": "Butin",
+     "value": "Spider Supplement"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderLunger.png",
+    "local": "wiki-ext/arphex/spiderlunger.webp",
+    "width": 720,
+    "height": 431,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderLunger.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Prowler": {
+   "title": "Spider Prowler",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Prowler",
+   "extract": "The Spider Prowler is a miniboss entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "250 (125 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile with warning"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Prowler"
+    },
+    {
+     "label": "Dégâts",
+     "value": "12 + Strong Necrosis effect"
+    },
+    {
+     "label": "Butin",
+     "value": "Abyssal Crystal Shard"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderProwler.png",
+    "local": "wiki-ext/arphex/spiderprowler.webp",
+    "width": 320,
+    "height": 183,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderProwler.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Obstructer": {
+   "title": "Spider Obstructer",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Obstructer",
+   "extract": "The Spider Obstructer is a hostile, ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50 (25 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile if it has a burrow, or neutral and runs away otherwise"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Obstructer"
+    },
+    {
+     "label": "Butin",
+     "value": "Crawling Compost Chunk"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderObstructer.png",
+    "local": "wiki-ext/arphex/spiderobstructer.webp",
+    "width": 582,
+    "height": 426,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderObstructer.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Centipede Stalker": {
+   "title": "Centipede Stalker",
+   "url": "https://arphex.miraheze.org/wiki/Centipede_Stalker",
+   "extract": "The Centipede Stalker is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50 (25 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Stalking"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Centipede Stalker"
+    },
+    {
+     "label": "Butin",
+     "value": "Necrotic Fang"
+    }
+   ],
+   "image": {
+    "file": "File:CentipedeStalker.png",
+    "local": "wiki-ext/arphex/centipedestalker.webp",
+    "width": 320,
+    "height": 175,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACentipedeStalker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Celestial Mirror": {
+   "title": "Celestial Mirror",
+   "url": "https://arphex.miraheze.org/wiki/Celestial_Mirror",
+   "extract": "Celestial Mirror is a special inherent power that can be gained by consuming the item found in lowest Crawling dungeon chests.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Dragonfly Dreadnought": {
+   "title": "Dragonfly Dreadnought",
+   "url": "https://arphex.miraheze.org/wiki/Dragonfly_Dreadnought",
+   "extract": "The Dragonfly Dreadnought is a flying mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "75 (37.5 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Dragonfly Dreadnought"
+    },
+    {
+     "label": "Butin",
+     "value": "Mangled Fly Flesh Block"
+    }
+   ],
+   "image": {
+    "file": "File:DragonflyDreadnought.png",
+    "local": "wiki-ext/arphex/dragonflydreadnought.webp",
+    "width": 320,
+    "height": 173,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ADragonflyDreadnought.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tormented Wrath": {
+   "title": "Tormented Wrath",
+   "url": "https://arphex.miraheze.org/wiki/Tormented_Wrath",
+   "extract": "The is a formidable indestructible weapon, serving as a TORMENTOR boss upgrade to the weaker Abyssal Annihilator.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged (up to 1001, if at maximum tormentor level, or around 50 at base level) and Melee (25)"
+    }
+   ],
+   "image": {
+    "file": "File:Tormented Wrath.png",
+    "local": "wiki-ext/arphex/tormentedwrath.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATormented_Wrath.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Arthropod Antenna": {
+   "title": "Arthropod Antenna",
+   "url": "https://arphex.miraheze.org/wiki/Arthropod_Antenna",
+   "extract": "The is a useful tool for detecting nearby arthropod-type mobs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tesseract Teleporter": {
+   "title": "Tesseract Teleporter",
+   "url": "https://arphex.miraheze.org/wiki/Tesseract_Teleporter",
+   "extract": "An ultimate teleportation device, enabled by the power of an Entropy Matrix.",
+   "facts": [],
+   "image": {
+    "file": "File:Tesseract_Transporter.png",
+    "local": "wiki-ext/arphex/tesseractteleporter.webp",
+    "width": 516,
+    "height": 610,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATesseract_Transporter.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorch": {
+   "title": "Scorch",
+   "url": "https://arphex.miraheze.org/wiki/Scorch",
+   "extract": "Scorch is a kind of fire block in ArPhEx.",
+   "facts": [],
+   "image": {
+    "file": "File:Scorch.png",
+    "local": "wiki-ext/arphex/scorch.webp",
+    "width": 128,
+    "height": 80,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorch.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Small Web": {
+   "title": "Small Web",
+   "url": "https://arphex.miraheze.org/wiki/Small_Web",
+   "extract": "This entity is fixed in one place like a block. It has multiple appearances depending on the space around.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40 (20 x )"
+    },
+    {
+     "label": "Butin",
+     "value": "Cobweb"
+    }
+   ],
+   "image": {
+    "file": "File:Giant_Web.png",
+    "local": "wiki-ext/arphex/smallweb.webp",
+    "width": 64,
+    "height": 64,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AGiant_Web.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Flytrap Cutting": {
+   "title": "Flytrap Cutting",
+   "url": "https://arphex.miraheze.org/wiki/Flytrap_Cutting",
+   "extract": "Flytrap Cutting is an item that grows into a tamed Venus Flytrap that can defend your base from small flying arthropods.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Warp Staff": {
+   "title": "Warp Staff",
+   "url": "https://arphex.miraheze.org/wiki/Warp_Staff",
+   "extract": "The is a powerful indestructible tool serving as a Draconic Voidlasher upgrade to the Ethereal Staff",
+   "facts": [],
+   "image": {
+    "file": "File:Warp Staff.png",
+    "local": "wiki-ext/arphex/warpstaff.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AWarp_Staff.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Vengeful Voidseeker": {
+   "title": "Vengeful Voidseeker",
+   "url": "https://arphex.miraheze.org/wiki/Vengeful_Voidseeker",
+   "extract": "The is a powerful indestructible tool, serving as a Draconic Voidlasher boss upgrade to the weaker Formic Fireblaster.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": {
+    "file": "File:Vengeful Voidseeker.png",
+    "local": "wiki-ext/arphex/vengefulvoidseeker.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AVengeful_Voidseeker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Time Syrup": {
+   "title": "Time Syrup",
+   "url": "https://arphex.miraheze.org/wiki/Time_Syrup",
+   "extract": "is a boss food item, providing multiple powerful buffs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tectonic Tunneler": {
+   "title": "Tectonic Tunneler",
+   "url": "https://arphex.miraheze.org/wiki/Tectonic_Tunneler",
+   "extract": "The is a powerful pickaxe obtained from the Termite Mound by killing the final Termite Tunneler Queen mob.",
+   "facts": [],
+   "image": {
+    "file": "File:Tectonic Tunneler.png",
+    "local": "wiki-ext/arphex/tectonictunneler.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATectonic_Tunneler.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Force Gauntlet": {
+   "title": "Force Gauntlet",
+   "url": "https://arphex.miraheze.org/wiki/Force_Gauntlet",
+   "extract": "The is a powerful indestructible tool derived from the Draconic Voidlasher boss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Up to 20"
+    }
+   ],
+   "image": {
+    "file": "File:Force Gauntlet.png",
+    "local": "wiki-ext/arphex/forcegauntlet.webp",
+    "width": 276,
+    "height": 276,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AForce_Gauntlet.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Container": {
+   "title": "Crawling Container",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Container",
+   "extract": "The is a powerful endgame item, craftable with an expensive recipe.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Chitin Block": {
+   "title": "Chitin Block",
+   "url": "https://arphex.miraheze.org/wiki/Chitin_Block",
+   "extract": "The Chitin Block is a summoning structure item",
+   "facts": [],
+   "image": {
+    "file": "File:Chitin_Block.png",
+    "local": "wiki-ext/arphex/chitinblock.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AChitin_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Centipede Evictor": {
+   "title": "Centipede Evictor",
+   "url": "https://arphex.miraheze.org/wiki/Centipede_Evictor",
+   "extract": "The Centipede Evictor is a miniboss entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "250 (125 x ) + 8"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Dégâts",
+     "value": "15"
+    },
+    {
+     "label": "Butin",
+     "value": "Fire Opal Shard"
+    }
+   ],
+   "image": {
+    "file": "File:CentipedeEvictor.png",
+    "local": "wiki-ext/arphex/centipedeevictor.webp",
+    "width": 320,
+    "height": 205,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACentipedeEvictor.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Fire Opal": {
+   "title": "Fire Opal",
+   "url": "https://arphex.miraheze.org/wiki/Fire_Opal",
+   "extract": "This valuable material item is one of the five Minerals of Might. Specifically, the mineral dropped by the nether demonic overlord, Scorpioid Bloodluster, spawning exclusively in the nether during overworld rain and thunderstorms.",
+   "facts": [],
+   "image": {
+    "file": "File:Fire Opal Block.png",
+    "local": "wiki-ext/arphex/fireopal.webp",
+    "width": 720,
+    "height": 832,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AFire_Opal_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyss Atomiser": {
+   "title": "Abyss Atomiser",
+   "url": "https://arphex.miraheze.org/wiki/Abyss_Atomiser",
+   "extract": "The is an ultimate indestructible multi-tool derived from the TORMENTOR and Spider Moth bosses.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "16"
+    }
+   ],
+   "image": {
+    "file": "File:Abyssal_Atomiser.png",
+    "local": "wiki-ext/arphex/abyssatomiser.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Atomiser.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bucket Of Worms": {
+   "title": "Grub Buckets",
+   "url": "https://arphex.miraheze.org/wiki/Grub_Buckets",
+   "extract": "- Bucket of Maggots grub bucket crafts from 8 maggot grubs around a bucket.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Entropy Matrix": {
+   "title": "Entropy Matrix",
+   "url": "https://arphex.miraheze.org/wiki/Entropy_Matrix",
+   "extract": "The will be an extremely rare crafting item.",
+   "facts": [],
+   "image": {
+    "file": "File:Entropy Matrix Block.png",
+    "local": "wiki-ext/arphex/entropymatrix.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AEntropy_Matrix_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bane Of The Darkness": {
+   "title": "Bane Of The Darkness",
+   "url": "https://arphex.miraheze.org/wiki/Bane_Of_The_Darkness",
+   "extract": "is a valuable mid-game weapon, crafting item, and protective utility item crafted from vanilla materials.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Hemoplasm": {
+   "title": "Hemoplasm",
+   "url": "https://arphex.miraheze.org/wiki/Hemoplasm",
+   "extract": "is a strong food item crafted from a combination of Hemolymph and Ectoplasm.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Necrotic Fang": {
+   "title": "Necrotic Fang",
+   "url": "https://arphex.miraheze.org/wiki/Necrotic_Fang",
+   "extract": "Necrotic Fangs are obtainable in both ArPhEx and The Obsessed mod. They are crafting items dropped by Spider Funnel, Centipede Stalker, and giant-variant Hornet Harbinger mobs, plus given as gifts occasionally by The Obsessed.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Jar": {
+   "title": "Spider Jar",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Jar",
+   "extract": "The Spider Jar is utility item used for storing various pets in your inventory.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bug Spray": {
+   "title": "Bug Spray",
+   "url": "https://arphex.miraheze.org/wiki/Bug_Spray",
+   "extract": "This weapon serves as an early-game alternative to flamethrowers like the formic fireblaster, making it easier to deal with swarms of small arthropods like hornets, spider larvae, and mosquitos.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Portal": {
+   "title": "Crawling Castle",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Castle",
+   "extract": "The Crawling Castle is a huge structure equivalent to a vanilla stronghold, but with a portal leading to The Crawling dimension instead.",
+   "facts": [],
+   "image": {
+    "file": "File:Crawling Castle.png",
+    "local": "wiki-ext/arphex/crawlingcastle.webp",
+    "width": 720,
+    "height": 450,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACrawling_Castle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorched Sand": {
+   "title": "Scorched Sand",
+   "url": "https://arphex.miraheze.org/wiki/Scorched_Sand",
+   "extract": "Scorched Glass is a valuable utility block",
+   "facts": [],
+   "image": {
+    "file": "File:Scorched_sand.png",
+    "local": "wiki-ext/arphex/scorchedsand.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorched_sand.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Formic Fireblaster": {
+   "title": "Formic Fireblaster",
+   "url": "https://arphex.miraheze.org/wiki/Formic_Fireblaster",
+   "extract": "The is a powerful indestructible tool derived primarily from Ant Arsonist mob drops.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": {
+    "file": "File:Formic Fireblaster.png",
+    "local": "wiki-ext/arphex/formicfireblaster.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AFormic_Fireblaster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Long Legs Fly": {
+   "title": "Long Legs Fly",
+   "url": "https://arphex.miraheze.org/wiki/Long_Legs_Fly",
+   "extract": "An aggressive flying long legged mob. They're weak, but can be threatening due to these movements. Based on crane flies.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "12 (6 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Long Legs Fly"
+    },
+    {
+     "label": "Butin",
+     "value": "Fly Appendage"
+    }
+   ],
+   "image": {
+    "file": "File:LongLegsFly.png",
+    "local": "wiki-ext/arphex/longlegsfly.webp",
+    "width": 320,
+    "height": 212,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ALongLegsFly.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tormentor Summon": {
+   "title": "Tormentor Summon",
+   "url": "https://arphex.miraheze.org/wiki/Tormentor_Summon",
+   "extract": "The Tormentor Summon is a special flying summon entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "1024 (512 x ) + 10 + Gets more resilient the more TORMENTOR kills you have"
+    },
+    {
+     "label": "Comportement",
+     "value": "Tamed by default"
+    },
+    {
+     "label": "Dégâts",
+     "value": "50+ (Gets stronger the more TORMENTOR kills you have)"
+    }
+   ],
+   "image": {
+    "file": "File:Tormentor.png",
+    "local": "wiki-ext/arphex/tormentorsummon.webp",
+    "width": 720,
+    "height": 640,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATormentor.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Visionary Spear": {
+   "title": "Visionary Spear",
+   "url": "https://arphex.miraheze.org/wiki/Visionary_Spear",
+   "extract": "The is an extremely powerful time-based melee weapon derived from the Spear of Paralysis and Time Prism.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "30"
+    }
+   ],
+   "image": {
+    "file": "File:Visionary_Spear.png",
+    "local": "wiki-ext/arphex/visionaryspear.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AVisionary_Spear.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Crystal Shard": {
+   "title": "Mineral Shards",
+   "url": "https://arphex.miraheze.org/wiki/Mineral_Shards",
+   "extract": "Mineral shards drop from certain minibosses, enabling a alternative (crafting) way to obtain the main Minerals of Might typically dropped by demonic boss entities - Some players may want to disable these entities due to their supernatural contrasts with all ot",
+   "facts": [],
+   "image": {
+    "file": "File:MineralShardsMerged.png",
+    "local": "wiki-ext/arphex/mineralshards.webp",
+    "width": 80,
+    "height": 16,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMineralShardsMerged.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crusher Claw": {
+   "title": "Crusher Claw",
+   "url": "https://arphex.miraheze.org/wiki/Crusher_Claw",
+   "extract": "The is a powerful indestructible tool, dropped by the powerful Crab Constrictor miniboss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Effect-based"
+    }
+   ],
+   "image": {
+    "file": "File:Crusher Claw.png",
+    "local": "wiki-ext/arphex/crusherclaw.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACrusher_Claw.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Oversized Stinger": {
+   "title": "Oversized Stinger",
+   "url": "https://arphex.miraheze.org/wiki/Oversized_Stinger",
+   "extract": "Oversized Stinger is a crafting item dropped from the Wasp Nemesis miniboss.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Giant Web": {
+   "title": "Giant Web",
+   "url": "https://arphex.miraheze.org/wiki/Giant_Web",
+   "extract": "This entity is fixed in one place like a block. It has multiple appearances depending on the space around, not only showing as a web.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "100 (50 x )"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Snatcher"
+    },
+    {
+     "label": "Butin",
+     "value": "Cobweb"
+    }
+   ],
+   "image": {
+    "file": "File:Giant Web.png",
+    "local": "wiki-ext/arphex/giantweb.webp",
+    "width": 64,
+    "height": 64,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AGiant_Web.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Hedonic Gem": {
+   "title": "Hedonic Gem",
+   "url": "https://arphex.miraheze.org/wiki/Hedonic_Gem",
+   "extract": "Hedonic Gems are precious items crafted from the Core Of Eternal Suffering (an item dropped from the TORMENTOR boss).",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Locust Landscourge": {
+   "title": "Locust Landscourge",
+   "url": "https://arphex.miraheze.org/wiki/Locust_Landscourge",
+   "extract": "These neutral yet harmful pest mobs can appear in large swarms, stripping away grass, crops, and plants to leave devastation in their wake.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "8 (4 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Locust Landscourge"
+    },
+    {
+     "label": "Butin",
+     "value": "Locust Larvae"
+    }
+   ],
+   "image": {
+    "file": "File:LocustLandscourge.png",
+    "local": "wiki-ext/arphex/locustlandscourge.webp",
+    "width": 320,
+    "height": 220,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ALocustLandscourge.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Hypnotic Hellblaster": {
+   "title": "Hypnotic Hellblaster",
+   "url": "https://arphex.miraheze.org/wiki/Hypnotic_Hellblaster",
+   "extract": "The is a powerful indestructible tool, serving as a Scorpioid Bloodluster boss upgrade to the weaker Formic Fireblaster.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": {
+    "file": "File:Hypnotic Hellblaster.png",
+    "local": "wiki-ext/arphex/hypnotichellblaster.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AHypnotic_Hellblaster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Maggot Grub": {
+   "title": "GrubLarvae",
+   "url": "https://arphex.miraheze.org/wiki/GrubLarvae",
+   "extract": "Grubs/Larvae items are useful items as taming ingredients or crafting of bucket equivalents, plus they are edible and poisonous.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Ascendant Staff": {
+   "title": "Ascendant Staff",
+   "url": "https://arphex.miraheze.org/wiki/Ascendant_Staff",
+   "extract": "The is a powerful indestructible tool derived from the Scorpioid Bloodluster boss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "4 + levitation fall damage"
+    }
+   ],
+   "image": {
+    "file": "File:Ascendant Staff.png",
+    "local": "wiki-ext/arphex/ascendantstaff.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAscendant_Staff.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Black Widow Bow": {
+   "title": "Black Widow Bow",
+   "url": "https://arphex.miraheze.org/wiki/Black_Widow_Bow",
+   "extract": "The is a mid-game indestructible tool, serving as a strong alternative to the regular fully enchanted minecraft bow.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Axe": {
+   "title": "Abyssal Axe",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Axe",
+   "extract": "The is a powerful indestructible tool derived from the Spider Moth boss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "19"
+    }
+   ],
+   "image": {
+    "file": "File:Abyssal Axe.png",
+    "local": "wiki-ext/arphex/abyssalaxe.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Axe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorched Glass": {
+   "title": "Scorched Glass",
+   "url": "https://arphex.miraheze.org/wiki/Scorched_Glass",
+   "extract": "Scorched Glass is a powerful utility block",
+   "facts": [],
+   "image": {
+    "file": "File:Scorched_Glass.png",
+    "local": "wiki-ext/arphex/scorchedglass.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorched_Glass.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mangled Spider Flesh Block": {
+   "title": "Mangled Spider Flesh Block",
+   "url": "https://arphex.miraheze.org/wiki/Mangled_Spider_Flesh_Block",
+   "extract": "The Mangled Spider Flesh Block is a multi-purpose item.",
+   "facts": [],
+   "image": {
+    "file": "File:Mangled Spider Flesh.png",
+    "local": "wiki-ext/arphex/mangledspiderfleshblock.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMangled_Spider_Flesh.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Vitality Viewfinder": {
+   "title": "Vitality Viewfinder",
+   "url": "https://arphex.miraheze.org/wiki/Vitality_Viewfinder",
+   "extract": "The is a useful indestructible tool, craftable from various expensive items.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Reaper": {
+   "title": "Spider Reaper",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Reaper",
+   "extract": "Click here for a guide on how to defeat this miniboss. Summary: Move somewhere that it can't reach you due to its hitbox size, then use ranged weapons (beware, it is more mobile than it appears).",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "275 (137.5 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Reaper"
+    },
+    {
+     "label": "Dégâts",
+     "value": "13"
+    },
+    {
+     "label": "Butin",
+     "value": "Void Geode Shard"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderReaper.png",
+    "local": "wiki-ext/arphex/spiderreaper.webp",
+    "width": 707,
+    "height": 415,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderReaper.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mangled Scorpion Flesh Block": {
+   "title": "Mangled Scorpion Flesh Block",
+   "url": "https://arphex.miraheze.org/wiki/Mangled_Scorpion_Flesh_Block",
+   "extract": "The Mangled Scorpion Flesh Block is a summoning structure item.",
+   "facts": [],
+   "image": {
+    "file": "File:Mangled_Scorpion_Flesh.png",
+    "local": "wiki-ext/arphex/mangledscorpionfleshblock.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMangled_Scorpion_Flesh.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Oblivion Ray": {
+   "title": "Oblivion Ray",
+   "url": "https://arphex.miraheze.org/wiki/Oblivion_Ray",
+   "extract": "The is a powerful indestructible tool, serving as a superpowered upgrade to the weaker Hypnotic Hellblaster.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged (Increases over use time) + Melee (15)"
+    }
+   ],
+   "image": {
+    "file": "File:Oblivion Ray.png",
+    "local": "wiki-ext/arphex/oblivionray.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AOblivion_Ray.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Solifuge Skulker": {
+   "title": "Solifuge Skulker",
+   "url": "https://arphex.miraheze.org/wiki/Solifuge_Skulker",
+   "extract": "The Solifuge Skulker is a miniboss entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "250 (125 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Solifuge Skulker"
+    },
+    {
+     "label": "Dégâts",
+     "value": "10"
+    },
+    {
+     "label": "Butin",
+     "value": "Scarab Seal"
+    }
+   ],
+   "image": {
+    "file": "File:SolifugeSkulker.png",
+    "local": "wiki-ext/arphex/solifugeskulker.webp",
+    "width": 320,
+    "height": 171,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASolifugeSkulker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Void Sherbet": {
+   "title": "Void Sherbet",
+   "url": "https://arphex.miraheze.org/wiki/Void_Sherbet",
+   "extract": "is a boss food item, providing multiple powerful buffs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Ant Commander": {
+   "title": "Ant Commander",
+   "url": "https://arphex.miraheze.org/wiki/Ant_Commander",
+   "extract": "The is a crucial tool for managing tamed ant colonies, enabling the use of special abilities for worker ants.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Time Prism Shard": {
+   "title": "Mineral Shards",
+   "url": "https://arphex.miraheze.org/wiki/Mineral_Shards",
+   "extract": "Mineral shards drop from certain minibosses, enabling a alternative (crafting) way to obtain the main Minerals of Might typically dropped by demonic boss entities - Some players may want to disable these entities due to their supernatural contrasts with all ot",
+   "facts": [],
+   "image": {
+    "file": "File:MineralShardsMerged.png",
+    "local": "wiki-ext/arphex/mineralshards.webp",
+    "width": 80,
+    "height": 16,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMineralShardsMerged.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Warp Connector": {
+   "title": "Warp Connector",
+   "url": "https://arphex.miraheze.org/wiki/Warp_Connector",
+   "extract": "The is a crucial tool for connecting tesseract transporter teleporters by providing coordinates of different tesseracts.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Tormentor Summoner": {
+   "title": "Tormentor Summoner",
+   "url": "https://arphex.miraheze.org/wiki/Tormentor_Summoner",
+   "extract": "The is an ultimate item with unlimited usage, summoning a tamed Tormentor Summon on-demand that can never die permanently.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Antenna": {
+   "title": "Antenna",
+   "url": "https://arphex.miraheze.org/wiki/Antenna",
+   "extract": "is a crafting item dropped from Moth Moontracker mobs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Chaos Gauntlet": {
+   "title": "Chaos Gauntlet",
+   "url": "https://arphex.miraheze.org/wiki/Chaos_Gauntlet",
+   "extract": "The is a powerful indestructible tool derived from the Draconic Voidlasher boss.",
+   "facts": [],
+   "image": {
+    "file": "File:Chaos Gauntlet.png",
+    "local": "wiki-ext/arphex/chaosgauntlet.webp",
+    "width": 276,
+    "height": 276,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AChaos_Gauntlet.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorpion Larvae": {
+   "title": "Scorpion Striker",
+   "url": "https://arphex.miraheze.org/wiki/Scorpion_Striker",
+   "extract": "The Scorpion Striker is a ground-based mob that comes in two texture variants, and includes an additional larvae variant",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "80 (40 x ) + 3 (larvae 5 (2.5 x ) + 3 )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Scorpion Striker"
+    },
+    {
+     "label": "Dégâts",
+     "value": "6 (larvae 3)"
+    },
+    {
+     "label": "Butin",
+     "value": "2x Venomous Appendage (larvae has no drops)"
+    }
+   ],
+   "image": {
+    "file": "File:ScorpionStriker.png",
+    "local": "wiki-ext/arphex/scorpionstriker.webp",
+    "width": 607,
+    "height": 493,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorpionStriker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Dagger of Dissolution": {
+   "title": "Dagger of Dissolution",
+   "url": "https://arphex.miraheze.org/wiki/Dagger_of_Dissolution",
+   "extract": "The is a dangerous melee weapon derived from Necrotic Fangs dropped by various strong ArPhEx mobs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Recluse": {
+   "title": "Spider Recluse",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Recluse",
+   "extract": "The Spider Recluse is a hostile, ground-based mob that comes in three texture variants and can vary in size from cave spider size to the size of a Spider Goliath.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50 (25 x ) maximum (small variants have lower capped health)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Recluse"
+    },
+    {
+     "label": "Dégâts",
+     "value": "4 (or less, if smaller variant)"
+    },
+    {
+     "label": "Butin",
+     "value": "String"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderRecluse.png",
+    "local": "wiki-ext/arphex/spiderrecluse.webp",
+    "width": 720,
+    "height": 429,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderRecluse.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Giant Spinneret": {
+   "title": "Giant Spinneret",
+   "url": "https://arphex.miraheze.org/wiki/Giant_Spinneret",
+   "extract": "Giant Spinnerets are crafting items dropped by Spider Snatcher minibosses.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Maggot Larvae": {
+   "title": "Maggot Larvae",
+   "url": "https://arphex.miraheze.org/wiki/Maggot_Larvae",
+   "extract": "The Maggot Larvae is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "2 (1 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Maggot Larvae"
+    },
+    {
+     "label": "Butin",
+     "value": "Maggot Grub"
+    }
+   ],
+   "image": {
+    "file": "File:MaggotLarvae.png",
+    "local": "wiki-ext/arphex/maggotlarvae.webp",
+    "width": 320,
+    "height": 165,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMaggotLarvae.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bloodworm": {
+   "title": "Bloodworm",
+   "url": "https://arphex.miraheze.org/wiki/Bloodworm",
+   "extract": "Along with Venus flytraps, these are some of the only non-arthropod mobs in Arthropod Phobia Expansions - found exclusively in the crawling dimension.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "5 (2.5 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Bloodworm"
+    },
+    {
+     "label": "Butin",
+     "value": "Bloodworm (GrubLarvae)"
+    }
+   ],
+   "image": {
+    "file": "File:Bloodworm.png",
+    "local": "wiki-ext/arphex/bloodworm.webp",
+    "width": 320,
+    "height": 204,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ABloodworm.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Funnel": {
+   "title": "Spider Funnel",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Funnel",
+   "extract": "The Spider Funnel is a ground-based mob that comes in two texture variants.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "60 (30 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Dégâts",
+     "value": "5 + Necrosis damage"
+    },
+    {
+     "label": "Butin",
+     "value": "Necrotic Fang"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderFunnel.png",
+    "local": "wiki-ext/arphex/spiderfunnel.webp",
+    "width": 320,
+    "height": 214,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderFunnel.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Sinker": {
+   "title": "Spider Sinker",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Sinker",
+   "extract": "These creepy spider entities come with designs based on fishing spiders.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50 (25 x )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Sinker"
+    }
+   ],
+   "image": {
+    "file": "File:Spider_sinker.png",
+    "local": "wiki-ext/arphex/spidersinker.webp",
+    "width": 720,
+    "height": 440,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpider_sinker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Compost Chunk": {
+   "title": "Crawling Compost",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Compost",
+   "extract": "Crawling Compost is a naturally generating material that makes up the majority of the Crawling Dimension terrain",
+   "facts": [],
+   "image": {
+    "file": "File:Crawling_Compost.png",
+    "local": "wiki-ext/arphex/crawlingcompost.webp",
+    "width": 106,
+    "height": 122,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACrawling_Compost.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Ambusher": {
+   "title": "Spider Ambusher",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Ambusher",
+   "extract": "The Spider Ambusher is a ground-based mob that comes in two texture variants, exclusively spawning in the crawling dimension webbed wasteland biome.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "120 (60 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Ambusher"
+    },
+    {
+     "label": "Dégâts",
+     "value": "10 + bonus ambush damage/webbed"
+    },
+    {
+     "label": "Butin",
+     "value": "Cobwebs"
+    }
+   ],
+   "image": {
+    "file": "File:Spider_Ambusher.png",
+    "local": "wiki-ext/arphex/spiderambusher.webp",
+    "width": 720,
+    "height": 436,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpider_Ambusher.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Chrono Cannon": {
+   "title": "Chrono Cannon",
+   "url": "https://arphex.miraheze.org/wiki/Chrono_Cannon",
+   "extract": "The is a formidable indestructible weapon, serving as a superpowered upgrade to the weaker Vengeful Voidseeker and Vortex Devastator weapons.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged (80 base damage, scaling to 100 if dual wielded), and Melee (18)"
+    }
+   ],
+   "image": {
+    "file": "File:chronocannon.png",
+    "local": "wiki-ext/arphex/chronocannon.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3Achronocannon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Ascended Cube": {
+   "title": "Ascended Cube",
+   "url": "https://arphex.miraheze.org/wiki/Ascended_Cube",
+   "extract": "This is an ultimate utility block, crafted from four Core Of Eternal Suffering items.",
+   "facts": [],
+   "image": {
+    "file": "File:Ascended Cube.png",
+    "local": "wiki-ext/arphex/ascendedcube.webp",
+    "width": 688,
+    "height": 794,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAscended_Cube.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Supplement": {
+   "title": "Spider Supplement",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Supplement",
+   "extract": "is a food item obtainable through multiple methods",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mantle Of Vitality": {
+   "title": "Mantle Of Vitality",
+   "url": "https://arphex.miraheze.org/wiki/Mantle_Of_Vitality",
+   "extract": "The is a useful tool, craftable from various expensive items.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Goliath": {
+   "title": "Spider Goliath",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Goliath",
+   "extract": "The Spider Goliath is a tameable, rideable ground-based mob that comes in five texture/size variants, plus equivalent reduced power \"tamed tarantula\" versions when tamed.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "200 (100 x ) + 3 (or half if tamed)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Tameable (Bucket of Maggots, Bucket of Roaches, Bucket of Locusts)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Spider Goliath"
+    },
+    {
+     "label": "Butin",
+     "value": "Mangled Spider Flesh Block"
+    }
+   ],
+   "image": {
+    "file": "File:spidertarantula.png",
+    "local": "wiki-ext/arphex/spidergoliath.webp",
+    "width": 720,
+    "height": 477,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3Aspidertarantula.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Entropy Matrix Shard": {
+   "title": "Mineral Shards",
+   "url": "https://arphex.miraheze.org/wiki/Mineral_Shards",
+   "extract": "Mineral shards drop from certain minibosses, enabling a alternative (crafting) way to obtain the main Minerals of Might typically dropped by demonic boss entities - Some players may want to disable these entities due to their supernatural contrasts with all ot",
+   "facts": [],
+   "image": {
+    "file": "File:MineralShardsMerged.png",
+    "local": "wiki-ext/arphex/mineralshards.webp",
+    "width": 80,
+    "height": 16,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMineralShardsMerged.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorch Charge": {
+   "title": "Scorch Charge",
+   "url": "https://arphex.miraheze.org/wiki/Scorch_Charge",
+   "extract": "Scorch charges are items used for placing down scorch fire, plus have significant crafting purposes.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Abyssal Dagger": {
+   "title": "Abyssal Dagger",
+   "url": "https://arphex.miraheze.org/wiki/Abyssal_Dagger",
+   "extract": "The is a powerful melee weapon, serving as an unbreakable upgrade to the Dagger of Dissolution derived from the Spider Moth boss.",
+   "facts": [],
+   "image": {
+    "file": "File:Abyssal Dagger.png",
+    "local": "wiki-ext/arphex/abyssaldagger.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AAbyssal_Dagger.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Elixir Of Splintered Sanity": {
+   "title": "Elixir Of Splintered Sanity",
+   "url": "https://arphex.miraheze.org/wiki/Elixir_Of_Splintered_Sanity",
+   "extract": "The Elixir of Splintered Sanity is a supremely powerful boss food item, providing infinite sustenance and extreme resistance.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Moth": {
+   "title": "Spider Moth",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Moth",
+   "extract": "The Spider Moth is a BOSS entity. Click here for a guide on how to defeat this boss. Summary: Use a bane of the darkness and keep it at range, ideally by riding a mount.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "300 (150 x ) + 10"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Stalking"
+    },
+    {
+     "label": "Apparition",
+     "value": "Overworld-specific Biomes for Spider Moth"
+    },
+    {
+     "label": "Dégâts",
+     "value": "12"
+    },
+    {
+     "label": "Butin",
+     "value": "Abyssal Crystal"
+    }
+   ],
+   "image": {
+    "file": "File:SpiderMoth.png",
+    "local": "wiki-ext/arphex/spidermoth.webp",
+    "width": 320,
+    "height": 231,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASpiderMoth.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spectral Shard": {
+   "title": "Alloy Shards and Ingots",
+   "url": "https://arphex.miraheze.org/wiki/Alloy_Shards_and_Ingots",
+   "extract": "These items craft from combining different Minerals of Might together with various items. These powerful minerals are typically dropped by demonic boss entities, or can be obtained from mineral shards dropped by minibosses.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorpioid Bloodluster": {
+   "title": "Scorpioid Bloodluster",
+   "url": "https://arphex.miraheze.org/wiki/Scorpioid_Bloodluster",
+   "extract": "The Scorpioid Bloodluster is a BOSS entity. Click here for a guide on how to defeat this boss.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "450 (225 x ) + 10"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Stalking"
+    },
+    {
+     "label": "Apparition",
+     "value": "Nether-specific Biomes for Scorpioid Bloodluster"
+    },
+    {
+     "label": "Dégâts",
+     "value": "14 + ranged"
+    },
+    {
+     "label": "Butin",
+     "value": "Fire Opal"
+    }
+   ],
+   "image": {
+    "file": "File:ScorpioidBloodluster.png",
+    "local": "wiki-ext/arphex/scorpioidbloodluster.webp",
+    "width": 320,
+    "height": 274,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorpioidBloodluster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Fly Appendage": {
+   "title": "Fly Appendage",
+   "url": "https://arphex.miraheze.org/wiki/Fly_Appendage",
+   "extract": "Fly Appendages are crafting items dropped by Long Legs Fly and Butterfly Bewitcher mobs.",
+   "facts": [],
+   "image": {
+    "file": "File:Fly Appendage(Better).png",
+    "local": "wiki-ext/arphex/flyappendage.webp",
+    "width": 160,
+    "height": 160,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AFly_Appendage(Better).png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Fly Festerer": {
+   "title": "Fly Festerer",
+   "url": "https://arphex.miraheze.org/wiki/Fly_Festerer",
+   "extract": "A passive yet harmful pest mob. Two texture variants, with designs based on bluebottle and black flies.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "3 (1.5 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Passive"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Fly Festerer"
+    },
+    {
+     "label": "Butin",
+     "value": "Maggot Grub"
+    }
+   ],
+   "image": {
+    "file": "File:FlyFesterer.png",
+    "local": "wiki-ext/arphex/flyfesterer.webp",
+    "width": 320,
+    "height": 281,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AFlyFesterer.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Arachnoid Trisector": {
+   "title": "Arachnoid Trisector",
+   "url": "https://arphex.miraheze.org/wiki/Arachnoid_Trisector",
+   "extract": "The Arachnoid Trisector is a BOSS entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "650 (325 x ) + 30 (deceivingly low, it can't take more than five hearts (10hp) of damage from most attacks unless they exceeds a billion damage)"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile + Stalking"
+    },
+    {
+     "label": "Apparition",
+     "value": "Crawling-specific Biomes for Arachnoid Trisector"
+    },
+    {
+     "label": "Dégâts",
+     "value": "90"
+    },
+    {
+     "label": "Butin",
+     "value": "Time Prism"
+    }
+   ],
+   "image": {
+    "file": "File:Arachnoid_trisector.png",
+    "local": "wiki-ext/arphex/arachnoidtrisector.webp",
+    "width": 720,
+    "height": 611,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AArachnoid_trisector.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Compost": {
+   "title": "Crawling Compost",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Compost",
+   "extract": "Crawling Compost is a naturally generating material that makes up the majority of the Crawling Dimension terrain",
+   "facts": [],
+   "image": {
+    "file": "File:Crawling_Compost.png",
+    "local": "wiki-ext/arphex/crawlingcompost.webp",
+    "width": 106,
+    "height": 122,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACrawling_Compost.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Venus Flytrap": {
+   "title": "Venus Flytrap",
+   "url": "https://arphex.miraheze.org/wiki/Venus_Flytrap",
+   "extract": "This entity is fixed in one place like a block. It has multiple appearances depending on its life stage.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50 (25 x )"
+    },
+    {
+     "label": "Apparition",
+     "value": "Crawling Canopy"
+    },
+    {
+     "label": "Butin",
+     "value": "Flytrap Cutting"
+    }
+   ],
+   "image": {
+    "file": "File:Venusflytrap.png",
+    "local": "wiki-ext/arphex/venusflytrap.webp",
+    "width": 592,
+    "height": 943,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AVenusflytrap.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Cake": {
+   "title": "Crawling Cake",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Cake",
+   "extract": "The Crawling Cake is a powerful reusable food item.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crab Constrictor": {
+   "title": "Crab Constrictor",
+   "url": "https://arphex.miraheze.org/wiki/Crab_Constrictor",
+   "extract": "The Crab Constrictor is a miniboss entity.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "300 (150 x ) + 20"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Dégâts",
+     "value": "16"
+    },
+    {
+     "label": "Butin",
+     "value": "Crusher Claw"
+    }
+   ],
+   "image": {
+    "file": "File:Crab_Constrictor.png",
+    "local": "wiki-ext/arphex/crabconstrictor.webp",
+    "width": 720,
+    "height": 653,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ACrab_Constrictor.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bucket of Locusts": {
+   "title": "Grub Buckets",
+   "url": "https://arphex.miraheze.org/wiki/Grub_Buckets",
+   "extract": "- Bucket of Maggots grub bucket crafts from 8 maggot grubs around a bucket.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Locust Larvae": {
+   "title": "GrubLarvae",
+   "url": "https://arphex.miraheze.org/wiki/GrubLarvae",
+   "extract": "Grubs/Larvae items are useful items as taming ingredients or crafting of bucket equivalents, plus they are edible and poisonous.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mangled Fly Flesh Block": {
+   "title": "Mangled Fly Flesh Block",
+   "url": "https://arphex.miraheze.org/wiki/Mangled_Fly_Flesh_Block",
+   "extract": "The Mangled Fly Flesh Block is a summoning structure item.",
+   "facts": [],
+   "image": {
+    "file": "File:Mangled_Fly_Flesh.png",
+    "local": "wiki-ext/arphex/mangledflyfleshblock.webp",
+    "width": 114,
+    "height": 131,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMangled_Fly_Flesh.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Eternal Boots": {
+   "title": "Eternal Armour",
+   "url": "https://arphex.miraheze.org/wiki/Eternal_Armour",
+   "extract": "is one of the most powerful armour sets in ArPhEx. Indestructible like the other boss sets.",
+   "facts": [],
+   "image": {
+    "file": "File:Eternal_Armour.png",
+    "local": "wiki-ext/arphex/eternalarmour.webp",
+    "width": 720,
+    "height": 989,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AEternal_Armour.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mob Trophy": {
+   "title": "Mob Trophy",
+   "url": "https://arphex.miraheze.org/wiki/Mob_Trophy",
+   "extract": "Mob Trophies are special reward items dropped by nearly all ArPhEx mobs, based on specific kill milestones.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Juggernaut Helmet": {
+   "title": "Juggernaut Armour",
+   "url": "https://arphex.miraheze.org/wiki/Juggernaut_Armour",
+   "extract": "is an late-game armour set, serving as a final upgrade to the multi-tiered Chitin Armour set.",
+   "facts": [],
+   "image": {
+    "file": "File:Juggernaut_Armours.png",
+    "local": "wiki-ext/arphex/juggernautarmour.webp",
+    "width": 612,
+    "height": 1206,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AJuggernaut_Armours.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Bane Blossom": {
+   "title": "Bane Blossom",
+   "url": "https://arphex.miraheze.org/wiki/Bane_Blossom",
+   "extract": "The Bane Blossom is a naturally-generating plant, found in the Crawling Dimension.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Venom Typhoon": {
+   "title": "Venom Typhoon",
+   "url": "https://arphex.miraheze.org/wiki/Venom_Typhoon",
+   "extract": "The is a powerful weapon with unlimited uses",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged, tarantula hawks swarm and sting (giving necrosis and wither on hit)"
+    }
+   ],
+   "image": {
+    "file": "File:Venom_typhoon.png",
+    "local": "wiki-ext/arphex/venomtyphoon.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AVenom_typhoon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorched Soup": {
+   "title": "Scorched Soup",
+   "url": "https://arphex.miraheze.org/wiki/Scorched_Soup",
+   "extract": "is a boss food item, providing multiple powerful buffs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Ectoplasm": {
+   "title": "Ectoplasm",
+   "url": "https://arphex.miraheze.org/wiki/Ectoplasm",
+   "extract": "Ectoplasm is a crafting item dropped from Silverfish Spectre mobs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Void Geode": {
+   "title": "Void Geode",
+   "url": "https://arphex.miraheze.org/wiki/Void_Geode",
+   "extract": "This valuable material item is one of the five Minerals of Might. Specifically, the mineral dropped by the end dimension demonic overlord, Draconic Voidlasher, spawning exclusively in the end during overworld rain and thunderstorm weather.",
+   "facts": [],
+   "image": {
+    "file": "File:Void Geode Block.png",
+    "local": "wiki-ext/arphex/voidgeode.webp",
+    "width": 720,
+    "height": 832,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AVoid_Geode_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "BeetleTickMite": {
+   "title": "BeetleTickMite",
+   "url": "https://arphex.miraheze.org/wiki/BeetleTickMite",
+   "extract": "The Beetle/Tick/Mite is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "2 (1 x ) + 2"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Beetle / Tick / Mite"
+    }
+   ],
+   "image": {
+    "file": "File:BeetleTickMite.png",
+    "local": "wiki-ext/arphex/beetletickmite.webp",
+    "width": 320,
+    "height": 202,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ABeetleTickMite.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Mantis Machete": {
+   "title": "Mantis Machete",
+   "url": "https://arphex.miraheze.org/wiki/Mantis_Machete",
+   "extract": "The is a dangerous melee weapon dropped by Mantis Mutilator mobs.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "10 (plus major bonus armour-piercing damage on backstab)"
+    }
+   ],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Crawling Compass": {
+   "title": "Crawling Compass",
+   "url": "https://arphex.miraheze.org/wiki/Crawling_Compass",
+   "extract": "The is a valuable item used to locate crucial ArPhEx structures relating to the Crawling Dimension.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spear of Paralysis": {
+   "title": "Spear of Paralysis",
+   "url": "https://arphex.miraheze.org/wiki/Spear_of_Paralysis",
+   "extract": "The is a powerful melee weapon derived from Oversized Stingers dropped by the Wasp Nemesis miniboss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "13"
+    }
+   ],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Temporospatial Transmitter": {
+   "title": "Temporospatial Transmitter",
+   "url": "https://arphex.miraheze.org/wiki/Temporospatial_Transmitter",
+   "extract": "The is a powerful indestructible tool derived from the Draconic Voidlasher and another upcoming boss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "12"
+    }
+   ],
+   "image": {
+    "file": "File:TemporospatialTransmitter.png",
+    "local": "wiki-ext/arphex/temporospatialtransmitter.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ATemporospatialTransmitter.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scarab Seal": {
+   "title": "Scarab Seal",
+   "url": "https://arphex.miraheze.org/wiki/Scarab_Seal",
+   "extract": "This item is used for sealing dropped scarabs. Simply craft it with any dropped Scarab to seal it, and then it will act as a summonable minion that has a chance to appear (1 in 10 if you have one) each time you take a hit.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Exquisite Ore": {
+   "title": "Exquisite Ore",
+   "url": "https://arphex.miraheze.org/wiki/Exquisite_Ore",
+   "extract": "The Exquisite Ore block is a naturally generating ore (in The Crawling Dimension) that drops valuable mineral items.",
+   "facts": [],
+   "image": {
+    "file": "File:Exquisite Ore.png",
+    "local": "wiki-ext/arphex/exquisiteore.webp",
+    "width": 114,
+    "height": 130,
+    "kind": "wiki",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AExquisite_Ore.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Moth Moontracker": {
+   "title": "Moth Moontracker",
+   "url": "https://arphex.miraheze.org/wiki/Moth_Moontracker",
+   "extract": "The Moth Moontracker is a tameable flying mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10 (5 x ) + 1"
+    },
+    {
+     "label": "Comportement",
+     "value": "Passive + Tameable (carpet blocks)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Moth Moontracker"
+    },
+    {
+     "label": "Butin",
+     "value": "Antenna"
+    }
+   ],
+   "image": {
+    "file": "File:Moonchaser.png",
+    "local": "wiki-ext/arphex/mothmoontracker.webp",
+    "width": 320,
+    "height": 251,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMoonchaser.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Millipede Marauder": {
+   "title": "Millipede Marauder",
+   "url": "https://arphex.miraheze.org/wiki/Millipede_Marauder",
+   "extract": "The Millipede Marauder is a ground-based mob.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40 (20 x ) + 3"
+    },
+    {
+     "label": "Comportement",
+     "value": "Neutral"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Millipede Marauder"
+    },
+    {
+     "label": "Butin",
+     "value": "Chitin"
+    }
+   ],
+   "image": {
+    "file": "File:MillipedeMarauder.png",
+    "local": "wiki-ext/arphex/millipedemarauder.webp",
+    "width": 488,
+    "height": 298,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AMillipedeMarauder.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Judgement Blaster": {
+   "title": "Judgement Blaster",
+   "url": "https://arphex.miraheze.org/wiki/Judgement_Blaster",
+   "extract": "The is a powerful indestructible tool, serving as a superpowered upgrade to the weaker Hypnotic Hellblaster.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": {
+    "file": "File:Judgement Blaster.png",
+    "local": "wiki-ext/arphex/judgementblaster.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AJudgement_Blaster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Entropy Serum": {
+   "title": "Entropy Serum",
+   "url": "https://arphex.miraheze.org/wiki/Entropy_Serum",
+   "extract": "is a boss food item, providing multiple powerful buffs.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Scorpion Striker": {
+   "title": "Scorpion Striker",
+   "url": "https://arphex.miraheze.org/wiki/Scorpion_Striker",
+   "extract": "The Scorpion Striker is a ground-based mob that comes in two texture variants, and includes an additional larvae variant",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "80 (40 x ) + 3 (larvae 5 (2.5 x ) + 3 )"
+    },
+    {
+     "label": "Comportement",
+     "value": "Hostile"
+    },
+    {
+     "label": "Apparition",
+     "value": "Biomes for Scorpion Striker"
+    },
+    {
+     "label": "Dégâts",
+     "value": "6 (larvae 3)"
+    },
+    {
+     "label": "Butin",
+     "value": "2x Venomous Appendage (larvae has no drops)"
+    }
+   ],
+   "image": {
+    "file": "File:ScorpionStriker.png",
+    "local": "wiki-ext/arphex/scorpionstriker.webp",
+    "width": 607,
+    "height": 493,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AScorpionStriker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Hornet Hailstorm": {
+   "title": "Hornet Hailstorm",
+   "url": "https://arphex.miraheze.org/wiki/Hornet_Hailstorm",
+   "extract": "The is a useful weapon with unlimited uses",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged, hornets swarm and sting (giving necrosis and wither on hit)"
+    }
+   ],
+   "image": {
+    "file": "File:Hornet Hailstorm.png",
+    "local": "wiki-ext/arphex/hornethailstorm.webp",
+    "width": 256,
+    "height": 256,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3AHornet_Hailstorm.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Seismic Pulse": {
+   "title": "Seismic Pulse",
+   "url": "https://arphex.miraheze.org/wiki/Seismic_Pulse",
+   "extract": "Seismic Pulse is a special inherent power that can be gained by consuming the item found in Spider Cave chests.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Singularity Scythe": {
+   "title": "Singularity Scythe",
+   "url": "https://arphex.miraheze.org/wiki/Singularity_Scythe",
+   "extract": "The is a supremely powerful melee weapon. Item is indestructible.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "50"
+    }
+   ],
+   "image": {
+    "file": "File:Singularity_scythe.png",
+    "local": "wiki-ext/arphex/singularityscythe.webp",
+    "width": 355,
+    "height": 355,
+    "kind": "render",
+    "credit": "https://arphex.miraheze.org/wiki/File%3ASingularity_scythe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Spider Moth Summoner": {
+   "title": "Spider Moth Summoner",
+   "url": "https://arphex.miraheze.org/wiki/Spider_Moth_Summoner",
+   "extract": "The is a powerful item with unlimited usage, summoning a tamed Spider Moth Summon on-demand that can never die permanently.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Silk Slinger": {
+   "title": "Silk Slinger",
+   "url": "https://arphex.miraheze.org/wiki/Silk_Slinger",
+   "extract": "The is a useful indestructible grappling hook tool, derived from the dangerous Spider Snatcher miniboss.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "Ranged"
+    }
+   ],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  },
+  "Umbral Shard": {
+   "title": "Alloy Shards and Ingots",
+   "url": "https://arphex.miraheze.org/wiki/Alloy_Shards_and_Ingots",
+   "extract": "These items craft from combining different Minerals of Might together with various items. These powerful minerals are typically dropped by demonic boss entities, or can be obtained from mineral shards dropped by minibosses.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:04:40.689Z"
+  }
+ },
+ "misses": {
+  "Umbral Ingot": "2026-12-08T12:03:52.113Z",
+  "Fire Opal Shard": "2026-12-08T12:03:52.113Z",
+  "Eternal Leggings": "2026-12-08T12:03:52.113Z",
+  "Eternal Helmet": "2026-12-08T12:03:52.113Z"
+ }
+}

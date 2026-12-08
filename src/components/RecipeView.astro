@@ -1,0 +1,30 @@
+---
+interface Ing { id: string; title: string; icon: string | null; tag?: string; alts?: number }
+interface Recipe { type: string; label: string; grid: (Ing | null)[] | null; inputs: Ing[]; count: number; note: string | null }
+interface Props { recipe: Recipe; result: { title: string; icon: string | null }; modIcon?: string | null }
+const { recipe, result, modIcon } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const slots = recipe.grid ?? recipe.inputs;
+---
+
+<figure class="rc" data-type={recipe.type} aria-label={`Recette : ${result.title}`}>
+  <figcaption>{recipe.label}{recipe.note ? ` · ${recipe.note}` : ""}</figcaption>
+  <div class="rc-body">
+    <div class:list={["rc-grid", recipe.grid ? "g3" : "row"]}>
+      {
+        slots.map((slot) => (
+          <span class:list={["rc-slot", { empty: !slot }]} title={slot ? `${slot.title}${slot.tag ? ` (tag ${slot.tag}${slot.alts ? `, ${slot.alts} possibilités` : ""})` : ""}` : ""}>
+            {slot && slot.icon && <img src={`${base}${slot.icon}`} alt={slot.title} width="48" height="48" loading="lazy" />}
+            {slot && !slot.icon && <span class="rc-name">{slot.title}</span>}
+            {slot && slot.alts && slot.alts > 1 && <i class="rc-alts">+{slot.alts - 1}</i>}
+          </span>
+        ))
+      }
+    </div>
+    <span class="rc-arrow" aria-hidden="true">➜</span>
+    <span class="rc-slot rc-result" title={result.title}>
+      {result.icon ? <img src={`${base}${result.icon}`} alt={result.title} width="56" height="56" loading="lazy" /> : modIcon ? <img class="ph" src={`${base}${modIcon}`} alt="" width="48" height="48" loading="lazy" /> : <span class="rc-name">{result.title}</span>}
+      {recipe.count > 1 && <i class="rc-count">{recipe.count}</i>}
+    </span>
+  </div>
+</figure>

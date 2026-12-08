@@ -1,0 +1,15 @@
+---
+interface Props { href: string; title: string; sub?: string; image: string | null; placeholder?: string | null; kind?: "texture" | "photo"; recipe?: boolean; ext?: boolean }
+const { href, title, sub, image, placeholder, kind = "texture", recipe, ext } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<a class="wk-card" href={href}>
+  <span class:list={["wk-img", kind, { ph: !image }]}>
+    {image ? <img src={`${base}${image}`} alt="" loading="lazy" width="96" height="96" /> : placeholder ? <img class="mod" src={`${base}${placeholder}`} alt="" loading="lazy" width="64" height="64" /> : <span class="wk-none">?</span>}
+  </span>
+  <span class="wk-meta">
+    <strong>{title}</strong>
+    {sub && <small>{sub}</small>}
+    <span class="wk-badges">{recipe && <em title="Recette disponible">⚒</em>}{ext && <em title="Page sur le wiki officiel">↗</em>}</span>
+  </span>
+</a>

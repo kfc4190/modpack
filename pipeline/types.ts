@@ -54,6 +54,8 @@ export type SiteConfig = {
   identity?: import("./identity.ts").IdentityConfig;
   /** Connection address shown next to the main one, for example the raw DatHost host. */
   fallbackAddress?: string;
+  /** Download buttons: CurseForge and Modrinth pack pages. "auto" uses the verified identity lookup, a URL is used as is, "" hides the button. With neither, the .mrpack button stays. */
+  downloadLinks?: { curseforge: string; modrinth: string };
   /** "auto" checks DNS for serverHost in the pipeline; "on" always shows the warning; "off" never does. */
   dnsWarning?: "auto" | "on" | "off";
   /** Optional CurseForge project ids by mod id or Modrinth slug, still verified by jar file name. */

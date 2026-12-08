@@ -1,0 +1,28 @@
+{
+  "entries": 9730,
+  "items": 2256,
+  "blocks": 7091,
+  "mobs": 383,
+  "withIcon": 7111,
+  "placeholders": 2619,
+  "recipes": 7456,
+  "entriesWithRecipe": 6497,
+  "withExternalPage": 744,
+  "iconsFixed": 0,
+  "iconsDropped": 0,
+  "iconsKept": 6905,
+  "mobsRender": 179,
+  "mobsWikiImage": 10,
+  "mobsEgg": 0,
+  "mobsNoImage": 194,
+  "externalBySource": {
+    "Born in Chaos Minecraft Mod Wiki": 73,
+    "Alex's Mobs Unofficial Wiki": 242,
+    "Farmer's Delight Wiki": 107,
+    "Vllax Mods Wiki (Arachnophobia / Arphex)": 252,
+    "MrCrayfish's Furniture Mod Wiki": 3,
+    "Biomes O' Plenty Wiki": 66,
+    "Minecraft Horror Wiki": 1
+  },
+  "generatedAt": "2026-12-08T12:09:59.735Z"
+}

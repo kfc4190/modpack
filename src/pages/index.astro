@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import DownloadButtons from "../components/DownloadButtons.astro";
 import pack from "../data/pack.json";
 import mods from "../data/mods.json";
 import wiki from "../data/wiki.json";
@@ -38,7 +39,6 @@ const voice = all.find((mod) => /voice ?chat/i.test(mod.name));
       }
       <div class="cta">
         <button class="btn big-join" type="button" data-open-join>Comment rejoindre</button>
-        <a class="btn secondary" href={pack.downloadUrl}>Télécharger le pack {pack.version}</a>
       </div>
       {
         identity && (
@@ -81,7 +81,7 @@ const voice = all.find((mod) => /voice ?chat/i.test(mod.name));
   </section>
 
   <section class="card compact reveal" aria-label="Pack et versions">
-    <a class="btn big-join" href={pack.downloadUrl}>Télécharger Modpack.mrpack</a>
+    <DownloadButtons big />
     <ul class="facts-row">
       <li><span class="k">Minecraft</span><span class="v">{pack.minecraft}</span></li>
       <li><span class="k">{pack.loader}</span><span class="v">{pack.loaderVersion}</span></li>
@@ -90,7 +90,7 @@ const voice = all.find((mod) => /voice ?chat/i.test(mod.name));
       <li><span class="k">Mis à jour</span><span class="v">{pack.updatedLabel}</span></li>
     </ul>
     <p class="small-note" style="flex-basis:100%;margin:0">
-      {pack.modCountInPack} mods dans le pack{manual.length > 0 ? <>, {manual.length} à installer à la main (<a href={`${base}pack/`}>liste et liens</a>)</> : null}.
+      {all.length} mods sur le serveur.
       {voice ? <> Chat vocal ({voice.name}) : UDP {pack.voicePort}, touche <code>V</code>.</> : null}
     </p>
   </section>

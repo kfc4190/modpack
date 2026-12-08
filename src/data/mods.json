@@ -11,6 +11,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/carrasconlib.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -39,6 +40,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/addonslib.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -67,6 +69,24 @@
       "authors": [],
       "license": "GNU LESSER GENERAL PUBLIC LICENSE",
       "icon": "mod-icons/alexs-mobs.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/alexs-mobs-1.webp",
+          "title": "Elephant"
+        },
+        {
+          "src": "wiki-gallery/alexs-mobs-2.webp",
+          "title": "Roadrunner"
+        },
+        {
+          "src": "wiki-gallery/alexs-mobs-3.webp",
+          "title": "Gorilla"
+        },
+        {
+          "src": "wiki-gallery/alexs-mobs-4.webp",
+          "title": "Bone Serpent"
+        }
+      ],
       "categories": [
         "equipment",
         "mobs"
@@ -96,6 +116,7 @@
       "authors": [],
       "license": "LGPL3.0",
       "icon": "mod-icons/almanac.png",
+      "gallery": [],
       "categories": [
         "library",
         "utility"
@@ -128,6 +149,7 @@
       ],
       "license": "LGPL-3.0-only",
       "icon": "mod-icons/ambientsounds.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "required",
       "serverSide": "unsupported",
@@ -154,6 +176,7 @@
       "authors": [],
       "license": "Creative Commons Attribution-NonCommercial 3.0",
       "icon": "mod-icons/apollyon.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -183,6 +206,7 @@
       "authors": [],
       "license": "The Unlicense",
       "icon": "mod-icons/appleskin.png",
+      "gallery": [],
       "categories": [
         "food",
         "utility"
@@ -212,6 +236,7 @@
       "authors": [],
       "license": "GNU LGPLv3",
       "icon": "mod-icons/architectury-api.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -240,6 +265,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/arphex-bop-integration.png",
+      "gallery": [],
       "categories": [
         "game-mechanics",
         "mobs",
@@ -273,6 +299,12 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/arthropod-phobia-expansions-horror-bosses-arachnophobia.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/arthropod-phobia-expansions-horror-bosses-arachnophobia-1.webp",
+          "title": "Poster of all mobs as of version 1.8.10"
+        }
+      ],
       "categories": [
         "cursed",
         "equipment",
@@ -303,6 +335,7 @@
       "authors": [],
       "license": "GNU Lesser General Public License v2.1",
       "icon": "mod-icons/backpacked.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -329,6 +362,16 @@
       "authors": [],
       "license": "LGPL-2.1-or-later",
       "icon": "mod-icons/bandwidthoptimizer.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/bandwidthoptimizer-1.webp",
+          "title": "Compared with vanillia"
+        },
+        {
+          "src": "wiki-gallery/bandwidthoptimizer-2.webp",
+          "title": "HIgh bandwidth save"
+        }
+      ],
       "categories": [
         "optimization"
       ],
@@ -357,6 +400,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/biomespy.webp",
+      "gallery": [],
       "categories": [],
       "clientSide": "unsupported",
       "serverSide": "required",
@@ -386,6 +430,12 @@
       "authors": [],
       "license": "LGPL V2.1",
       "icon": "mod-icons/bookshelf.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/bookshelf-1.webp",
+          "title": "Command: /bookshelf hand"
+        }
+      ],
       "categories": [
         "library",
         "utility"
@@ -418,6 +468,24 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/born-in-chaos.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/born-in-chaos-1.webp",
+          "title": "Seared Spirit"
+        },
+        {
+          "src": "wiki-gallery/born-in-chaos-2.webp",
+          "title": "Nightmare Stalker"
+        },
+        {
+          "src": "wiki-gallery/born-in-chaos-3.webp",
+          "title": "Sir Pumpkinhead"
+        },
+        {
+          "src": "wiki-gallery/born-in-chaos-4.webp",
+          "title": "Dire Hound Leader"
+        }
+      ],
       "categories": [
         "equipment",
         "mobs",
@@ -451,6 +519,20 @@
       "authors": [],
       "license": "GNU LGPLv3",
       "icon": "mod-icons/carry-on.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/carry-on-1.webp",
+          "title": "Carrying a block from Actually Additions"
+        },
+        {
+          "src": "wiki-gallery/carry-on-2.webp",
+          "title": "Carrying a chest"
+        },
+        {
+          "src": "wiki-gallery/carry-on-3.webp",
+          "title": "Carrying a Wolf"
+        }
+      ],
       "categories": [
         "game-mechanics",
         "storage",
@@ -481,6 +563,7 @@
       "authors": [],
       "license": "MIT",
       "icon": null,
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -507,6 +590,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/chp-core.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "required",
       "serverSide": "required",
@@ -536,6 +620,7 @@
       "authors": [],
       "license": "GNU GPLv3",
       "icon": "mod-icons/chunky.png",
+      "gallery": [],
       "categories": [
         "optimization",
         "utility",
@@ -569,6 +654,7 @@
       "authors": [],
       "license": "GNU LESSER GENERAL PUBLIC LICENSE",
       "icon": "mod-icons/citadel.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -597,6 +683,7 @@
       "authors": [],
       "license": "GPL3",
       "icon": "mod-icons/clean-swing-through-grass.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -626,6 +713,12 @@
       "authors": [],
       "license": "GNU LGPLv3",
       "icon": "mod-icons/cloth-config-api.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/cloth-config-api-1.webp",
+          "title": "Example Config Screen"
+        }
+      ],
       "categories": [
         "library"
       ],
@@ -656,6 +749,7 @@
       ],
       "license": "All Rights Reserved",
       "icon": "mod-icons/collective.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -687,6 +781,24 @@
       "authors": [],
       "license": "LGPL-3.0-or-later",
       "icon": "mod-icons/comforts.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/comforts-1.webp",
+          "title": "At Rest"
+        },
+        {
+          "src": "wiki-gallery/comforts-2.webp",
+          "title": "Sleeping Bags (Models)"
+        },
+        {
+          "src": "wiki-gallery/comforts-3.webp",
+          "title": "Sleeping Bags (Items)"
+        },
+        {
+          "src": "wiki-gallery/comforts-4.webp",
+          "title": "Hammocks (Models)"
+        }
+      ],
       "categories": [
         "adventure",
         "decoration"
@@ -716,6 +828,7 @@
       "authors": [],
       "license": "GNU Lesser General Public License v3.0",
       "icon": "mod-icons/configured.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -742,6 +855,7 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/connected-glass.png",
+      "gallery": [],
       "categories": [
         "decoration"
       ],
@@ -770,6 +884,7 @@
       "authors": [],
       "license": "GPLv3",
       "icon": "mod-icons/crashexploitfixer.png",
+      "gallery": [],
       "categories": [
         "management",
         "optimization",
@@ -800,6 +915,7 @@
       "authors": [],
       "license": "LGPL-3.0-only",
       "icon": "mod-icons/creativecore.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -828,6 +944,24 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/creepy-decorations.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/creepy-decorations-1.webp",
+          "title": "Haunted Pumpkin"
+        },
+        {
+          "src": "wiki-gallery/creepy-decorations-2.webp",
+          "title": "Broken Doll"
+        },
+        {
+          "src": "wiki-gallery/creepy-decorations-3.webp",
+          "title": "Mossy Gravestone"
+        },
+        {
+          "src": "wiki-gallery/creepy-decorations-4.webp",
+          "title": "Old Wooden Cross"
+        }
+      ],
       "categories": [
         "cursed",
         "decoration"
@@ -860,6 +994,7 @@
       "authors": [],
       "license": "LGPL-3.0-or-later",
       "icon": "mod-icons/curios-api.png",
+      "gallery": [],
       "categories": [
         "equipment",
         "library",
@@ -890,6 +1025,24 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/decorative-blocks.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/decorative-blocks-1.webp",
+          "title": "A mineshaft build"
+        },
+        {
+          "src": "wiki-gallery/decorative-blocks-2.webp",
+          "title": "A house build"
+        },
+        {
+          "src": "wiki-gallery/decorative-blocks-3.webp",
+          "title": "A dungeon build"
+        },
+        {
+          "src": "wiki-gallery/decorative-blocks-4.webp",
+          "title": "Logo"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -918,6 +1071,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/dixtas-armory.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -944,6 +1098,16 @@
       "authors": [],
       "license": "https://github.com/Jeryn99/Weeping-Angels/blob/mc/1.20.1/LICENSE",
       "icon": "mod-icons/doctor-who-weeping-angels.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/doctor-who-weeping-angels-1.webp",
+          "title": "Catacombs..."
+        },
+        {
+          "src": "wiki-gallery/doctor-who-weeping-angels-2.webp",
+          "title": "Virtual Reality Compatible! "
+        }
+      ],
       "categories": [
         "cursed",
         "mobs",
@@ -976,6 +1140,7 @@
       ],
       "license": "All Rights Reserved",
       "icon": "mod-icons/double-doors.png",
+      "gallery": [],
       "categories": [
         "game-mechanics",
         "utility"
@@ -1005,6 +1170,16 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/drop-the-meat.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/drop-the-meat-1.webp",
+          "title": "Raw Meats"
+        },
+        {
+          "src": "wiki-gallery/drop-the-meat-2.webp",
+          "title": "Cooked Meats"
+        }
+      ],
       "categories": [
         "food",
         "mobs"
@@ -1034,6 +1209,24 @@
       "authors": [],
       "license": "https://github.com/Ametrin-Studios/DungeonsEnhanced/blob/master/LICENSE",
       "icon": "mod-icons/dungeons-enhanced.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/dungeons-enhanced-1.webp",
+          "title": "Pirate Ship"
+        },
+        {
+          "src": "wiki-gallery/dungeons-enhanced-2.webp",
+          "title": "Castle"
+        },
+        {
+          "src": "wiki-gallery/dungeons-enhanced-3.webp",
+          "title": " Elders Temple"
+        },
+        {
+          "src": "wiki-gallery/dungeons-enhanced-4.webp",
+          "title": "Jungle Monument"
+        }
+      ],
       "categories": [
         "adventure"
       ],
@@ -1062,6 +1255,24 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/dusty-decorations.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/dusty-decorations-1.webp",
+          "title": "Some cluttered markets and a portside home"
+        },
+        {
+          "src": "wiki-gallery/dusty-decorations-2.webp",
+          "title": "A rusty market stall"
+        },
+        {
+          "src": "wiki-gallery/dusty-decorations-3.webp",
+          "title": "Household clutter"
+        },
+        {
+          "src": "wiki-gallery/dusty-decorations-4.webp",
+          "title": "A dock"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -1093,6 +1304,16 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/emi.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/emi-1.webp",
+          "title": "EMI"
+        },
+        {
+          "src": "wiki-gallery/emi-2.webp",
+          "title": "Recipe Tree"
+        }
+      ],
       "categories": [
         "library",
         "utility"
@@ -1122,6 +1343,16 @@
       "authors": [],
       "license": "CC BY-NC-SA 4.0",
       "icon": "mod-icons/explorers-compass.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/explorers-compass-1.webp",
+          "title": "Found Structure"
+        },
+        {
+          "src": "wiki-gallery/explorers-compass-2.webp",
+          "title": "Select Structure"
+        }
+      ],
       "categories": [
         "adventure",
         "equipment",
@@ -1155,6 +1386,24 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/exposure.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/exposure-1.webp",
+          "title": "Camera Attachments"
+        },
+        {
+          "src": "wiki-gallery/exposure-2.webp",
+          "title": "Lightroom"
+        },
+        {
+          "src": "wiki-gallery/exposure-3.webp",
+          "title": "Photo Album"
+        },
+        {
+          "src": "wiki-gallery/exposure-4.webp",
+          "title": "Sunset"
+        }
+      ],
       "categories": [
         "adventure",
         "game-mechanics",
@@ -1185,6 +1434,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/exposure-catalog.png",
+      "gallery": [],
       "categories": [
         "utility"
       ],
@@ -1213,6 +1463,7 @@
       "authors": [],
       "license": "BSD (3 clause)",
       "icon": "mod-icons/eyes-in-the-darkness.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1242,6 +1493,24 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/farmers-delight.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/farmers-delight-1.webp",
+          "title": "Basic Crops"
+        },
+        {
+          "src": "wiki-gallery/farmers-delight-2.webp",
+          "title": "Straw, Rope and Compost"
+        },
+        {
+          "src": "wiki-gallery/farmers-delight-3.webp",
+          "title": "Cozy Decorations"
+        },
+        {
+          "src": "wiki-gallery/farmers-delight-4.webp",
+          "title": "Kitchenware"
+        }
+      ],
       "categories": [
         "decoration",
         "equipment",
@@ -1272,6 +1541,24 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/farmers-respite.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/farmers-respite-1.webp",
+          "title": "Perfect Addition To Any Kitchen!"
+        },
+        {
+          "src": "wiki-gallery/farmers-respite-2.webp",
+          "title": "New Foods!"
+        },
+        {
+          "src": "wiki-gallery/farmers-respite-3.webp",
+          "title": "Tea On The Beach!"
+        },
+        {
+          "src": "wiki-gallery/farmers-respite-4.webp",
+          "title": "Time to Brew Some Tea!"
+        }
+      ],
       "categories": [
         "food"
       ],
@@ -1300,6 +1587,7 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/fastfurnace.webp",
+      "gallery": [],
       "categories": [
         "optimization"
       ],
@@ -1328,6 +1616,7 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/fastsuite.webp",
+      "gallery": [],
       "categories": [
         "optimization"
       ],
@@ -1356,6 +1645,7 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/fastworkbench.webp",
+      "gallery": [],
       "categories": [
         "optimization"
       ],
@@ -1384,6 +1674,24 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/fathomless-crimson.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/fathomless-crimson-1.webp",
+          "title": "The Myriad Update"
+        },
+        {
+          "src": "wiki-gallery/fathomless-crimson-2.webp",
+          "title": "The Machination"
+        },
+        {
+          "src": "wiki-gallery/fathomless-crimson-3.webp",
+          "title": "Warfront"
+        },
+        {
+          "src": "wiki-gallery/fathomless-crimson-4.webp",
+          "title": "Nefarious Trio"
+        }
+      ],
       "categories": [
         "cursed",
         "equipment",
@@ -1414,6 +1722,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/ferritecore.png",
+      "gallery": [],
       "categories": [
         "optimization",
         "utility"
@@ -1443,6 +1752,7 @@
       "authors": [],
       "license": "LGPLv2.1",
       "icon": "mod-icons/framework.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1475,6 +1785,24 @@
       ],
       "license": null,
       "icon": "mod-icons/from-the-fog.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/from-the-fog-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/from-the-fog-2.webp",
+          "title": "Forest Encounter"
+        },
+        {
+          "src": "wiki-gallery/from-the-fog-3.webp",
+          "title": "Window Watcher"
+        },
+        {
+          "src": "wiki-gallery/from-the-fog-4.webp",
+          "title": "Leafless Grove"
+        }
+      ],
       "categories": [
         "adventure",
         "cursed",
@@ -1508,6 +1836,24 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/fusion-connected-textures.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/fusion-connected-textures-1.webp",
+          "title": "The 'full' connected texture layout"
+        },
+        {
+          "src": "wiki-gallery/fusion-connected-textures-2.webp",
+          "title": "The 'simple' connected texture layout"
+        },
+        {
+          "src": "wiki-gallery/fusion-connected-textures-3.webp",
+          "title": "The scrolling texture type"
+        },
+        {
+          "src": "wiki-gallery/fusion-connected-textures-4.webp",
+          "title": "Better grass"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -1538,6 +1884,7 @@
       ],
       "license": "MIT",
       "icon": "mod-icons/geckolib.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1567,6 +1914,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/geckolib-4.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1593,6 +1941,24 @@
       "authors": [],
       "license": null,
       "icon": "mod-icons/geophilic-reforged.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/geophilic-reforged-1.webp",
+          "title": "Birch Forest"
+        },
+        {
+          "src": "wiki-gallery/geophilic-reforged-2.webp",
+          "title": "Plains"
+        },
+        {
+          "src": "wiki-gallery/geophilic-reforged-3.webp",
+          "title": "Forest"
+        },
+        {
+          "src": "wiki-gallery/geophilic-reforged-4.webp",
+          "title": "Savanna"
+        }
+      ],
       "categories": [
         "worldgen"
       ],
@@ -1621,6 +1987,7 @@
       "authors": [],
       "license": "Not specified",
       "icon": "mod-icons/haunted-house.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1647,6 +2014,24 @@
       "authors": [],
       "license": "Academic Free License v3.0",
       "icon": "mod-icons/horror-element-mod.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/horror-element-mod-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/horror-element-mod-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/horror-element-mod-3.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/horror-element-mod-4.webp",
+          "title": null
+        }
+      ],
       "categories": [
         "adventure",
         "decoration",
@@ -1680,6 +2065,7 @@
       "authors": [],
       "license": "MIT License https://github.com/McJtyMods/FXControl/blob/1.16/LICENCE",
       "icon": "mod-icons/in-control.webp",
+      "gallery": [],
       "categories": [
         "management",
         "mobs",
@@ -1710,6 +2096,24 @@
       "authors": [],
       "license": "CC BY-NC-SA 4.0",
       "icon": "mod-icons/jade.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/jade-1.webp",
+          "title": "Item storage"
+        },
+        {
+          "src": "wiki-gallery/jade-2.webp",
+          "title": "Redstone support"
+        },
+        {
+          "src": "wiki-gallery/jade-3.webp",
+          "title": "Horse stats"
+        },
+        {
+          "src": "wiki-gallery/jade-4.webp",
+          "title": "Shows item names in inventory"
+        }
+      ],
       "categories": [
         "utility"
       ],
@@ -1741,6 +2145,24 @@
       "authors": [],
       "license": "The MIT License (MIT)",
       "icon": "mod-icons/just-enough-items-jei.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/just-enough-items-jei-1.webp",
+          "title": "jei-header"
+        },
+        {
+          "src": "wiki-gallery/just-enough-items-jei-2.webp",
+          "title": "Recipe Completion"
+        },
+        {
+          "src": "wiki-gallery/just-enough-items-jei-3.webp",
+          "title": "JEI Recipe GUI"
+        },
+        {
+          "src": "wiki-gallery/just-enough-items-jei-4.webp",
+          "title": "Potions"
+        }
+      ],
       "categories": [
         "library",
         "utility"
@@ -1770,6 +2192,16 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/keerdms-binoculars.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/keerdms-binoculars-1.webp",
+          "title": "From first-person perspective."
+        },
+        {
+          "src": "wiki-gallery/keerdms-binoculars-2.webp",
+          "title": "From third-person perspective"
+        }
+      ],
       "categories": [
         "equipment"
       ],
@@ -1798,6 +2230,7 @@
       "authors": [],
       "license": "Apache-2.0",
       "icon": "mod-icons/konkrete.webp",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -1829,6 +2262,7 @@
       "authors": [],
       "license": "GNU LGPLv3",
       "icon": "mod-icons/kubejs.png",
+      "gallery": [],
       "categories": [
         "library",
         "utility"
@@ -1858,6 +2292,7 @@
       "authors": [],
       "license": "Not specified",
       "icon": "mod-icons/leons-spooky-music.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1884,6 +2319,7 @@
       "authors": [],
       "license": "GNU GPLv3",
       "icon": "mod-icons/lexiconfig.webp",
+      "gallery": [],
       "categories": [
         "game-mechanics",
         "utility"
@@ -1916,6 +2352,7 @@
       "authors": [],
       "license": "GNU Lesser General Public License v3.0",
       "icon": "mod-icons/lootjs-kubejs-addon.png",
+      "gallery": [],
       "categories": [
         "utility"
       ],
@@ -1944,6 +2381,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/lunar.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -1970,6 +2408,24 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/macaws-biomes-o-plenty.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-biomes-o-plenty-1.webp",
+          "title": "redwood bridges"
+        },
+        {
+          "src": "wiki-gallery/macaws-biomes-o-plenty-2.webp",
+          "title": "willow furnitures"
+        },
+        {
+          "src": "wiki-gallery/macaws-biomes-o-plenty-3.webp",
+          "title": "jacaranda roofs"
+        },
+        {
+          "src": "wiki-gallery/macaws-biomes-o-plenty-4.webp",
+          "title": "trapdoors 1"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2001,6 +2457,24 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/macaws-bridges.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-bridges-1.webp",
+          "title": "Oak Rope Bridge"
+        },
+        {
+          "src": "wiki-gallery/macaws-bridges-2.webp",
+          "title": "Iron Bridge"
+        },
+        {
+          "src": "wiki-gallery/macaws-bridges-3.webp",
+          "title": "Red Asian Bridges"
+        },
+        {
+          "src": "wiki-gallery/macaws-bridges-4.webp",
+          "title": "Glass Bridge"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2032,6 +2506,24 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/macaws-doors.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-doors-1.webp",
+          "title": "Shoji Doors"
+        },
+        {
+          "src": "wiki-gallery/macaws-doors-2.webp",
+          "title": "Garage Doors"
+        },
+        {
+          "src": "wiki-gallery/macaws-doors-3.webp",
+          "title": "Wooden Glass Doors"
+        },
+        {
+          "src": "wiki-gallery/macaws-doors-4.webp",
+          "title": "Glass Stable Doors"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2063,6 +2555,24 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/macaws-fences-and-walls.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-fences-and-walls-1.webp",
+          "title": "Metal Fences"
+        },
+        {
+          "src": "wiki-gallery/macaws-fences-and-walls-2.webp",
+          "title": "Horse Fence"
+        },
+        {
+          "src": "wiki-gallery/macaws-fences-and-walls-3.webp",
+          "title": "Stone Brick Railing Wall"
+        },
+        {
+          "src": "wiki-gallery/macaws-fences-and-walls-4.webp",
+          "title": "Wired Fence, does damage on collision"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2094,6 +2604,24 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/macaws-roofs.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-roofs-1.webp",
+          "title": "Roofs Acacia Planks"
+        },
+        {
+          "src": "wiki-gallery/macaws-roofs-2.webp",
+          "title": "Awnings"
+        },
+        {
+          "src": "wiki-gallery/macaws-roofs-3.webp",
+          "title": "Mud Brick Roof"
+        },
+        {
+          "src": "wiki-gallery/macaws-roofs-4.webp",
+          "title": "Spruce Plank Roof with Rain Gutter and Awnings"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2125,6 +2653,24 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/macaws-trapdoors.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-trapdoors-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/macaws-trapdoors-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/macaws-trapdoors-3.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/macaws-trapdoors-4.webp",
+          "title": null
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2156,6 +2702,24 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/macaws-windows.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/macaws-windows-1.webp",
+          "title": "Resizeable Window with Shutters and Parapet"
+        },
+        {
+          "src": "wiki-gallery/macaws-windows-2.webp",
+          "title": "All Shutters Styles"
+        },
+        {
+          "src": "wiki-gallery/macaws-windows-3.webp",
+          "title": "Openable Windows"
+        },
+        {
+          "src": "wiki-gallery/macaws-windows-4.webp",
+          "title": "Arrow Slits"
+        }
+      ],
       "categories": [
         "decoration"
       ],
@@ -2184,6 +2748,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/melody.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -2215,6 +2780,16 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/midnight-nightmares.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/midnight-nightmares-1.webp",
+          "title": "Slide"
+        },
+        {
+          "src": "wiki-gallery/midnight-nightmares-2.webp",
+          "title": "Custom slide"
+        }
+      ],
       "categories": [
         "cursed",
         "decoration",
@@ -2245,6 +2820,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/mrcrayfishs-furniture-mod-refurbished.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -2271,6 +2847,20 @@
       "authors": [],
       "license": "CC BY-NC-SA 4.0",
       "icon": "mod-icons/natures-compass.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/natures-compass-1.webp",
+          "title": "Found Biome"
+        },
+        {
+          "src": "wiki-gallery/natures-compass-2.webp",
+          "title": "Select Biome"
+        },
+        {
+          "src": "wiki-gallery/natures-compass-3.webp",
+          "title": "Biome Info"
+        }
+      ],
       "categories": [
         "adventure",
         "equipment",
@@ -2303,6 +2893,7 @@
       ],
       "license": "MIT",
       "icon": "mod-icons/necronomicon-api.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -2331,6 +2922,7 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/nethers-delight.png",
+      "gallery": [],
       "categories": [
         "decoration",
         "equipment",
@@ -2361,6 +2953,7 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/nyfs-spiders.webp",
+      "gallery": [],
       "categories": [
         "mobs"
       ],
@@ -2389,6 +2982,7 @@
       "authors": [],
       "license": "All-Rights-Reserved",
       "icon": "mod-icons/obscure-api.png",
+      "gallery": [],
       "categories": [
         "library",
         "utility"
@@ -2418,6 +3012,7 @@
       "authors": [],
       "license": "GNU Lesser General Public License v3.0 (LGPL-3.0-only)",
       "icon": "mod-icons/open-parties-and-claims.png",
+      "gallery": [],
       "categories": [
         "library",
         "utility"
@@ -2450,6 +3045,16 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/ping-wheel.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/ping-wheel-1.webp",
+          "title": "In-Game Screenshot"
+        },
+        {
+          "src": "wiki-gallery/ping-wheel-2.webp",
+          "title": "Item Icons"
+        }
+      ],
       "categories": [
         "social",
         "utility"
@@ -2479,6 +3084,7 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/placebo.webp",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -2507,6 +3113,12 @@
       "authors": [],
       "license": "LGPL-3.0-or-later",
       "icon": "mod-icons/polymorph.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/polymorph-1.webp",
+          "title": "Crafting Select"
+        }
+      ],
       "categories": [
         "utility"
       ],
@@ -2535,6 +3147,7 @@
       "authors": [],
       "license": "Academic Free License v3.0",
       "icon": "mod-icons/reddens-stone-lanterns.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "required",
       "serverSide": "required",
@@ -2564,6 +3177,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/resourceful-config.webp",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -2595,6 +3209,7 @@
       "authors": [],
       "license": "MPL-2.0",
       "icon": "mod-icons/rhino.png",
+      "gallery": [],
       "categories": [
         "library",
         "utility"
@@ -2627,6 +3242,24 @@
       "authors": [],
       "license": "MIT https://github.com/Geforce132/SecurityCraft/blob/master/LICENSE",
       "icon": "mod-icons/securitycraft.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/securitycraft-1.webp",
+          "title": "Content 1"
+        },
+        {
+          "src": "wiki-gallery/securitycraft-2.webp",
+          "title": "Content 2"
+        },
+        {
+          "src": "wiki-gallery/securitycraft-3.webp",
+          "title": "Defense"
+        },
+        {
+          "src": "wiki-gallery/securitycraft-4.webp",
+          "title": "Explosives"
+        }
+      ],
       "categories": [
         "adventure",
         "equipment",
@@ -2660,6 +3293,7 @@
       "authors": [],
       "license": "GNU GPLv3",
       "icon": "mod-icons/simple-radio.webp",
+      "gallery": [],
       "categories": [
         "game-mechanics",
         "social",
@@ -2690,6 +3324,7 @@
       "authors": [],
       "license": "GPL",
       "icon": "mod-icons/sound-physics-remastered.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -2716,6 +3351,7 @@
       "authors": [],
       "license": "Not specified",
       "icon": "mod-icons/spooky-campsite.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -2742,6 +3378,12 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/spooky-foods.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/spooky-foods-1.webp",
+          "title": "Spooky Foods"
+        }
+      ],
       "categories": [
         "adventure",
         "food"
@@ -2771,6 +3413,7 @@
       "authors": [],
       "license": "Not specified",
       "icon": "mod-icons/spooky-mobs.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -2797,6 +3440,20 @@
       "authors": [],
       "license": "Academic Free License v3.0",
       "icon": "mod-icons/spooky-trees.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/spooky-trees-1.webp",
+          "title": "spooky tree"
+        },
+        {
+          "src": "wiki-gallery/spooky-trees-2.webp",
+          "title": "spooky tree at night"
+        },
+        {
+          "src": "wiki-gallery/spooky-trees-3.webp",
+          "title": "big spooky tree"
+        }
+      ],
       "categories": [
         "adventure",
         "worldgen"
@@ -2826,6 +3483,7 @@
       "authors": [],
       "license": "Not specified",
       "icon": "mod-icons/spooky-witch-pot.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -2852,6 +3510,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/structure-credits.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -2878,6 +3537,24 @@
       "authors": [],
       "license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
       "icon": "mod-icons/structure-gel-api.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/structure-gel-api-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/structure-gel-api-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/structure-gel-api-3.webp",
+          "title": "Banner"
+        },
+        {
+          "src": "wiki-gallery/structure-gel-api-4.webp",
+          "title": "Red Gel in Action"
+        }
+      ],
       "categories": [
         "utility"
       ],
@@ -2906,6 +3583,7 @@
       "authors": [],
       "license": "MIT",
       "icon": "mod-icons/structure-layout-optimizer.png",
+      "gallery": [],
       "categories": [
         "optimization"
       ],
@@ -2934,6 +3612,7 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/supermartijn642s-core-lib.png",
+      "gallery": [],
       "categories": [
         "library"
       ],
@@ -2962,6 +3641,12 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/tax-cave-reader.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/tax-cave-reader-1.webp",
+          "title": null
+        }
+      ],
       "categories": [
         "adventure",
         "decoration"
@@ -2991,6 +3676,12 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/tax-cave-writer.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/tax-cave-writer-1.webp",
+          "title": null
+        }
+      ],
       "categories": [
         "adventure",
         "decoration"
@@ -3020,6 +3711,7 @@
       "authors": [],
       "license": "LGPLv3",
       "icon": "mod-icons/terrablender.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3046,6 +3738,12 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/the-anomaly.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/the-anomaly-1.webp",
+          "title": "The Anomaly"
+        }
+      ],
       "categories": [
         "adventure",
         "cursed",
@@ -3076,6 +3774,24 @@
       "authors": [],
       "license": "GPL-3.0-only",
       "icon": "mod-icons/the-graveyard-forge.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/the-graveyard-forge-1.webp",
+          "title": "All is lost"
+        },
+        {
+          "src": "wiki-gallery/the-graveyard-forge-2.webp",
+          "title": "Haunted House"
+        },
+        {
+          "src": "wiki-gallery/the-graveyard-forge-3.webp",
+          "title": "Large Graveyard"
+        },
+        {
+          "src": "wiki-gallery/the-graveyard-forge-4.webp",
+          "title": "Desert Graveyard"
+        }
+      ],
       "categories": [
         "adventure",
         "mobs",
@@ -3106,6 +3822,12 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/the-knocker.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/the-knocker-1.webp",
+          "title": "Banner"
+        }
+      ],
       "categories": [
         "mobs"
       ],
@@ -3134,6 +3856,16 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/the-man-from-the-fog.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/the-man-from-the-fog-1.webp",
+          "title": "The Man"
+        },
+        {
+          "src": "wiki-gallery/the-man-from-the-fog-2.webp",
+          "title": "banner"
+        }
+      ],
       "categories": [
         "mobs"
       ],
@@ -3162,6 +3894,12 @@
       "authors": [],
       "license": "MIT License",
       "icon": "mod-icons/the-obsessed-advanced-psychological-horror-arachnid-stalker.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/the-obsessed-advanced-psychological-horror-arachnid-stalker-1.webp",
+          "title": "The Obsessed"
+        }
+      ],
       "categories": [
         "cursed",
         "game-mechanics",
@@ -3194,6 +3932,7 @@
       ],
       "license": "All Rights Reserved",
       "icon": "mod-icons/tree-harvester.png",
+      "gallery": [],
       "categories": [
         "game-mechanics",
         "utility"
@@ -3223,6 +3962,24 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/variant-tools-and-weaponry-more-weapons.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/variant-tools-and-weaponry-more-weapons-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/variant-tools-and-weaponry-more-weapons-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/variant-tools-and-weaponry-more-weapons-3.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/variant-tools-and-weaponry-more-weapons-4.webp",
+          "title": null
+        }
+      ],
       "categories": [
         "equipment"
       ],
@@ -3251,6 +4008,7 @@
       "authors": [],
       "license": "GPL-3.0-only",
       "icon": "mod-icons/villagerstradingplus.png",
+      "gallery": [],
       "categories": [
         "economy",
         "utility"
@@ -3283,6 +4041,20 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/waystones.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/waystones-1.webp",
+          "title": "Waystone Menu"
+        },
+        {
+          "src": "wiki-gallery/waystones-2.webp",
+          "title": "Inventory Button"
+        },
+        {
+          "src": "wiki-gallery/waystones-3.webp",
+          "title": "Waystone on a Mountaintop"
+        }
+      ],
       "categories": [
         "adventure",
         "magic",
@@ -3313,6 +4085,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/xaeros-minimap.webp",
+      "gallery": [],
       "categories": [
         "adventure",
         "transportation",
@@ -3343,6 +4116,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/xaeros-world-map.webp",
+      "gallery": [],
       "categories": [
         "adventure",
         "transportation",
@@ -3373,6 +4147,7 @@
       "authors": [],
       "license": "AGNYA License",
       "icon": "mod-icons/you-shall-not-spawn.webp",
+      "gallery": [],
       "categories": [
         "management",
         "mobs",
@@ -3403,6 +4178,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": null,
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3429,6 +4205,7 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/balm.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3455,6 +4232,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/biomes-o-plenty.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3481,6 +4259,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/chamelemobs.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3507,6 +4286,7 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/corpse.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3533,6 +4313,7 @@
       "authors": [],
       "license": "ARR",
       "icon": "mod-icons/cupboard-utilities.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3559,6 +4340,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": null,
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3585,6 +4367,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/ftb-quests.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3611,6 +4394,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/ftb-teams.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3637,6 +4421,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/ftb-xmod-compat.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3663,6 +4448,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/glitchcore.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3689,6 +4475,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/leonsdyeablejackolanterns.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3715,6 +4502,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/nexus-layer.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3744,6 +4532,7 @@
       "authors": [],
       "license": "All rights reserved",
       "icon": "mod-icons/simple-voice-chat.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3770,6 +4559,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/sophisticated-backpacks.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3796,6 +4586,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": null,
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3822,6 +4613,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/sophisticated-storage.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",
@@ -3848,6 +4640,7 @@
       "authors": [],
       "license": "All Rights Reserved",
       "icon": "mod-icons/spooky-paintings.png",
+      "gallery": [],
       "categories": [],
       "clientSide": "unknown",
       "serverSide": "unknown",

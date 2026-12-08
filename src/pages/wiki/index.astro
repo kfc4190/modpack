@@ -2,20 +2,23 @@
 import Base from "../../layouts/Base.astro";
 import wiki from "../../data/wiki.json";
 import mods from "../../data/mods.json";
+import "../../styles/wiki.css";
 
 const base = import.meta.env.BASE_URL;
 const all = mods.mods as any[];
+const entries = wiki.entries as any[];
 const counts = {
-  item: wiki.entries.filter((entry) => entry.kind === "item").length,
-  block: wiki.entries.filter((entry) => entry.kind === "block").length,
-  mob: wiki.entries.filter((entry) => entry.kind === "mob").length,
+  item: entries.filter((entry) => entry.kind === "item").length,
+  block: entries.filter((entry) => entry.kind === "block").length,
+  mob: entries.filter((entry) => entry.kind === "mob").length,
 };
 const withWiki = all.filter((mod) => mod.wiki?.url).length;
+const modIcons: Record<string, string | null> = Object.fromEntries(all.map((mod) => [mod.name, mod.icon]));
 ---
 
-<Base title="Wiki" description="Une page par mod du modpack, avec description, icône et liens vérifiés.">
+<Base title="Wiki" description="Une page par mod, objet, bloc et mob du modpack, avec images, recettes et liens vers les wikis officiels.">
   <h1 class="page-title">Wiki</h1>
-  <p class="lede">{all.length} mods ({withWiki} avec un wiki externe), plus {counts.item} objets, {counts.block} blocs et {counts.mob} mobs. Les descriptions et icônes viennent des pages Modrinth et CurseForge vérifiées.</p>
+  <p class="lede">{all.length} mods ({withWiki} avec un wiki externe), {counts.item} objets, {counts.block} blocs et {counts.mob} mobs. Images et recettes viennent des fichiers des mods ; les liens « Plus de détails » mènent aux wikis officiels.</p>
   <form role="search" onsubmit="return false;">
     <label for="wiki-q">Rechercher</label>
     <input id="wiki-q" type="search" placeholder="Un mod, un objet, un bloc, un mob…" autocomplete="off" />
@@ -27,67 +30,77 @@ const withWiki = all.filter((mod) => mod.wiki?.url).length;
     <button class="btn secondary" type="button" data-kind-filter="mob" aria-pressed="false">Mobs</button>
   </div>
   <p id="wiki-empty" class="callout" hidden></p>
-  <div class="mod-index" id="wiki-mods">
+  <p id="wiki-modfilter" class="muted" hidden></p>
+  <div class="wk-tiles" id="wiki-mods">
     {
       all.map((mod) => (
-        <a class="card mod-tile" data-text={`${mod.name} ${mod.description} ${mod.authors.join(" ")}`} href={`${base}wiki/mod/${mod.slug}/`}>
-          {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="44" height="44" loading="lazy" /> : <span class="ph"></span>}
+        <a class="wk-mod" data-text={`${mod.name} ${mod.description} ${mod.authors.join(" ")}`} href={`${base}wiki/mod/${mod.slug}/`}>
+          {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="64" height="64" loading="lazy" /> : <span class="ph"></span>}
           <span>
             <b>{mod.name}</b>
             <small>{mod.version}{mod.manual ? " · à installer à la main" : ""}</small>
-            {mod.wiki?.url && <small class="wk-dot">wiki externe</small>}
+            {mod.wiki?.url && <small class="wk-dot">wiki externe ↗</small>}
           </span>
         </a>
       ))
     }
   </div>
-  <div class="wiki-grid" id="wiki-results" hidden></div>
+  <div class="wk-grid" id="wiki-results" hidden></div>
   <p class="muted" id="wiki-more" hidden></p>
-  <script is:inline define:vars={{ base }}>
+  <script is:inline define:vars={{ base, modIcons }}>
     (function () {
       const mods = document.getElementById("wiki-mods");
       const results = document.getElementById("wiki-results");
       const input = document.getElementById("wiki-q");
       const empty = document.getElementById("wiki-empty");
       const more = document.getElementById("wiki-more");
+      const modNote = document.getElementById("wiki-modfilter");
       const buttons = Array.from(document.querySelectorAll("[data-kind-filter]"));
       const names = { mod: "mod", item: "objet", block: "bloc", mob: "mob" };
-      let index = null, loading = null;
+      let index = null, loading = null, shownCount = 60;
       const params = new URLSearchParams(location.search);
       if (params.get("q")) input.value = params.get("q");
+      const modFilter = params.get("mod");
+      const wantKind = params.get("kind");
+      if (wantKind && buttons.some((b) => b.getAttribute("data-kind-filter") === wantKind)) buttons.forEach((b) => b.setAttribute("aria-pressed", b.getAttribute("data-kind-filter") === wantKind ? "true" : "false"));
+      else if (modFilter) buttons.forEach((b) => b.setAttribute("aria-pressed", b.getAttribute("data-kind-filter") === "item" ? "true" : "false"));
       const kind = () => buttons.find((b) => b.getAttribute("aria-pressed") === "true").getAttribute("data-kind-filter");
       function load() {
         loading = loading || fetch(base + "search-index.json").then((r) => r.json()).then((d) => (index = d));
         return loading;
       }
       function esc(v) { return String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+      function card(e) {
+        const photo = e.k === "mob" && e.i && e.i.indexOf("wiki-ext/") === 0;
+        const img = e.i
+          ? '<img src="' + base + esc(e.i) + '" alt="" loading="lazy" width="96" height="96">'
+          : modIcons[e.m] ? '<img class="mod" src="' + base + esc(modIcons[e.m]) + '" alt="" loading="lazy" width="64" height="64">' : '<span class="wk-none">?</span>';
+        return '<a class="wk-card" href="' + base + esc(e.h) + '"><span class="wk-img ' + (photo ? "photo" : "texture") + (e.i ? "" : " ph") + '">' + img + '</span><span class="wk-meta"><strong>' + esc(e.t) + '</strong><small>' + names[e.k] + " · " + esc(e.m) + '</small><span class="wk-badges">' + (e.r ? '<em title="Recette">⚒</em>' : "") + (e.x ? '<em title="Wiki officiel">↗</em>' : "") + "</span></span></a>";
+      }
       async function apply() {
         const q = input.value.trim().toLowerCase();
         const k = kind();
-        empty.hidden = true; more.hidden = true;
+        empty.hidden = true; more.hidden = true; modNote.hidden = !modFilter;
+        if (modFilter) modNote.textContent = "Filtré sur le mod : " + modFilter;
         if (k === "mod") {
           results.hidden = true; mods.hidden = false;
           let shown = 0;
-          mods.querySelectorAll(".mod-tile").forEach((t) => { const ok = !q || t.getAttribute("data-text").toLowerCase().includes(q); t.hidden = !ok; if (ok) shown++; });
+          mods.querySelectorAll(".wk-mod").forEach((t) => { const ok = !q || t.getAttribute("data-text").toLowerCase().includes(q); t.hidden = !ok; if (ok) shown++; });
           if (!shown) { empty.hidden = false; empty.textContent = "Aucun mod ne correspond."; }
           return;
         }
         mods.hidden = true; results.hidden = false;
         results.innerHTML = '<p class="muted">Chargement…</p>';
         await load();
-        const list = index.filter((e) => e.k === k && (!q || (e.t + " " + e.m + " " + e.d).toLowerCase().includes(q)));
-        const shown = list.slice(0, 60);
-        results.innerHTML = shown.map((e) => '<a class="tile" href="' + base + e.h + '"><span class="sprite' + (e.s ? " sheet" : "") + '">' + (e.i ? '<img src="' + base + esc(e.i) + '" alt="" width="64" height="64" loading="lazy">' : "<span></span>") + '</span><span><strong>' + esc(e.t) + '</strong><br><span class="muted">' + names[e.k] + " · " + esc(e.m) + "</span></span></a>").join("");
-        if (!list.length) { empty.hidden = false; empty.textContent = k === "mob" && !q ? "Aucun mob dans cette liste." : "Rien ne correspond."; }
-        if (list.length > shown.length) { more.hidden = false; more.textContent = shown.length + " résultats affichés sur " + list.length + ". Précise ta recherche pour voir les autres."; }
+        const list = index.filter((e) => e.k === k && (!modFilter || e.m === modFilter) && (!q || (e.t + " " + e.m + " " + e.d).toLowerCase().includes(q)));
+        const shown = list.slice(0, shownCount);
+        results.innerHTML = shown.map(card).join("");
+        if (!list.length) { empty.hidden = false; empty.textContent = "Rien ne correspond."; }
+        if (list.length > shown.length) { more.hidden = false; more.innerHTML = shown.length + " résultats affichés sur " + list.length + ". <button class=\"btn secondary\" type=\"button\" id=\"wiki-more-btn\">Afficher plus</button>"; document.getElementById("wiki-more-btn").addEventListener("click", () => { shownCount += 120; apply(); }); }
       }
-      buttons.forEach((b) => b.addEventListener("click", () => { buttons.forEach((o) => o.setAttribute("aria-pressed", o === b ? "true" : "false")); apply(); }));
-      input.addEventListener("input", () => {
-        if (input.value.trim() && kind() === "mod" && false) return;
-        apply();
-      });
-      // A search from the header form searches everything: if no mod matches, switch to items.
-      if (input.value) apply();
+      buttons.forEach((b) => b.addEventListener("click", () => { shownCount = 60; buttons.forEach((o) => o.setAttribute("aria-pressed", o === b ? "true" : "false")); apply(); }));
+      input.addEventListener("input", () => { shownCount = 60; apply(); });
+      if (input.value || modFilter) apply();
     })();
   </script>
 </Base>

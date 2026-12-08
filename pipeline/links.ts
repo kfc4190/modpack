@@ -11,10 +11,12 @@ export type ModLinks = {
   summary: string | null;
   iconUrl: string | null;
   metaSource: "modrinth" | "curseforge" | null;
+  /** Gallery images from the mod's own Modrinth project page (the mod's author published them there). */
+  gallery?: { url: string; title: string | null }[];
   checkedAt: string;
   v: number;
 };
-export const LINKS_VERSION = 2;
+export const LINKS_VERSION = 3;
 export type LinkCache = { bySha1: Record<string, ModLinks> };
 
 export type LinkInput = { sha1: string; fileName: string; name: string; modId: string; modrinthSlug: string | null };
@@ -76,6 +78,7 @@ type MrProject = {
   icon_url?: string | null;
   wiki_url?: string | null;
   body?: string;
+  gallery?: { url: string; featured?: boolean; title?: string | null; ordering?: number }[];
 };
 
 const WIKI_HOSTS = /(\.fandom\.com|\.wiki\.gg|\.miraheze\.org|\.gamepedia\.com|\.wikia\.com|\.github\.io|wiki)/i;
@@ -165,6 +168,11 @@ export async function resolveLinks(
       summary: mr?.project.description?.trim() || cf?.summary?.trim() || null,
       iconUrl: mr?.project.icon_url ?? cf?.thumbnail ?? null,
       metaSource: mr ? "modrinth" : cf ? "curseforge" : null,
+      gallery: (mr?.project.gallery ?? [])
+        .slice()
+        .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || (a.ordering ?? 0) - (b.ordering ?? 0))
+        .slice(0, 4)
+        .map((g) => ({ url: g.url, title: g.title ?? null })),
       checkedAt: now.toISOString(),
       v: LINKS_VERSION,
     };
@@ -201,4 +209,38 @@ export async function fetchIcons(
     }
   }
   return saved;
+}
+
+/** Download up to four gallery images per mod (the author's own Modrinth gallery) as web-sized WebP. Cached on disk. */
+export async function fetchGallery(
+  items: Array<{ slug: string; gallery: { url: string; title: string | null }[] }>,
+  publicDir: string,
+  fetchImpl: Fetch = fetch,
+): Promise<Map<string, { src: string; title: string | null }[]>> {
+  const { existsSync, mkdirSync, writeFileSync } = await import("node:fs");
+  const { join } = await import("node:path");
+  const sharp = (await import("sharp")).default;
+  const out = new Map<string, { src: string; title: string | null }[]>();
+  mkdirSync(join(publicDir, "wiki-gallery"), { recursive: true });
+  for (const item of items) {
+    const saved: { src: string; title: string | null }[] = [];
+    for (const [index, image] of item.gallery.entries()) {
+      const rel = `wiki-gallery/${item.slug}-${index + 1}.webp`;
+      if (!existsSync(join(publicDir, rel))) {
+        try {
+          const response = await fetchImpl(image.url, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(45_000) });
+          if (!response.ok) continue;
+          const bytes = Buffer.from(await response.arrayBuffer());
+          if (bytes.length > 15_000_000) continue;
+          const webp = await sharp(bytes).resize({ width: 960, withoutEnlargement: true }).webp({ quality: 82 }).toBuffer();
+          writeFileSync(join(publicDir, rel), webp);
+        } catch {
+          continue;
+        }
+      }
+      saved.push({ src: rel, title: image.title });
+    }
+    if (saved.length) out.set(item.slug, saved);
+  }
+  return out;
 }

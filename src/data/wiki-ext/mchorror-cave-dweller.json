@@ -1,0 +1,24 @@
+{
+ "id": "mchorror-cave-dweller",
+ "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titles": [
+  "Cave Dweller"
+ ],
+ "pages": {
+  "Cave Dweller": {
+   "title": "Cave Dweller",
+   "url": "https://minecraft-horror.fandom.com/wiki/Cave_Dweller",
+   "extract": "The Cave Dweller is a mod created by Gargin as an explanation to where Cave Noises come from. Since then, the concept of the Cave Dweller has been used by multiple mods, coining the term Dweller for those based on it.",
+   "facts": [],
+   "image": {
+    "file": "File:Screenshot_2026-11-22_134727.png",
+    "local": "wiki-ext/mchorror-cave-dweller/cavedweller.webp",
+    "width": 436,
+    "height": 471,
+    "kind": "wiki",
+    "credit": "https://minecraft-horror.fandom.com/wiki/File%3AScreenshot_2026-11-22_134727.png"
+   },
+   "fetchedAt": "2026-12-08T12:06:23.155Z"
+  }
+ }
+}

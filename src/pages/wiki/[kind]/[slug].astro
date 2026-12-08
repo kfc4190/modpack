@@ -2,7 +2,9 @@
 import Base from "../../../layouts/Base.astro";
 import wiki from "../../../data/wiki.json";
 import mods from "../../../data/mods.json";
-import ModLinks from "../../../components/ModLinks.astro";
+import EntryCard from "../../../components/EntryCard.astro";
+import RecipeView from "../../../components/RecipeView.astro";
+import "../../../styles/wiki.css";
 
 export function getStaticPaths() {
   return wiki.entries.map((entry) => ({
@@ -11,72 +13,143 @@ export function getStaticPaths() {
   }));
 }
 
-const { entry } = Astro.props;
+const { entry } = Astro.props as { entry: any };
 const base = import.meta.env.BASE_URL;
-const mod = mods.mods.find((item) => item.id === entry.modId);
-const related = entry.kind === "mod" ? wiki.entries.filter((e: any) => e.modId === entry.modId && e.kind !== "mod") : [];
-const kindLabel = entry.kind === "mod" ? "Mod" : entry.kind === "item" ? "Item" : entry.kind === "block" ? "Block" : "Mob";
+const mod = (mods.mods as any[]).find((item) => item.slug === entry.modSlug) ?? null;
+const modIcon: string | null = mod?.icon ?? null;
+const isMod = entry.kind === "mod";
+const content = isMod ? (wiki.entries as any[]).filter((e) => e.modSlug === entry.modSlug && e.kind !== "mod") : [];
+const groups = [
+  ["item", "Objets"],
+  ["block", "Blocs"],
+  ["mob", "Mobs"],
+] as const;
+const kindLabel = isMod ? "Mod" : entry.kind === "item" ? "Objet" : entry.kind === "block" ? "Bloc" : "Mob";
+const best: { src: string; photo: boolean; credit?: string | null } | null = isMod
+  ? null
+  : entry.kind === "mob"
+    ? entry.image ? { src: entry.image.src, photo: entry.image.kind !== "egg", credit: entry.image.credit } : null
+    : entry.icon ? { src: entry.icon, photo: false } : entry.image ? { src: entry.image.src, photo: true, credit: entry.image.credit } : null;
+const hasWiki = Boolean(entry.wiki);
+const facts: { label: string; value: string }[] = [...(entry.facts ?? [])];
+const recipes: any[] = entry.recipes ?? [];
+const gallery: { src: string; title: string | null }[] = mod?.gallery ?? [];
+const description = entry.description || (isMod ? mod?.description : "") || "";
+const shortDesc = description.length > 260 ? `${description.slice(0, 257)}…` : description;
 ---
 
-<Base title={entry.title} description={entry.description}>
-  <p><a href={`${base}wiki/`}>Wiki</a>{entry.kind !== "mod" && mod ? <> › <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></> : null}</p>
+<Base title={entry.title} description={shortDesc || `${entry.title} — ${kindLabel}`}>
+  <p><a href={`${base}wiki/`}>Wiki</a>{!isMod && mod ? <> › <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></> : null}</p>
   {
-    entry.kind === "mod" && mod ? (
+    isMod && mod ? (
       <>
-      <article class="panel mod-hero">
-        <span class="sprite">{entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="96" height="96" /> : <span />}</span>
-        <div style="flex:1;min-width:240px">
-          <p class="eyebrow">Mod · {mod.version}{mod.manual ? " · à installer à la main" : " · dans le pack"}</p>
-          <h1 class="page-title">{entry.title}</h1>
-          <p>{entry.description}</p>
-          <div class="ext">
-            {mod.wiki?.url && <a class="btn wiki-btn" href={mod.wiki.url} target="_blank" rel="noopener">Wiki du mod ↗</a>}
-            {mod.links?.modrinth && <a class="btn" href={mod.links.modrinth} target="_blank" rel="noopener">Modrinth ↗</a>}
-            {mod.links?.curseforge && <a class="btn secondary" href={mod.links.curseforge} target="_blank" rel="noopener">CurseForge ↗</a>}
+        <article class="panel wk-mod-hero">
+          <span class:list={["wk-hero-img", { ph: !entry.icon }]}>{entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="128" height="128" /> : <span class="wk-none">?</span>}</span>
+          <div class="wk-info">
+            <p class="eyebrow">Mod · {mod.version}{mod.manual ? " · à installer à la main" : " · dans le pack"}</p>
+            <h1 class="page-title">{entry.title}</h1>
+            {shortDesc && <p class="wk-lede">{shortDesc}</p>}
+            <div class="ext">
+              {entry.wiki && <a class="btn wiki-btn" href={entry.wiki.url} target="_blank" rel="noopener">Plus de détails ↗</a>}
+              {mod.wiki?.url && (!entry.wiki || entry.wiki.url !== mod.wiki.url) && <a class="btn wiki-btn" href={mod.wiki.url} target="_blank" rel="noopener">Wiki du mod ↗</a>}
+              {mod.links?.modrinth && <a class="btn" href={mod.links.modrinth} target="_blank" rel="noopener">Modrinth ↗</a>}
+              {mod.links?.curseforge && <a class="btn secondary" href={mod.links.curseforge} target="_blank" rel="noopener">CurseForge ↗</a>}
+            </div>
+            <table class="wk-facts">
+              <tbody>
+                <tr><th>Auteur(s)</th><td>{mod.authors.join(", ") || "inconnu"}</td></tr>
+                <tr><th>Licence</th><td>{mod.license || "inconnue"}</td></tr>
+                <tr><th>Côté</th><td>client {mod.clientSide} · serveur {mod.serverSide}</td></tr>
+                <tr><th>Contenu</th><td>{content.filter((e) => e.kind === "item").length} objets · {content.filter((e) => e.kind === "block").length} blocs · {content.filter((e) => e.kind === "mob").length} mobs</td></tr>
+              </tbody>
+            </table>
+            {mod.manual && <p class="callout">Ce mod n'est pas dans le pack (licence). {mod.links?.modrinth || mod.links?.curseforge ? "Télécharge-le depuis un des liens ci-dessus et mets le jar dans le dossier mods." : "Aucune page de téléchargement publique n'a été trouvée."}</p>}
           </div>
-          {!mod.wiki?.url && <p class="small-note">Pas de wiki externe trouvé pour ce mod.</p>}
-          <table>
-            <tbody>
-              <tr><th>Auteur(s)</th><td>{mod.authors.join(", ") || "inconnu"}</td></tr>
-              <tr><th>Licence</th><td>{mod.license || "inconnue"}</td></tr>
-              <tr><th>Côté</th><td>client {mod.clientSide} · serveur {mod.serverSide}</td></tr>
-              <tr><th>Fichier</th><td><code>{mod.fileName}</code></td></tr>
-              <tr><th>Source de la description</th><td>{mod.descriptionSource === "jar" ? "métadonnées du jar (aucune page vérifiée)" : mod.descriptionSource ? `page ${mod.descriptionSource === "modrinth" ? "Modrinth" : "CurseForge"} vérifiée` : "aucune"}{mod.wiki?.from ? ` · lien wiki : ${mod.wiki.from}` : ""}</td></tr>
-            </tbody>
-          </table>
-          {mod.manual && !(mod.links?.modrinth || mod.links?.curseforge) && <p class="callout">Ce mod n'est pas dans le pack et aucune page de téléchargement publique n'a été trouvée.</p>}
-          {mod.manual && (mod.links?.modrinth || mod.links?.curseforge) && <p class="callout">Ce mod n'est pas dans le pack (licence). Télécharge-le depuis un des liens ci-dessus et mets le jar dans le dossier <code>mods</code>.</p>}
-        </div>
-      </article>
-      {related.length > 0 && (
-        <section class="section">
-          <h2>Contenu ajouté ({related.length})</h2>
-          <div class="wiki-grid">
-            {related.slice(0, 48).map((e: any) => (
-              <a class="tile" href={`${base}wiki/${e.kind}/${e.slug}/`}>
-                <span class:list={["sprite", { sheet: e.sheet }]}>{e.icon ? <img src={`${base}${e.icon}`} alt="" width="64" height="64" loading="lazy" /> : <span />}</span>
-                <span><strong>{e.title}</strong><br /><span class="muted">{e.kind}</span></span>
-              </a>
-            ))}
-          </div>
-          {related.length > 48 && <p class="muted">{related.length - 48} autres : utilise la recherche du <a href={`${base}wiki/?q=${encodeURIComponent(entry.title)}`}>wiki</a>.</p>}
-        </section>
-      )}
+        </article>
+        {gallery.length > 0 && (
+          <section class="wk-section">
+            <h2>Galerie</h2>
+            <div class="wk-gallery">
+              {gallery.map((g) => (
+                <a href={`${base}${g.src}`} target="_blank" rel="noopener"><img src={`${base}${g.src}`} alt={g.title ?? `${entry.title}`} loading="lazy" /></a>
+              ))}
+            </div>
+            <p class="wk-credit">Images publiées par l'auteur sur la page Modrinth du mod.</p>
+          </section>
+        )}
+        {groups.map(([kind, label]) => {
+          const list = content.filter((e) => e.kind === kind);
+          if (!list.length) return null;
+          return (
+            <section class="wk-section">
+              <h2>{label} ({list.length})</h2>
+              <div class="wk-grid">
+                {list.slice(0, 48).map((e) => (
+                  <EntryCard
+                    href={`${base}wiki/${e.kind}/${e.slug}/`}
+                    title={e.title}
+                    image={e.kind === "mob" ? e.image?.src ?? null : e.icon ?? e.image?.src ?? null}
+                    kind={e.kind === "mob" && e.image && e.image.kind !== "egg" ? "photo" : "texture"}
+                    placeholder={modIcon}
+                    recipe={Boolean(e.recipes?.length)}
+                    ext={Boolean(e.wiki)}
+                  />
+                ))}
+              </div>
+              {list.length > 48 && <p class="muted">{list.length - 48} autres : <a href={`${base}wiki/?mod=${encodeURIComponent(entry.title)}&kind=${kind}`}>tout voir</a>.</p>}
+            </section>
+          );
+        })}
+        {entry.wiki && (
+          <p class="wk-credit">
+            Lien « Plus de détails » : <a href={entry.wiki.url} target="_blank" rel="noopener">{entry.wiki.title}</a> sur {entry.wiki.source}, contenu sous licence <a href={entry.wiki.licenseUrl} target="_blank" rel="noopener">{entry.wiki.license}</a>.
+          </p>
+        )}
       </>
     ) : (
-      <article class="entry-page">
-        <span class:list={["sprite", { sheet: entry.sheet }]}>{entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="96" height="96" /> : <span />}</span>
+      <article class="wk-entry">
         <div>
+          <span class:list={["wk-hero-img", { photo: best?.photo, ph: !best }]}>
+            {best ? <img src={`${base}${best.src}`} alt={entry.title} width="256" height="256" /> : modIcon ? <img src={`${base}${modIcon}`} alt="" width="128" height="128" /> : <span class="wk-none">?</span>}
+          </span>
+          {!best && <p class="wk-sheet">Pas d'image sûre pour cette entrée : l'icône du mod est affichée à la place.</p>}
+          {entry.sheetImage && (
+            <p class="wk-sheet">Texture du mob (feuille de dépliage, fournie par le mod) :
+              <img src={`${base}${entry.sheetImage}`} alt={`Texture de ${entry.title}`} loading="lazy" />
+            </p>
+          )}
+        </div>
+        <div class="wk-info">
           <p class="eyebrow">{kindLabel}</p>
           <h1 class="page-title">{entry.title}</h1>
-          <p class="muted">Ajouté par <a href={`${base}wiki/mod/${entry.modSlug}/`}>{entry.modName}</a></p>
-          <p>{entry.description}</p>
-          {mod?.wiki?.url && <p><a class="btn wiki-btn" href={mod.wiki.url} target="_blank" rel="noopener">Wiki de {mod.name} ↗</a></p>}
+          <div class="wk-chips">
+            <span class="wk-chip">{kindLabel}</span>
+            {mod && <a class="wk-chip" href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a>}
+            {entry.image?.kind === "render" && <span class="wk-chip">Rendu 3D</span>}
+          </div>
+          {shortDesc && <p class="wk-lede">{shortDesc}</p>}
+          {facts.length > 0 && (
+            <table class="wk-facts">
+              <tbody>{facts.map((f) => <tr><th>{f.label}</th><td>{f.value}</td></tr>)}</tbody>
+            </table>
+          )}
           {entry.extra.length > 0 && (
-            <section>
-              <h2>Compétences</h2>
-              <ul>{entry.extra.map((line: string) => <li>{line}</li>)}</ul>
+            <ul>{entry.extra.map((line: string) => <li>{line}</li>)}</ul>
+          )}
+          {hasWiki && <a class="btn wiki-btn wk-more" href={entry.wiki.url} target="_blank" rel="noopener">Plus de détails ↗</a>}
+          {recipes.length > 0 && (
+            <section class="wk-section">
+              <h2>{recipes.length > 1 ? "Recettes" : "Recette"}</h2>
+              {recipes.map((r) => <RecipeView recipe={r} result={{ title: entry.title, icon: entry.icon }} modIcon={modIcon} />)}
+              <p class="small-note">Tirée des fichiers du mod pour cette version du pack. Un « +n » indique que plusieurs objets sont acceptés.</p>
             </section>
+          )}
+          {hasWiki && (
+            <p class="wk-credit">
+              {description && entry.description === description && entry.wiki ? "Description et informations : " : "Informations : "}
+              <a href={entry.wiki.url} target="_blank" rel="noopener">« {entry.wiki.title} »</a>, {entry.wiki.source}, licence <a href={entry.wiki.licenseUrl} target="_blank" rel="noopener">{entry.wiki.license}</a>
+              {entry.image?.credit ? <> · image : <a href={entry.image.credit} target="_blank" rel="noopener">fichier source</a></> : null}. Textes et images repris et adaptés selon cette licence.
+            </p>
           )}
         </div>
       </article>

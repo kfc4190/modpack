@@ -138,38 +138,34 @@ const manual = mods.mods.filter((mod) => mod.manual);
         )
       }
       <h3>1. Installer le pack</h3>
-      <h4>Modrinth App</h4>
-      <ol class="steps">
-        <li>Télécharge <a href={pack.downloadUrl}><code>Modpack.mrpack</code></a>.</li>
-        <li>Dans la Modrinth App : bouton +, puis Importer (ou glisse le fichier dans l'app).</li>
-        <li>Lance l'instance une première fois.</li>
-      </ol>
-      <h4>Prism Launcher</h4>
-      <ol class="steps">
-        <li>Ajouter une instance, puis Importer, et choisis le fichier <code>.mrpack</code>.</li>
-      </ol>
-      <h3>2. Ajouter les mods à la main</h3>
-      <p>Ces mods sont sur le serveur, mais leur licence interdit de les mettre dans le pack. Télécharge-les et mets les <code>.jar</code> dans le dossier <code>mods</code> de l'instance (clic droit sur l'instance, ouvrir le dossier).</p>
-      <ul>
-        {
-          manual.map((mod) => (
+      {
+        (pack as any).packLinks?.curseforge || (pack as any).packLinks?.modrinth ? (
+          <ol class="steps">
             <li>
-              <strong>{mod.name}</strong> {mod.version}
-              {mod.links && (mod.links.modrinth || mod.links.curseforge) ? (
-                <>
-                  {" "}
-                  · {mod.links.modrinth && <a href={mod.links.modrinth} target="_blank" rel="noopener">Modrinth</a>}
-                  {mod.links.modrinth && mod.links.curseforge ? " · " : ""}
-                  {mod.links.curseforge && <a href={mod.links.curseforge} target="_blank" rel="noopener">CurseForge</a>}
-                </>
-              ) : (
-                " · aucune page de téléchargement publique trouvée"
-              )}
+              Installe le modpack « {(pack as any).identity?.name ?? "Modpack"} » depuis{" "}
+              {(pack as any).packLinks?.curseforge && <a href={(pack as any).packLinks.curseforge} target="_blank" rel="noopener">CurseForge</a>}
+              {(pack as any).packLinks?.curseforge && (pack as any).packLinks?.modrinth ? " ou " : ""}
+              {(pack as any).packLinks?.modrinth && <a href={(pack as any).packLinks.modrinth} target="_blank" rel="noopener">Modrinth</a>}
+              {" "}(dans l'application CurseForge ou la Modrinth App, bouton Installer).
             </li>
-          ))
-        }
-      </ul>
-      <h3>3. Se connecter</h3>
+            <li>Lance l'instance une première fois.</li>
+          </ol>
+        ) : (
+          <>
+            <h4>Modrinth App</h4>
+            <ol class="steps">
+              <li>Télécharge <a href={pack.downloadUrl}><code>Modpack.mrpack</code></a>.</li>
+              <li>Dans la Modrinth App : bouton +, puis Importer (ou glisse le fichier dans l'app).</li>
+              <li>Lance l'instance une première fois.</li>
+            </ol>
+            <h4>Prism Launcher</h4>
+            <ol class="steps">
+              <li>Ajouter une instance, puis Importer, et choisis le fichier <code>.mrpack</code>.</li>
+            </ol>
+          </>
+        )
+      }
+      <h3>2. Se connecter</h3>
       <ol class="steps">
         <li>Lance l'instance, puis Multijoueur, Ajouter un serveur.</li>
         <li>Nom : Modpack. Adresse : <code>{pack.serverAddress}</code>{pack.fallbackAddress ? <> (ou <code>{pack.fallbackAddress}</code> en secours)</> : ""}.</li>

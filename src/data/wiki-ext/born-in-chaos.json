@@ -1,0 +1,1328 @@
+{
+ "id": "born-in-chaos",
+ "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titles": [
+  "Baby Skeleton",
+  "Baby Spider",
+  "Barrel Zombie",
+  "Bloody Gadfly",
+  "Bone Imp",
+  "Bonescaller",
+  "Bonescaller Staff",
+  "Born in Chaos Minecraft Mod Wiki",
+  "Boss",
+  "Bosses",
+  "Chaos Spirit",
+  "Corpse Fish",
+  "Corpse Fly",
+  "Corpse Maggot",
+  "Dark Metal",
+  "Dark Metal Armor",
+  "Dark Ritual Dagger",
+  "Dark Vortex",
+  "Dark Warblade",
+  "Death Totem",
+  "Decaying Zombie",
+  "Decrepit Skeleton",
+  "Diamond Termite",
+  "Dire Hound Leader",
+  "Door Knight",
+  "Dread hound",
+  "Effects",
+  "Eternal Candy",
+  "Ethereal Spirit",
+  "Fallen Chaos Knight",
+  "Firelight",
+  "Frostbitten Blade",
+  "Glutton Fish",
+  "Great Reaper Axe",
+  "Hound Trap",
+  "Icy Sweetness",
+  "Infernal Spirit",
+  "Intoxicating Bomb",
+  "Intoxicating Dagger",
+  "Krampus",
+  "Krampus Henchman",
+  "Lifestealer",
+  "Lord Pumpkinhead",
+  "Main Page",
+  "Mini-Boss",
+  "Mini-Bosses",
+  "Mother Spider",
+  "Mr. Pumpkin",
+  "Nightmare Armor",
+  "Nightmare Scythe",
+  "Nightmare Stalker",
+  "Nut Hammer",
+  "Phantom Bomb",
+  "Phantom Creeper",
+  "Pitchfork",
+  "Pumpkin Pistol",
+  "Pumpkin Spirit",
+  "Pumpkin Staff",
+  "Restless Spirit",
+  "Scarlet Persecutor",
+  "Seared Spirit",
+  "Sharpened Dark Metal Sword",
+  "Shell Mace",
+  "Siamese Skeletons",
+  "Sir Pumpkinhead",
+  "Skeleton Demoman",
+  "Skeleton Thrasher",
+  "Skullbreaker Hammer",
+  "Soul Saber",
+  "Soulbane",
+  "Spider Bite",
+  "Spiny Shell Trap",
+  "Spirit Divider",
+  "Spirit Guide",
+  "Staff of Magic Arrows",
+  "Stimulating Bomb",
+  "Supreme Bonescaller",
+  "Swarmer",
+  "The Missionary",
+  "Thornshell Crab",
+  "Transmuting Elixir",
+  "Wood Spilitter",
+  "Zombie Bruiser",
+  "Zombie Clown",
+  "Zombie Fisherman",
+  "Zombie Lumberjack"
+ ],
+ "pages": {
+  "Mr. Pumpkin": {
+   "title": "Mr. Pumpkin",
+   "url": "https://borninchaosmod.fandom.com/wiki/Mr._Pumpkin",
+   "extract": "A twisted spirit of a pumpkin that has been let loose from the ground.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "12"
+    }
+   ],
+   "image": {
+    "file": "File:Mr._Pumpkin.png",
+    "local": "wiki-ext/born-in-chaos/mrpumpkin.webp",
+    "width": 418,
+    "height": 723,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AMr._Pumpkin.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Baby Skeleton": {
+   "title": "Baby Skeleton",
+   "url": "https://borninchaosmod.fandom.com/wiki/Baby_Skeleton",
+   "extract": "Very basic creatures that are often summoned by Bonescallers to help in battle.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    }
+   ],
+   "image": {
+    "file": "File:Baby_Skeleton.png",
+    "local": "wiki-ext/born-in-chaos/babyskeleton.webp",
+    "width": 327,
+    "height": 597,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABaby_Skeleton.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Door Knight": {
+   "title": "Door Knight",
+   "url": "https://borninchaosmod.fandom.com/wiki/Door_Knight",
+   "extract": "The Door knight was taken from a realm where plants fought zombies and was influenced by chaos to guard Lookout Towers and lay siege to the living.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25"
+    }
+   ],
+   "image": {
+    "file": "File:Door_Knight.png",
+    "local": "wiki-ext/born-in-chaos/doorknight.webp",
+    "width": 720,
+    "height": 757,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADoor_Knight.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Lord Pumpkinhead": {
+   "title": "Lord Pumpkinhead",
+   "url": "https://borninchaosmod.fandom.com/wiki/Lord_Pumpkinhead",
+   "extract": "Lord Pumpkinhead used to be a powerful lord in another world that fought against chaos but ended up being decapitated near the fall of his world in a pumpkin field with his army.",
+   "facts": [],
+   "image": {
+    "file": "File:Lord_Pumpkinhead.png",
+    "local": "wiki-ext/born-in-chaos/lordpumpkinhead.webp",
+    "width": 720,
+    "height": 689,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ALord_Pumpkinhead.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Swarmer": {
+   "title": "Swarmer",
+   "url": "https://borninchaosmod.fandom.com/wiki/Swarmer",
+   "extract": "The Swarmer is a horrid chaos influenced abomination made by combining pure chaos, a Zombie and a swarm of flies.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40"
+    }
+   ],
+   "image": {
+    "file": "File:Swarmer.png",
+    "local": "wiki-ext/born-in-chaos/swarmer.webp",
+    "width": 510,
+    "height": 792,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASwarmer.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Phantom Creeper": {
+   "title": "Phantom Creeper",
+   "url": "https://borninchaosmod.fandom.com/wiki/Phantom_Creeper",
+   "extract": "Spiritual version of well known pest inhabiting the overworld. They're born from void energy filling warped forests and end, making them partially independent from chaos.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    }
+   ],
+   "image": {
+    "file": "File:Phantom_Creeper.png",
+    "local": "wiki-ext/born-in-chaos/phantomcreeper.webp",
+    "width": 346,
+    "height": 732,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3APhantom_Creeper.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Dire Hound Leader": {
+   "title": "Dire Hound Leader",
+   "url": "https://borninchaosmod.fandom.com/wiki/Dire_Hound_Leader",
+   "extract": "In the past he was a strong wolf alpha, but due to the influence of chaos they underwent monstrification, which changed their body and made him much more aggressive, but he still retains his animal habits, including his love for bones.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "100"
+    }
+   ],
+   "image": {
+    "file": "File:Dire_Hound_Leader.png",
+    "local": "wiki-ext/born-in-chaos/direhoundleader.webp",
+    "width": 720,
+    "height": 573,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADire_Hound_Leader.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Bloody Gadfly": {
+   "title": "Bloody Gadfly",
+   "url": "https://borninchaosmod.fandom.com/wiki/Bloody_Gadfly",
+   "extract": "The Bloody Gadfly is a corrupted fly that is dead set on finding a suitable host for its offspring.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    }
+   ],
+   "image": {
+    "file": "File:Bloody_Gadfly.png",
+    "local": "wiki-ext/born-in-chaos/bloodygadfly.webp",
+    "width": 623,
+    "height": 514,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABloody_Gadfly.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Decaying Zombie": {
+   "title": "Decaying Zombie",
+   "url": "https://borninchaosmod.fandom.com/wiki/Decaying_Zombie",
+   "extract": "These Zombies have roamed the overworld for long time, sometimes so long that their body is slowly decomposing, filling with putrid smell that attracts flies.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30"
+    }
+   ],
+   "image": {
+    "file": "File:Decaying_Zombie.png",
+    "local": "wiki-ext/born-in-chaos/decayingzombie.webp",
+    "width": 551,
+    "height": 783,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADecaying_Zombie.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Dread hound": {
+   "title": "Dread hound",
+   "url": "https://borninchaosmod.fandom.com/wiki/Dread_hound",
+   "extract": "Dread hounds were once normal wolves till, under the influence of chaos, they underwent monstrification, which changed their body and made them much more aggressive, but they still retain their animal habits, but in terms of food they switched to the undead's ",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "17"
+    }
+   ],
+   "image": {
+    "file": "File:Dread_Hound.png",
+    "local": "wiki-ext/born-in-chaos/dreadhound.webp",
+    "width": 720,
+    "height": 661,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADread_Hound.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Staff of Magic Arrows": {
+   "title": "Staff of Magic Arrows",
+   "url": "https://borninchaosmod.fandom.com/wiki/Staff_of_Magic_Arrows",
+   "extract": "A fairly simple magic staff that does not require ammunition and shoots magic arrows, has an average damage rate and good knockback, and can also be used as a weak melee weapon.",
+   "facts": [],
+   "image": {
+    "file": "File:Staff_of_Magic_Arrows.png",
+    "local": "wiki-ext/born-in-chaos/staffofmagicarrows.webp",
+    "width": 658,
+    "height": 798,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AStaff_of_Magic_Arrows.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Baby Spider": {
+   "title": "Baby Spider",
+   "url": "https://borninchaosmod.fandom.com/wiki/Baby_Spider",
+   "extract": "The Baby Spider is in many ways similar to the spider, but has less health and greater movement speed. They will hunt down Corpse Flies and Maggots as well as the player if they see them.",
+   "facts": [],
+   "image": {
+    "file": "File:Baby_Spider.png",
+    "local": "wiki-ext/born-in-chaos/babyspider.webp",
+    "width": 720,
+    "height": 593,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABaby_Spider.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Ethereal Spirit": {
+   "title": "Ethereal Spirit",
+   "url": "https://borninchaosmod.fandom.com/wiki/Ethereal_Spirit",
+   "extract": "The Ethereal Spirit is a drop from spirits that you can use for crafting or for using Charms.",
+   "facts": [],
+   "image": {
+    "file": "File:Soul_Soil_Recipe.png",
+    "local": "wiki-ext/born-in-chaos/etherealspirit.webp",
+    "width": 492,
+    "height": 248,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASoul_Soil_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Lifestealer": {
+   "title": "Lifestealer",
+   "url": "https://borninchaosmod.fandom.com/wiki/Lifestealer",
+   "extract": "An ancient vampire lord that swore his loyalty to the Lord of Chaos so he might become even more powerful. Some say he was the one who killed the Dark Titan while others say he is the Dark Titan...",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "100"
+    }
+   ],
+   "image": {
+    "file": "File:Lifestealer.png",
+    "local": "wiki-ext/born-in-chaos/lifestealer.webp",
+    "width": 720,
+    "height": 678,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ALifestealer.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Firelight": {
+   "title": "Firelight",
+   "url": "https://borninchaosmod.fandom.com/wiki/Firelight",
+   "extract": "A corrupted fire bug that was infused with some of the power of the Nether.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "15"
+    }
+   ],
+   "image": {
+    "file": "File:Firelight.png",
+    "local": "wiki-ext/born-in-chaos/firelight.webp",
+    "width": 720,
+    "height": 565,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AFirelight.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Zombie Bruiser": {
+   "title": "Zombie Bruiser",
+   "url": "https://borninchaosmod.fandom.com/wiki/Zombie_Bruiser",
+   "extract": "People say violence is never an option but for this zombie it is always the first and last option...",
+   "facts": [],
+   "image": {
+    "file": "File:Zombie_Bruiser.png",
+    "local": "wiki-ext/born-in-chaos/zombiebruiser.webp",
+    "width": 675,
+    "height": 740,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AZombie_Bruiser.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Dark Vortex": {
+   "title": "Dark Vortex",
+   "url": "https://borninchaosmod.fandom.com/wiki/Dark_Vortex",
+   "extract": "a gust of wind? Yes, dark vortex is in fact a living wind tainted by chaos, reflecting its dark, ominous nature.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "35"
+    }
+   ],
+   "image": {
+    "file": "File:Dark_Vortex.png",
+    "local": "wiki-ext/born-in-chaos/darkvortex.webp",
+    "width": 548,
+    "height": 707,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADark_Vortex.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Skeleton Demoman": {
+   "title": "Skeleton Demoman",
+   "url": "https://borninchaosmod.fandom.com/wiki/Skeleton_Demoman",
+   "extract": "Almost everything is similar to Decrepit Skeleton.",
+   "facts": [],
+   "image": {
+    "file": "File:Skeleton_Demoman.png",
+    "local": "wiki-ext/born-in-chaos/skeletondemoman.webp",
+    "width": 430,
+    "height": 740,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASkeleton_Demoman.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Skullbreaker Hammer": {
+   "title": "Skullbreaker Hammer",
+   "url": "https://borninchaosmod.fandom.com/wiki/Skullbreaker_Hammer",
+   "extract": "The Skullbreaker is a heavy hammer. Each attack successfully made while jumping or while in the air will push the opponent away, as well as briefly stun them.",
+   "facts": [],
+   "image": {
+    "file": "File:Skullbreaker_Hammer.png",
+    "local": "wiki-ext/born-in-chaos/skullbreakerhammer.webp",
+    "width": 400,
+    "height": 547,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASkullbreaker_Hammer.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Shell Mace": {
+   "title": "Shell Mace",
+   "url": "https://borninchaosmod.fandom.com/wiki/Shell_Mace",
+   "extract": "The Shell Mace is a weapon crafted from the discarded shells of the Thornshell Crab. It deals increased damage to the target if you and it are in water or in the rain.",
+   "facts": [],
+   "image": {
+    "file": "File:Shell_Mace.png",
+    "local": "wiki-ext/born-in-chaos/shellmace.webp",
+    "width": 594,
+    "height": 712,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AShell_Mace.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Frostbitten Blade": {
+   "title": "Frostbitten Blade",
+   "url": "https://borninchaosmod.fandom.com/wiki/Frostbitten_Blade",
+   "extract": "The Frostbitten Blade is a sword with attacks that will freeze the target, applying the Bone Chilling effect to it. For each repeated strike on the target, the effect will be strengthened.",
+   "facts": [],
+   "image": {
+    "file": "File:Frostbitten_Blade_Recipe.png",
+    "local": "wiki-ext/born-in-chaos/frostbittenblade.webp",
+    "width": 378,
+    "height": 194,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AFrostbitten_Blade_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Nut Hammer": {
+   "title": "Nut Hammer",
+   "url": "https://borninchaosmod.fandom.com/wiki/Nut_Hammer",
+   "extract": "The Nut Hammer is a unique weapon that has a chance to knock off the helmet of target its hitting.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Nightmare Scythe": {
+   "title": "Nightmare Scythe",
+   "url": "https://borninchaosmod.fandom.com/wiki/Nightmare_Scythe",
+   "extract": "The Nightmare Scythe is a melee weapon with low attack speed.",
+   "facts": [],
+   "image": {
+    "file": "File:Nightmare_Scythe.png",
+    "local": "wiki-ext/born-in-chaos/nightmarescythe.webp",
+    "width": 720,
+    "height": 688,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ANightmare_Scythe.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Skeleton Thrasher": {
+   "title": "Skeleton Thrasher",
+   "url": "https://borninchaosmod.fandom.com/wiki/Skeleton_Thrasher",
+   "extract": "The Skeleton Thrasher is a chaos manipulated skeleton that has been given incredible and strength wields a massive hammer to crush the enemies of Chaos.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50"
+    }
+   ],
+   "image": {
+    "file": "File:Skeleton_Thrasher.png",
+    "local": "wiki-ext/born-in-chaos/skeletonthrasher.webp",
+    "width": 720,
+    "height": 635,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASkeleton_Thrasher.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Corpse Maggot": {
+   "title": "Corpse Maggot",
+   "url": "https://borninchaosmod.fandom.com/wiki/Corpse_Maggot",
+   "extract": "Little bugs that live in zombies slowly eating their decaying flesh.",
+   "facts": [],
+   "image": {
+    "file": "File:Corpse_Maggot.png",
+    "local": "wiki-ext/born-in-chaos/corpsemaggot.webp",
+    "width": 383,
+    "height": 272,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ACorpse_Maggot.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Bone Imp": {
+   "title": "Bone Imp",
+   "url": "https://borninchaosmod.fandom.com/wiki/Bone_Imp",
+   "extract": "Undead Imps that are often summoned to aid powerful necromancers and can be found in their natural home in the Nether.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    }
+   ],
+   "image": {
+    "file": "File:Bone_Imp.png",
+    "local": "wiki-ext/born-in-chaos/boneimp.webp",
+    "width": 346,
+    "height": 698,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABone_Imp.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Pumpkin Spirit": {
+   "title": "Pumpkin Spirit",
+   "url": "https://borninchaosmod.fandom.com/wiki/Pumpkin_Spirit",
+   "extract": "Once was a normal scarecrow but got possessed by a ethereal spirit and now hunts the monsters that would dare trample its fields.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "66"
+    }
+   ],
+   "image": {
+    "file": "File:Pumpkin_Spirit.png",
+    "local": "wiki-ext/born-in-chaos/pumpkinspirit.webp",
+    "width": 391,
+    "height": 848,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3APumpkin_Spirit.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Fallen Chaos Knight": {
+   "title": "Fallen Chaos Knight",
+   "url": "https://borninchaosmod.fandom.com/wiki/Fallen_Chaos_Knight",
+   "extract": "Chaos knights serve their lord to their dying breath. Whether it be due to their devotion, stubbornness or utter insanity, some of their lifeless bodies continue fighting and spreading chaos even after death.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40"
+    }
+   ],
+   "image": {
+    "file": "File:Fallen_Chaos_Knight.png",
+    "local": "wiki-ext/born-in-chaos/fallenchaosknight.webp",
+    "width": 528,
+    "height": 774,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AFallen_Chaos_Knight.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Death Totem": {
+   "title": "Death Totem",
+   "url": "https://borninchaosmod.fandom.com/wiki/Death_Totem",
+   "extract": "Similar to the totem of immortality, the Death Totem it saves you from lethal damage, while quickly healing you and granting you temporary strength, however, it almost completely deprives you of satiety and saturation and imposes the effect of magical exhausti",
+   "facts": [],
+   "image": {
+    "file": "File:Death_Totem.png",
+    "local": "wiki-ext/born-in-chaos/deathtotem.webp",
+    "width": 500,
+    "height": 500,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADeath_Totem.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Zombie Fisherman": {
+   "title": "Zombie Fisherman",
+   "url": "https://borninchaosmod.fandom.com/wiki/Zombie_Fisherman",
+   "extract": "A once proud fisherman who stayed a little too long after dark while fishing...",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25"
+    }
+   ],
+   "image": {
+    "file": "File:Zombie_Fisherman.png",
+    "local": "wiki-ext/born-in-chaos/zombiefisherman.webp",
+    "width": 535,
+    "height": 673,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AZombie_Fisherman.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Seared Spirit": {
+   "title": "Seared Spirit",
+   "url": "https://borninchaosmod.fandom.com/wiki/Seared_Spirit",
+   "extract": "Once was a normal pumpkin spirit but when it was caught on fire it when into a fiery rage killing and burning all it finds.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50"
+    }
+   ],
+   "image": {
+    "file": "File:Seared_Spirit.png",
+    "local": "wiki-ext/born-in-chaos/searedspirit.webp",
+    "width": 343,
+    "height": 849,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASeared_Spirit.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Supreme Bonescaller": {
+   "title": "Supreme Bonescaller",
+   "url": "https://borninchaosmod.fandom.com/wiki/Supreme_Bonescaller",
+   "extract": "These Supreme Bonecaller's are more adept servants of Chaos who have learned how to summon undead Imps into the World to serve as their minions.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "1st Stage 65 2nd Stage 60"
+    }
+   ],
+   "image": {
+    "file": "File:Supreme_Bonescaller.png",
+    "local": "wiki-ext/born-in-chaos/supremebonescaller.webp",
+    "width": 720,
+    "height": 775,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASupreme_Bonescaller.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Intoxicating Bomb": {
+   "title": "Intoxicating Bomb",
+   "url": "https://borninchaosmod.fandom.com/wiki/Intoxicating_Bomb",
+   "extract": "Intoxicating Bombs are throwable explosive projectile. The explosion does not destroy blocks but can destroy loot. A direct hit on the target will inflict the effect of intoxication on the target as well as deal 10 magic damage.",
+   "facts": [],
+   "image": {
+    "file": "File:Intoxicating_Bomb.png",
+    "local": "wiki-ext/born-in-chaos/intoxicatingbomb.webp",
+    "width": 500,
+    "height": 531,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AIntoxicating_Bomb.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Dark Ritual Dagger": {
+   "title": "Dark Ritual Dagger",
+   "url": "https://borninchaosmod.fandom.com/wiki/Dark_Ritual_Dagger",
+   "extract": "Fast melee weapon. By pressing RMB, you can sacrifice a summoned minion or animals such as sheep, pig, cow and chicken, which will give you regeneration and strength for 10 seconds.",
+   "facts": [],
+   "image": {
+    "file": "File:Dark_Ritual_Dagger.png",
+    "local": "wiki-ext/born-in-chaos/darkritualdagger.webp",
+    "width": 500,
+    "height": 500,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADark_Ritual_Dagger.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Krampus Henchman": {
+   "title": "Krampus Henchman",
+   "url": "https://borninchaosmod.fandom.com/wiki/Krampus_Henchman",
+   "extract": "Krampus Henchmen are nimble, annoying enemies that you can encounter in cold biomes, or if you misbehave. Krampus can also summon them as his minions.",
+   "facts": [],
+   "image": {
+    "file": "File:A_Krampus_Henchman_in_the_wild..png",
+    "local": "wiki-ext/born-in-chaos/krampushenchman.webp",
+    "width": 720,
+    "height": 405,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AA_Krampus_Henchman_in_the_wild..png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Restless Spirit": {
+   "title": "Restless Spirit",
+   "url": "https://borninchaosmod.fandom.com/wiki/Restless_Spirit",
+   "extract": "Depraved souls of long dead people trapped between life and death. at least by themselves...",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "24"
+    }
+   ],
+   "image": {
+    "file": "File:Restless_Spirit.png",
+    "local": "wiki-ext/born-in-chaos/restlessspirit.webp",
+    "width": 564,
+    "height": 784,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ARestless_Spirit.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Siamese Skeletons": {
+   "title": "Siamese Skeletons",
+   "url": "https://borninchaosmod.fandom.com/wiki/Siamese_Skeletons",
+   "extract": "One of the Missionaries more twisted abominations, some say these where created in a fit of rage while trying to animate a baby skeleton.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    }
+   ],
+   "image": {
+    "file": "File:Siamese_Skeletons.png",
+    "local": "wiki-ext/born-in-chaos/siameseskeletons.webp",
+    "width": 574,
+    "height": 625,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASiamese_Skeletons.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Bonescaller Staff": {
+   "title": "Bonescaller Staff",
+   "url": "https://borninchaosmod.fandom.com/wiki/Bonescaller_Staff",
+   "extract": "The Bonescaller Staff allows you to summon two Baby Skeletons by right-clicking on a block, which will uncontrollably attack all monsters they see, The Baby Bkeletons disappear after a minute after being summoned.",
+   "facts": [],
+   "image": {
+    "file": "File:Bonescaller_Staff.png",
+    "local": "wiki-ext/born-in-chaos/bonescallerstaff.webp",
+    "width": 671,
+    "height": 738,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABonescaller_Staff.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Pitchfork": {
+   "title": "Pitchfork",
+   "url": "https://borninchaosmod.fandom.com/wiki/Pitchfork",
+   "extract": "The Pitchfork is a unique weapon. It has no special properties, but with the Better Combat mod it has a special type of attack, similar to a trident.",
+   "facts": [],
+   "image": {
+    "file": "File:Hayfork.png",
+    "local": "wiki-ext/born-in-chaos/pitchfork.webp",
+    "width": 720,
+    "height": 722,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AHayfork.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Zombie Clown": {
+   "title": "Zombie Clown",
+   "url": "https://borninchaosmod.fandom.com/wiki/Zombie_Clown",
+   "extract": "The Zombie Clown used to be an entertainer who would travel across villages in his caravan. One day, a Zombie Siege attacked his caravan and zombified him.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "35"
+    }
+   ],
+   "image": {
+    "file": "File:Zombie_Clown.png",
+    "local": "wiki-ext/born-in-chaos/zombieclown.webp",
+    "width": 453,
+    "height": 728,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AZombie_Clown.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Sir Pumpkinhead": {
+   "title": "Sir Pumpkinhead",
+   "url": "https://borninchaosmod.fandom.com/wiki/Sir_Pumpkinhead",
+   "extract": "A scarecrow like monster that was a slain knight from another land was brought into this world by the Lord of Chaos but only when someone disturbs the ritual in the woods.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "Health -"
+    }
+   ],
+   "image": {
+    "file": "File:Sir_Pumpkinhead.png",
+    "local": "wiki-ext/born-in-chaos/sirpumpkinhead.webp",
+    "width": 594,
+    "height": 852,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASir_Pumpkinhead.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Great Reaper Axe": {
+   "title": "Great Reaper Axe",
+   "url": "https://borninchaosmod.fandom.com/wiki/Great_Reaper_Axe",
+   "extract": "The Great Reaper Axe is a great tool and even better weapon. Every time you kill with his opponent, you go into a short-term rampage, which increases your speed and damage.",
+   "facts": [],
+   "image": {
+    "file": "File:Great_Reaper_Axe.png",
+    "local": "wiki-ext/born-in-chaos/greatreaperaxe.webp",
+    "width": 579,
+    "height": 694,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AGreat_Reaper_Axe.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Thornshell Crab": {
+   "title": "Thornshell Crab",
+   "url": "https://borninchaosmod.fandom.com/wiki/Thornshell_Crab",
+   "extract": "The Thornshell Crab was a normal crab before it was influenced by chaos and went through monstrification but unlike most creatures that go through chaotic monstrification the Thornshell Crab has chosen a peaceful life just roaming the beaches of this new world",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25"
+    }
+   ],
+   "image": {
+    "file": "File:Thornshell_Crab.png",
+    "local": "wiki-ext/born-in-chaos/thornshellcrab.webp",
+    "width": 639,
+    "height": 763,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AThornshell_Crab.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Dark Warblade": {
+   "title": "Dark Warblade",
+   "url": "https://borninchaosmod.fandom.com/wiki/Dark_Warblade",
+   "extract": "The Dark Warblade is heavy two-handed sword that can only be used while under the effect of Strength (otherwise you will be slowed and weakened).",
+   "facts": [],
+   "image": {
+    "file": "File:Dark_Warblade.png",
+    "local": "wiki-ext/born-in-chaos/darkwarblade.webp",
+    "width": 710,
+    "height": 754,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADark_Warblade.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Pumpkin Staff": {
+   "title": "Pumpkin Staff",
+   "url": "https://borninchaosmod.fandom.com/wiki/Pumpkin_Staff",
+   "extract": "The Pumpkin Staff is a unique boss drop that requires pumpkin seeds for shooting and has a 35% chance of not wasting pumpkin seeds when shooting.",
+   "facts": [],
+   "image": {
+    "file": "File:Pumpkin_Staff.png",
+    "local": "wiki-ext/born-in-chaos/pumpkinstaff.webp",
+    "width": 705,
+    "height": 706,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3APumpkin_Staff.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Nightmare Stalker": {
+   "title": "Nightmare Stalker",
+   "url": "https://borninchaosmod.fandom.com/wiki/Nightmare_Stalker",
+   "extract": "The Nightmare stalker is dangerous spirit invading the Overworld. Possessing terrifying strength, speed and intelligence, they will relentlessly stalk their prey until they get close enough to attack.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "70"
+    }
+   ],
+   "image": {
+    "file": "File:Nightmare_Stalker.png",
+    "local": "wiki-ext/born-in-chaos/nightmarestalker.webp",
+    "width": 720,
+    "height": 630,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ANightmare_Stalker.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Scarlet Persecutor": {
+   "title": "Scarlet Persecutor",
+   "url": "https://borninchaosmod.fandom.com/wiki/Scarlet_Persecutor",
+   "extract": "Mutation of restless spirit, and Servants of the Lord of Chaos. They are Vengeful wraiths empowered with chaos energy, haunting those who has been struck by the curse mark.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "35"
+    }
+   ],
+   "image": {
+    "file": "File:Scarlet_Persecutor.png",
+    "local": "wiki-ext/born-in-chaos/scarletpersecutor.webp",
+    "width": 535,
+    "height": 629,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AScarlet_Persecutor.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Bonescaller": {
+   "title": "Bonescaller",
+   "url": "https://borninchaosmod.fandom.com/wiki/Bonescaller",
+   "extract": "Bonescallers are low level officers in their ranks that have just begun to learn how to summon, they tend to stay in their towers with their teachers learning.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25"
+    }
+   ],
+   "image": {
+    "file": "File:Bonescaller.png",
+    "local": "wiki-ext/born-in-chaos/bonescaller.webp",
+    "width": 547,
+    "height": 685,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABonescaller.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Decrepit Skeleton": {
+   "title": "Decrepit Skeleton",
+   "url": "https://borninchaosmod.fandom.com/wiki/Decrepit_Skeleton",
+   "extract": "One of the first creations of the Missionary, a more simple and decrepit version of a Skeleton to be used as cannon fodder or for simple tasks that the other undead don't want to do.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "15"
+    }
+   ],
+   "image": {
+    "file": "File:Decrepit_Skeleton.png",
+    "local": "wiki-ext/born-in-chaos/decrepitskeleton.webp",
+    "width": 391,
+    "height": 878,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADecrepit_Skeleton.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Spirit Guide": {
+   "title": "Spirit Guide",
+   "url": "https://borninchaosmod.fandom.com/wiki/Spirit_Guide",
+   "extract": "Spirit Guide are found in dry and hot biomes. It not burn in the sun due to its hat. The attacks of the monster impose the effect of Magic Depletion, and during the battle it can also call on its helpers.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "32"
+    }
+   ],
+   "image": {
+    "file": "File:Spirit_Guide.png",
+    "local": "wiki-ext/born-in-chaos/spiritguide.webp",
+    "width": 471,
+    "height": 772,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASpirit_Guide.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Sharpened Dark Metal Sword": {
+   "title": "Sharpened Dark Metal Sword",
+   "url": "https://borninchaosmod.fandom.com/wiki/Sharpened_Dark_Metal_Sword",
+   "extract": "The Sharpened Dark Metal Sword is one of the more early weapons but it is really good with killing Undead.",
+   "facts": [],
+   "image": {
+    "file": "File:Sharpened_Dark_Metal_Sword.png",
+    "local": "wiki-ext/born-in-chaos/sharpeneddarkmetalsword.webp",
+    "width": 500,
+    "height": 500,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASharpened_Dark_Metal_Sword.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Infernal Spirit": {
+   "title": "Infernal Spirit",
+   "url": "https://borninchaosmod.fandom.com/wiki/Infernal_Spirit",
+   "extract": "",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Spider Bite": {
+   "title": "Spider Bite",
+   "url": "https://borninchaosmod.fandom.com/wiki/Spider_Bite",
+   "extract": "The Spider Bite is a unique sword whose attacks inflict poisoning and the Living Cocoon effect.",
+   "facts": [],
+   "image": {
+    "file": "File:Spider_Bite_Recipe.png",
+    "local": "wiki-ext/born-in-chaos/spiderbite.webp",
+    "width": 502,
+    "height": 257,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASpider_Bite_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Barrel Zombie": {
+   "title": "Barrel Zombie",
+   "url": "https://borninchaosmod.fandom.com/wiki/Barrel_Zombie",
+   "extract": "Someone who tried to find from the Lord of Chaos in a barrel... It didn't go too well for them as you can see.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25"
+    }
+   ],
+   "image": {
+    "file": "File:Barrel_Zombie.png",
+    "local": "wiki-ext/born-in-chaos/barrelzombie.webp",
+    "width": 572,
+    "height": 713,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ABarrel_Zombie.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Transmuting Elixir": {
+   "title": "Transmuting Elixir",
+   "url": "https://borninchaosmod.fandom.com/wiki/Transmuting_Elixir",
+   "extract": "The Transmuting Elixir is a special item that is only obtainable through crafting from a variety of items that are difficult to source.",
+   "facts": [],
+   "image": null,
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Eternal Candy": {
+   "title": "Eternal Candy",
+   "url": "https://borninchaosmod.fandom.com/wiki/Eternal_Candy",
+   "extract": "Eternal Candy is a food item which–as the name suggests–can be eaten an infinite number of times without ever consuming the item.",
+   "facts": [],
+   "image": {
+    "file": "File:Eternal_Candy_(Thumbnail).png",
+    "local": "wiki-ext/born-in-chaos/eternalcandy.webp",
+    "width": 720,
+    "height": 726,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AEternal_Candy_(Thumbnail).png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Spirit Divider": {
+   "title": "Spirit Divider",
+   "url": "https://borninchaosmod.fandom.com/wiki/Spirit_Divider",
+   "extract": "The Spirit Divider is a decently fast sword. It does only 5 damage normally but does very high damage to spirits.",
+   "facts": [],
+   "image": {
+    "file": "File:Spiritual_Sword.png",
+    "local": "wiki-ext/born-in-chaos/spiritdivider.webp",
+    "width": 500,
+    "height": 500,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASpiritual_Sword.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Zombie Lumberjack": {
+   "title": "Zombie Lumberjack",
+   "url": "https://borninchaosmod.fandom.com/wiki/Zombie_Lumberjack",
+   "extract": "Some say its back luck to chop down trees after dark, whether it was bad luck or fortune this lumberjack has chopped his last tree...",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25"
+    }
+   ],
+   "image": {
+    "file": "File:Zombie_Lumberjack.png",
+    "local": "wiki-ext/born-in-chaos/zombielumberjack.webp",
+    "width": 699,
+    "height": 786,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AZombie_Lumberjack.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Soulbane": {
+   "title": "Soulbane",
+   "url": "https://borninchaosmod.fandom.com/wiki/Soulbane",
+   "extract": "The Soulbane is a sword obtained as an exclusive drop from Lord Pumpkinhead when slain. Unlike most other weapons in the mod, it cannot be crafted.",
+   "facts": [],
+   "image": {
+    "file": "File:Soulbane.png",
+    "local": "wiki-ext/born-in-chaos/soulbane.webp",
+    "width": 473,
+    "height": 719,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASoulbane.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Krampus": {
+   "title": "Krampus",
+   "url": "https://borninchaosmod.fandom.com/wiki/Krampus",
+   "extract": "Krampus is a mini boss that can be very rarely encountered in cold biomes after the tenth night, or you can force him to come for you if you accumulate enough naughtiness points (100 total).",
+   "facts": [],
+   "image": {
+    "file": "File:Krampus_at_during_Christmas_Eve.png",
+    "local": "wiki-ext/born-in-chaos/krampus.webp",
+    "width": 720,
+    "height": 405,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AKrampus_at_during_Christmas_Eve.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Diamond Termite": {
+   "title": "Diamond Termite",
+   "url": "https://borninchaosmod.fandom.com/wiki/Diamond_Termite",
+   "extract": "An Insect like creature that enjoys eating diamonds like how termites eat wood or trees.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "14"
+    }
+   ],
+   "image": {
+    "file": "File:Diamond_Termite.png",
+    "local": "wiki-ext/born-in-chaos/diamondtermite.webp",
+    "width": 557,
+    "height": 372,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ADiamond_Termite.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Soul Saber": {
+   "title": "Soul Saber",
+   "url": "https://borninchaosmod.fandom.com/wiki/Soul_Saber",
+   "extract": "The Soul Saber is a type of sword that can obtained either through crafting or from Sir Pumpkinhead as one of his drops.",
+   "facts": [],
+   "image": {
+    "file": "File:Soul_Saber.png",
+    "local": "wiki-ext/born-in-chaos/soulsaber.webp",
+    "width": 664,
+    "height": 684,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASoul_Saber.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Intoxicating Dagger": {
+   "title": "Intoxicating Dagger",
+   "url": "https://borninchaosmod.fandom.com/wiki/Intoxicating_Dagger",
+   "extract": "The Intoxication Dagger is a very fast melee weapon that inflicts Intoxicating Poison on the enemy. Which slows down, causes short-term poisoning and nausea in the target.",
+   "facts": [],
+   "image": {
+    "file": "File:Intoxicating_Dagger.png",
+    "local": "wiki-ext/born-in-chaos/intoxicatingdagger.webp",
+    "width": 720,
+    "height": 695,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AIntoxicating_Dagger.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Phantom Bomb": {
+   "title": "Phantom Bomb",
+   "url": "https://borninchaosmod.fandom.com/wiki/Phantom_Bomb",
+   "extract": "The Phantom Bomb is a throwable bomb, which after the explosion splits into two more bombs which explode a second after the first explosion.",
+   "facts": [],
+   "image": {
+    "file": "File:Phantom_Bomb.png",
+    "local": "wiki-ext/born-in-chaos/phantombomb.webp",
+    "width": 400,
+    "height": 425,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3APhantom_Bomb.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Pumpkin Pistol": {
+   "title": "Pumpkin Pistol",
+   "url": "https://borninchaosmod.fandom.com/wiki/Pumpkin_Pistol",
+   "extract": "The Pumpkin Pistol is magical ranged weapon that needs pumpkin seeds for ammo. Hitting a projectile from this weapon will cause a small explosion and apply the Infernal Fire effect to the target.",
+   "facts": [],
+   "image": {
+    "file": "File:Pumpkin_Pistol.png",
+    "local": "wiki-ext/born-in-chaos/pumpkinpistol.webp",
+    "width": 374,
+    "height": 268,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3APumpkin_Pistol.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Spiny Shell Trap": {
+   "title": "Spiny Shell Trap",
+   "url": "https://borninchaosmod.fandom.com/wiki/Spiny_Shell_Trap",
+   "extract": "The Spiny Trap is type of trap that can be placed on land or underwater. Deals periodic damage to everyone who steps on it, the same type of damage as cactus spines, so entities protected from this type of damage will not receive damage from the trap.",
+   "facts": [],
+   "image": {
+    "file": "File:Spiney_Shell_Trap.png",
+    "local": "wiki-ext/born-in-chaos/spinyshelltrap.webp",
+    "width": 500,
+    "height": 500,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ASpiney_Shell_Trap.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Hound Trap": {
+   "title": "Hound Trap",
+   "url": "https://borninchaosmod.fandom.com/wiki/Hound_Trap",
+   "extract": "The Hound Trap is a trap that deals high damage to anyone who steps on it, as well as immobilizing the target for a short time and inflicting the bone fracture effect.",
+   "facts": [],
+   "image": {
+    "file": "File:Hound_Trap.png",
+    "local": "wiki-ext/born-in-chaos/houndtrap.webp",
+    "width": 584,
+    "height": 565,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AHound_Trap.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Glutton Fish": {
+   "title": "Glutton Fish",
+   "url": "https://borninchaosmod.fandom.com/wiki/Glutton_Fish",
+   "extract": "The Glutton Fish was a normal fish before it was influenced by Chaos and went through monstrification. Now it has come to this world to devour anything it can or cannot fit in its mouth.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "70"
+    }
+   ],
+   "image": {
+    "file": "File:Glutton_Fish.png",
+    "local": "wiki-ext/born-in-chaos/gluttonfish.webp",
+    "width": 720,
+    "height": 568,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AGlutton_Fish.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Corpse Fish": {
+   "title": "Corpse Fish",
+   "url": "https://borninchaosmod.fandom.com/wiki/Corpse_Fish",
+   "extract": "Corpse Fish used to be normal fish from another world but due to the influence of chaos they have undergone monstrification and now they hunger for any type of flesh to satisfy their new hunger, whether it be alive or undead.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    }
+   ],
+   "image": {
+    "file": "File:Corpse_Fish.png",
+    "local": "wiki-ext/born-in-chaos/corpsefish.webp",
+    "width": 525,
+    "height": 394,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ACorpse_Fish.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Stimulating Bomb": {
+   "title": "Stimulating Bomb",
+   "url": "https://borninchaosmod.fandom.com/wiki/Stimulating_Bomb",
+   "extract": "The Stimulating Bomb is a type of decoction that drops from zombie clowns. When thrown, it gives a stimulation effect that combines the effect of haste and speed on all entities inside its effect area.",
+   "facts": [],
+   "image": {
+    "file": "File:Stimulating_Bomb.png",
+    "local": "wiki-ext/born-in-chaos/stimulatingbomb.webp",
+    "width": 400,
+    "height": 400,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AStimulating_Bomb.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Icy Sweetness": {
+   "title": "Icy Sweetness",
+   "url": "https://borninchaosmod.fandom.com/wiki/Icy_Sweetness",
+   "extract": "Icy Sweetness is a customization for Frostbitten Blade and is completely identical to it in all respects.",
+   "facts": [],
+   "image": {
+    "file": "File:Icy_Sweetness_Recipe.png",
+    "local": "wiki-ext/born-in-chaos/icysweetness.webp",
+    "width": 663,
+    "height": 263,
+    "kind": "wiki",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3AIcy_Sweetness_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  },
+  "Corpse Fly": {
+   "title": "Corpse Fly",
+   "url": "https://borninchaosmod.fandom.com/wiki/Corpse_Fly",
+   "extract": "The Corpse Flies have been twisted by chaos to spread and devour rotting flesh",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    }
+   ],
+   "image": {
+    "file": "File:Corpse_Fly.png",
+    "local": "wiki-ext/born-in-chaos/corpsefly.webp",
+    "width": 383,
+    "height": 423,
+    "kind": "render",
+    "credit": "https://borninchaosmod.fandom.com/wiki/File%3ACorpse_Fly.png"
+   },
+   "fetchedAt": "2026-12-08T12:03:52.114Z"
+  }
+ }
+}

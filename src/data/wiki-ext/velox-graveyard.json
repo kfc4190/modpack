@@ -1,0 +1,24 @@
+{
+ "id": "velox-graveyard",
+ "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titles": [
+  "The Graveyard"
+ ],
+ "pages": {
+  "The Graveyard": {
+   "title": "The Graveyard",
+   "url": "https://velox.fandom.com/wiki/The_Graveyard",
+   "extract": "The Graveyard adds new spooky biomes, structures, mobs and blocks to make your minecraft adventure more thrilling and challenging.",
+   "facts": [],
+   "image": {
+    "file": "File:The_Graveyard.png",
+    "local": "wiki-ext/velox-graveyard/thegraveyard.webp",
+    "width": 720,
+    "height": 720,
+    "kind": "wiki",
+    "credit": "https://velox.fandom.com/wiki/File%3AThe_Graveyard.png"
+   },
+   "fetchedAt": "2026-12-08T12:06:23.522Z"
+  }
+ }
+}

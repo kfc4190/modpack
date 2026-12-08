@@ -1,0 +1,5961 @@
+{
+ "id": "alexs-mobs",
+ "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titles": [
+  "1.0.0",
+  "1.0.1",
+  "1.1.0",
+  "1.1.1",
+  "1.10.0",
+  "1.10.1",
+  "1.11.0",
+  "1.11.1",
+  "1.12.0",
+  "1.12.1",
+  "1.13.0",
+  "1.13.1",
+  "1.14.0",
+  "1.14.1",
+  "1.14.2",
+  "1.14.3",
+  "1.14.4",
+  "1.15.0",
+  "1.15.1",
+  "1.16.0",
+  "1.16 Version History",
+  "1.17.0",
+  "1.17.1",
+  "1.17.2",
+  "1.17.3",
+  "1.17.4",
+  "1.17.4 & 1.17.5",
+  "1.17.5",
+  "1.17 Version History",
+  "1.18.0",
+  "1.18.0 & 1.18.1",
+  "1.18.1",
+  "1.18.2",
+  "1.18.2 & 1.18.3",
+  "1.18.3",
+  "1.18.4",
+  "1.18.4 & 1.18.5",
+  "1.18.5",
+  "1.18.6",
+  "1.18 Version History",
+  "1.19.0",
+  "1.19.1",
+  "1.19.2",
+  "1.19.3",
+  "1.19.4",
+  "1.19.5",
+  "1.19 Version History",
+  "1.2.0",
+  "1.2.1",
+  "1.20.0",
+  "1.20.1",
+  "1.20.2",
+  "1.21.0",
+  "1.21.1",
+  "1.22.0",
+  "1.22.1",
+  "1.22.2",
+  "1.22.3",
+  "1.22.4",
+  "1.22.5",
+  "1.22.6",
+  "1.22.7",
+  "1.22.8",
+  "1.22.9",
+  "1.3.0",
+  "1.4.0",
+  "1.4.1",
+  "1.5.0",
+  "1.5.1",
+  "1.6.0",
+  "1.7.0",
+  "1.7.1",
+  "1.8.0",
+  "1.8.1",
+  "1.9.0",
+  "1.9.1",
+  "Acacia Blossom",
+  "Advancements",
+  "Alex's Mobs",
+  "Alex's Mobs Unofficial Wiki",
+  "Alligator Snapping Turtle",
+  "Ambergris",
+  "Anaconda",
+  "Ancient Dart",
+  "Ancient Hogshoes",
+  "Animal Dictionary",
+  "Animal Dictionary/List of Entries",
+  "Anteater",
+  "Antler Headdress",
+  "Arrow of Bug Pheromones",
+  "Arrow of Clinging",
+  "Arrow of Knockback Resistance",
+  "Arrow of Lava Vision",
+  "Arrow of Poison Resistance",
+  "Arrow of Soulsteal",
+  "Arrow of Swiftness III",
+  "Bald Eagle",
+  "Banana",
+  "Banana Peel",
+  "Banana Slug",
+  "Banana Slug Slime",
+  "Banana Slug Slime Block",
+  "Banner Patterns",
+  "Bear Banner Pattern",
+  "Bear Dust",
+  "Bison",
+  "Bison Fur",
+  "Bison Fur Block",
+  "Bison Fur Carpet",
+  "Bleeding",
+  "Blobfish",
+  "Blobfish (disambiguation)",
+  "Blobfish (item)",
+  "Blobfish (mob)",
+  "Block IDs",
+  "Block of Bison Fur",
+  "Block of Straddlite",
+  "Blocks",
+  "Blood Sac",
+  "Blood Sprayer",
+  "Blue Jay",
+  "Boiled Emu Egg",
+  "Bone Serpent",
+  "Bone Serpent Tooth",
+  "Bottle of Komodo Dragon Spit",
+  "Bottle of Lava",
+  "Bucket of Blobfish",
+  "Bucket of Comb Jelly",
+  "Bucket of Cosmic Cod",
+  "Bucket of Devil's Hole Pupfish",
+  "Bucket of Flying Fish",
+  "Bucket of Frilled Shark",
+  "Bucket of Large Catfish",
+  "Bucket of Lobster",
+  "Bucket of Medium Catfish",
+  "Bucket of Mimic Octopus",
+  "Bucket of Mob",
+  "Bucket of Mudskipper",
+  "Bucket of Platypus",
+  "Bucket of Small Catfish",
+  "Bucket of Stradpole",
+  "Bucket of Terrapin",
+  "Bucket of Triops",
+  "Bug Pheromones",
+  "Bunfungus",
+  "Cachalot Whale",
+  "Cachalot Whale Tooth",
+  "Caiman",
+  "Caiman Egg",
+  "Capsid",
+  "Caption Band Banner Pattern",
+  "Capuchin Monkey",
+  "Catfish",
+  "Cave Centipede",
+  "Cave Centipede Leg",
+  "Cave Centipede Leggings",
+  "Centipede",
+  "Centipede Leg",
+  "Centipede Leggings",
+  "Chorus Fruit on a Stick",
+  "Clinging",
+  "Cockroach",
+  "Cockroach Ootheca",
+  "Cockroach Wing",
+  "Cockroach Wing Fragment",
+  "Comb Jelly",
+  "Configuration",
+  "Configuration/Super Secret Settings",
+  "Cooked Catfish",
+  "Cooked Kangaroo Meat",
+  "Cooked Lobster Tail",
+  "Cooked Moose Ribs",
+  "Cosmaw",
+  "Cosmic Cod",
+  "Cosmic Cod (disambiguation)",
+  "Cosmic Cod (item)",
+  "Cosmic Cod (mob)",
+  "Crimson Mosquito",
+  "Crimson Mosquito Larva",
+  "Crimson Mosquito Proboscis",
+  "Crocodile",
+  "Crocodile Chestplate",
+  "Crocodile Egg",
+  "Crocodile Scute",
+  "Crow",
+  "Crystallized Banana Slug Mucus",
+  "Daze Music Disc",
+  "Debilitating Sting",
+  "Devil's Hole Pupfish",
+  "Dimensional Carver",
+  "Dropbear",
+  "Dropbear Claw",
+  "Drums",
+  "Earthquake",
+  "Echolocator",
+  "Elastic Tendon",
+  "Elephant",
+  "Emu",
+  "Emu Egg",
+  "Emu Feather",
+  "Enchantments",
+  "End Pirate",
+  "Ender Flu",
+  "Ender Residue",
+  "Endergrade",
+  "Enderiophage",
+  "Enderiophage Rocket",
+  "Endolocator",
+  "Entity IDs",
+  "Exsanguination",
+  "Falconry Glove",
+  "Falconry Hood",
+  "Farseer",
+  "Farseer Arm",
+  "Fedora",
+  "Fish Bones",
+  "Fish Oil",
+  "Fleet-Footed",
+  "Flutter",
+  "Fly",
+  "Flying Fish",
+  "Flying Fish (disambiguation)",
+  "Flying Fish (item)",
+  "Flying Fish (mob)",
+  "Flying Fish Boots",
+  "Frilled Shark",
+  "Frontiersman's Cap",
+  "Froststalker",
+  "Froststalker Helmet",
+  "Froststalker Horn",
+  "Gazelle",
+  "Gazelle Horn",
+  "Gelada Baboon",
+  "Gelada Monkey",
+  "Ghostly Pickaxe",
+  "Giant Squid",
+  "Gongylidia",
+  "Gorilla",
+  "Grappling Squok",
+  "Grizzly Bear",
+  "Guster",
+  "Guster Eye",
+  "Gustmaker",
+  "Hair of Bear",
+  "Halo",
+  "Hammerhead Shark",
+  "Hemolymph Blaster",
+  "Hemolymph Sac",
+  "Hogshoes",
+  "Hummingbird",
+  "Hummingbird Feeder",
+  "Item IDs",
+  "Items",
+  "Jerboa",
+  "Kangaroo",
+  "Kangaroo Burger",
+  "Kangaroo Hide",
+  "Kangaroo Meat",
+  "Killer Whale",
+  "Knockback Resistance",
+  "Komodo Dragon",
+  "Komodo Dragon Spit",
+  "Komodo Dragon Spit Bottle",
+  "Lava Bottle",
+  "Lava Vision",
+  "Lavawaxed",
+  "Laviathan",
+  "Leafcutter Ant",
+  "Leafcutter Ant Chamber",
+  "Leafcutter Ant Pupa",
+  "Leafcutter Ant Queen",
+  "Leafcutter Ant Worker",
+  "Leafcutter Anthill",
+  "Lingering Potion of Bug Pheromones",
+  "Lingering Potion of Clinging",
+  "Lingering Potion of Knockback Resistance",
+  "Lingering Potion of Lava Vision",
+  "Lingering Potion of Poison Resistance",
+  "Lingering Potion of Soulsteal",
+  "Lingering Potion of Swiftness III",
+  "Lobster",
+  "Lobster Tail",
+  "Lost Tentacle",
+  "Maggot",
+  "Main Page",
+  "Maned Wolf",
+  "Mantis Shrimp",
+  "Maraca",
+  "Mimic Octopus",
+  "Mimicream",
+  "Mimicube",
+  "Mobs",
+  "Mod Compatibility",
+  "Moose",
+  "Moose Antler",
+  "Mosquito Repellent",
+  "Mosquito Repellent Stew",
+  "Mudskipper",
+  "Mungal Spores",
+  "Mungus",
+  "Murmur",
+  "Music Discs",
+  "Mysterious Worm",
+  "Name Tag Easter Eggs",
+  "Name Tag Secrets",
+  "Nether Gecko",
+  "Novelty Hat",
+  "Oiled",
+  "Orca",
+  "Orca's Might",
+  "Outback Leggings",
+  "Paintings",
+  "Platypus",
+  "Platypus Egg",
+  "Pocket Sand",
+  "Pocket of Sand",
+  "Poison Resistance",
+  "Poisonous Essence",
+  "Potion of Bug Pheromones",
+  "Potion of Clinging",
+  "Potion of Knockback Resistance",
+  "Potion of Lava Vision",
+  "Potion of Poison Resistance",
+  "Potion of Soulsteal",
+  "Potion of Swiftness III",
+  "Potions",
+  "Potoo",
+  "Potted Flutter",
+  "Power Outage",
+  "Prairie Dog",
+  "Raccoon",
+  "Raccoon Tail",
+  "Rain Frog",
+  "Rainbow Glass",
+  "Rainbow Jelly",
+  "Rattlesnake",
+  "Rattlesnake Rattle",
+  "Raw Catfish",
+  "Raw Kangaroo Meat",
+  "Raw Lobster Tail",
+  "Raw Moose Ribs",
+  "Returning Board",
+  "Rhino",
+  "Rhinoceros",
+  "River Turtle",
+  "River Turtle Egg",
+  "Roadrunner",
+  "Roadrunner Boots",
+  "Roadrunner Feather",
+  "Rock Shell Chestplate",
+  "Rocky Roller",
+  "Rocky Shell",
+  "Rocky Shell Chestplate",
+  "Scared Still",
+  "Scrapped Features",
+  "Sculk Boomer",
+  "Sea Bear",
+  "Seagull",
+  "Seal",
+  "Serpent Charmer",
+  "Serrated Shark Tooth",
+  "Serrated Shark Tooth Dagger",
+  "Shark Tooth",
+  "Shark Tooth Arrow",
+  "Shattered Dimensional Carver",
+  "Shed Snake Skin",
+  "Shield of the Deep",
+  "Shoebill",
+  "Shrimp-Fried Rice",
+  "Shrimp Fried Rice",
+  "Skeleton Marlin",
+  "Skeleton Swordfish",
+  "Skelewag",
+  "Skelewag Skull",
+  "Skreecher",
+  "Skreecher Soul",
+  "Skunk",
+  "Snow Leopard",
+  "Sombrero",
+  "Sopa De Macaco",
+  "Soul Heart",
+  "Soul Vulture",
+  "Soulsteal",
+  "Spectre",
+  "Sperm Whale",
+  "Sperm Whale Tooth",
+  "Spiked Scute",
+  "Spiked Turtle Shell",
+  "Splash Potion of Bug Pheromones",
+  "Splash Potion of Clinging",
+  "Splash Potion of Knockback Resistance",
+  "Splash Potion of Lava Vision",
+  "Splash Potion of Poison Resistance",
+  "Splash Potion of Soulsteal",
+  "Splash Potion of Swiftness III",
+  "Star Cross Banner Pattern",
+  "Status Effect IDs",
+  "Status Effects",
+  "Stink Bottle",
+  "Stink Ray",
+  "Stink in a Bottle",
+  "Straddle Jump",
+  "Straddleboard",
+  "Straddler",
+  "Straddlite",
+  "Straddlite Block",
+  "Straddlite Saddle",
+  "Straddlite Tack",
+  "Stradpole",
+  "Strange Fish Finder",
+  "Sugar Glider",
+  "Sun Symbol Banner Pattern",
+  "Sunbird",
+  "Sunbird's Blessing",
+  "Sunbird's Curse",
+  "Super Secret Settings",
+  "Tadpole Shrimp",
+  "Tadpole Shrimp Eggs",
+  "Tarantula Hawk",
+  "Tarantula Hawk Elytra",
+  "Tarantula Hawk Grub",
+  "Tarantula Hawk Wasp",
+  "Tarantula Hawk Wing",
+  "Tasmanian Devil",
+  "Tattered Tarantula Hawk Wing",
+  "Tendon Whip",
+  "Terrapin",
+  "Terrapin Egg",
+  "Thime Music Disc",
+  "Tiger",
+  "Tiger's Blessing",
+  "Toucan",
+  "Transmutation Table",
+  "Triops",
+  "Triops Eggs",
+  "Tusklin",
+  "Underminer",
+  "Union Jack Ensign Banner Pattern",
+  "Unsettling Kimono",
+  "Version 1.0.0",
+  "Version 1.0.1",
+  "Version 1.1.0",
+  "Version 1.1.1",
+  "Version 1.10.0",
+  "Version 1.10.1",
+  "Version 1.11.0",
+  "Version 1.11.1",
+  "Version 1.12.0",
+  "Version 1.12.1",
+  "Version 1.13.0",
+  "Version 1.13.1",
+  "Version 1.14.0",
+  "Version 1.14.1",
+  "Version 1.14.2",
+  "Version 1.14.3",
+  "Version 1.14.4",
+  "Version 1.15.0",
+  "Version 1.15.1",
+  "Version 1.16.0",
+  "Version 1.17.0",
+  "Version 1.17.1",
+  "Version 1.17.2",
+  "Version 1.17.3",
+  "Version 1.17.4",
+  "Version 1.17.5",
+  "Version 1.18.0",
+  "Version 1.18.1",
+  "Version 1.18.2",
+  "Version 1.18.3",
+  "Version 1.18.4",
+  "Version 1.18.5",
+  "Version 1.18.6",
+  "Version 1.19.0",
+  "Version 1.19.1",
+  "Version 1.19.2",
+  "Version 1.19.3",
+  "Version 1.19.4",
+  "Version 1.19.5",
+  "Version 1.2.0",
+  "Version 1.2.1",
+  "Version 1.20.0",
+  "Version 1.20.1",
+  "Version 1.20.2",
+  "Version 1.21.0",
+  "Version 1.21.1",
+  "Version 1.22.0",
+  "Version 1.22.1",
+  "Version 1.22.2",
+  "Version 1.22.3",
+  "Version 1.22.4",
+  "Version 1.22.5",
+  "Version 1.22.6",
+  "Version 1.22.7",
+  "Version 1.22.8",
+  "Version 1.22.9",
+  "Version 1.3.0",
+  "Version 1.4.0",
+  "Version 1.4.1",
+  "Version 1.5.0",
+  "Version 1.5.1",
+  "Version 1.6.0",
+  "Version 1.7.0",
+  "Version 1.7.1",
+  "Version 1.8.0",
+  "Version 1.8.1",
+  "Version 1.9.0",
+  "Version 1.9.1",
+  "Version History",
+  "Version History/1.16",
+  "Version History/1.17",
+  "Version History/1.18",
+  "Version History/1.19",
+  "Version History/1.20",
+  "Versions 1.17.4 & 1.17.5",
+  "Versions 1.18.0 & 1.18.1",
+  "Versions 1.18.2 & 1.18.3",
+  "Versions 1.18.4 & 1.18.5",
+  "Vine Lasso",
+  "Void Worm",
+  "Void Worm Beak",
+  "Void Worm Effigy",
+  "Void Worm Eye",
+  "Void Worm Mandible",
+  "Warped Mixture",
+  "Warped Mosco",
+  "Warped Muscle",
+  "Warped Toad"
+ ],
+ "pages": {
+  "Alex's Mobs": {
+   "title": "Alex's Mobs",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Alex's_Mobs",
+   "extract": "Alex's Mobs is a Forge/NeoForge Minecraft Mod that was released on December 7th 2020. It was created by sbom_xela.",
+   "facts": [],
+   "image": {
+    "file": "File:Site-logo.png",
+    "local": "wiki-ext/alexs-mobs/alexsmobs.webp",
+    "width": 225,
+    "height": 225,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASite-logo.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Animal Dictionary": {
+   "title": "Animal Dictionary",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Animal_Dictionary",
+   "extract": "The Animal Dictionary is a special guide to all mobs in the mod.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Special Item"
+    }
+   ],
+   "image": {
+    "file": "File:Animal_Dictionary.png",
+    "local": "wiki-ext/alexs-mobs/animaldictionary.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAnimal_Dictionary.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Hair of Bear": {
+   "title": "Hair of Bear",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Hair_of_Bear",
+   "extract": "Hair of Bears are miscellaneous items obtained from Grizzly Bears.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Hair_Of_Bear.png",
+    "local": "wiki-ext/alexs-mobs/hairofbear.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHair_Of_Bear.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bear Dust": {
+   "title": "Bear Dust",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bear_Dust",
+   "extract": "Bear Dust is a joke item obtained from killing Grizzly Bears.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Joke Item"
+    }
+   ],
+   "image": {
+    "file": "File:Bear_Dust.png",
+    "local": "wiki-ext/alexs-mobs/beardust.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABear_Dust.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Roadrunner Feather": {
+   "title": "Roadrunner Feather",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Roadrunner_Feather",
+   "extract": "Roadrunner Feathers are miscellaneous items obtained from killing Roadrunners.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Roadrunner_Feather.png",
+    "local": "wiki-ext/alexs-mobs/roadrunnerfeather.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARoadrunner_Feather.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Roadrunner Boots": {
+   "title": "Roadrunner Boots",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Roadrunner_Boots",
+   "extract": "Roadrunner Boots are equipment items obtained by crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Roadrunner_Boots.png",
+    "local": "wiki-ext/alexs-mobs/roadrunnerboots.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARoadrunner_Boots.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Lava Bottle": {
+   "title": "Lava Bottle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Lava_Bottle",
+   "extract": "Lava Bottles are miscellaneous items obtained by filling a Glass Bottle with Lava.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Lava_Bottle.gif",
+    "local": "wiki-ext/alexs-mobs/lavabottle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALava_Bottle.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bone Serpent Tooth": {
+   "title": "Bone Serpent Tooth",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bone_Serpent_Tooth",
+   "extract": "Bone Serpent Teeth are miscellaneous items obtained from Bone Serpents.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Bone_Serpent_Tooth.png",
+    "local": "wiki-ext/alexs-mobs/boneserpenttooth.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABone_Serpent_Tooth.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Gazelle Horn": {
+   "title": "Gazelle Horn",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Gazelle_Horn",
+   "extract": "Gazelle Horns are miscellaneous items obtained from killing Gazelles.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Gazelle_Horn.png",
+    "local": "wiki-ext/alexs-mobs/gazellehorn.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGazelle_Horn.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Maggot": {
+   "title": "Maggot",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Maggot",
+   "extract": "Maggots are consumable items obtained from killing Flies.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Maggot.png",
+    "local": "wiki-ext/alexs-mobs/maggot.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMaggot.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Halo": {
+   "title": "Halo",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Halo",
+   "extract": "Halos are joke items that can only be obtained using commands.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Joke Item"
+    }
+   ],
+   "image": {
+    "file": "File:Halo.png",
+    "local": "wiki-ext/alexs-mobs/halo.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHalo.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Blood Sac": {
+   "title": "Blood Sac",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Blood_Sac",
+   "extract": "Blood Sacs are miscellaneous items obtained from killing Crimson Mosquitoes.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Blood_Sac.png",
+    "local": "wiki-ext/alexs-mobs/bloodsac.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlood_Sac.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crimson Mosquito Proboscis": {
+   "title": "Crimson Mosquito Proboscis",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crimson_Mosquito_Proboscis",
+   "extract": "Crimson Mosquito Proboscises are miscellaneous items obtained from killing Crimson Mosquitoes.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Crimson_Mosquito_Proboscis.png",
+    "local": "wiki-ext/alexs-mobs/crimsonmosquitoproboscis.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrimson_Mosquito_Proboscis.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Blood Sprayer": {
+   "title": "Blood Sprayer",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Blood_Sprayer",
+   "extract": "Blood Sprayers are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Blood_Sprayer.png",
+    "local": "wiki-ext/alexs-mobs/bloodsprayer.webp",
+    "width": 314,
+    "height": 352,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlood_Sprayer.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Banana": {
+   "title": "Banana",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Banana",
+   "extract": "Bananas are consumable items obtained as a drop from breaking Jungle Leaves.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Banana.png",
+    "local": "wiki-ext/alexs-mobs/banana.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABanana.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Ancient Dart": {
+   "title": "Ancient Dart",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Ancient_Dart",
+   "extract": "Ancient Darts are equipment items obtained from Jungle Temples.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Ancient_Dart.png",
+    "local": "wiki-ext/alexs-mobs/ancientdart.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAncient_Dart.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rattlesnake Rattle": {
+   "title": "Rattlesnake Rattle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rattlesnake_Rattle",
+   "extract": "Rattlesnake Rattles are miscellaneous items obtained from killing Rattlesnakes.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Rattlesnake_Rattle.png",
+    "local": "wiki-ext/alexs-mobs/rattlesnakerattle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARattlesnake_Rattle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crocodile Scute": {
+   "title": "Crocodile Scute",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crocodile_Scute",
+   "extract": "Crocodile Scutes are miscellaneous items obtained from killing Crocodiles.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Crocodile_Scute.png",
+    "local": "wiki-ext/alexs-mobs/crocodilescute.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrocodile_Scute.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crocodile Chestplate": {
+   "title": "Crocodile Chestplate",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crocodile_Chestplate",
+   "extract": "Crocodile Chestplates are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Crocodile_Chestplate.png",
+    "local": "wiki-ext/alexs-mobs/crocodilechestplate.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrocodile_Chestplate.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Chorus Fruit on a Stick": {
+   "title": "Chorus Fruit on a Stick",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Chorus_Fruit_on_a_Stick",
+   "extract": "Chorus Fruits on a Stick are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Chorus_Fruit_On_A_Stick.png",
+    "local": "wiki-ext/alexs-mobs/chorusfruitonastick.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AChorus_Fruit_On_A_Stick.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shark Tooth": {
+   "title": "Shark Tooth",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shark_Tooth",
+   "extract": "Shark Teeth are miscellaneous items obtained from Hammerhead Sharks.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Shark_Tooth.png",
+    "local": "wiki-ext/alexs-mobs/sharktooth.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShark_Tooth.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shark Tooth Arrow": {
+   "title": "Shark Tooth Arrow",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shark_Tooth_Arrow",
+   "extract": "Shark Tooth Arrows are miscellaneous items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Shark_Tooth_Arrow.png",
+    "local": "wiki-ext/alexs-mobs/sharktootharrow.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShark_Tooth_Arrow.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Lobster Tail": {
+   "title": "Lobster Tail",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Lobster_Tail",
+   "extract": "Lobster Tails are consumable items obtained from killing Lobsters.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Tail.png",
+    "local": "wiki-ext/alexs-mobs/lobstertail.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Tail.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cooked Lobster Tail": {
+   "title": "Cooked Lobster Tail",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cooked_Lobster_Tail",
+   "extract": "Cooked Lobster Tails are consumable items obtained via smelting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Lobster_Tail.png",
+    "local": "wiki-ext/alexs-mobs/cookedlobstertail.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACooked_Lobster_Tail.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bucket of Lobster": {
+   "title": "Bucket of Mob",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bucket_of_Mob",
+   "extract": "Buckets of Mob are a set of 16 items which are buckets housing types of small mobs inside, most of them being aquatic.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Bucket.png",
+    "local": "wiki-ext/alexs-mobs/bucketofmob.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Bucket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Komodo Dragon Spit": {
+   "title": "Komodo Dragon Spit",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Komodo_Dragon_Spit",
+   "extract": "Komodo Dragon Spit are miscellaneous items obtained from Komodo Dragons.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Komodo_Dragon_Spit.png",
+    "local": "wiki-ext/alexs-mobs/komododragonspit.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKomodo_Dragon_Spit.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Sopa De Macaco": {
+   "title": "Sopa De Macaco",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Sopa_De_Macaco",
+   "extract": "Sopa De Macaco is a consumable item obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Sopa_De_Macaco.png",
+    "local": "wiki-ext/alexs-mobs/sopademacaco.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASopa_De_Macaco.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Komodo Dragon Spit Bottle": {
+   "title": "Komodo Dragon Spit Bottle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Komodo_Dragon_Spit_Bottle",
+   "extract": "Komodo Dragon Spit Bottles are miscellaneous items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Komodo_Dragon_Spit_Bottle.png",
+    "local": "wiki-ext/alexs-mobs/komododragonspitbottle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKomodo_Dragon_Spit_Bottle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Poisonous Essence": {
+   "title": "Poisonous Essence",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Poisonous_Essence",
+   "extract": "Poisonous Essence is a miscellaneous item obtained via brewing.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Poisonous_Essence.png",
+    "local": "wiki-ext/alexs-mobs/poisonousessence.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3APoisonous_Essence.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cave Centipede Leg": {
+   "title": "Cave Centipede Leg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cave_Centipede_Leg",
+   "extract": "Cave Centipede Legs are miscellaneous items obtained from Cave Centipedes.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Cave_Centipede_Leg.png",
+    "local": "wiki-ext/alexs-mobs/cavecentipedeleg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACave_Centipede_Leg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cave Centipede Leggings": {
+   "title": "Cave Centipede Leggings",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cave_Centipede_Leggings",
+   "extract": "Cave Centipede Leggings are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Cave_Centipede_Leggings.png",
+    "local": "wiki-ext/alexs-mobs/cavecentipedeleggings.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACave_Centipede_Leggings.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crimson Mosquito Larva": {
+   "title": "Crimson Mosquito Larva",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crimson_Mosquito_Larva",
+   "extract": "Crimson Mosquito Larvae are miscellaneous items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Mosquito_Larva.png",
+    "local": "wiki-ext/alexs-mobs/crimsonmosquitolarva.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMosquito_Larva.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Moose Antler": {
+   "title": "Moose Antler",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Moose_Antler",
+   "extract": "Moose Antlers are miscellaneous items obtained from Moose.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Moose_Antler.png",
+    "local": "wiki-ext/alexs-mobs/mooseantler.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMoose_Antler.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Antler Headdress": {
+   "title": "Antler Headdress",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Antler_Headdress",
+   "extract": "Antler Headdresses are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Antler_Headdress.png",
+    "local": "wiki-ext/alexs-mobs/antlerheaddress.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAntler_Headdress.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Raw Moose Ribs": {
+   "title": "Raw Moose Ribs",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Raw_Moose_Ribs",
+   "extract": "Raw Moose Ribs are consumable items obtained from killing Moose.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Raw_Moose_Ribs.png",
+    "local": "wiki-ext/alexs-mobs/rawmooseribs.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARaw_Moose_Ribs.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cooked Moose Ribs": {
+   "title": "Cooked Moose Ribs",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cooked_Moose_Ribs",
+   "extract": "Cooked Moose Ribs are consumable items obtained via smelting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Moose_Ribs.png",
+    "local": "wiki-ext/alexs-mobs/cookedmooseribs.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACooked_Moose_Ribs.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mimicream": {
+   "title": "Mimicream",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mimicream",
+   "extract": "Mimicream is a miscellaneous item obtained from killing Mimicubes.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Mimicream.gif",
+    "local": "wiki-ext/alexs-mobs/mimicream.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMimicream.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Raccoon Tail": {
+   "title": "Raccoon Tail",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Raccoon_Tail",
+   "extract": "Raccoon Tails are miscellaneous items obtained from killing Raccoons.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Raccoon_Tail.png",
+    "local": "wiki-ext/alexs-mobs/raccoontail.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARaccoon_Tail.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Frontiersman's Cap": {
+   "title": "Frontiersman's Cap",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Frontiersman's_Cap",
+   "extract": "Frontiersman's Caps are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Frontier_Cap.png",
+    "local": "wiki-ext/alexs-mobs/frontiersmanscap.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFrontier_Cap.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Blobfish (item)": {
+   "title": "Blobfish (item)",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Blobfish_(item)",
+   "extract": "Blobfish are consumable items obtained from killing the mob equivalent of Blobfish.",
+   "facts": [],
+   "image": {
+    "file": "File:Blobfish_Item.png",
+    "local": "wiki-ext/alexs-mobs/blobfishitem.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlobfish_Item.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Fish Oil": {
+   "title": "Fish Oil",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Fish_Oil",
+   "extract": "Fish Oil is a consumable item obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Fish_Oil.png",
+    "local": "wiki-ext/alexs-mobs/fishoil.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFish_Oil.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Maraca": {
+   "title": "Maraca",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Maraca",
+   "extract": "Maracas are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Maraca.png",
+    "local": "wiki-ext/alexs-mobs/maraca.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMaraca.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Sombrero": {
+   "title": "Sombrero",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Sombrero",
+   "extract": "Sombreros are special items obtained from killing Cockroaches that are dancing to La Cucaracha.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Special Item"
+    }
+   ],
+   "image": {
+    "file": "File:Sombrero.png",
+    "local": "wiki-ext/alexs-mobs/sombrero.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASombrero.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cockroach Wing Fragment": {
+   "title": "Cockroach Wing Fragment",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cockroach_Wing_Fragment",
+   "extract": "Cockroach Wing Fragments are miscellaneous items obtained from killing Cockroaches.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Cockroach_Wing_Fragment.png",
+    "local": "wiki-ext/alexs-mobs/cockroachwingfragment.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACockroach_Wing_Fragment.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cockroach Wing": {
+   "title": "Cockroach Wing",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cockroach_Wing",
+   "extract": "Cockroach Wings are miscellaneous items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Cockroach_Wing.png",
+    "local": "wiki-ext/alexs-mobs/cockroachwing.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACockroach_Wing.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cockroach Ootheca": {
+   "title": "Cockroach Ootheca",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cockroach_Ootheca",
+   "extract": "Cockroach Oothecas are mob spawning items that are Cockroach eggs.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Cockroach_Ootheca.png",
+    "local": "wiki-ext/alexs-mobs/cockroachootheca.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACockroach_Ootheca.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Acacia Blossom": {
+   "title": "Acacia Blossom",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Acacia_Blossom",
+   "extract": "Acacia Blossoms are miscellaneous items obtained as a drop from breaking Acacia Leaves.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Acacia_Blossom.png",
+    "local": "wiki-ext/alexs-mobs/acaciablossom.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAcacia_Blossom.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Soul Heart": {
+   "title": "Soul Heart",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Soul_Heart",
+   "extract": "Soul Hearts are miscellaneous items obtained from killing bloated Soul Vultures.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Soul_Heart.png",
+    "local": "wiki-ext/alexs-mobs/soulheart.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASoul_Heart.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Spiked Scute": {
+   "title": "Spiked Scute",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Spiked_Scute",
+   "extract": "Spiked Scutes are miscellaneous items obtained from shearing Alligator Snapping Turtles.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Spiked_Scute.png",
+    "local": "wiki-ext/alexs-mobs/spikedscute.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASpiked_Scute.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Spiked Turtle Shell": {
+   "title": "Spiked Turtle Shell",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Spiked_Turtle_Shell",
+   "extract": "Spiked Turtle Shells are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Spiked_Turtle_Shell.png",
+    "local": "wiki-ext/alexs-mobs/spikedturtleshell.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASpiked_Turtle_Shell.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shrimp Fried Rice": {
+   "title": "Shrimp-Fried Rice",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shrimp-Fried_Rice",
+   "extract": "Shrimp-Fried Rice are special items obtained from mod compatibility with Farmer's Delight.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Shrimp_Fried_Rice.png",
+    "local": "wiki-ext/alexs-mobs/shrimpfriedrice.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShrimp_Fried_Rice.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Guster Eye": {
+   "title": "Guster Eye",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Guster_Eye",
+   "extract": "Guster Eyes are miscellaneous items obtained from killing Gusters.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Guster_Eye.png",
+    "local": "wiki-ext/alexs-mobs/gustereye.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGuster_Eye.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Pocket of Sand": {
+   "title": "Pocket of Sand",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Pocket_of_Sand",
+   "extract": "Pockets of Sand are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Pocket_of_Sand.png",
+    "local": "wiki-ext/alexs-mobs/pocketofsand.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3APocket_of_Sand.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Warped Muscle": {
+   "title": "Warped Muscle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Warped_Muscle",
+   "extract": "Warped Muscles are miscellaneous items obtained from killing a Warped Mosco.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Warped_Muscle.png",
+    "local": "wiki-ext/alexs-mobs/warpedmuscle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AWarped_Muscle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Hemolymph Sac": {
+   "title": "Hemolymph Sac",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Hemolymph_Sac",
+   "extract": "Hemolymph Sacs are miscellaneous items obtained from killing a Warped Mosco.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Hemolymph_Sac.gif",
+    "local": "wiki-ext/alexs-mobs/hemolymphsac.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHemolymph_Sac.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Hemolymph Blaster": {
+   "title": "Hemolymph Blaster",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Hemolymph_Blaster",
+   "extract": "Hemolymph Blasters are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Hemolymph_Blaster.png",
+    "local": "wiki-ext/alexs-mobs/hemolymphblaster.webp",
+    "width": 720,
+    "height": 425,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHemolymph_Blaster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Warped Mixture": {
+   "title": "Warped Mixture",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Warped_Mixture",
+   "extract": "Warped Mixtures are special items that can only be obtained using the creative inventory or commands.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Special Item"
+    }
+   ],
+   "image": {
+    "file": "File:Warped_Mixture.png",
+    "local": "wiki-ext/alexs-mobs/warpedmixture.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AWarped_Mixture.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Straddlite": {
+   "title": "Straddlite",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Straddlite",
+   "extract": "Straddlite is a miscellaneous item obtained from Straddlers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Straddlite.png",
+    "local": "wiki-ext/alexs-mobs/straddlite.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStraddlite.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bucket of Stradpole": {
+   "title": "Bucket of Mob",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bucket_of_Mob",
+   "extract": "Buckets of Mob are a set of 16 items which are buckets housing types of small mobs inside, most of them being aquatic.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Bucket.png",
+    "local": "wiki-ext/alexs-mobs/bucketofmob.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Bucket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Straddleboard": {
+   "title": "Straddleboard",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Straddleboard",
+   "extract": "Straddleboards are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Straddleboard.png",
+    "local": "wiki-ext/alexs-mobs/straddleboard.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStraddleboard.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Emu Egg": {
+   "title": "Emu Egg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Emu_Egg",
+   "extract": "Emu Eggs are mob spawning items obtained from Emus.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Emu_Egg.png",
+    "local": "wiki-ext/alexs-mobs/emuegg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEmu_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Boiled Emu Egg": {
+   "title": "Boiled Emu Egg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Boiled_Emu_Egg",
+   "extract": "Boiled Emu Eggs are consumable items obtained via smelting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Boiled_Emu_Egg.png",
+    "local": "wiki-ext/alexs-mobs/boiledemuegg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABoiled_Emu_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Emu Feather": {
+   "title": "Emu Feather",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Emu_Feather",
+   "extract": "Emu Feathers are miscellaneous items obtained from killing Emus.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Emu_Feather.png",
+    "local": "wiki-ext/alexs-mobs/emufeather.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEmu_Feather.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Outback Leggings": {
+   "title": "Outback Leggings",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Outback_Leggings",
+   "extract": "Outback Leggings are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Outback_Leggings.png",
+    "local": "wiki-ext/alexs-mobs/outbackleggings.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AOutback_Leggings.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bucket of Platypus": {
+   "title": "Bucket of Mob",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bucket_of_Mob",
+   "extract": "Buckets of Mob are a set of 16 items which are buckets housing types of small mobs inside, most of them being aquatic.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Bucket.png",
+    "local": "wiki-ext/alexs-mobs/bucketofmob.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Bucket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Fedora": {
+   "title": "Fedora",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Fedora",
+   "extract": "Fedoras are special items obtained from Platypuses.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Special Item"
+    }
+   ],
+   "image": {
+    "file": "File:Fedora.png",
+    "local": "wiki-ext/alexs-mobs/fedora.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFedora.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Dropbear Claw": {
+   "title": "Dropbear Claw",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Dropbear_Claw",
+   "extract": "Dropbear Claws are miscellaneous items obtained from killing Dropbears.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Dropbear_Claw.png",
+    "local": "wiki-ext/alexs-mobs/dropbearclaw.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ADropbear_Claw.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Kangaroo Meat": {
+   "title": "Kangaroo Meat",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Kangaroo_Meat",
+   "extract": "Kangaroo Meat is a consumable item obtained from killing Kangaroos.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Kangaroo_Meat.png",
+    "local": "wiki-ext/alexs-mobs/kangaroomeat.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKangaroo_Meat.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cooked Kangaroo Meat": {
+   "title": "Cooked Kangaroo Meat",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cooked_Kangaroo_Meat",
+   "extract": "Cooked Kangaroo Meat is a consumable item obtained via smelting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Kangaroo_Meat.png",
+    "local": "wiki-ext/alexs-mobs/cookedkangaroomeat.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACooked_Kangaroo_Meat.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Kangaroo Burger": {
+   "title": "Kangaroo Burger",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Kangaroo_Burger",
+   "extract": "Kangaroo Burgers are consumable items obtained via smelting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Kangaroo_Burger.png",
+    "local": "wiki-ext/alexs-mobs/kangarooburger.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKangaroo_Burger.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Kangaroo Hide": {
+   "title": "Kangaroo Hide",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Kangaroo_Hide",
+   "extract": "Kangaroo Hides are miscellaneous items obtained from killing Kangaroos.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Kangaroo_Hide.png",
+    "local": "wiki-ext/alexs-mobs/kangaroohide.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKangaroo_Hide.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Ambergris": {
+   "title": "Ambergris",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Ambergris",
+   "extract": "Ambergris is a miscellaneous item obtained from Cachalot Whales.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Ambergris.png",
+    "local": "wiki-ext/alexs-mobs/ambergris.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAmbergris.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cachalot Whale Tooth": {
+   "title": "Cachalot Whale Tooth",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cachalot_Whale_Tooth",
+   "extract": "Cachalot Whale Teeth are miscellaneous items obtained from Cachalot Whales.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Cachalot_Whale_Tooth.png",
+    "local": "wiki-ext/alexs-mobs/cachalotwhaletooth.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACachalot_Whale_Tooth.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Echolocator": {
+   "title": "Echolocator",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Echolocator",
+   "extract": "Echolocators are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Echolocator.png",
+    "local": "wiki-ext/alexs-mobs/echolocator.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEcholocator.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Endolocator": {
+   "title": "Endolocator",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Endolocator",
+   "extract": "Endolocators are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Endolocator.png",
+    "local": "wiki-ext/alexs-mobs/endolocator.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEndolocator.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Gongylidia": {
+   "title": "Gongylidia",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Gongylidia",
+   "extract": "Gongylidia is a consumable item obtained from harvesting Leafcutter Ant Chambers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Gongylidia.png",
+    "local": "wiki-ext/alexs-mobs/gongylidia.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGongylidia.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Leafcutter Ant Pupa": {
+   "title": "Leafcutter Ant Pupa",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Leafcutter_Ant_Pupa",
+   "extract": "Leafcutter Ant Pupae are mob spawning items obtained from killing Leafcutter Ant Queens.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Leafcutter_Ant_Pupa.png",
+    "local": "wiki-ext/alexs-mobs/leafcutterantpupa.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALeafcutter_Ant_Pupa.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Enderiophage Rocket": {
+   "title": "Enderiophage Rocket",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Enderiophage_Rocket",
+   "extract": "Enderiophage Rockets are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Enderiophage_Rocket.png",
+    "local": "wiki-ext/alexs-mobs/enderiophagerocket.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEnderiophage_Rocket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Falconry Glove": {
+   "title": "Falconry Glove",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Falconry_Glove",
+   "extract": "Falconry Gloves are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Falconry_Glove.png",
+    "local": "wiki-ext/alexs-mobs/falconryglove.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFalconry_Glove.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Falconry Hood": {
+   "title": "Falconry Hood",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Falconry_Hood",
+   "extract": "Falconry Hoods are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Falconry_Hood.png",
+    "local": "wiki-ext/alexs-mobs/falconryhood.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFalconry_Hood.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tattered Tarantula Hawk Wing": {
+   "title": "Tattered Tarantula Hawk Wing",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tattered_Tarantula_Hawk_Wing",
+   "extract": "Tattered Tarantula Hawk Wings are miscellaneous items obtained from killing Tarantula Hawks.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Tattered_Tarantula_Hawk_Wing.png",
+    "local": "wiki-ext/alexs-mobs/tatteredtarantulahawkwing.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATattered_Tarantula_Hawk_Wing.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tarantula Hawk Wing": {
+   "title": "Tarantula Hawk Wing",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tarantula_Hawk_Wing",
+   "extract": "Tarantula Hawk Wings are miscellaneous items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Tarantula_Hawk_Wing.png",
+    "local": "wiki-ext/alexs-mobs/tarantulahawkwing.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATarantula_Hawk_Wing.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tarantula Hawk Elytra": {
+   "title": "Tarantula Hawk Elytra",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tarantula_Hawk_Elytra",
+   "extract": "Tarantula Hawk Elytras are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Tarantula_Hawk_Elytra.png",
+    "local": "wiki-ext/alexs-mobs/tarantulahawkelytra.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATarantula_Hawk_Elytra.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mysterious Worm": {
+   "title": "Mysterious Worm",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mysterious_Worm",
+   "extract": "Mysterious Worms are mob spawning items used to summon the Void Worm.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Mysterious_Worm.png",
+    "local": "wiki-ext/alexs-mobs/mysteriousworm.webp",
+    "width": 643,
+    "height": 522,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMysterious_Worm.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Void Worm Mandible": {
+   "title": "Void Worm Mandible",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Void_Worm_Mandible",
+   "extract": "Void Worm Mandibles are miscellaneous items obtained from killing the Void Worm.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Void_Worm_Mandible.png",
+    "local": "wiki-ext/alexs-mobs/voidwormmandible.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AVoid_Worm_Mandible.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Void Worm Eye": {
+   "title": "Void Worm Eye",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Void_Worm_Eye",
+   "extract": "Void Worm Eyes are miscellaneous items obtained from killing the Void Worm.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Void_Worm_Eye.gif",
+    "local": "wiki-ext/alexs-mobs/voidwormeye.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AVoid_Worm_Eye.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Dimensional Carver": {
+   "title": "Dimensional Carver",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Dimensional_Carver",
+   "extract": "Dimensional Carvers are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Dimensional_Carver.png",
+    "local": "wiki-ext/alexs-mobs/dimensionalcarver.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ADimensional_Carver.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shattered Dimensional Carver": {
+   "title": "Shattered Dimensional Carver",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shattered_Dimensional_Carver",
+   "extract": "Shattered Dimensional Carvers are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Shattered_Dimensional_Carver.png",
+    "local": "wiki-ext/alexs-mobs/shattereddimensionalcarver.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShattered_Dimensional_Carver.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Serrated Shark Tooth": {
+   "title": "Serrated Shark Tooth",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Serrated_Shark_Tooth",
+   "extract": "Serrated Shark Teeth are miscellaneous items obtained from Frilled Sharks.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Serrated_Shark_Tooth.png",
+    "local": "wiki-ext/alexs-mobs/serratedsharktooth.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASerrated_Shark_Tooth.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shield of the Deep": {
+   "title": "Shield of the Deep",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shield_of_the_Deep",
+   "extract": "Shields of the Deep are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Shield_Of_The_Deep.png",
+    "local": "wiki-ext/alexs-mobs/shieldofthedeep.webp",
+    "width": 292,
+    "height": 295,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShield_Of_The_Deep.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bucket of Mimic Octopus": {
+   "title": "Bucket of Mob",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bucket_of_Mob",
+   "extract": "Buckets of Mob are a set of 16 items which are buckets housing types of small mobs inside, most of them being aquatic.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Bucket.png",
+    "local": "wiki-ext/alexs-mobs/bucketofmob.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Bucket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Froststalker Horn": {
+   "title": "Froststalker Horn",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Froststalker_Horn",
+   "extract": "Froststalker Horns are miscellaneous items obtained from killing Froststalkers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Froststalker_Horn.png",
+    "local": "wiki-ext/alexs-mobs/froststalkerhorn.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFroststalker_Horn.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Froststalker Helmet": {
+   "title": "Froststalker Helmet",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Froststalker_Helmet",
+   "extract": "Froststalker Helmets are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Froststalker_Helmet.png",
+    "local": "wiki-ext/alexs-mobs/froststalkerhelmet.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFroststalker_Helmet.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Ancient Hogshoes": {
+   "title": "Ancient Hogshoes",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Ancient_Hogshoes",
+   "extract": "Ancient Hogshoes are equipment items obtained by Piglin bartering.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Ancient_Hogshoes.png",
+    "local": "wiki-ext/alexs-mobs/ancienthogshoes.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAncient_Hogshoes.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Straddlite Tack": {
+   "title": "Straddlite Tack",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Straddlite_Tack",
+   "extract": "Straddlite Tacks are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Straddlite_Tack.png",
+    "local": "wiki-ext/alexs-mobs/straddlitetack.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStraddlite_Tack.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Straddlite Saddle": {
+   "title": "Straddlite Saddle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Straddlite_Saddle",
+   "extract": "Straddlite Saddles are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Straddlite_Saddle.png",
+    "local": "wiki-ext/alexs-mobs/straddlitesaddle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStraddlite_Saddle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cosmic Cod (item)": {
+   "title": "Cosmic Cod (item)",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cosmic_Cod_(item)",
+   "extract": "Cosmic Cod are consumable items obtained from killing the mob equivalent of Cosmic Cod.",
+   "facts": [],
+   "image": {
+    "file": "File:Cosmic_Cod_Item.png",
+    "local": "wiki-ext/alexs-mobs/cosmiccoditem.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACosmic_Cod_Item.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shed Snake Skin": {
+   "title": "Shed Snake Skin",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shed_Snake_Skin",
+   "extract": "Shed Snake Skin is a miscellaneous item obtained from Anacondas.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Shed_Snake_Skin.png",
+    "local": "wiki-ext/alexs-mobs/shedsnakeskin.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShed_Snake_Skin.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Vine Lasso": {
+   "title": "Vine Lasso",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Vine_Lasso",
+   "extract": "Vine Lassos are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Vine_Lasso.png",
+    "local": "wiki-ext/alexs-mobs/vinelasso.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AVine_Lasso.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rocky Shell": {
+   "title": "Rocky Shell",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rocky_Shell",
+   "extract": "Rocky Shells are miscellaneous items obtained from killing Rocky Rollers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Rocky_Shell.png",
+    "local": "wiki-ext/alexs-mobs/rockyshell.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARocky_Shell.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rock Shell Chestplate": {
+   "title": "Rock Shell Chestplate",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rock_Shell_Chestplate",
+   "extract": "Rock Shell Chestplates are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Rock_Shell_Chestplate.png",
+    "local": "wiki-ext/alexs-mobs/rockshellchestplate.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARock_Shell_Chestplate.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Potted Flutter": {
+   "title": "Potted Flutter",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Potted_Flutter",
+   "extract": "Potted Flutters are mob spawning items which are Flower Pots housing tamed Flutters inside.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Potted_Flutter.png",
+    "local": "wiki-ext/alexs-mobs/pottedflutter.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3APotted_Flutter.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rainbow Jelly": {
+   "title": "Rainbow Jelly",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rainbow_Jelly",
+   "extract": "Rainbow Jelly is a consumable item obtained from killing Comb Jellies.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Rainbow_Jelly.gif",
+    "local": "wiki-ext/alexs-mobs/rainbowjelly.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARainbow_Jelly.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mungal Spores": {
+   "title": "Mungal Spores",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mungal_Spores",
+   "extract": "Mungal Spores are miscellaneous items obtained from Mungi.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Mungal_Spores.png",
+    "local": "wiki-ext/alexs-mobs/mungalspores.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMungal_Spores.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bison Fur": {
+   "title": "Bison Fur",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bison_Fur",
+   "extract": "Bison Fur is a miscellaneous item obtained from Bisons.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Bison_Fur.png",
+    "local": "wiki-ext/alexs-mobs/bisonfur.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABison_Fur.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Lost Tentacle": {
+   "title": "Lost Tentacle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Lost_Tentacle",
+   "extract": "Lost Tentacles are miscellaneous items obtained from a Cachalot Whale killing a Giant Squid.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Lost_Tentacle.png",
+    "local": "wiki-ext/alexs-mobs/losttentacle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALost_Tentacle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Grappling Squok": {
+   "title": "Grappling Squok",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Grappling_Squok",
+   "extract": "Grappling Squoks are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Grappling_Squok.png",
+    "local": "wiki-ext/alexs-mobs/grapplingsquok.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGrappling_Squok.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Strange Fish Finder": {
+   "title": "Strange Fish Finder",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Strange_Fish_Finder",
+   "extract": "Strange Fish Finders are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Strange_Fish_Finder.gif",
+    "local": "wiki-ext/alexs-mobs/strangefishfinder.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStrange_Fish_Finder.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bucket of Large Catfish": {
+   "title": "Bucket of Mob",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bucket_of_Mob",
+   "extract": "Buckets of Mob are a set of 16 items which are buckets housing types of small mobs inside, most of them being aquatic.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Bucket.png",
+    "local": "wiki-ext/alexs-mobs/bucketofmob.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Bucket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Raw Catfish": {
+   "title": "Raw Catfish",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Raw_Catfish",
+   "extract": "Raw Catfish is a consumable item obtained from killing Catfish.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Raw_Catfish.png",
+    "local": "wiki-ext/alexs-mobs/rawcatfish.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARaw_Catfish.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cooked Catfish": {
+   "title": "Cooked Catfish",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cooked_Catfish",
+   "extract": "Cooked Catfish is a consumable item obtained via smelting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Cooked_Catfish.png",
+    "local": "wiki-ext/alexs-mobs/cookedcatfish.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACooked_Catfish.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Flying Fish (item)": {
+   "title": "Flying Fish (item)",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Flying_Fish_(item)",
+   "extract": "Flying Fish are consumable items obtained from killing the mob equivalent of Flying Fish.",
+   "facts": [],
+   "image": {
+    "file": "File:Flying_Fish_Item.png",
+    "local": "wiki-ext/alexs-mobs/flyingfishitem.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFlying_Fish_Item.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Flying Fish Boots": {
+   "title": "Flying Fish Boots",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Flying_Fish_Boots",
+   "extract": "Flying Fish Boots are equipment items obtained by crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Flying_Fish_Boots.png",
+    "local": "wiki-ext/alexs-mobs/flyingfishboots.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFlying_Fish_Boots.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Fish Bones": {
+   "title": "Fish Bones",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Fish_Bones",
+   "extract": "Fish Bones are miscellaneous items obtained from killing Skelewags.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Fish_Bones.png",
+    "local": "wiki-ext/alexs-mobs/fishbones.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFish_Bones.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Skelewag Skull": {
+   "title": "Skelewag Skull",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Skelewag_Skull",
+   "extract": "Skelewag Skulls are equipment items obtained from killing Skelewags.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Skelewag_Skull.png",
+    "local": "wiki-ext/alexs-mobs/skelewagskull.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASkelewag_Skull.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Novelty Hat": {
+   "title": "Novelty Hat",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Novelty_Hat",
+   "extract": "Novelty Hats are special items obtained from killing Skelewags.",
+   "facts": [],
+   "image": {
+    "file": "File:Novelty_Hat.png",
+    "local": "wiki-ext/alexs-mobs/noveltyhat.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ANovelty_Hat.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Farseer Arm": {
+   "title": "Farseer Arm",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Farseer_Arm",
+   "extract": "Farseer Arms are miscellaneous items obtained from killing Farseers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Farseer_Arm.png",
+    "local": "wiki-ext/alexs-mobs/farseerarm.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFarseer_Arm.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Skreecher Soul": {
+   "title": "Skreecher Soul",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Skreecher_Soul",
+   "extract": "Skreecher Souls are miscellaneous items obtained from killing Skreechers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Skreecher_Soul.gif",
+    "local": "wiki-ext/alexs-mobs/skreechersoul.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASkreecher_Soul.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Ghostly Pickaxe": {
+   "title": "Ghostly Pickaxe",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Ghostly_Pickaxe",
+   "extract": "Ghostly Pickaxes are equipment items obtained from killing Underminers.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Ghostly_Pickaxe.png",
+    "local": "wiki-ext/alexs-mobs/ghostlypickaxe.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGhostly_Pickaxe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Elastic Tendon": {
+   "title": "Elastic Tendon",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Elastic_Tendon",
+   "extract": "Elastic Tendons are miscellaneous items obtained from killing Murmurs.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Elastic_Tendon.gif",
+    "local": "wiki-ext/alexs-mobs/elastictendon.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AElastic_Tendon.gif"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tendon Whip": {
+   "title": "Tendon Whip",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tendon_Whip",
+   "extract": "Tendon Whips are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Tendon_Whip.png",
+    "local": "wiki-ext/alexs-mobs/tendonwhip.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATendon_Whip.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Unsettling Kimono": {
+   "title": "Unsettling Kimono",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Unsettling_Kimono",
+   "extract": "Unsettling Kimonos are equipment items obtained from killing Murmurs.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Unsettling_Kimono.png",
+    "local": "wiki-ext/alexs-mobs/unsettlingkimono.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AUnsettling_Kimono.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Stink in a Bottle": {
+   "title": "Stink in a Bottle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Stink_in_a_Bottle",
+   "extract": "Stink in a Bottle is a non-solid block that takes the appearance of a bottle containing Skunk spray.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Stink_Bottle.png",
+    "local": "wiki-ext/alexs-mobs/stinkinabottle.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStink_Bottle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Stink Ray": {
+   "title": "Stink Ray",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Stink_Ray",
+   "extract": "Stink Rays are equipment items obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Equipment"
+    }
+   ],
+   "image": {
+    "file": "File:Stink_Ray.png",
+    "local": "wiki-ext/alexs-mobs/stinkray.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStink_Ray.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Banana Slug Slime": {
+   "title": "Banana Slug Slime",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Banana_Slug_Slime",
+   "extract": "Banana Slug Slime is a miscellaneous item obtained from Banana Slugs.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Miscellaneous"
+    }
+   ],
+   "image": {
+    "file": "File:Banana_Slug_Slime.png",
+    "local": "wiki-ext/alexs-mobs/bananaslugslime.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABanana_Slug_Slime.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mosquito Repellent Stew": {
+   "title": "Mosquito Repellent Stew",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mosquito_Repellent_Stew",
+   "extract": "Mosquito Repellent Stew is a consumable item obtained via crafting.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Consumable"
+    }
+   ],
+   "image": {
+    "file": "File:Mosquito_Repellent_Stew.png",
+    "local": "wiki-ext/alexs-mobs/mosquitorepellentstew.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMosquito_Repellent_Stew.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bucket of Triops": {
+   "title": "Bucket of Mob",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bucket_of_Mob",
+   "extract": "Buckets of Mob are a set of 16 items which are buckets housing types of small mobs inside, most of them being aquatic.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Mob Spawning Item"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster_Bucket.png",
+    "local": "wiki-ext/alexs-mobs/bucketofmob.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster_Bucket.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Banana Peel": {
+   "title": "Banana Peel",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Banana_Peel",
+   "extract": "Banana Peels are non-solid blocks that are obtained from Capuchin Monkeys.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Banana_Peel.png",
+    "local": "wiki-ext/alexs-mobs/bananapeel.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABanana_Peel.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crocodile Egg": {
+   "title": "Crocodile Egg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crocodile_Egg",
+   "extract": "Crocodile Eggs are non-solid blocks that are obtained from Crocodiles.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Crocodile_Egg.png",
+    "local": "wiki-ext/alexs-mobs/crocodileegg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrocodile_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Gustmaker": {
+   "title": "Gustmaker",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Gustmaker",
+   "extract": "Gustmakers are blocks that can be obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Gustmaker.png",
+    "local": "wiki-ext/alexs-mobs/gustmaker.webp",
+    "width": 346,
+    "height": 337,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGustmaker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Leafcutter Anthill": {
+   "title": "Leafcutter Anthill",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Leafcutter_Anthill",
+   "extract": "Leafcutter Anthills are blocks that can be found generating naturally in Jungle biomes.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Leafcutter_Anthill.png",
+    "local": "wiki-ext/alexs-mobs/leafcutteranthill.webp",
+    "width": 720,
+    "height": 776,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALeafcutter_Anthill.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Leafcutter Ant Chamber": {
+   "title": "Leafcutter Ant Chamber",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Leafcutter_Ant_Chamber",
+   "extract": "Leafcutter Ant Chambers are blocks that can be found underneath naturally generating Leafcutter Anthills.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Leafcutter Ant Pupae"
+    }
+   ],
+   "image": {
+    "file": "File:Leafcutter_Ant_Chamber.png",
+    "local": "wiki-ext/alexs-mobs/leafcutterantchamber.webp",
+    "width": 720,
+    "height": 784,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALeafcutter_Ant_Chamber.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Capsid": {
+   "title": "Capsid",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Capsid",
+   "extract": "Capsids are blocks that can be obtained from killing Enderiophages.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Capsid.png",
+    "local": "wiki-ext/alexs-mobs/capsid.webp",
+    "width": 507,
+    "height": 517,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACapsid.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Void Worm Beak": {
+   "title": "Void Worm Beak",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Void_Worm_Beak",
+   "extract": "Void Worm Beaks are redstone blocks that are obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Void_Worm_Beak.png",
+    "local": "wiki-ext/alexs-mobs/voidwormbeak.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AVoid_Worm_Beak.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Void Worm Effigy": {
+   "title": "Void Worm Effigy",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Void_Worm_Effigy",
+   "extract": "Void Worm Effigies are decoration blocks that are obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Void_Worm_Effigy.png",
+    "local": "wiki-ext/alexs-mobs/voidwormeffigy.webp",
+    "width": 720,
+    "height": 715,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AVoid_Worm_Effigy.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Hummingbird Feeder": {
+   "title": "Hummingbird Feeder",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Hummingbird_Feeder",
+   "extract": "Hummingbird Feeders are blocks that can be obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Hummingbird_Feeder.png",
+    "local": "wiki-ext/alexs-mobs/hummingbirdfeeder.webp",
+    "width": 237,
+    "height": 307,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHummingbird_Feeder.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Block of Straddlite": {
+   "title": "Block of Straddlite",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Block_of_Straddlite",
+   "extract": "Blocks of Straddlite are decoration blocks obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Block_of_Straddlite.png",
+    "local": "wiki-ext/alexs-mobs/blockofstraddlite.webp",
+    "width": 346,
+    "height": 337,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlock_of_Straddlite.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Platypus Egg": {
+   "title": "Platypus Egg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Platypus_Egg",
+   "extract": "Platypus Eggs are non-solid blocks that are laid by Platypuses.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Platypus_Egg.png",
+    "local": "wiki-ext/alexs-mobs/platypusegg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3APlatypus_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Terrapin Egg": {
+   "title": "Terrapin Egg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Terrapin_Egg",
+   "extract": "Terrapin Eggs are non-solid blocks that are laid by Terrapins.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Terrapin_Egg.png",
+    "local": "wiki-ext/alexs-mobs/terrapinegg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATerrapin_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rainbow Glass": {
+   "title": "Rainbow Glass",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rainbow_Glass",
+   "extract": "Rainbow Glass is a decoration block that is obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Rainbow_Glass.png",
+    "local": "wiki-ext/alexs-mobs/rainbowglass.webp",
+    "width": 720,
+    "height": 778,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARainbow_Glass.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Block of Bison Fur": {
+   "title": "Block of Bison Fur",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Block_of_Bison_Fur",
+   "extract": "Blocks of Bison Fur are decoration blocks obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Block_of_Bison_Fur.png",
+    "local": "wiki-ext/alexs-mobs/blockofbisonfur.webp",
+    "width": 346,
+    "height": 337,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlock_of_Bison_Fur.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bison Fur Carpet": {
+   "title": "Bison Fur Carpet",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bison_Fur_Carpet",
+   "extract": "Bison Fur Carpet is a non-solid block that is obtained from crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Bison_Fur_Carpet.png",
+    "local": "wiki-ext/alexs-mobs/bisonfurcarpet.webp",
+    "width": 346,
+    "height": 337,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABison_Fur_Carpet.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Ender Residue": {
+   "title": "Ender Residue",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Ender_Residue",
+   "extract": "Ender Residue is a decoration block that can only be obtained using the creative inventory or commands.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Ender_Residue.png",
+    "local": "wiki-ext/alexs-mobs/enderresidue.webp",
+    "width": 720,
+    "height": 768,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEnder_Residue.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Transmutation Table": {
+   "title": "Transmutation Table",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Transmutation_Table",
+   "extract": "Transmutation Tables are blocks that can be obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nether Stars"
+    }
+   ],
+   "image": {
+    "file": "File:Transmutation_Table.png",
+    "local": "wiki-ext/alexs-mobs/transmutationtable.webp",
+    "width": 346,
+    "height": 337,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATransmutation_Table.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Sculk Boomer": {
+   "title": "Sculk Boomer",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Sculk_Boomer",
+   "extract": "Sculk Boomers are blocks that can be obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Sculk_Boomer.png",
+    "local": "wiki-ext/alexs-mobs/sculkboomer.webp",
+    "width": 346,
+    "height": 337,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASculk_Boomer.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Banana Slug Slime Block": {
+   "title": "Banana Slug Slime Block",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Banana_Slug_Slime_Block",
+   "extract": "Banana Slug Slime Blocks are blocks that can be obtained via crafting.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Banana_Slug_Slime_Block.png",
+    "local": "wiki-ext/alexs-mobs/bananaslugslimeblock.webp",
+    "width": 720,
+    "height": 770,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABanana_Slug_Slime_Block.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crystallized Banana Slug Mucus": {
+   "title": "Crystallized Banana Slug Mucus",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crystallized_Banana_Slug_Mucus",
+   "extract": "Crystallized Banana Slug Mucus is a decoration block that is obtained from a Banana Slug Slime Block making contact with Water.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Crystallized_Banana_Slug_Mucus.png",
+    "local": "wiki-ext/alexs-mobs/crystallizedbananaslugmucus.webp",
+    "width": 720,
+    "height": 760,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrystallized_Banana_Slug_Mucus.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Caiman Egg": {
+   "title": "Caiman Egg",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Caiman_Egg",
+   "extract": "Caiman Eggs are non-solid blocks that are laid by Caimans.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Caiman_Egg.png",
+    "local": "wiki-ext/alexs-mobs/caimanegg.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACaiman_Egg.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Triops Eggs": {
+   "title": "Triops Eggs",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Triops_Eggs",
+   "extract": "Triops Eggs are non-solid blocks that are laid by Triops.",
+   "facts": [
+    {
+     "label": "Butin",
+     "value": "Itself"
+    }
+   ],
+   "image": {
+    "file": "File:Triops_Eggs.png",
+    "local": "wiki-ext/alexs-mobs/triopseggs.webp",
+    "width": 128,
+    "height": 128,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATriops_Eggs.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Potion of Knockback Resistance": {
+   "title": "Potions",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Potions",
+   "extract": "Alex's Mobs adds in a few new Potions into the game.",
+   "facts": [],
+   "image": {
+    "file": "File:Bug_Pheromones_Potion_Recipe.png",
+    "local": "wiki-ext/alexs-mobs/potions.webp",
+    "width": 257,
+    "height": 235,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABug_Pheromones_Potion_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Arrow of Soulsteal": {
+   "title": "Potions",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Potions",
+   "extract": "Alex's Mobs adds in a few new Potions into the game.",
+   "facts": [],
+   "image": {
+    "file": "File:Bug_Pheromones_Potion_Recipe.png",
+    "local": "wiki-ext/alexs-mobs/potions.webp",
+    "width": 257,
+    "height": 235,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABug_Pheromones_Potion_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Arrow of Clinging": {
+   "title": "Potions",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Potions",
+   "extract": "Alex's Mobs adds in a few new Potions into the game.",
+   "facts": [],
+   "image": {
+    "file": "File:Bug_Pheromones_Potion_Recipe.png",
+    "local": "wiki-ext/alexs-mobs/potions.webp",
+    "width": 257,
+    "height": 235,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABug_Pheromones_Potion_Recipe.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Grizzly Bear": {
+   "title": "Grizzly Bear",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Grizzly_Bear",
+   "extract": "Grizzly Bears are defensive mobs that can be found in Forest, Birch Forest, Taiga, Dark Forest and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "55 (x 27.5)"
+    },
+    {
+     "label": "Dégâts",
+     "value": "4 (Normal)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Taiga, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Dark Forest, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Hair of Bear (Drops While Alive or Upon Death), Bear Dust (Very Rarely)"
+    }
+   ],
+   "image": {
+    "file": "File:Grizzly_Bear.png",
+    "local": "wiki-ext/alexs-mobs/grizzlybear.webp",
+    "width": 720,
+    "height": 732,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGrizzly_Bear.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Roadrunner": {
+   "title": "Roadrunner",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Roadrunner",
+   "extract": "Roadrunners are passive mobs that can be found in Desert, Badlands, Eroded Badlands and Wooded Badlands biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Desert, Badlands, Eroded Badlands, Wooded Badlands"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers and, Roadrunner Feathers"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Roadrunner.png",
+    "local": "wiki-ext/alexs-mobs/roadrunner.webp",
+    "width": 556,
+    "height": 757,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARoadrunner.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bone Serpent": {
+   "title": "Bone Serpent",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bone_Serpent",
+   "extract": "Bone Serpents are placatable mobs that can be found in The Nether's Lava Seas.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "25 ( x 12.5)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Lava Sea"
+    },
+    {
+     "label": "Butin",
+     "value": "Bones, Bone Blocks, Bone Serpent Teeth"
+    }
+   ],
+   "image": {
+    "file": "File:Bone_Serpent.png",
+    "local": "wiki-ext/alexs-mobs/boneserpent.webp",
+    "width": 720,
+    "height": 460,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABone_Serpent.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Gazelle": {
+   "title": "Gazelle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Gazelle",
+   "extract": "Gazelles are passive mobs that spawn in Savanna, Savanna Plateau and Windswept Savanna biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Savanna, Savanna Plateau, Windswept Savanna"
+    },
+    {
+     "label": "Butin",
+     "value": "Raw Mutton,, Cooked Mutton (If killed by fire), and Gazelle Horns"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Gazelle.png",
+    "local": "wiki-ext/alexs-mobs/gazelle.webp",
+    "width": 457,
+    "height": 691,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGazelle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crocodile": {
+   "title": "Crocodile",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crocodile",
+   "extract": "Crocodiles are placatable mobs that can be found in River, Swamp, and Mangrove Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 (x 15)"
+    },
+    {
+     "label": "Dégâts",
+     "value": "5 (Normal)"
+    },
+    {
+     "label": "Apparition",
+     "value": "River, Swamp, Mangrove Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Crocodile Scutes, Crocodile Eggs"
+    }
+   ],
+   "image": {
+    "file": "File:Crocodile.png",
+    "local": "wiki-ext/alexs-mobs/crocodile.webp",
+    "width": 720,
+    "height": 388,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrocodile.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Fly": {
+   "title": "Fly",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Fly",
+   "extract": "Flies are passive mobs that spawn in all Overworld biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "All Overworld biomes."
+    },
+    {
+     "label": "Butin",
+     "value": "Maggots"
+    }
+   ],
+   "image": {
+    "file": "File:Fly.png",
+    "local": "wiki-ext/alexs-mobs/fly.webp",
+    "width": 215,
+    "height": 223,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFly.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Hummingbird": {
+   "title": "Hummingbird",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Hummingbird",
+   "extract": "Hummingbirds are passive mobs that spawn in Jungles, Bamboo Jungles, Sparse Jungles, Flower Forests, Sunflower Plains, Meadow and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Jungle, Bamboo Jungle, Sparse Jungle, Flower Forest, Sunflower plains, Meadow, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Hummingbird_1.png",
+    "local": "wiki-ext/alexs-mobs/hummingbird.webp",
+    "width": 264,
+    "height": 303,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHummingbird_1.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Orca": {
+   "title": "Orca",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Orca",
+   "extract": "Orcas (also known as Killer Whales) are neutral mobs that spawn underwater in Cold Ocean, Deep Cold Ocean, Frozen Ocean and Deep Frozen Ocean biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "60"
+    },
+    {
+     "label": "Apparition",
+     "value": "Cold Ocean, Deep Cold Ocean, Frozen ocean, Deep Frozen Ocean"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Orca_0.png",
+    "local": "wiki-ext/alexs-mobs/orca.webp",
+    "width": 720,
+    "height": 454,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AOrca_0.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Sunbird": {
+   "title": "Sunbird",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Sunbird",
+   "extract": "Sunbirds are defensive mobs that can be found rarely in Stony Peaks, Jagged Peaks, Frozen Peak and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Dégâts",
+     "value": "1 (Undead Smite)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Stony Peaks, Jagged Peaks, Frozen Peaks, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Sunbird.png",
+    "local": "wiki-ext/alexs-mobs/sunbird.webp",
+    "width": 720,
+    "height": 553,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASunbird.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Gorilla": {
+   "title": "Gorilla",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Gorilla",
+   "extract": "Gorillas are neutral mobs that can be found in Jungle and Sparse Jungle biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 (Standard), 50 (Silverback)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Jungle, Sparse Jungle"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Gorilla.png",
+    "local": "wiki-ext/alexs-mobs/gorilla.webp",
+    "width": 638,
+    "height": 708,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGorilla.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crimson Mosquito": {
+   "title": "Crimson Mosquito",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crimson_Mosquito",
+   "extract": "Crimson Mosquitoes are placatable mobs that can be found in Crimson Forest biomes or if a Fly is in The Nether for too long.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "Crimson Forest, When a Fly is in The Nether for too long."
+    },
+    {
+     "label": "Butin",
+     "value": "Crimson Mosquito Proboscises, Blood Sacs (Only after attacking something)"
+    }
+   ],
+   "image": {
+    "file": "File:Crimson_Mosquito.png",
+    "local": "wiki-ext/alexs-mobs/crimsonmosquito.webp",
+    "width": 720,
+    "height": 563,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrimson_Mosquito.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rattlesnake": {
+   "title": "Rattlesnake",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rattlesnake",
+   "extract": "Rattlesnakes are defensive mobs that can be found in Desert, Badlands, Eroded Badlands and Wooded Badlands biomes.",
+   "facts": [
+    {
+     "label": "Dégâts",
+     "value": "11 (Normal)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Desert, Badlands, Eroded Badlands, Wooded Badlands"
+    },
+    {
+     "label": "Butin",
+     "value": "Rattlesnake Rattles"
+    }
+   ],
+   "image": {
+    "file": "File:Rattlesnake.png",
+    "local": "wiki-ext/alexs-mobs/rattlesnake.webp",
+    "width": 655,
+    "height": 369,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARattlesnake.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Endergrade": {
+   "title": "Endergrade",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Endergrade",
+   "extract": "Endergrades are passive mobs that spawn in all biomes of The End (except the main island).",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Apparition",
+     "value": "End Highlands, End Midlands, End Barrens, Small End Islands"
+    },
+    {
+     "label": "Butin",
+     "value": "Saddles (If worn)"
+    }
+   ],
+   "image": {
+    "file": "File:Endergrade.png",
+    "local": "wiki-ext/alexs-mobs/endergrade.webp",
+    "width": 720,
+    "height": 596,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEndergrade.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Hammerhead Shark": {
+   "title": "Hammerhead Shark",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Hammerhead_Shark",
+   "extract": "Hammerhead Sharks are placatable mobs that spawn underwater in Warm Ocean biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30"
+    },
+    {
+     "label": "Apparition",
+     "value": "Warm Ocean"
+    },
+    {
+     "label": "Butin",
+     "value": "Shark Teeth (Randomly drops when attacking a mob)"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Hammerhead_Shark.png",
+    "local": "wiki-ext/alexs-mobs/hammerheadshark.webp",
+    "width": 720,
+    "height": 509,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AHammerhead_Shark.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Lobster": {
+   "title": "Lobster",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Lobster",
+   "extract": "Lobsters are neutral mobs that can be found underwater in Beach biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Beach"
+    },
+    {
+     "label": "Butin",
+     "value": "Lobster Tails and Cooked Lobster Tails (If Killed While On Fire)"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Lobster.png",
+    "local": "wiki-ext/alexs-mobs/lobster.webp",
+    "width": 538,
+    "height": 303,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALobster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Komodo Dragon": {
+   "title": "Komodo Dragon",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Komodo_Dragon",
+   "extract": "Komodo Dragons are placatable mobs that can be found in Sparse Jungle biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 ( x 15)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Sparse Jungle"
+    },
+    {
+     "label": "Butin",
+     "value": "Komodo Dragon Spit, (randomly drips while still alive)"
+    },
+    {
+     "label": "Type",
+     "value": "UNCOMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Komodo_Dragon.png",
+    "local": "wiki-ext/alexs-mobs/komododragon.webp",
+    "width": 720,
+    "height": 351,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKomodo_Dragon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Capuchin Monkey": {
+   "title": "Capuchin Monkey",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Capuchin_Monkey",
+   "extract": "Capuchin Monkeys are neutral mobs that can be found in Jungle and Mangrove Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "Jungle, Sparse Jungle, Mangrove Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Capuchin_Monkey.png",
+    "local": "wiki-ext/alexs-mobs/capuchinmonkey.webp",
+    "width": 447,
+    "height": 351,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACapuchin_Monkey.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cave Centipede": {
+   "title": "Cave Centipede",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cave_Centipede",
+   "extract": "Cave Centipedes are placatable mobs that can be found in caves beneath y-level 0 under any biome except Mushroom Fields, Deep Dark and oceans.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "35 ( x 17.5)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Caves"
+    },
+    {
+     "label": "Butin",
+     "value": "Cave Centipede Legs"
+    }
+   ],
+   "image": {
+    "file": "File:Cave_Centipede.png",
+    "local": "wiki-ext/alexs-mobs/cavecentipede.webp",
+    "width": 720,
+    "height": 421,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACave_Centipede.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Warped Toad": {
+   "title": "Warped Toad",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Warped_Toad",
+   "extract": "Warped Toads are neutral mobs that can be found in Warped Forest biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30"
+    },
+    {
+     "label": "Apparition",
+     "value": "Warped Forest"
+    },
+    {
+     "label": "Butin",
+     "value": "Nether Wart and, Shroomlight"
+    },
+    {
+     "label": "Type",
+     "value": "UNCOMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Warped_Toad.png",
+    "local": "wiki-ext/alexs-mobs/warpedtoad.webp",
+    "width": 720,
+    "height": 592,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AWarped_Toad.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Moose": {
+   "title": "Moose",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Moose",
+   "extract": "Moose are neutral mobs that can be found in Snowy Plains, Snowy Taiga, Grove and Ice Spikes biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "55"
+    },
+    {
+     "label": "Apparition",
+     "value": "Snowy Plains, Ice Spikes, Snowy Taiga, Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Raw Moose Ribs,, Cooked Moose Ribs (If Killed While On Fire) and, Moose Antlers (Drops Every 7 to 10 Days While Still Alive)"
+    },
+    {
+     "label": "Type",
+     "value": "UNCOMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Antlered_Moose.png",
+    "local": "wiki-ext/alexs-mobs/moose.webp",
+    "width": 720,
+    "height": 648,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAntlered_Moose.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mimicube": {
+   "title": "Mimicube",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mimicube",
+   "extract": "Mimicubes are hostile mobs that can be found in End Cities.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 ( x15)"
+    },
+    {
+     "label": "Apparition",
+     "value": "End City"
+    },
+    {
+     "label": "Butin",
+     "value": "Mimicream"
+    }
+   ],
+   "image": {
+    "file": "File:Mimicube.png",
+    "local": "wiki-ext/alexs-mobs/mimicube.webp",
+    "width": 603,
+    "height": 625,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMimicube.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Raccoon": {
+   "title": "Raccoon",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Raccoon",
+   "extract": "Raccoons are neutral mobs that can be found in Plains, Forest, Birch Forest, Taiga, Meadow and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Plains, Sunflower Plains, Snowy Plains, Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Taiga, Old Growth Pine Taiga, Old Growth Spruce Taiga, Meadow, Cherr"
+    },
+    {
+     "label": "Butin",
+     "value": "Raccoon Tails, Carpets (If worn)"
+    }
+   ],
+   "image": {
+    "file": "File:Raccoon.png",
+    "local": "wiki-ext/alexs-mobs/raccoon.webp",
+    "width": 627,
+    "height": 409,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARaccoon.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Blobfish (mob)": {
+   "title": "Blobfish (mob)",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Blobfish_(mob)",
+   "extract": "Blobfish are passive mobs that spawn underwater below y-level 25 in Deep Ocean biomes.",
+   "facts": [],
+   "image": {
+    "file": "File:Blobfish_Mob.png",
+    "local": "wiki-ext/alexs-mobs/blobfishmob.webp",
+    "width": 442,
+    "height": 355,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlobfish_Mob.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Seal": {
+   "title": "Seal",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Seal",
+   "extract": "Seals are passive mobs that can be found in Beach, Stony Shore, Cold Ocean and Frozen Ocean biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "Beach, Stony Shore, Snowy Beach, Cold Ocean, Deep Cold Ocean, Frozen Ocean"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Seal.png",
+    "local": "wiki-ext/alexs-mobs/seal.webp",
+    "width": 720,
+    "height": 457,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASeal.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cockroach": {
+   "title": "Cockroach",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cockroach",
+   "extract": "Cockroaches are passive mobs that can be found in Caves at a light level of 0 under any biome except Mushroom Fields, Deep Dark and Oceans, but can also spawn if a Cockroach Ootheca is thrown.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Caves,, When a Cockroach Ootheca is thrown."
+    },
+    {
+     "label": "Butin",
+     "value": "Cockroach Wing Fragments, Cockroach Ootheca (Randomly lays while alive), Maracas (If killed while using them), Sombreros (If worn upon death)"
+    }
+   ],
+   "image": {
+    "file": "File:Cockroach.png",
+    "local": "wiki-ext/alexs-mobs/cockroach.webp",
+    "width": 524,
+    "height": 250,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACockroach.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Shoebill": {
+   "title": "Shoebill",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Shoebill",
+   "extract": "Shoebills are passive ambient mobs that can be found in Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Shoebill.png",
+    "local": "wiki-ext/alexs-mobs/shoebill.webp",
+    "width": 532,
+    "height": 789,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AShoebill.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Elephant": {
+   "title": "Elephant",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Elephant",
+   "extract": "Elephants are neutral mobs that can be found in Savanna, Savanna Plateau and Windswept Savanna biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "85 ( x42.5 Standard), 110 ( x 55 Leader)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Savanna, Savanna Plateau, Windswept Savanna, When a Wandering Trader spawns in a hot biome."
+    },
+    {
+     "label": "Butin",
+     "value": "Carpets (If worn), Chests (If worn)"
+    }
+   ],
+   "image": {
+    "file": "File:Female_Elephant.png",
+    "local": "wiki-ext/alexs-mobs/elephant.webp",
+    "width": 720,
+    "height": 837,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFemale_Elephant.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Soul Vulture": {
+   "title": "Soul Vulture",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Soul_Vulture",
+   "extract": "Soul Vultures are placatable mobs that can be found near the Fossils of Soul Sand Valleys.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "12"
+    },
+    {
+     "label": "Apparition",
+     "value": "Bone Fossils in Soul Sand Valleys"
+    },
+    {
+     "label": "Butin",
+     "value": "Bones, Coal, Soul Hearts (Only if they have used their soulsteal ability five times)"
+    }
+   ],
+   "image": {
+    "file": "File:Soul_Vulture.png",
+    "local": "wiki-ext/alexs-mobs/soulvulture.webp",
+    "width": 720,
+    "height": 483,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASoul_Vulture.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Snow Leopard": {
+   "title": "Snow Leopard",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Snow_Leopard",
+   "extract": "Snow Leopards are neutral mobs that can be found in Snowy Plains, Snowy Taiga, Frozen River, Frozen Ocean, Snowy Slopes, Jagged Peaks and Frozen Peak biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Snowy Plains, Ice Spikes, Snowy Taiga, Frozen Ocean, Deep Frozen Ocean, Frozen River, Grove, Snowy Slopes, Jagged Peaks, Frozen Peaks"
+    },
+    {
+     "label": "Santé",
+     "value": "30"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Snow_Leopard.png",
+    "local": "wiki-ext/alexs-mobs/snowleopard.webp",
+    "width": 720,
+    "height": 433,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASnow_Leopard.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Spectre": {
+   "title": "Spectre",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Spectre",
+   "extract": "Spectres are passive mobs that spawn in all biomes of The End (except the main island).",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50"
+    },
+    {
+     "label": "Apparition",
+     "value": "End Highlands, End Midlands, End Barrens, Small End Islands"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Spectre.png",
+    "local": "wiki-ext/alexs-mobs/spectre.webp",
+    "width": 720,
+    "height": 537,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASpectre.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Crow": {
+   "title": "Crow",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Crow",
+   "extract": "Crows are passive mobs that spawn in Plains, Forest, Birch Forest, Taiga, Dark Forest, Meadow, Grove and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Plains, Sunflower Plains, Snowy Plains, Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Taiga, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    }
+   ],
+   "image": {
+    "file": "File:Crow.png",
+    "local": "wiki-ext/alexs-mobs/crow.webp",
+    "width": 581,
+    "height": 583,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACrow.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mungus": {
+   "title": "Mungus",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mungus",
+   "extract": "Mungi are passive mobs that spawn in Mushroom Fields.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "15"
+    },
+    {
+     "label": "Apparition",
+     "value": "Mushroom Fields"
+    },
+    {
+     "label": "Butin",
+     "value": "Mungal Spores (Randomly sheds while alive)"
+    }
+   ],
+   "image": {
+    "file": "File:Mungus.png",
+    "local": "wiki-ext/alexs-mobs/mungus.webp",
+    "width": 415,
+    "height": 723,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMungus.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Guster": {
+   "title": "Guster",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Guster",
+   "extract": "Gusters are hostile mobs that spawn in Desert biomes during rain or thunderstorms.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "16"
+    },
+    {
+     "label": "Apparition",
+     "value": "Desert"
+    },
+    {
+     "label": "Butin",
+     "value": "Sand (Standard variant only), Red Sand (Red variant only),, Soul Sand (Soul variant only), Glass (If killed by fire), and Guster Eyes"
+    }
+   ],
+   "image": {
+    "file": "File:Guster.png",
+    "local": "wiki-ext/alexs-mobs/guster.webp",
+    "width": 720,
+    "height": 742,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGuster.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Warped Mosco": {
+   "title": "Warped Mosco",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Warped_Mosco",
+   "extract": "The Warped Mosco is a chief hostile mob that can be summoned using a Mungus and a Crimson Mosquito and also appears as a boss mob in the Valkyrian Skies X Create Modpack.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "100 ( x50)"
+    },
+    {
+     "label": "Apparition",
+     "value": "When a Crimson Mosquito drinks the blood of a Mungus coated in Warped Fungi."
+    },
+    {
+     "label": "Butin",
+     "value": "Hemolymph Sacs, Warped Muscle"
+    }
+   ],
+   "image": {
+    "file": "File:Warped_Mosco.png",
+    "local": "wiki-ext/alexs-mobs/warpedmosco.webp",
+    "width": 720,
+    "height": 936,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AWarped_Mosco.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Straddler": {
+   "title": "Straddler",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Straddler",
+   "extract": "Straddlers are hostile mobs that can be found in Basalt Delta biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "28"
+    },
+    {
+     "label": "Apparition",
+     "value": "Basalt Delta"
+    },
+    {
+     "label": "Butin",
+     "value": "Basalt and, Straddlite (rarely)"
+    }
+   ],
+   "image": {
+    "file": "File:Straddler.png",
+    "local": "wiki-ext/alexs-mobs/straddler.webp",
+    "width": 617,
+    "height": 893,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStraddler.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Stradpole": {
+   "title": "Stradpole",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Stradpole",
+   "extract": "Stradpoles are passive mobs that can be found in the Deltas of the Basalt Delta biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Delta"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Stradpole.png",
+    "local": "wiki-ext/alexs-mobs/stradpole.webp",
+    "width": 720,
+    "height": 603,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AStradpole.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Emu": {
+   "title": "Emu",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Emu",
+   "extract": "Emus are neutral mobs that can be found in Badlands, Eroded Badlands, Wooded Badlands, Savanna, Savanna Plateau and Windswept Savanna biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Apparition",
+     "value": "Badlands, Eroded Badlands, Wooded Badlands, Savanna, Savanna Plateau, Windswept Savanna"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers,, Emu Feathers, and Emu Eggs (Drops Randomly While Still Alive)"
+    }
+   ],
+   "image": {
+    "file": "File:Emu_1.png",
+    "local": "wiki-ext/alexs-mobs/emu.webp",
+    "width": 588,
+    "height": 753,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEmu_1.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Platypus": {
+   "title": "Platypus",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Platypus",
+   "extract": "Platypuses are defensive mobs that spawn rarely in Rivers.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "River"
+    },
+    {
+     "label": "Butin",
+     "value": "Fedoras (If worn)"
+    }
+   ],
+   "image": {
+    "file": "File:Platypus.png",
+    "local": "wiki-ext/alexs-mobs/platypus.webp",
+    "width": 499,
+    "height": 334,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3APlatypus.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Dropbear": {
+   "title": "Dropbear",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Dropbear",
+   "extract": "Dropbears are hostile mobs that can be found in Nether Waste biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "22 ( x11)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Nether Wastes"
+    },
+    {
+     "label": "Butin",
+     "value": "Dropbear Claws"
+    }
+   ],
+   "image": {
+    "file": "File:Dropbear.png",
+    "local": "wiki-ext/alexs-mobs/dropbear.webp",
+    "width": 720,
+    "height": 733,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ADropbear.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tasmanian Devil": {
+   "title": "Tasmanian Devil",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tasmanian_Devil",
+   "extract": "Tasmanian Devils are neutral mobs that can be found in Forest, Birch Forest, Dark Forest, and Dappled Forest biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Dark Forest"
+    },
+    {
+     "label": "Santé",
+     "value": "14"
+    },
+    {
+     "label": "Dégâts",
+     "value": "2 (Normal)"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Tasmanian_Devil.png",
+    "local": "wiki-ext/alexs-mobs/tasmaniandevil.webp",
+    "width": 489,
+    "height": 386,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATasmanian_Devil.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Kangaroo": {
+   "title": "Kangaroo",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Kangaroo",
+   "extract": "Kangaroos are neutral mobs that can be found in Badlands, Eroded badlands, Wooded Badlands, Savanna, Savanna Plateau and Windswept Savanna biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "22"
+    },
+    {
+     "label": "Apparition",
+     "value": "Badlands, Eroded Badlands, Wooded Badlands, Savanna, Savanna Plateau, Windswept Savanna"
+    },
+    {
+     "label": "Butin",
+     "value": "Kangaroo Meat,, Cooked Kangaroo Meat (If, Killed While On Fire), and Kangaroo Hide"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Kangaroo.png",
+    "local": "wiki-ext/alexs-mobs/kangaroo.webp",
+    "width": 720,
+    "height": 527,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AKangaroo.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cachalot Whale": {
+   "title": "Cachalot Whale",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cachalot_Whale",
+   "extract": "Cachalot Whales (also known as Sperm Whales) are neutral mobs that spawn underwater in Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Lukewarm Ocean and Deep Lukewarm Ocean biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "160 ( x 80 Standard), 230 ( x 115 Albino)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Lukewarm Ocean, Beach, Stony Shore, Snowy Beach"
+    },
+    {
+     "label": "Butin",
+     "value": "Cachalot Whale Teeth (Upon attacking Squid)"
+    }
+   ],
+   "image": {
+    "file": "File:Cachalot_Whale.png",
+    "local": "wiki-ext/alexs-mobs/cachalotwhale.webp",
+    "width": 720,
+    "height": 413,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACachalot_Whale.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Leafcutter Ant": {
+   "title": "Leafcutter Ant",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Leafcutter_Ant",
+   "extract": "Leafcutter Ants are neutral mobs that can be found within Leafcutter Anthills in Jungles.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "8 (Worker), 36 ( x18) (Queen)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Leafcutter Anthill"
+    },
+    {
+     "label": "Butin",
+     "value": "Leafcutter Ant Pupae (Queens only)"
+    }
+   ],
+   "image": {
+    "file": "File:Leafcutter_Ant.png",
+    "local": "wiki-ext/alexs-mobs/leafcutterant.webp",
+    "width": 444,
+    "height": 305,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALeafcutter_Ant.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Enderiophage": {
+   "title": "Enderiophage",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Enderiophage",
+   "extract": "Enderiophages are defensive mobs that spawn in End Midlands.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Apparition",
+     "value": "End Midlands"
+    },
+    {
+     "label": "Butin",
+     "value": "Capsid"
+    }
+   ],
+   "image": {
+    "file": "File:Enderiophage.png",
+    "local": "wiki-ext/alexs-mobs/enderiophage.webp",
+    "width": 671,
+    "height": 725,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AEnderiophage.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bald Eagle": {
+   "title": "Bald Eagle",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bald_Eagle",
+   "extract": "Bald Eagles are neutral mobs that spawn in Windswept Forest and Grove biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "16"
+    },
+    {
+     "label": "Apparition",
+     "value": "Windswept Forest, Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    }
+   ],
+   "image": {
+    "file": "File:Bald_Eagle.png",
+    "local": "wiki-ext/alexs-mobs/baldeagle.webp",
+    "width": 455,
+    "height": 393,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABald_Eagle.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tiger": {
+   "title": "Tiger",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tiger",
+   "extract": "Tigers are placatable mobs that can be found in Bamboo Jungle and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "50 ( x 25)"
+    },
+    {
+     "label": "Dégâts",
+     "value": "6 (Normal)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Bamboo Jungle, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Tiger.png",
+    "local": "wiki-ext/alexs-mobs/tiger.webp",
+    "width": 689,
+    "height": 724,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATiger.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tarantula Hawk": {
+   "title": "Tarantula Hawk",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tarantula_Hawk",
+   "extract": "Tarantula Hawks (also known as Tarantula Hawk Wasps) are neutral mobs that can be found in Desert biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "18"
+    },
+    {
+     "label": "Apparition",
+     "value": "Desert"
+    },
+    {
+     "label": "Butin",
+     "value": "Tattered Tarantula Hawk Wings"
+    }
+   ],
+   "image": {
+    "file": "File:Tarantula_Hawk.png",
+    "local": "wiki-ext/alexs-mobs/tarantulahawk.webp",
+    "width": 720,
+    "height": 670,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATarantula_Hawk.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Void Worm": {
+   "title": "Void Worm",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Void_Worm",
+   "extract": "The Void Worm is a boss mob that can be summoned using a Mysterious Worm.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "160 ( x80)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Throwing a Mysterious Worm into the void of The End."
+    },
+    {
+     "label": "Butin",
+     "value": "Void Worm Mandibles, Void Worm Eyes"
+    }
+   ],
+   "image": {
+    "file": "File:Void_Worm.png",
+    "local": "wiki-ext/alexs-mobs/voidworm.webp",
+    "width": 720,
+    "height": 479,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AVoid_Worm.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Frilled Shark": {
+   "title": "Frilled Shark",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Frilled_Shark",
+   "extract": "Frilled Sharks are neutral mobs that spawn underwater below y-level 25 in Deep Ocean biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Apparition",
+     "value": "Deep Ocean, Deep Cold ocean, Deep Frozen Ocean, Deep Lukewarm Ocean"
+    },
+    {
+     "label": "Butin",
+     "value": "Serrated Shark Teeth (If, attacking a Squid or Glow Squid)"
+    }
+   ],
+   "image": {
+    "file": "File:Frilled_Shark.png",
+    "local": "wiki-ext/alexs-mobs/frilledshark.webp",
+    "width": 720,
+    "height": 497,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFrilled_Shark.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mimic Octopus": {
+   "title": "Mimic Octopus",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mimic_Octopus",
+   "extract": "Mimic Octopuses are passive mobs that spawn in Warm Ocean biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "16"
+    },
+    {
+     "label": "Apparition",
+     "value": "Warm Ocean"
+    },
+    {
+     "label": "Butin",
+     "value": "Ink Sacs"
+    }
+   ],
+   "image": {
+    "file": "File:Mimic_Octopus.png",
+    "local": "wiki-ext/alexs-mobs/mimicoctopus.webp",
+    "width": 720,
+    "height": 455,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMimic_Octopus.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Seagull": {
+   "title": "Seagull",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Seagull",
+   "extract": "Seagulls are passive mobs that spawn in Beach and Stony Shore biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Beach, Stony Shore, Snowy Beach"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    }
+   ],
+   "image": {
+    "file": "File:Seagull.png",
+    "local": "wiki-ext/alexs-mobs/seagull.webp",
+    "width": 384,
+    "height": 338,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASeagull.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Froststalker": {
+   "title": "Froststalker",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Froststalker",
+   "extract": "Froststalkers are placatable mobs that can be found in Ice Spikes and Frozen Peak biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "24"
+    },
+    {
+     "label": "Apparition",
+     "value": "Ice Peaks, Frozen Peaks"
+    },
+    {
+     "label": "Butin",
+     "value": "Ice (If Killed While Spikey),, Packed Ice (If Killed While Spikey),, Blue Ice (If Killed While Spikey) and Froststalker Horns"
+    },
+    {
+     "label": "Type",
+     "value": "RARE"
+    }
+   ],
+   "image": {
+    "file": "File:Spiked_Froststalker.png",
+    "local": "wiki-ext/alexs-mobs/froststalker.webp",
+    "width": 720,
+    "height": 650,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASpiked_Froststalker.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Tusklin": {
+   "title": "Tusklin",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Tusklin",
+   "extract": "Tusklins are placatable mobs that can be found in Snowy Plains and Ice Spikes biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40 ( x20)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Snowy Plains, Ice Spikes"
+    },
+    {
+     "label": "Butin",
+     "value": "Raw Porkchops, Cooked Porkchops (If killed while on fire), Snowballs"
+    }
+   ],
+   "image": {
+    "file": "File:Tusklin.png",
+    "local": "wiki-ext/alexs-mobs/tusklin.webp",
+    "width": 720,
+    "height": 539,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATusklin.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Laviathan": {
+   "title": "Laviathan",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Laviathan",
+   "extract": "Laviathans are passive mobs that can be found in the Nether's lava seas.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "60 ( x30)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Lava Sea"
+    },
+    {
+     "label": "Butin",
+     "value": "Blackstone, Magma Blocks (Standard variant only), Obsidian (Obsidian variant only), Straddlite Saddles (If worn), Straddlite Tack (If worn)"
+    }
+   ],
+   "image": {
+    "file": "File:Laviathan.png",
+    "local": "wiki-ext/alexs-mobs/laviathan.webp",
+    "width": 720,
+    "height": 388,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ALaviathan.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cosmaw": {
+   "title": "Cosmaw",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cosmaw",
+   "extract": "Cosmaws are rare neutral mobs that spawn rarely in End Highlands, End Midlands and End Barrens.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Apparition",
+     "value": "End Highlands, End Midlands, End Barrens"
+    },
+    {
+     "label": "Butin",
+     "value": "Chorus Fruit (Rarely)"
+    }
+   ],
+   "image": {
+    "file": "File:Cosmaw.png",
+    "local": "wiki-ext/alexs-mobs/cosmaw.webp",
+    "width": 720,
+    "height": 630,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACosmaw.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Toucan": {
+   "title": "Toucan",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Toucan",
+   "extract": "Toucans are passive mobs that spawn in Jungle, Bamboo Jungle and Sparse Jungle biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Jungle, Bamboo Jungle, Sparse Jungle"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    }
+   ],
+   "image": {
+    "file": "File:Toucan_1.png",
+    "local": "wiki-ext/alexs-mobs/toucan.webp",
+    "width": 351,
+    "height": 242,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AToucan_1.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Maned Wolf": {
+   "title": "Maned Wolf",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Maned_Wolf",
+   "extract": "Maned Wolves are passive mobs that spawn rarely in Savanna, Savanna Plateau and Windswept Savanna biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "16"
+    },
+    {
+     "label": "Apparition",
+     "value": "Savanna, Savanna Plateau, Windswept Savanna"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Maned_Wolf.png",
+    "local": "wiki-ext/alexs-mobs/manedwolf.webp",
+    "width": 660,
+    "height": 694,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AManed_Wolf.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Anaconda": {
+   "title": "Anaconda",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Anaconda",
+   "extract": "Anacondas are placatable mobs that can be found in Swamp and Mangrove Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40 ( x 20)"
+    },
+    {
+     "label": "Dégâts",
+     "value": "4 (Normal)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Swamp, Mangrove Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Shed Snake Skin (Drops after eating 3 large mobs)"
+    }
+   ],
+   "image": {
+    "file": "File:Green_Anaconda.png",
+    "local": "wiki-ext/alexs-mobs/anaconda.webp",
+    "width": 693,
+    "height": 377,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGreen_Anaconda.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Anteater": {
+   "title": "Anteater",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Anteater",
+   "extract": "Anteaters are neutral mobs that can be found in Jungle and Sparse Jungle biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Dégâts",
+     "value": "6 (Normal)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Jungle, Sparse Jungle"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Anteater.png",
+    "local": "wiki-ext/alexs-mobs/anteater.webp",
+    "width": 720,
+    "height": 513,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AAnteater.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rocky Roller": {
+   "title": "Rocky Roller",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rocky_Roller",
+   "extract": "Rocky Rollers are hostile mobs that can be found rarely in Dripstone Cave biomes at a light level of 0.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "Dripstone Caves"
+    },
+    {
+     "label": "Butin",
+     "value": "Tuff,, Pointed Dripstone and, Rocky Shells"
+    }
+   ],
+   "image": {
+    "file": "File:Rocky_Roller.png",
+    "local": "wiki-ext/alexs-mobs/rockyroller.webp",
+    "width": 627,
+    "height": 643,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARocky_Roller.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Flutter": {
+   "title": "Flutter",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Flutter",
+   "extract": "Flutters are passive mobs that can be found in Lush Cave biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Lush Caves"
+    },
+    {
+     "label": "Butin",
+     "value": "Spore Blossoms"
+    }
+   ],
+   "image": {
+    "file": "File:Flutter.png",
+    "local": "wiki-ext/alexs-mobs/flutter.webp",
+    "width": 332,
+    "height": 403,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFlutter.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Gelada Monkey": {
+   "title": "Gelada Monkey",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Gelada_Monkey",
+   "extract": "Gelada Monkeys (also known as Gelada Baboons) are neutral mobs that can be found in Meadow biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "18"
+    },
+    {
+     "label": "Apparition",
+     "value": "Meadow"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Gelada_Monkey.png",
+    "local": "wiki-ext/alexs-mobs/geladamonkey.webp",
+    "width": 720,
+    "height": 394,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGelada_Monkey.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Jerboa": {
+   "title": "Jerboa",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Jerboa",
+   "extract": "Jerboas are passive mobs that spawn in Desert biomes during the night.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Desert at night."
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Jerboa.png",
+    "local": "wiki-ext/alexs-mobs/jerboa.webp",
+    "width": 356,
+    "height": 320,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AJerboa.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Terrapin": {
+   "title": "Terrapin",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Terrapin",
+   "extract": "Terrapin (also known as River Turtles) are passive mobs that spawn in Rivers.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "River"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Terrapin.png",
+    "local": "wiki-ext/alexs-mobs/terrapin.webp",
+    "width": 427,
+    "height": 309,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATerrapin.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Comb Jelly": {
+   "title": "Comb Jelly",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Comb_Jelly",
+   "extract": "Comb Jellies are passive mobs that spawn in Frozen Ocean biomes during the night.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "At night: Frozen Ocean, Deep Frozen Ocean"
+    },
+    {
+     "label": "Butin",
+     "value": "Rainbow Jelly"
+    }
+   ],
+   "image": {
+    "file": "File:Blue_Comb_Jelly.png",
+    "local": "wiki-ext/alexs-mobs/combjelly.webp",
+    "width": 329,
+    "height": 499,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlue_Comb_Jelly.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Cosmic Cod (mob)": {
+   "title": "Cosmic Cod (mob)",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Cosmic_Cod_(mob)",
+   "extract": "Cosmic Cod are passive mobs that spawn in all biomes of The End (including the main island).",
+   "facts": [],
+   "image": {
+    "file": "File:Cosmic_Cod_Mob.png",
+    "local": "wiki-ext/alexs-mobs/cosmiccodmob.webp",
+    "width": 428,
+    "height": 301,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACosmic_Cod_Mob.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bunfungus": {
+   "title": "Bunfungus",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bunfungus",
+   "extract": "Bunfungus are rare neutral mobs that spawn rarely in Mushroom Fields or if a Rabbit is fed Mungal Spores.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "80 ( x 40)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Mushroom Fields, When a Rabbit is fed Mungal Spores."
+    },
+    {
+     "label": "Butin",
+     "value": "Red Mushrooms"
+    }
+   ],
+   "image": {
+    "file": "File:Bunfungus.png",
+    "local": "wiki-ext/alexs-mobs/bunfungus.webp",
+    "width": 666,
+    "height": 939,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABunfungus.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Bison": {
+   "title": "Bison",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Bison",
+   "extract": "Bison are neutral mobs that can be found in Plains, Sunflower Plains, Meadows, Snowy Plains and Ice Spikes biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "40 ( x 20)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Plains, Sunflower Plains, Meadow, Snowy Plains, Ice Spikes"
+    },
+    {
+     "label": "Butin",
+     "value": "Raw Beef, Steak (If killed while on fire), Bison Fur (If sheared or upon death)"
+    }
+   ],
+   "image": {
+    "file": "File:Bison.png",
+    "local": "wiki-ext/alexs-mobs/bison.webp",
+    "width": 720,
+    "height": 710,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABison.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Giant Squid": {
+   "title": "Giant Squid",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Giant_Squid",
+   "extract": "Giant Squid are neutral mobs that spawn rarely underwater below y-level 25 in Deep Ocean biomes except Lukewarm and Frozen or if a Squid is struck by lightning.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "38"
+    },
+    {
+     "label": "Apparition",
+     "value": "Ocean, Deep Ocean, Cold Ocean, Deep Cold Ocean, Warm Ocean, When a Squid is Struck by lightning"
+    },
+    {
+     "label": "Butin",
+     "value": "Ink Sacs, Lost Tentacles (If killed by a Cachalot Whale)"
+    },
+    {
+     "label": "Type",
+     "value": "VERY RARE"
+    }
+   ],
+   "image": {
+    "file": "File:Giant_Squid.png",
+    "local": "wiki-ext/alexs-mobs/giantsquid.webp",
+    "width": 720,
+    "height": 385,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AGiant_Squid.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Sea Bear": {
+   "title": "Sea Bear",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Sea_Bear",
+   "extract": "Sea Bears are placatable joke mobs that can be summoned using Super Secret Settings.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "200 ( x 100)"
+    },
+    {
+     "label": "Apparition",
+     "value": "When a player wears a Sombrero in an Ocean, Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Lukewarm Ocean, Deep Lukewarm ocean and Warm Ocean."
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Sea_Bear.png",
+    "local": "wiki-ext/alexs-mobs/seabear.webp",
+    "width": 720,
+    "height": 783,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASea_Bear.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Devil's Hole Pupfish": {
+   "title": "Devil's Hole Pupfish",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Devil's_Hole_Pupfish",
+   "extract": "Devil's Hole Pupfish are passive mobs that spawn underwater in the devil's hole chunk.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Devil's hole chunk"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Devils_Hole_Pupfish.png",
+    "local": "wiki-ext/alexs-mobs/devilsholepupfish.webp",
+    "width": 178,
+    "height": 183,
+    "kind": "wiki",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ADevils_Hole_Pupfish.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Catfish": {
+   "title": "Catfish",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Catfish",
+   "extract": "Catfish are passive mobs that spawn underwater in River and Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10 ( Small), 20 ( x 10 Medium), 30 ( x 15 Large)"
+    },
+    {
+     "label": "Apparition",
+     "value": "River, Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Raw Catfish, Cooked Catfish (If killed while on fire)"
+    }
+   ],
+   "image": {
+    "file": "File:Small_Catfish.png",
+    "local": "wiki-ext/alexs-mobs/catfish.webp",
+    "width": 636,
+    "height": 514,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASmall_Catfish.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Flying Fish (mob)": {
+   "title": "Flying Fish (mob)",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Flying_Fish_(mob)",
+   "extract": "Flying Fish are passive mobs that spawn in Ocean and Lukewarm Ocean biomes.",
+   "facts": [],
+   "image": {
+    "file": "File:Flying_Fish.png",
+    "local": "wiki-ext/alexs-mobs/flyingfishmob.webp",
+    "width": 343,
+    "height": 287,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFlying_Fish.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Skelewag": {
+   "title": "Skelewag",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Skelewag",
+   "extract": "Skelewags, also known as Skeleton Swordfishes, are placatable mobs that can be found near underwater Shipwrecks.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "24"
+    },
+    {
+     "label": "Apparition",
+     "value": "Shipwreck"
+    },
+    {
+     "label": "Butin",
+     "value": "Bones,, Fish Bones,, Skelewag Skulls (rarely), and Novelty Hats (very rarely)"
+    }
+   ],
+   "image": {
+    "file": "File:Skelewag.png",
+    "local": "wiki-ext/alexs-mobs/skelewag.webp",
+    "width": 720,
+    "height": 539,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASkelewag.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rain Frog": {
+   "title": "Rain Frog",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rain_Frog",
+   "extract": "Rain Frogs are passive mobs that spawn in Desert biomes during the rain or thunderstorms.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Desert during rain or thunderstorms."
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Cream_Rain_Frog.png",
+    "local": "wiki-ext/alexs-mobs/rainfrog.webp",
+    "width": 661,
+    "height": 608,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACream_Rain_Frog.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Potoo": {
+   "title": "Potoo",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Potoo",
+   "extract": "Potoos are passive mobs that spawn in Dark Forests.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Dark Forest"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    },
+    {
+     "label": "Type",
+     "value": "UNCOMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Potoo.png",
+    "local": "wiki-ext/alexs-mobs/potoo.webp",
+    "width": 389,
+    "height": 451,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3APotoo.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Mudskipper": {
+   "title": "Mudskipper",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Mudskipper",
+   "extract": "Mudskippers are passive mobs that can be found in Mangrove Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "12"
+    },
+    {
+     "label": "Apparition",
+     "value": "Mangrove Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Tropical Fish"
+    }
+   ],
+   "image": {
+    "file": "File:Mudskipper.png",
+    "local": "wiki-ext/alexs-mobs/mudskipper.webp",
+    "width": 466,
+    "height": 322,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMudskipper.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Rhinoceros": {
+   "title": "Rhinoceros",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Rhinoceros",
+   "extract": "Rhinoceros (also known as Rhinos) are defensive mobs that can be found in Savanna, Savanna Plateau and Windswept Savanna biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "60 ( x30)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Savanna, Savanna Plateau, Windswept Savanna"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Rhinoceros.png",
+    "local": "wiki-ext/alexs-mobs/rhinoceros.webp",
+    "width": 720,
+    "height": 621,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ARhinoceros.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Sugar Glider": {
+   "title": "Sugar Glider",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Sugar_Glider",
+   "extract": "Sugar Gliders are passive mobs that can be found in Birch Forest and Old Growth Birch Forest biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Birch Forest, Old Growth Birch Forest"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    },
+    {
+     "label": "Type",
+     "value": "COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Sugar_Glider.png",
+    "local": "wiki-ext/alexs-mobs/sugarglider.webp",
+    "width": 427,
+    "height": 306,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASugar_Glider.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Farseer": {
+   "title": "Farseer",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Farseer",
+   "extract": "Farseers are hostile mobs that can be found either inside or right outside the World Border in any dimension.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "70 ( x 35)"
+    },
+    {
+     "label": "Apparition",
+     "value": "World Border"
+    },
+    {
+     "label": "Butin",
+     "value": "Farseer Arms"
+    }
+   ],
+   "image": {
+    "file": "File:Farseer.png",
+    "local": "wiki-ext/alexs-mobs/farseer.webp",
+    "width": 720,
+    "height": 666,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AFarseer.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Skreecher": {
+   "title": "Skreecher",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Skreecher",
+   "extract": "Skreechers are hostile mobs that can be found rarely in Deep Dark biomes at a light level of 0.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Deep Dark"
+    },
+    {
+     "label": "Butin",
+     "value": "Skreecher Souls"
+    }
+   ],
+   "image": {
+    "file": "File:Skreecher.png",
+    "local": "wiki-ext/alexs-mobs/skreecher.webp",
+    "width": 443,
+    "height": 720,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASkreecher.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Murmur": {
+   "title": "Murmur",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Murmur",
+   "extract": "Murmurs are hostile mobs that spawn rarely at any y-level in Cherry Groves (both above ground and underground). In other biomes, they spawn underground beneath y-level -30.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "30 ( x 15)"
+    },
+    {
+     "label": "Apparition",
+     "value": "Caves, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Elastic Tendons, Red Wool, Unsettling Kimonos (Rarely)"
+    }
+   ],
+   "image": {
+    "file": "File:Murmur.png",
+    "local": "wiki-ext/alexs-mobs/murmur.webp",
+    "width": 720,
+    "height": 1353,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3AMurmur.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Skunk": {
+   "title": "Skunk",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Skunk",
+   "extract": "Skunks are defensive mobs that can be found in Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Taiga, Old Growth Pine Taiga and Old Growth Spruce Taiga, Dark Forest and Cherry Grove biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Taiga, Old Growth Pine Taiga, Old Growth Spruce Taiga, Dark Forest, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    },
+    {
+     "label": "Type",
+     "value": "VERY COMMON"
+    }
+   ],
+   "image": {
+    "file": "File:Skunk.png",
+    "local": "wiki-ext/alexs-mobs/skunk.webp",
+    "width": 544,
+    "height": 566,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ASkunk.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Banana Slug": {
+   "title": "Banana Slug",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Banana_Slug",
+   "extract": "Banana Slugs are passive mobs that can be found in Old Growth Taiga biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Old Growth Pine Taiga, Old Growth Spruce Taiga"
+    },
+    {
+     "label": "Butin",
+     "value": "Banana Slug Slime (Randomly drops while still alive or upon death)"
+    }
+   ],
+   "image": {
+    "file": "File:Banana_Slug_1.png",
+    "local": "wiki-ext/alexs-mobs/bananaslug.webp",
+    "width": 395,
+    "height": 217,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABanana_Slug_1.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Blue Jay": {
+   "title": "Blue Jay",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Blue_Jay",
+   "extract": "Blue Jays are passive mobs that spawn in Forest, Birch Forest, Dark Forest, Grove, Cherry Grove and Taiga biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "10"
+    },
+    {
+     "label": "Apparition",
+     "value": "Forest, Flower Forest, Bich Forest, Old Growth Birch Forest, Taiga, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Grove, Dark Forest, Cherry Grove"
+    },
+    {
+     "label": "Butin",
+     "value": "Feathers"
+    }
+   ],
+   "image": {
+    "file": "File:Blue_Jay.png",
+    "local": "wiki-ext/alexs-mobs/bluejay.webp",
+    "width": 352,
+    "height": 267,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ABlue_Jay.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Caiman": {
+   "title": "Caiman",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Caiman",
+   "extract": "Caimans are neutral mobs that can be found in Mangrove Swamp biomes.",
+   "facts": [
+    {
+     "label": "Santé",
+     "value": "20"
+    },
+    {
+     "label": "Apparition",
+     "value": "Mangrove Swamp"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Caiman.png",
+    "local": "wiki-ext/alexs-mobs/caiman.webp",
+    "width": 720,
+    "height": 330,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ACaiman.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  },
+  "Triops": {
+   "title": "Triops",
+   "url": "https://alexs-mobs-unofficial.fandom.com/wiki/Triops",
+   "extract": "Triops (also known as Tadpole Shrimps) are passive mobs that spawn underwater in Desert, Badlands, Eroded Badlands and Wooded Badlands biomes.",
+   "facts": [
+    {
+     "label": "Apparition",
+     "value": "Desert, Badlands, Eroded Badlands, Wooded Badlands"
+    },
+    {
+     "label": "Butin",
+     "value": "Nothing"
+    }
+   ],
+   "image": {
+    "file": "File:Triops.png",
+    "local": "wiki-ext/alexs-mobs/triops.webp",
+    "width": 493,
+    "height": 352,
+    "kind": "render",
+    "credit": "https://alexs-mobs-unofficial.fandom.com/wiki/File%3ATriops.png"
+   },
+   "fetchedAt": "2026-12-08T12:04:01.417Z"
+  }
+ },
+ "misses": {
+  "Bucket of Blobfish": "2026-12-08T12:03:52.113Z",
+  "Bucket of Frilled Shark": "2026-12-08T12:03:52.113Z",
+  "Bucket of Terrapin": "2026-12-08T12:03:52.113Z",
+  "Bucket of Comb Jelly": "2026-12-08T12:03:52.113Z",
+  "Bucket of Cosmic Cod": "2026-12-08T12:03:52.113Z",
+  "Bucket of Devil's Hole Pupfish": "2026-12-08T12:03:52.113Z",
+  "Bucket of Small Catfish": "2026-12-08T12:03:52.113Z",
+  "Bucket of Medium Catfish": "2026-12-08T12:03:52.113Z",
+  "Bucket of Flying Fish": "2026-12-08T12:03:52.113Z",
+  "Bucket of Mudskipper": "2026-12-08T12:03:52.113Z",
+  "Potion of Poison Resistance": "2026-12-08T12:03:52.113Z",
+  "Potion of Bug Pheromones": "2026-12-08T12:03:52.113Z",
+  "Potion of Soulsteal": "2026-12-08T12:03:52.113Z",
+  "Splash Potion of Knockback Resistance": "2026-12-08T12:03:52.113Z",
+  "Splash Potion of Poison Resistance": "2026-12-08T12:03:52.113Z",
+  "Splash Potion of Bug Pheromones": "2026-12-08T12:03:52.113Z",
+  "Splash Potion of Soulsteal": "2026-12-08T12:03:52.113Z",
+  "Arrow of Knockback Resistance": "2026-12-08T12:03:52.113Z",
+  "Arrow of Poison Resistance": "2026-12-08T12:03:52.113Z",
+  "Arrow of Bug Pheromones": "2026-12-08T12:03:52.113Z",
+  "Lingering Potion of Knockback Resistance": "2026-12-08T12:03:52.113Z",
+  "Lingering Potion of Poison Resistance": "2026-12-08T12:03:52.113Z",
+  "Lingering Potion of Bug Pheromones": "2026-12-08T12:03:52.113Z",
+  "Lingering Potion of Soulsteal": "2026-12-08T12:03:52.113Z",
+  "Potion of Lava Vision": "2026-12-08T12:03:52.113Z",
+  "Splash Potion of Lava Vision": "2026-12-08T12:03:52.113Z",
+  "Arrow of Lava Vision": "2026-12-08T12:03:52.113Z",
+  "Lingering Potion of Lava Vision": "2026-12-08T12:03:52.113Z",
+  "Potion of Clinging": "2026-12-08T12:03:52.113Z",
+  "Splash Potion of Clinging": "2026-12-08T12:03:52.113Z",
+  "Lingering Potion of Clinging": "2026-12-08T12:03:52.113Z"
+ }
+}
