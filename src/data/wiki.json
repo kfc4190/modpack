@@ -2,394 +2,6 @@
   "entries": [
     {
       "kind": "mod",
-      "slug": "apollyon",
-      "title": "Apollyon",
-      "modId": "apollyon",
-      "modName": "Apollyon",
-      "modSlug": "apollyon",
-      "description": "A horror mod designed to add a dangerous entity to your world.",
-      "icon": "mod-icons/apollyon.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "arthropod-phobia-expansions-horror-bosses-arachnophobia",
-      "title": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
-      "modId": "arphex",
-      "modName": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
-      "modSlug": "arthropod-phobia-expansions-horror-bosses-arachnophobia",
-      "description": "ArPhEx horror mod - realistic, intricate, phobia-inducing entities and supernatural bosses",
-      "icon": "mod-icons/arthropod-phobia-expansions-horror-bosses-arachnophobia.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "bandwidthoptimizer",
-      "title": "BandwidthOptimizer",
-      "modId": "bandwidthoptimizer",
-      "modName": "BandwidthOptimizer",
-      "modSlug": "bandwidthoptimizer",
-      "description": "Save your MC bandwidth with big quantities.",
-      "icon": "mod-icons/bandwidthoptimizer.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "biomes-o-plenty",
-      "title": "Biomes O' Plenty",
-      "modId": "biomesoplenty",
-      "modName": "Biomes O' Plenty",
-      "modSlug": "biomes-o-plenty",
-      "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
-      "icon": "mod-icons/biomes-o-plenty.png",
-      "sheet": false,
-      "extra": [],
-      "wiki": {
-        "url": "https://biomesoplenty.fandom.com/wiki/Biomes_O'_Plenty_Wiki",
-        "title": "Biomes O' Plenty Wiki",
-        "source": "Biomes O' Plenty Wiki",
-        "sourceId": "biomes-o-plenty",
-        "license": "CC BY-SA",
-        "licenseUrl": "https://www.fandom.com/licensing"
-      }
-    },
-    {
-      "kind": "mod",
-      "slug": "bookshelf",
-      "title": "Bookshelf",
-      "modId": "bookshelf",
-      "modName": "Bookshelf",
-      "modSlug": "bookshelf",
-      "description": "An open source library for other mods!",
-      "icon": "mod-icons/bookshelf.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "ambientsounds",
-      "title": "AmbientSounds",
-      "modId": "ambientsounds",
-      "modName": "AmbientSounds",
-      "modSlug": "ambientsounds",
-      "description": "Scary cave sounds. Forge Fabric and NeoForge versions available",
-      "icon": "mod-icons/ambientsounds.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "chunky",
-      "title": "Chunky",
-      "modId": "chunky",
-      "modName": "Chunky",
-      "modSlug": "chunky",
-      "description": "Pre-generates chunks, quickly and efficiently",
-      "icon": "mod-icons/chunky.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "creativecore",
-      "title": "CreativeCore",
-      "modId": "creativecore",
-      "modName": "CreativeCore",
-      "modSlug": "creativecore",
-      "description": "A core mod",
-      "icon": "mod-icons/creativecore.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "dusty-decorations",
-      "title": "Dusty Decorations",
-      "modId": "dustydecorations",
-      "modName": "Dusty Decorations",
-      "modSlug": "dusty-decorations",
-      "description": "A decoration mod mostly themed around ports and markets but with varied additions!",
-      "icon": "mod-icons/dusty-decorations.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "explorers-compass",
-      "title": "Explorer's Compass",
-      "modId": "explorerscompass",
-      "modName": "Explorer's Compass",
-      "modSlug": "explorers-compass",
-      "description": "Allows you to locate structures anywhere in the world.",
-      "icon": "mod-icons/explorers-compass.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "eyes-in-the-darkness",
-      "title": "Eyes in the Darkness",
-      "modId": "eyesinthedarkness",
-      "modName": "Eyes in the Darkness",
-      "modSlug": "eyes-in-the-darkness",
-      "description": "A small spooky mod for the MMD Spookyjam",
-      "icon": "mod-icons/eyes-in-the-darkness.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "farmers-delight",
-      "title": "Farmer's Delight",
-      "modId": "farmersdelight",
-      "modName": "Farmer's Delight",
-      "modSlug": "farmers-delight",
-      "description": "A cozy expansion to farming and cooking!",
-      "icon": "mod-icons/farmers-delight.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "fastfurnace",
-      "title": "FastFurnace",
-      "modId": "fastfurnace",
-      "modName": "FastFurnace",
-      "modSlug": "fastfurnace",
-      "description": "Performance optimizations for the furnace",
-      "icon": "mod-icons/fastfurnace.webp",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "fastsuite",
-      "title": "FastSuite",
-      "modId": "fastsuite",
-      "modName": "FastSuite",
-      "modSlug": "fastsuite",
-      "description": "Optimizations for the entire recipe system!",
-      "icon": "mod-icons/fastsuite.webp",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "fastworkbench",
-      "title": "FastWorkbench",
-      "modId": "fastbench",
-      "modName": "FastWorkbench",
-      "modSlug": "fastworkbench",
-      "description": "A major optimization for the Crafting Table!",
-      "icon": "mod-icons/fastworkbench.webp",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "fathomless-crimson",
-      "title": "Fathomless Crimson",
-      "modId": "fathomless",
-      "modName": "Fathomless Crimson",
-      "modSlug": "fathomless-crimson",
-      "description": "A horror mod with a focus on practical usage and providing equipment for general usage outside of the mod itself",
-      "icon": "mod-icons/fathomless-crimson.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "from-the-fog",
-      "title": "From The Fog",
-      "modId": "watching",
-      "modName": "From The Fog",
-      "modSlug": "from-the-fog",
-      "description": "Enter a world of fear and mystery with From The Fog, a Minecraft mod that brings the legendary Herobrine to life in a spooky and immersive way true to the legend.",
-      "icon": "mod-icons/from-the-fog.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "geophilic-reforged",
-      "title": "Geophilic Reforged",
-      "modId": "unknown",
-      "modName": "Geophilic Reforged",
-      "modSlug": "geophilic-reforged",
-      "description": "A subtle overhaul of vanilla and mod Overworld biomes",
-      "icon": "mod-icons/geophilic-reforged.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "glitchcore",
-      "title": "GlitchCore",
-      "modId": "glitchcore",
-      "modName": "GlitchCore",
-      "modSlug": "glitchcore",
-      "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
-      "icon": "mod-icons/glitchcore.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "jade",
-      "title": "Jade 🔍",
-      "modId": "jade",
-      "modName": "Jade 🔍",
-      "modSlug": "jade",
-      "description": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
-      "icon": "mod-icons/jade.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "lunar",
-      "title": "Lunar",
-      "modId": "lunar",
-      "modName": "Lunar",
-      "modSlug": "lunar",
-      "description": "Adds lunar events to Minecraft",
-      "icon": "mod-icons/lunar.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "natures-compass",
-      "title": "Nature's Compass",
-      "modId": "naturescompass",
-      "modName": "Nature's Compass",
-      "modSlug": "natures-compass",
-      "description": "Allows you to locate biomes anywhere in the world.",
-      "icon": "mod-icons/natures-compass.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "necronomicon-api",
-      "title": "Necronomicon API",
-      "modId": "necronomicon",
-      "modName": "Necronomicon API",
-      "modSlug": "necronomicon-api",
-      "description": "A personal utility library for my mods.",
-      "icon": "mod-icons/necronomicon-api.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "nexus-layer",
-      "title": "Nexus Layer",
-      "modId": "nexuslayer",
-      "modName": "Nexus Layer",
-      "modSlug": "nexus-layer",
-      "description": "Library and compatibility layer to ensure function between my mods. Primarily adds status effects.",
-      "icon": "mod-icons/nexus-layer.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "ping-wheel",
-      "title": "Ping Wheel",
-      "modId": "pingwheel",
-      "modName": "Ping Wheel",
-      "modSlug": "ping-wheel",
-      "description": "Allows players to temporarily mark locations and entities",
-      "icon": "mod-icons/ping-wheel.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "placebo",
-      "title": "Placebo",
-      "modId": "placebo",
-      "modName": "Placebo",
-      "modSlug": "placebo",
-      "description": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save for maybe a couple debug commands).",
-      "icon": "mod-icons/placebo.webp",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "tax-cave-reader",
-      "title": "Tax' Cave Reader",
-      "modId": "tax_cave_reader",
-      "modName": "Tax' Cave Reader",
-      "modSlug": "tax-cave-reader",
-      "description": "Cave Reader is a Minecraft modification aims to add horror themed lore. The legendary story of Playa, rare records (audiobooks) said to exist only in dungeon chests.",
-      "icon": "mod-icons/tax-cave-reader.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "tax-cave-writer",
-      "title": "Tax' Cave Writer",
-      "modId": "tax_cave_writer",
-      "modName": "Tax' Cave Writer",
-      "modSlug": "tax-cave-writer",
-      "description": "Cave Writer is a Minecraft modification aims to add horror themed lore.",
-      "icon": "mod-icons/tax-cave-writer.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "terrablender",
-      "title": "TerraBlender",
-      "modId": "terrablender",
-      "modName": "TerraBlender",
-      "modSlug": "terrablender",
-      "description": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
-      "icon": "mod-icons/terrablender.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
-      "slug": "the-man-from-the-fog",
-      "title": "The Man From The Fog",
-      "modId": "man",
-      "modName": "The Man From The Fog",
-      "modSlug": "the-man-from-the-fog",
-      "description": "A horror mod that adds a creature stalking you",
-      "icon": "mod-icons/the-man-from-the-fog.png",
-      "sheet": false,
-      "extra": [],
-      "wiki": {
-        "url": "https://mcmobs.fandom.com/wiki/The_Man_from_the_Fog",
-        "title": "The Man from the Fog",
-        "source": "Minecraft Mobs Wiki",
-        "sourceId": "mcmobs-man-from-the-fog",
-        "license": "CC BY-SA",
-        "licenseUrl": "https://www.fandom.com/licensing"
-      }
-    },
-    {
-      "kind": "mod",
-      "slug": "you-shall-not-spawn",
-      "title": "You Shall Not Spawn!",
-      "modId": "ysns",
-      "modName": "You Shall Not Spawn!",
-      "modSlug": "you-shall-not-spawn",
-      "description": "A modpack utility mod that allows to disable spawning of any entity.",
-      "icon": "mod-icons/you-shall-not-spawn.webp",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
       "slug": "securitycraft",
       "title": "SecurityCraft",
       "modId": "securitycraft",
@@ -470,6 +82,18 @@
     },
     {
       "kind": "mod",
+      "slug": "apollyon",
+      "title": "Apollyon",
+      "modId": "apollyon",
+      "modName": "Apollyon",
+      "modSlug": "apollyon",
+      "description": "A horror mod designed to add a dangerous entity to your world.",
+      "icon": "mod-icons/apollyon.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "appleskin",
       "title": "AppleSkin",
       "modId": "appleskin",
@@ -489,6 +113,18 @@
       "modSlug": "architectury-api",
       "description": "An intermediary api aimed to ease developing multiplatform mods.",
       "icon": "mod-icons/architectury-api.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "arthropod-phobia-expansions-horror-bosses-arachnophobia",
+      "title": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
+      "modId": "arphex",
+      "modName": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
+      "modSlug": "arthropod-phobia-expansions-horror-bosses-arachnophobia",
+      "description": "ArPhEx horror mod - realistic, intricate, phobia-inducing entities and supernatural bosses",
+      "icon": "mod-icons/arthropod-phobia-expansions-horror-bosses-arachnophobia.png",
       "sheet": false,
       "extra": []
     },
@@ -530,6 +166,18 @@
     },
     {
       "kind": "mod",
+      "slug": "bandwidthoptimizer",
+      "title": "BandwidthOptimizer",
+      "modId": "bandwidthoptimizer",
+      "modName": "BandwidthOptimizer",
+      "modSlug": "bandwidthoptimizer",
+      "description": "Save your MC bandwidth with big quantities.",
+      "icon": "mod-icons/bandwidthoptimizer.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "keerdms-binoculars",
       "title": "Keerdm's Binoculars",
       "modId": "binocularsmod",
@@ -542,6 +190,26 @@
     },
     {
       "kind": "mod",
+      "slug": "biomes-o-plenty",
+      "title": "Biomes O' Plenty",
+      "modId": "biomesoplenty",
+      "modName": "Biomes O' Plenty",
+      "modSlug": "biomes-o-plenty",
+      "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+      "icon": "mod-icons/biomes-o-plenty.png",
+      "sheet": false,
+      "extra": [],
+      "wiki": {
+        "url": "https://biomesoplenty.fandom.com/wiki/Biomes_O'_Plenty_Wiki",
+        "title": "Biomes O' Plenty Wiki",
+        "source": "Biomes O' Plenty Wiki",
+        "sourceId": "biomes-o-plenty",
+        "license": "CC BY-SA",
+        "licenseUrl": "https://www.fandom.com/licensing"
+      }
+    },
+    {
+      "kind": "mod",
       "slug": "biomespy",
       "title": "BiomeSpy",
       "modId": "biomespy",
@@ -549,6 +217,18 @@
       "modSlug": "biomespy",
       "description": "Rewrites search algorithm for /locate and Nature Compass — 97% less time costs.",
       "icon": "mod-icons/biomespy.webp",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "bookshelf",
+      "title": "Bookshelf",
+      "modId": "bookshelf",
+      "modName": "Bookshelf",
+      "modSlug": "bookshelf",
+      "description": "An open source library for other mods!",
+      "icon": "mod-icons/bookshelf.png",
       "sheet": false,
       "extra": []
     },
@@ -610,6 +290,18 @@
     },
     {
       "kind": "mod",
+      "slug": "ambientsounds",
+      "title": "AmbientSounds",
+      "modId": "ambientsounds",
+      "modName": "AmbientSounds",
+      "modSlug": "ambientsounds",
+      "description": "Scary cave sounds. Forge Fabric and NeoForge versions available",
+      "icon": "mod-icons/ambientsounds.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "chamelemobs",
       "title": "Chamelemobs",
       "modId": "chamelemobs",
@@ -629,6 +321,18 @@
       "modSlug": "chp-core",
       "description": "Core mod for Cave Horror Project.",
       "icon": "mod-icons/chp-core.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "chunky",
+      "title": "Chunky",
+      "modId": "chunky",
+      "modName": "Chunky",
+      "modSlug": "chunky",
+      "description": "Pre-generates chunks, quickly and efficiently",
+      "icon": "mod-icons/chunky.png",
       "sheet": false,
       "extra": []
     },
@@ -742,6 +446,18 @@
     },
     {
       "kind": "mod",
+      "slug": "creativecore",
+      "title": "CreativeCore",
+      "modId": "creativecore",
+      "modName": "CreativeCore",
+      "modSlug": "creativecore",
+      "description": "A core mod",
+      "icon": "mod-icons/creativecore.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "creepy-decorations",
       "title": "Creepy Decorations",
       "modId": "creepydecorations",
@@ -838,6 +554,18 @@
     },
     {
       "kind": "mod",
+      "slug": "dusty-decorations",
+      "title": "Dusty Decorations",
+      "modId": "dustydecorations",
+      "modName": "Dusty Decorations",
+      "modSlug": "dusty-decorations",
+      "description": "A decoration mod mostly themed around ports and markets but with varied additions!",
+      "icon": "mod-icons/dusty-decorations.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "emi",
       "title": "EMI",
       "modId": "emi",
@@ -850,13 +578,13 @@
     },
     {
       "kind": "mod",
-      "slug": "exposure",
-      "title": "Exposure",
-      "modId": "exposure",
-      "modName": "Exposure",
-      "modSlug": "exposure",
-      "description": "Camera mod with focus on process and aesthetics",
-      "icon": "mod-icons/exposure.png",
+      "slug": "explorers-compass",
+      "title": "Explorer's Compass",
+      "modId": "explorerscompass",
+      "modName": "Explorer's Compass",
+      "modSlug": "explorers-compass",
+      "description": "Allows you to locate structures anywhere in the world.",
+      "icon": "mod-icons/explorers-compass.png",
       "sheet": false,
       "extra": []
     },
@@ -874,6 +602,42 @@
     },
     {
       "kind": "mod",
+      "slug": "exposure",
+      "title": "Exposure",
+      "modId": "exposure",
+      "modName": "Exposure",
+      "modSlug": "exposure",
+      "description": "Camera mod with focus on process and aesthetics",
+      "icon": "mod-icons/exposure.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "eyes-in-the-darkness",
+      "title": "Eyes in the Darkness",
+      "modId": "eyesinthedarkness",
+      "modName": "Eyes in the Darkness",
+      "modSlug": "eyes-in-the-darkness",
+      "description": "A small spooky mod for the MMD Spookyjam",
+      "icon": "mod-icons/eyes-in-the-darkness.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "farmers-delight",
+      "title": "Farmer's Delight",
+      "modId": "farmersdelight",
+      "modName": "Farmer's Delight",
+      "modSlug": "farmers-delight",
+      "description": "A cozy expansion to farming and cooking!",
+      "icon": "mod-icons/farmers-delight.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "farmers-respite",
       "title": "Farmer's Respite",
       "modId": "farmersrespite",
@@ -881,6 +645,54 @@
       "modSlug": "farmers-respite",
       "description": "Tea addon for Farmer's Delight",
       "icon": "mod-icons/farmers-respite.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "fastfurnace",
+      "title": "FastFurnace",
+      "modId": "fastfurnace",
+      "modName": "FastFurnace",
+      "modSlug": "fastfurnace",
+      "description": "Performance optimizations for the furnace",
+      "icon": "mod-icons/fastfurnace.webp",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "fastsuite",
+      "title": "FastSuite",
+      "modId": "fastsuite",
+      "modName": "FastSuite",
+      "modSlug": "fastsuite",
+      "description": "Optimizations for the entire recipe system!",
+      "icon": "mod-icons/fastsuite.webp",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "fastworkbench",
+      "title": "FastWorkbench",
+      "modId": "fastbench",
+      "modName": "FastWorkbench",
+      "modSlug": "fastworkbench",
+      "description": "A major optimization for the Crafting Table!",
+      "icon": "mod-icons/fastworkbench.webp",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "fathomless-crimson",
+      "title": "Fathomless Crimson",
+      "modId": "fathomless",
+      "modName": "Fathomless Crimson",
+      "modSlug": "fathomless-crimson",
+      "description": "A horror mod with a focus on practical usage and providing equipment for general usage outside of the mod itself",
+      "icon": "mod-icons/fathomless-crimson.png",
       "sheet": false,
       "extra": []
     },
@@ -905,6 +717,18 @@
       "modSlug": "framework",
       "description": "A common library powering all of MrCrayfish's Mods",
       "icon": "mod-icons/framework.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "from-the-fog",
+      "title": "From The Fog",
+      "modId": "watching",
+      "modName": "From The Fog",
+      "modSlug": "from-the-fog",
+      "description": "Enter a world of fear and mystery with From The Fog, a Minecraft mod that brings the legendary Herobrine to life in a spooky and immersive way true to the legend.",
+      "icon": "mod-icons/from-the-fog.png",
       "sheet": false,
       "extra": []
     },
@@ -994,6 +818,30 @@
     },
     {
       "kind": "mod",
+      "slug": "geophilic-reforged",
+      "title": "Geophilic Reforged",
+      "modId": "unknown",
+      "modName": "Geophilic Reforged",
+      "modSlug": "geophilic-reforged",
+      "description": "A subtle overhaul of vanilla and mod Overworld biomes",
+      "icon": "mod-icons/geophilic-reforged.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "glitchcore",
+      "title": "GlitchCore",
+      "modId": "glitchcore",
+      "modName": "GlitchCore",
+      "modSlug": "glitchcore",
+      "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+      "icon": "mod-icons/glitchcore.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "the-graveyard-forge",
       "title": "The Graveyard (Forge)",
       "modId": "graveyard",
@@ -1045,6 +893,18 @@
       "modSlug": "in-control",
       "description": "Be In Control of mob spawns",
       "icon": "mod-icons/in-control.webp",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "jade",
+      "title": "Jade 🔍",
+      "modId": "jade",
+      "modName": "Jade 🔍",
+      "modSlug": "jade",
+      "description": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+      "icon": "mod-icons/jade.png",
       "sheet": false,
       "extra": []
     },
@@ -1158,6 +1018,18 @@
     },
     {
       "kind": "mod",
+      "slug": "lunar",
+      "title": "Lunar",
+      "modId": "lunar",
+      "modName": "Lunar",
+      "modSlug": "lunar",
+      "description": "Adds lunar events to Minecraft",
+      "icon": "mod-icons/lunar.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "macaws-bridges",
       "title": "Macaw's Bridges",
       "modId": "mcwbridges",
@@ -1266,6 +1138,30 @@
     },
     {
       "kind": "mod",
+      "slug": "natures-compass",
+      "title": "Nature's Compass",
+      "modId": "naturescompass",
+      "modName": "Nature's Compass",
+      "modSlug": "natures-compass",
+      "description": "Allows you to locate biomes anywhere in the world.",
+      "icon": "mod-icons/natures-compass.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "necronomicon-api",
+      "title": "Necronomicon API",
+      "modId": "necronomicon",
+      "modName": "Necronomicon API",
+      "modSlug": "necronomicon-api",
+      "description": "A personal utility library for my mods.",
+      "icon": "mod-icons/necronomicon-api.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "nethers-delight",
       "title": "Nether's Delight",
       "modId": "nethersdelight",
@@ -1273,6 +1169,18 @@
       "modSlug": "nethers-delight",
       "description": "A spicy expansion bringing the nether to Farmer's Delight!",
       "icon": "mod-icons/nethers-delight.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "nexus-layer",
+      "title": "Nexus Layer",
+      "modId": "nexuslayer",
+      "modName": "Nexus Layer",
+      "modSlug": "nexus-layer",
+      "description": "Library and compatibility layer to ensure function between my mods. Primarily adds status effects.",
+      "icon": "mod-icons/nexus-layer.png",
       "sheet": false,
       "extra": []
     },
@@ -1309,6 +1217,30 @@
       "modSlug": "open-parties-and-claims",
       "description": "Adds the ability to claim chunks and make player parties, integrates with Xaero's Minimap and World Map",
       "icon": "mod-icons/open-parties-and-claims.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "ping-wheel",
+      "title": "Ping Wheel",
+      "modId": "pingwheel",
+      "modName": "Ping Wheel",
+      "modSlug": "ping-wheel",
+      "description": "Allows players to temporarily mark locations and entities",
+      "icon": "mod-icons/ping-wheel.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "placebo",
+      "title": "Placebo",
+      "modId": "placebo",
+      "modName": "Placebo",
+      "modSlug": "placebo",
+      "description": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save for maybe a couple debug commands).",
+      "icon": "mod-icons/placebo.webp",
       "sheet": false,
       "extra": []
     },
@@ -1530,6 +1462,42 @@
     },
     {
       "kind": "mod",
+      "slug": "tax-cave-reader",
+      "title": "Tax' Cave Reader",
+      "modId": "tax_cave_reader",
+      "modName": "Tax' Cave Reader",
+      "modSlug": "tax-cave-reader",
+      "description": "Cave Reader is a Minecraft modification aims to add horror themed lore. The legendary story of Playa, rare records (audiobooks) said to exist only in dungeon chests.",
+      "icon": "mod-icons/tax-cave-reader.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "tax-cave-writer",
+      "title": "Tax' Cave Writer",
+      "modId": "tax_cave_writer",
+      "modName": "Tax' Cave Writer",
+      "modSlug": "tax-cave-writer",
+      "description": "Cave Writer is a Minecraft modification aims to add horror themed lore.",
+      "icon": "mod-icons/tax-cave-writer.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "terrablender",
+      "title": "TerraBlender",
+      "modId": "terrablender",
+      "modName": "TerraBlender",
+      "modSlug": "terrablender",
+      "description": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
+      "icon": "mod-icons/terrablender.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "the-knocker",
       "title": "The Knocker",
       "modId": "the_knocker",
@@ -1551,6 +1519,26 @@
       "icon": "mod-icons/the-obsessed-advanced-psychological-horror-arachnid-stalker.png",
       "sheet": false,
       "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "the-man-from-the-fog",
+      "title": "The Man From The Fog",
+      "modId": "man",
+      "modName": "The Man From The Fog",
+      "modSlug": "the-man-from-the-fog",
+      "description": "A horror mod that adds a creature stalking you",
+      "icon": "mod-icons/the-man-from-the-fog.png",
+      "sheet": false,
+      "extra": [],
+      "wiki": {
+        "url": "https://mcmobs.fandom.com/wiki/The_Man_from_the_Fog",
+        "title": "The Man from the Fog",
+        "source": "Minecraft Mobs Wiki",
+        "sourceId": "mcmobs-man-from-the-fog",
+        "license": "CC BY-SA",
+        "licenseUrl": "https://www.fandom.com/licensing"
+      }
     },
     {
       "kind": "mod",
@@ -1645,6 +1633,18 @@
       "modSlug": "xaeros-world-map",
       "description": "Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.",
       "icon": "mod-icons/xaeros-world-map.webp",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "you-shall-not-spawn",
+      "title": "You Shall Not Spawn!",
+      "modId": "ysns",
+      "modName": "You Shall Not Spawn!",
+      "modSlug": "you-shall-not-spawn",
+      "description": "A modpack utility mod that allows to disable spawning of any entity.",
+      "icon": "mod-icons/you-shall-not-spawn.webp",
       "sheet": false,
       "extra": []
     },
@@ -8497,44 +8497,6 @@
             {
               "id": "farmersdelight:tomato",
               "title": "Tomato",
-              "icon": "wiki-icons/farmersdelight__item__tomato.png",
-              "tag": "forge:crops/tomato"
-            },
-            {
-              "id": "farmersdelight:onion",
-              "title": "Onion",
-              "icon": "wiki-icons/farmersdelight__item__onion.png",
-              "tag": "forge:crops/onion"
-            },
-            {
-              "id": "farmersdelight:beef_patty",
-              "title": "Beef Patty",
-              "icon": "wiki-icons/farmersdelight__item__beef_patty.png",
-              "tag": "forge:cooked_beef",
-              "alts": 6
-            },
-            {
-              "id": "minecraft:stick",
-              "title": "Stick",
-              "icon": null
-            },
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        },
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "farmersdelight:tomato",
-              "title": "Tomato",
               "icon": "wiki-icons/farmersdelight__item__tomato.png"
             },
             {
@@ -8568,6 +8530,44 @@
           ],
           "inputs": [],
           "count": 2,
+          "note": null
+        },
+        {
+          "type": "shapeless",
+          "label": "Établi (sans forme)",
+          "grid": [
+            {
+              "id": "farmersdelight:tomato",
+              "title": "Tomato",
+              "icon": "wiki-icons/farmersdelight__item__tomato.png",
+              "tag": "forge:crops/tomato"
+            },
+            {
+              "id": "farmersdelight:onion",
+              "title": "Onion",
+              "icon": "wiki-icons/farmersdelight__item__onion.png",
+              "tag": "forge:crops/onion"
+            },
+            {
+              "id": "farmersdelight:beef_patty",
+              "title": "Beef Patty",
+              "icon": "wiki-icons/farmersdelight__item__beef_patty.png",
+              "tag": "forge:cooked_beef",
+              "alts": 6
+            },
+            {
+              "id": "minecraft:stick",
+              "title": "Stick",
+              "icon": null
+            },
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "inputs": [],
+          "count": 1,
           "note": null
         }
       ],
@@ -47709,24 +47709,6 @@
     },
     {
       "kind": "item",
-      "slug": "music-disc-wanderer",
-      "title": "Music Disc",
-      "modId": "biomesoplenty",
-      "modName": "Biomes O' Plenty",
-      "modSlug": "biomes-o-plenty",
-      "description": "Tim Rurkowski - Wanderer",
-      "icon": "wiki-icons/biomesoplenty__item__music_disc_wanderer.png",
-      "sheet": false,
-      "extra": [],
-      "id": "biomesoplenty:music_disc_wanderer",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "music-disc-thime",
       "title": "Music Disc",
       "modId": "alexsmobs",
@@ -47755,6 +47737,24 @@
       "sheet": false,
       "extra": [],
       "id": "alexsmobs:music_disc_daze",
+      "recipes": [],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "item",
+      "slug": "music-disc-wanderer",
+      "title": "Music Disc",
+      "modId": "biomesoplenty",
+      "modName": "Biomes O' Plenty",
+      "modSlug": "biomes-o-plenty",
+      "description": "Tim Rurkowski - Wanderer",
+      "icon": "wiki-icons/biomesoplenty__item__music_disc_wanderer.png",
+      "sheet": false,
+      "extra": [],
+      "id": "biomesoplenty:music_disc_wanderer",
       "recipes": [],
       "facts": [],
       "image": null,
@@ -63218,79 +63218,6 @@
     },
     {
       "kind": "item",
-      "slug": "ritual-upgrade-smithing-template",
-      "title": "Smithing Template",
-      "modId": "fathomless",
-      "modName": "Fathomless Crimson",
-      "modSlug": "fathomless-crimson",
-      "description": "",
-      "icon": "wiki-icons/fathomless__item__ritual_upgrade_again.png",
-      "sheet": false,
-      "extra": [],
-      "id": "fathomless:ritual_upgrade_smithing_template",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            },
-            {
-              "id": "fathomless:ritual_upgrade_smithing_template",
-              "title": "Smithing Template",
-              "icon": "wiki-icons/fathomless__item__ritual_upgrade_again.png"
-            },
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            },
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            },
-            {
-              "id": "minecraft:cobbled_deepslate",
-              "title": "Cobbled Deepslate",
-              "icon": null
-            },
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            },
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            },
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            },
-            {
-              "id": "fathomless:crimson_dust",
-              "title": "Crimson Ashes",
-              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
-            }
-          ],
-          "inputs": [],
-          "count": 2,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "dark-upgrade",
       "title": "Smithing Template",
       "modId": "born_in_chaos_v1",
@@ -63350,6 +63277,79 @@
               "id": "born_in_chaos_v1:seedof_chaos",
               "title": "Seed of Chaos",
               "icon": "wiki-icons/born_in_chaos_v1__item__chaossemt.png"
+            }
+          ],
+          "inputs": [],
+          "count": 2,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "item",
+      "slug": "ritual-upgrade-smithing-template",
+      "title": "Smithing Template",
+      "modId": "fathomless",
+      "modName": "Fathomless Crimson",
+      "modSlug": "fathomless-crimson",
+      "description": "",
+      "icon": "wiki-icons/fathomless__item__ritual_upgrade_again.png",
+      "sheet": false,
+      "extra": [],
+      "id": "fathomless:ritual_upgrade_smithing_template",
+      "recipes": [
+        {
+          "type": "shaped",
+          "label": "Établi",
+          "grid": [
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
+            },
+            {
+              "id": "fathomless:ritual_upgrade_smithing_template",
+              "title": "Smithing Template",
+              "icon": "wiki-icons/fathomless__item__ritual_upgrade_again.png"
+            },
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
+            },
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
+            },
+            {
+              "id": "minecraft:cobbled_deepslate",
+              "title": "Cobbled Deepslate",
+              "icon": null
+            },
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
+            },
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
+            },
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
+            },
+            {
+              "id": "fathomless:crimson_dust",
+              "title": "Crimson Ashes",
+              "icon": "wiki-icons/fathomless__item__crimson_dust.png"
             }
           ],
           "inputs": [],
@@ -86468,11 +86468,10 @@
               "tag": "forge:crops/wheat"
             },
             {
-              "id": "alexsmobs:crocodile_egg",
-              "title": "Crocodile Egg",
-              "icon": "wiki-icons/alexsmobs__item__crocodile_egg.png",
-              "tag": "forge:eggs",
-              "alts": 5
+              "id": "minecraft:egg",
+              "title": "Egg",
+              "icon": null,
+              "tag": "forge:eggs"
             },
             null,
             null,
@@ -352817,11 +352816,10 @@
               "tag": "forge:crops/onion"
             },
             {
-              "id": "alexsmobs:crocodile_egg",
-              "title": "Crocodile Egg",
-              "icon": "wiki-icons/alexsmobs__item__crocodile_egg.png",
-              "tag": "forge:eggs",
-              "alts": 5
+              "id": "minecraft:egg",
+              "title": "Egg",
+              "icon": null,
+              "tag": "forge:eggs"
             },
             {
               "id": "minecraft:bread",

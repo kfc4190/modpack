@@ -1,7 +1,7 @@
 {
-  "packVersion": "2.0.0",
-  "packFingerprint": "25e7ea2ab3fa2b345112e10b40b78c6c09600626f0d0daccbce69e06854e837a",
-  "siteFingerprint": "3acf8eb416458c5947a5dacf1edcb60724df4a95aa695b59f43bbe26dff1be8d",
+  "packVersion": "2.1.0",
+  "packFingerprint": "df722181ec424b15bf43ab68e23c0c0b18f362ff212fac6892dac5fa2c6561fe",
+  "siteFingerprint": "59844f9d6d986137db7be8ddd1d4057e7c791a3394b8629f53d80d8c3d504842",
   "appliedTheme": "horror",
   "minecraft": "1.20.1",
   "loader": "forge",
@@ -18,6 +18,12 @@
       "name": "Alex's Mobs",
       "version": "1.22.9",
       "slug": "alexs-mobs"
+    },
+    "almanac": {
+      "id": "almanac",
+      "name": "Almanac",
+      "version": "1.26.11.1",
+      "slug": "almanac"
     },
     "ambientsounds": {
       "id": "ambientsounds",
@@ -650,5 +656,5 @@
       "slug": "xaeros-world-map"
     }
   },
-  "packUpdatedAt": "2026-12-08T11:03:42.390Z"
+  "packUpdatedAt": "2026-12-08T19:00:42.228Z"
 }

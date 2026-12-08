@@ -1,315 +1,5 @@
 [
   {
-    "t": "Apollyon",
-    "k": "mod",
-    "m": "Apollyon",
-    "h": "wiki/mod/apollyon/",
-    "d": "A horror mod designed to add a dangerous entity to your world.",
-    "i": "mod-icons/apollyon.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
-    "k": "mod",
-    "m": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
-    "h": "wiki/mod/arthropod-phobia-expansions-horror-bosses-arachnophobia/",
-    "d": "ArPhEx horror mod - realistic, intricate, phobia-inducing entities and supernatural bosses",
-    "i": "mod-icons/arthropod-phobia-expansions-horror-bosses-arachnophobia.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "BandwidthOptimizer",
-    "k": "mod",
-    "m": "BandwidthOptimizer",
-    "h": "wiki/mod/bandwidthoptimizer/",
-    "d": "Save your MC bandwidth with big quantities.",
-    "i": "mod-icons/bandwidthoptimizer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Biomes O' Plenty",
-    "k": "mod",
-    "m": "Biomes O' Plenty",
-    "h": "wiki/mod/biomes-o-plenty/",
-    "d": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
-    "i": "mod-icons/biomes-o-plenty.png",
-    "r": 0,
-    "x": 1
-  },
-  {
-    "t": "Bookshelf",
-    "k": "mod",
-    "m": "Bookshelf",
-    "h": "wiki/mod/bookshelf/",
-    "d": "An open source library for other mods!",
-    "i": "mod-icons/bookshelf.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "AmbientSounds",
-    "k": "mod",
-    "m": "AmbientSounds",
-    "h": "wiki/mod/ambientsounds/",
-    "d": "Scary cave sounds. Forge Fabric and NeoForge versions available",
-    "i": "mod-icons/ambientsounds.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Chunky",
-    "k": "mod",
-    "m": "Chunky",
-    "h": "wiki/mod/chunky/",
-    "d": "Pre-generates chunks, quickly and efficiently",
-    "i": "mod-icons/chunky.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "CreativeCore",
-    "k": "mod",
-    "m": "CreativeCore",
-    "h": "wiki/mod/creativecore/",
-    "d": "A core mod",
-    "i": "mod-icons/creativecore.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Dusty Decorations",
-    "k": "mod",
-    "m": "Dusty Decorations",
-    "h": "wiki/mod/dusty-decorations/",
-    "d": "A decoration mod mostly themed around ports and markets but with varied additions!",
-    "i": "mod-icons/dusty-decorations.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Explorer's Compass",
-    "k": "mod",
-    "m": "Explorer's Compass",
-    "h": "wiki/mod/explorers-compass/",
-    "d": "Allows you to locate structures anywhere in the world.",
-    "i": "mod-icons/explorers-compass.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Eyes in the Darkness",
-    "k": "mod",
-    "m": "Eyes in the Darkness",
-    "h": "wiki/mod/eyes-in-the-darkness/",
-    "d": "A small spooky mod for the MMD Spookyjam",
-    "i": "mod-icons/eyes-in-the-darkness.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Farmer's Delight",
-    "k": "mod",
-    "m": "Farmer's Delight",
-    "h": "wiki/mod/farmers-delight/",
-    "d": "A cozy expansion to farming and cooking!",
-    "i": "mod-icons/farmers-delight.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "FastFurnace",
-    "k": "mod",
-    "m": "FastFurnace",
-    "h": "wiki/mod/fastfurnace/",
-    "d": "Performance optimizations for the furnace",
-    "i": "mod-icons/fastfurnace.webp",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "FastSuite",
-    "k": "mod",
-    "m": "FastSuite",
-    "h": "wiki/mod/fastsuite/",
-    "d": "Optimizations for the entire recipe system!",
-    "i": "mod-icons/fastsuite.webp",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "FastWorkbench",
-    "k": "mod",
-    "m": "FastWorkbench",
-    "h": "wiki/mod/fastworkbench/",
-    "d": "A major optimization for the Crafting Table!",
-    "i": "mod-icons/fastworkbench.webp",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Fathomless Crimson",
-    "k": "mod",
-    "m": "Fathomless Crimson",
-    "h": "wiki/mod/fathomless-crimson/",
-    "d": "A horror mod with a focus on practical usage and providing equipment for general usage outside of the mod itse",
-    "i": "mod-icons/fathomless-crimson.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "From The Fog",
-    "k": "mod",
-    "m": "From The Fog",
-    "h": "wiki/mod/from-the-fog/",
-    "d": "Enter a world of fear and mystery with From The Fog, a Minecraft mod that brings the legendary Herobrine to li",
-    "i": "mod-icons/from-the-fog.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Geophilic Reforged",
-    "k": "mod",
-    "m": "Geophilic Reforged",
-    "h": "wiki/mod/geophilic-reforged/",
-    "d": "A subtle overhaul of vanilla and mod Overworld biomes",
-    "i": "mod-icons/geophilic-reforged.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "GlitchCore",
-    "k": "mod",
-    "m": "GlitchCore",
-    "h": "wiki/mod/glitchcore/",
-    "d": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
-    "i": "mod-icons/glitchcore.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Jade 🔍",
-    "k": "mod",
-    "m": "Jade 🔍",
-    "h": "wiki/mod/jade/",
-    "d": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
-    "i": "mod-icons/jade.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Lunar",
-    "k": "mod",
-    "m": "Lunar",
-    "h": "wiki/mod/lunar/",
-    "d": "Adds lunar events to Minecraft",
-    "i": "mod-icons/lunar.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Nature's Compass",
-    "k": "mod",
-    "m": "Nature's Compass",
-    "h": "wiki/mod/natures-compass/",
-    "d": "Allows you to locate biomes anywhere in the world.",
-    "i": "mod-icons/natures-compass.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Necronomicon API",
-    "k": "mod",
-    "m": "Necronomicon API",
-    "h": "wiki/mod/necronomicon-api/",
-    "d": "A personal utility library for my mods.",
-    "i": "mod-icons/necronomicon-api.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Nexus Layer",
-    "k": "mod",
-    "m": "Nexus Layer",
-    "h": "wiki/mod/nexus-layer/",
-    "d": "Library and compatibility layer to ensure function between my mods. Primarily adds status effects.",
-    "i": "mod-icons/nexus-layer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Ping Wheel",
-    "k": "mod",
-    "m": "Ping Wheel",
-    "h": "wiki/mod/ping-wheel/",
-    "d": "Allows players to temporarily mark locations and entities",
-    "i": "mod-icons/ping-wheel.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Placebo",
-    "k": "mod",
-    "m": "Placebo",
-    "h": "wiki/mod/placebo/",
-    "d": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save ",
-    "i": "mod-icons/placebo.webp",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Tax' Cave Reader",
-    "k": "mod",
-    "m": "Tax' Cave Reader",
-    "h": "wiki/mod/tax-cave-reader/",
-    "d": "Cave Reader is a Minecraft modification aims to add horror themed lore. The legendary story of Playa, rare rec",
-    "i": "mod-icons/tax-cave-reader.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Tax' Cave Writer",
-    "k": "mod",
-    "m": "Tax' Cave Writer",
-    "h": "wiki/mod/tax-cave-writer/",
-    "d": "Cave Writer is a Minecraft modification aims to add horror themed lore.",
-    "i": "mod-icons/tax-cave-writer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "TerraBlender",
-    "k": "mod",
-    "m": "TerraBlender",
-    "h": "wiki/mod/terrablender/",
-    "d": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
-    "i": "mod-icons/terrablender.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "The Man From The Fog",
-    "k": "mod",
-    "m": "The Man From The Fog",
-    "h": "wiki/mod/the-man-from-the-fog/",
-    "d": "A horror mod that adds a creature stalking you",
-    "i": "mod-icons/the-man-from-the-fog.png",
-    "r": 0,
-    "x": 1
-  },
-  {
-    "t": "You Shall Not Spawn!",
-    "k": "mod",
-    "m": "You Shall Not Spawn!",
-    "h": "wiki/mod/you-shall-not-spawn/",
-    "d": "A modpack utility mod that allows to disable spawning of any entity.",
-    "i": "mod-icons/you-shall-not-spawn.webp",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "SecurityCraft",
     "k": "mod",
     "m": "SecurityCraft",
@@ -370,6 +60,16 @@
     "x": 0
   },
   {
+    "t": "Apollyon",
+    "k": "mod",
+    "m": "Apollyon",
+    "h": "wiki/mod/apollyon/",
+    "d": "A horror mod designed to add a dangerous entity to your world.",
+    "i": "mod-icons/apollyon.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "AppleSkin",
     "k": "mod",
     "m": "AppleSkin",
@@ -386,6 +86,16 @@
     "h": "wiki/mod/architectury-api/",
     "d": "An intermediary api aimed to ease developing multiplatform mods.",
     "i": "mod-icons/architectury-api.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
+    "k": "mod",
+    "m": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
+    "h": "wiki/mod/arthropod-phobia-expansions-horror-bosses-arachnophobia/",
+    "d": "ArPhEx horror mod - realistic, intricate, phobia-inducing entities and supernatural bosses",
+    "i": "mod-icons/arthropod-phobia-expansions-horror-bosses-arachnophobia.png",
     "r": 0,
     "x": 0
   },
@@ -420,6 +130,16 @@
     "x": 0
   },
   {
+    "t": "BandwidthOptimizer",
+    "k": "mod",
+    "m": "BandwidthOptimizer",
+    "h": "wiki/mod/bandwidthoptimizer/",
+    "d": "Save your MC bandwidth with big quantities.",
+    "i": "mod-icons/bandwidthoptimizer.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Keerdm's Binoculars",
     "k": "mod",
     "m": "Keerdm's Binoculars",
@@ -430,12 +150,32 @@
     "x": 0
   },
   {
+    "t": "Biomes O' Plenty",
+    "k": "mod",
+    "m": "Biomes O' Plenty",
+    "h": "wiki/mod/biomes-o-plenty/",
+    "d": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+    "i": "mod-icons/biomes-o-plenty.png",
+    "r": 0,
+    "x": 1
+  },
+  {
     "t": "BiomeSpy",
     "k": "mod",
     "m": "BiomeSpy",
     "h": "wiki/mod/biomespy/",
     "d": "Rewrites search algorithm for /locate and Nature Compass — 97% less time costs.",
     "i": "mod-icons/biomespy.webp",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Bookshelf",
+    "k": "mod",
+    "m": "Bookshelf",
+    "h": "wiki/mod/bookshelf/",
+    "d": "An open source library for other mods!",
+    "i": "mod-icons/bookshelf.png",
     "r": 0,
     "x": 0
   },
@@ -480,6 +220,16 @@
     "x": 1
   },
   {
+    "t": "AmbientSounds",
+    "k": "mod",
+    "m": "AmbientSounds",
+    "h": "wiki/mod/ambientsounds/",
+    "d": "Scary cave sounds. Forge Fabric and NeoForge versions available",
+    "i": "mod-icons/ambientsounds.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Chamelemobs",
     "k": "mod",
     "m": "Chamelemobs",
@@ -496,6 +246,16 @@
     "h": "wiki/mod/chp-core/",
     "d": "Core mod for Cave Horror Project.",
     "i": "mod-icons/chp-core.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Chunky",
+    "k": "mod",
+    "m": "Chunky",
+    "h": "wiki/mod/chunky/",
+    "d": "Pre-generates chunks, quickly and efficiently",
+    "i": "mod-icons/chunky.png",
     "r": 0,
     "x": 0
   },
@@ -590,6 +350,16 @@
     "x": 0
   },
   {
+    "t": "CreativeCore",
+    "k": "mod",
+    "m": "CreativeCore",
+    "h": "wiki/mod/creativecore/",
+    "d": "A core mod",
+    "i": "mod-icons/creativecore.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Creepy Decorations",
     "k": "mod",
     "m": "Creepy Decorations",
@@ -670,6 +440,16 @@
     "x": 0
   },
   {
+    "t": "Dusty Decorations",
+    "k": "mod",
+    "m": "Dusty Decorations",
+    "h": "wiki/mod/dusty-decorations/",
+    "d": "A decoration mod mostly themed around ports and markets but with varied additions!",
+    "i": "mod-icons/dusty-decorations.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "EMI",
     "k": "mod",
     "m": "EMI",
@@ -680,12 +460,12 @@
     "x": 0
   },
   {
-    "t": "Exposure",
+    "t": "Explorer's Compass",
     "k": "mod",
-    "m": "Exposure",
-    "h": "wiki/mod/exposure/",
-    "d": "Camera mod with focus on process and aesthetics",
-    "i": "mod-icons/exposure.png",
+    "m": "Explorer's Compass",
+    "h": "wiki/mod/explorers-compass/",
+    "d": "Allows you to locate structures anywhere in the world.",
+    "i": "mod-icons/explorers-compass.png",
     "r": 0,
     "x": 0
   },
@@ -700,12 +480,82 @@
     "x": 0
   },
   {
+    "t": "Exposure",
+    "k": "mod",
+    "m": "Exposure",
+    "h": "wiki/mod/exposure/",
+    "d": "Camera mod with focus on process and aesthetics",
+    "i": "mod-icons/exposure.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Eyes in the Darkness",
+    "k": "mod",
+    "m": "Eyes in the Darkness",
+    "h": "wiki/mod/eyes-in-the-darkness/",
+    "d": "A small spooky mod for the MMD Spookyjam",
+    "i": "mod-icons/eyes-in-the-darkness.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Farmer's Delight",
+    "k": "mod",
+    "m": "Farmer's Delight",
+    "h": "wiki/mod/farmers-delight/",
+    "d": "A cozy expansion to farming and cooking!",
+    "i": "mod-icons/farmers-delight.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Farmer's Respite",
     "k": "mod",
     "m": "Farmer's Respite",
     "h": "wiki/mod/farmers-respite/",
     "d": "Tea addon for Farmer's Delight",
     "i": "mod-icons/farmers-respite.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "FastFurnace",
+    "k": "mod",
+    "m": "FastFurnace",
+    "h": "wiki/mod/fastfurnace/",
+    "d": "Performance optimizations for the furnace",
+    "i": "mod-icons/fastfurnace.webp",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "FastSuite",
+    "k": "mod",
+    "m": "FastSuite",
+    "h": "wiki/mod/fastsuite/",
+    "d": "Optimizations for the entire recipe system!",
+    "i": "mod-icons/fastsuite.webp",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "FastWorkbench",
+    "k": "mod",
+    "m": "FastWorkbench",
+    "h": "wiki/mod/fastworkbench/",
+    "d": "A major optimization for the Crafting Table!",
+    "i": "mod-icons/fastworkbench.webp",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Fathomless Crimson",
+    "k": "mod",
+    "m": "Fathomless Crimson",
+    "h": "wiki/mod/fathomless-crimson/",
+    "d": "A horror mod with a focus on practical usage and providing equipment for general usage outside of the mod itse",
+    "i": "mod-icons/fathomless-crimson.png",
     "r": 0,
     "x": 0
   },
@@ -726,6 +576,16 @@
     "h": "wiki/mod/framework/",
     "d": "A common library powering all of MrCrayfish's Mods",
     "i": "mod-icons/framework.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "From The Fog",
+    "k": "mod",
+    "m": "From The Fog",
+    "h": "wiki/mod/from-the-fog/",
+    "d": "Enter a world of fear and mystery with From The Fog, a Minecraft mod that brings the legendary Herobrine to li",
+    "i": "mod-icons/from-the-fog.png",
     "r": 0,
     "x": 0
   },
@@ -800,6 +660,26 @@
     "x": 0
   },
   {
+    "t": "Geophilic Reforged",
+    "k": "mod",
+    "m": "Geophilic Reforged",
+    "h": "wiki/mod/geophilic-reforged/",
+    "d": "A subtle overhaul of vanilla and mod Overworld biomes",
+    "i": "mod-icons/geophilic-reforged.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "GlitchCore",
+    "k": "mod",
+    "m": "GlitchCore",
+    "h": "wiki/mod/glitchcore/",
+    "d": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+    "i": "mod-icons/glitchcore.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "The Graveyard (Forge)",
     "k": "mod",
     "m": "The Graveyard (Forge)",
@@ -836,6 +716,16 @@
     "h": "wiki/mod/in-control/",
     "d": "Be In Control of mob spawns",
     "i": "mod-icons/in-control.webp",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Jade 🔍",
+    "k": "mod",
+    "m": "Jade 🔍",
+    "h": "wiki/mod/jade/",
+    "d": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+    "i": "mod-icons/jade.png",
     "r": 0,
     "x": 0
   },
@@ -930,6 +820,16 @@
     "x": 0
   },
   {
+    "t": "Lunar",
+    "k": "mod",
+    "m": "Lunar",
+    "h": "wiki/mod/lunar/",
+    "d": "Adds lunar events to Minecraft",
+    "i": "mod-icons/lunar.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Macaw's Bridges",
     "k": "mod",
     "m": "Macaw's Bridges",
@@ -1020,12 +920,42 @@
     "x": 0
   },
   {
+    "t": "Nature's Compass",
+    "k": "mod",
+    "m": "Nature's Compass",
+    "h": "wiki/mod/natures-compass/",
+    "d": "Allows you to locate biomes anywhere in the world.",
+    "i": "mod-icons/natures-compass.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Necronomicon API",
+    "k": "mod",
+    "m": "Necronomicon API",
+    "h": "wiki/mod/necronomicon-api/",
+    "d": "A personal utility library for my mods.",
+    "i": "mod-icons/necronomicon-api.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Nether's Delight",
     "k": "mod",
     "m": "Nether's Delight",
     "h": "wiki/mod/nethers-delight/",
     "d": "A spicy expansion bringing the nether to Farmer's Delight!",
     "i": "mod-icons/nethers-delight.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Nexus Layer",
+    "k": "mod",
+    "m": "Nexus Layer",
+    "h": "wiki/mod/nexus-layer/",
+    "d": "Library and compatibility layer to ensure function between my mods. Primarily adds status effects.",
+    "i": "mod-icons/nexus-layer.png",
     "r": 0,
     "x": 0
   },
@@ -1056,6 +986,26 @@
     "h": "wiki/mod/open-parties-and-claims/",
     "d": "Adds the ability to claim chunks and make player parties, integrates with Xaero's Minimap and World Map",
     "i": "mod-icons/open-parties-and-claims.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Ping Wheel",
+    "k": "mod",
+    "m": "Ping Wheel",
+    "h": "wiki/mod/ping-wheel/",
+    "d": "Allows players to temporarily mark locations and entities",
+    "i": "mod-icons/ping-wheel.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Placebo",
+    "k": "mod",
+    "m": "Placebo",
+    "h": "wiki/mod/placebo/",
+    "d": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save ",
+    "i": "mod-icons/placebo.webp",
     "r": 0,
     "x": 0
   },
@@ -1240,6 +1190,36 @@
     "x": 0
   },
   {
+    "t": "Tax' Cave Reader",
+    "k": "mod",
+    "m": "Tax' Cave Reader",
+    "h": "wiki/mod/tax-cave-reader/",
+    "d": "Cave Reader is a Minecraft modification aims to add horror themed lore. The legendary story of Playa, rare rec",
+    "i": "mod-icons/tax-cave-reader.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Tax' Cave Writer",
+    "k": "mod",
+    "m": "Tax' Cave Writer",
+    "h": "wiki/mod/tax-cave-writer/",
+    "d": "Cave Writer is a Minecraft modification aims to add horror themed lore.",
+    "i": "mod-icons/tax-cave-writer.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "TerraBlender",
+    "k": "mod",
+    "m": "TerraBlender",
+    "h": "wiki/mod/terrablender/",
+    "d": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
+    "i": "mod-icons/terrablender.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "The Knocker",
     "k": "mod",
     "m": "The Knocker",
@@ -1258,6 +1238,16 @@
     "i": "mod-icons/the-obsessed-advanced-psychological-horror-arachnid-stalker.png",
     "r": 0,
     "x": 0
+  },
+  {
+    "t": "The Man From The Fog",
+    "k": "mod",
+    "m": "The Man From The Fog",
+    "h": "wiki/mod/the-man-from-the-fog/",
+    "d": "A horror mod that adds a creature stalking you",
+    "i": "mod-icons/the-man-from-the-fog.png",
+    "r": 0,
+    "x": 1
   },
   {
     "t": "Tree Harvester",
@@ -1336,6 +1326,16 @@
     "h": "wiki/mod/xaeros-world-map/",
     "d": "Adds a full screen world map which shows you what you have explored in the world. Works great together with Xa",
     "i": "mod-icons/xaeros-world-map.webp",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "You Shall Not Spawn!",
+    "k": "mod",
+    "m": "You Shall Not Spawn!",
+    "h": "wiki/mod/you-shall-not-spawn/",
+    "d": "A modpack utility mod that allows to disable spawning of any entity.",
+    "i": "mod-icons/you-shall-not-spawn.webp",
     "r": 0,
     "x": 0
   },
@@ -13322,16 +13322,6 @@
   {
     "t": "Music Disc",
     "k": "item",
-    "m": "Biomes O' Plenty",
-    "h": "wiki/item/music-disc-wanderer/",
-    "d": "Tim Rurkowski - Wanderer",
-    "i": "wiki-icons/biomesoplenty__item__music_disc_wanderer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Music Disc",
-    "k": "item",
     "m": "Alex's Mobs",
     "h": "wiki/item/music-disc-thime/",
     "d": "LudoCrypt - Thime",
@@ -13346,6 +13336,16 @@
     "h": "wiki/item/music-disc-daze/",
     "d": "LudoCrypt - Daze",
     "i": "wiki-icons/alexsmobs__item__music_disc_daze.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Music Disc",
+    "k": "item",
+    "m": "Biomes O' Plenty",
+    "h": "wiki/item/music-disc-wanderer/",
+    "d": "Tim Rurkowski - Wanderer",
+    "i": "wiki-icons/biomesoplenty__item__music_disc_wanderer.png",
     "r": 0,
     "x": 0
   },
@@ -17862,20 +17862,20 @@
   {
     "t": "Smithing Template",
     "k": "item",
-    "m": "Fathomless Crimson",
-    "h": "wiki/item/ritual-upgrade-smithing-template/",
+    "m": "Born in Chaos",
+    "h": "wiki/item/dark-upgrade/",
     "d": "",
-    "i": "wiki-icons/fathomless__item__ritual_upgrade_again.png",
+    "i": "wiki-icons/born_in_chaos_v1__item__darkupgrade.png",
     "r": 1,
     "x": 0
   },
   {
     "t": "Smithing Template",
     "k": "item",
-    "m": "Born in Chaos",
-    "h": "wiki/item/dark-upgrade/",
+    "m": "Fathomless Crimson",
+    "h": "wiki/item/ritual-upgrade-smithing-template/",
     "d": "",
-    "i": "wiki-icons/born_in_chaos_v1__item__darkupgrade.png",
+    "i": "wiki-icons/fathomless__item__ritual_upgrade_again.png",
     "r": 1,
     "x": 0
   },

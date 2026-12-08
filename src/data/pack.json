@@ -1,6 +1,6 @@
 {
   "name": "Modpack",
-  "summary": "A friends' Forge 1.20.1 server with 125 mods, leaning horror.",
+  "summary": "A friends' Forge 1.20.1 server with 126 mods, leaning horror.",
   "identity": {
     "name": "Cave Horror Project 1",
     "description": "Forge 1.20.1 | Chapter 6 is out! | Best horror modpack with quests and story! PLAY NOW!",
@@ -15,7 +15,7 @@
   "showDnsWarning": false,
   "contentName": null,
   "contentSource": null,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "minecraft": "1.20.1",
   "loader": "Forge",
   "loaderId": "forge",
@@ -24,15 +24,15 @@
   "serverAddress": "baka.dat.gg:17094",
   "voicePort": 17096,
   "voiceMod": "Simple Voice Chat",
-  "updatedAt": "2026-12-08T11:03:42.390Z",
+  "updatedAt": "2026-12-08T19:00:42.228Z",
   "updatedLabel": "8 December 2026",
   "downloadUrl": "https://github.com/KFC4190/modpack/releases/latest/download/Modpack.mrpack",
   "packLinks": {
     "curseforge": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
     "modrinth": "https://modrinth.com/modpack/cave-horror-project-modpack"
   },
-  "mrpackSha1": "d5d73ba421a2fee909c91c17e5f80c0eac39f29e",
-  "modCountInPack": 107,
+  "mrpackSha1": "70bbe387fd6b3f7c12ddb15651baea23b8a1256f",
+  "modCountInPack": 108,
   "manualCount": 18,
   "theme": "horror"
 }

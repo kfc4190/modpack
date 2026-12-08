@@ -121,17 +121,17 @@
         "library",
         "utility"
       ],
-      "clientSide": "unsupported",
-      "serverSide": "required",
-      "inPack": false,
-      "packAction": "exclude-server",
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": "https://modrinth.com/mod/almanac",
         "curseforge": null
       },
-      "reason": "Server-only on Modrinth (client side unsupported).",
+      "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/almanac",
       "fileName": "almanac-forge-1.20.1-1.26.11.1.jar"
     },

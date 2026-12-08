@@ -1,6 +1,130 @@
 {
   "entries": [
     {
+      "version": "2.1.0",
+      "date": "2026-12-08",
+      "added": [
+        {
+          "id": "almanac",
+          "name": "Almanac",
+          "version": "1.26.11.1",
+          "slug": "almanac"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Alex's Delight",
+          "version": "1.5",
+          "authors": [],
+          "slug": "alexs-delight"
+        },
+        {
+          "name": "Balm",
+          "version": "7.3.44",
+          "authors": [],
+          "slug": "balm"
+        },
+        {
+          "name": "Biomes O' Plenty",
+          "version": "19.0.0.96",
+          "authors": [],
+          "slug": "biomes-o-plenty"
+        },
+        {
+          "name": "Chamelemobs",
+          "version": "2.2.0",
+          "authors": [],
+          "slug": "chamelemobs"
+        },
+        {
+          "name": "Corpse",
+          "version": "1.20.1-1.0.23",
+          "authors": [],
+          "slug": "corpse"
+        },
+        {
+          "name": "Cupboard utilities",
+          "version": "${file.jarVersion}",
+          "authors": [],
+          "slug": "cupboard-utilities"
+        },
+        {
+          "name": "FTB Library",
+          "version": "2001.2.13",
+          "authors": [],
+          "slug": "ftb-library"
+        },
+        {
+          "name": "FTB Quests",
+          "version": "2001.4.22",
+          "authors": [],
+          "slug": "ftb-quests"
+        },
+        {
+          "name": "FTB Teams",
+          "version": "2001.3.2",
+          "authors": [],
+          "slug": "ftb-teams"
+        },
+        {
+          "name": "FTB XMod Compat",
+          "version": "2.1.3",
+          "authors": [],
+          "slug": "ftb-xmod-compat"
+        },
+        {
+          "name": "GlitchCore",
+          "version": "0.0.1.1",
+          "authors": [],
+          "slug": "glitchcore"
+        },
+        {
+          "name": "LeonsDyeableJackolanterns",
+          "version": "1.1.0",
+          "authors": [],
+          "slug": "leonsdyeablejackolanterns"
+        },
+        {
+          "name": "Spooky Paintings",
+          "version": "2.1.1",
+          "authors": [],
+          "slug": "spooky-paintings"
+        },
+        {
+          "name": "Nexus Layer",
+          "version": "1.1.4",
+          "authors": [],
+          "slug": "nexus-layer"
+        },
+        {
+          "name": "Sophisticated Backpacks",
+          "version": "3.26.20.2248",
+          "authors": [],
+          "slug": "sophisticated-backpacks"
+        },
+        {
+          "name": "Sophisticated Core",
+          "version": "1.5.30.2465",
+          "authors": [],
+          "slug": "sophisticated-core"
+        },
+        {
+          "name": "Sophisticated Storage",
+          "version": "1.5.16.2223",
+          "authors": [],
+          "slug": "sophisticated-storage"
+        },
+        {
+          "name": "Simple Voice Chat",
+          "version": "1.20.1-2.6.22",
+          "authors": [],
+          "slug": "simple-voice-chat"
+        }
+      ]
+    },
+    {
       "version": "2.0.0",
       "date": "2026-12-08",
       "added": [
