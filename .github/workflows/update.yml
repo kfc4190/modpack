@@ -87,13 +87,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         if: steps.detect.outputs.changed == 'true'
         with:
-          name: banner-site
+          name: banner-${{ github.run_attempt }}
           path: dist
 
       - uses: actions/deploy-pages@v4
         if: steps.detect.outputs.changed == 'true'
         with:
-          artifact_name: banner-site
+          artifact_name: banner-${{ github.run_attempt }}
 
       - name: Record a new pipeline error
         if: failure()
@@ -108,9 +108,6 @@ jobs:
     needs: detect
     if: needs.detect.outputs.changed == 'true'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -168,7 +165,18 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: site-${{ github.run_attempt }}
           path: dist
 
+  # Deploying from its own job lets the uploaded artifact settle first.
+  deploy:
+    needs: publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: site-${{ github.run_attempt }}
