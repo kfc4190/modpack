@@ -3,9 +3,11 @@
 Minecraft 1.20.1 · Forge 47.4.29
 
 **Install by hand** (not redistributable)
+- Biomes O' Plenty 19.0.0.96 · https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty
+- GlitchCore 0.0.1.1
+- Nexus Layer 1.1.4 · https://www.curseforge.com/minecraft/mc-mods/nexus-layer
 - Alex's Delight 1.5
 - Balm 7.3.44
-- Biomes O' Plenty 19.0.0.96 · https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty
 - Chamelemobs 2.2.0 · https://www.curseforge.com/minecraft/mc-mods/chamelemobs
 - Corpse 1.20.1-1.0.23 · https://www.curseforge.com/minecraft/mc-mods/corpse
 - Cupboard utilities ${file.jarVersion} · https://www.curseforge.com/minecraft/mc-mods/cupboard
@@ -13,10 +15,8 @@ Minecraft 1.20.1 · Forge 47.4.29
 - FTB Quests 2001.4.22 · https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge
 - FTB Teams 2001.3.2 · https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge
 - FTB XMod Compat 2.1.3 · https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat
-- GlitchCore 0.0.1.1
 - LeonsDyeableJackolanterns 1.1.0
 - Spooky Paintings 2.1.1 · https://www.curseforge.com/minecraft/mc-mods/spooky-paintings
-- Nexus Layer 1.1.4 · https://www.curseforge.com/minecraft/mc-mods/nexus-layer
 - Sophisticated Backpacks 3.26.20.2248 · https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
 - Sophisticated Core 1.5.30.2465
 - Sophisticated Storage 1.5.16.2223 · https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
