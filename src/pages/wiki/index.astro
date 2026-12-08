@@ -1,53 +1,93 @@
 ---
 import Base from "../../layouts/Base.astro";
 import wiki from "../../data/wiki.json";
+import mods from "../../data/mods.json";
 
 const base = import.meta.env.BASE_URL;
+const all = mods.mods as any[];
 const counts = {
-  mod: wiki.entries.filter((entry) => entry.kind === "mod").length,
   item: wiki.entries.filter((entry) => entry.kind === "item").length,
   block: wiki.entries.filter((entry) => entry.kind === "block").length,
   mob: wiki.entries.filter((entry) => entry.kind === "mob").length,
 };
+const withWiki = all.filter((mod) => mod.wiki?.url).length;
 ---
 
-<Base title="Wiki" description="Mods, items, and blocks on the Modpack server.">
+<Base title="Wiki" description="Une page par mod du modpack, avec description, icône et liens vérifiés.">
   <h1 class="page-title">Wiki</h1>
-  <p class="lede">{counts.mod} mods, {counts.item} items, {counts.block} blocks, {counts.mob} mobs.</p>
+  <p class="lede">{all.length} mods ({withWiki} avec un wiki externe), plus {counts.item} objets, {counts.block} blocs et {counts.mob} mobs. Les descriptions et icônes viennent des pages Modrinth et CurseForge vérifiées.</p>
   <form role="search" onsubmit="return false;">
-    <label for="wiki-q">Search</label>
-    <input id="wiki-q" type="search" placeholder="Try shield, Gungnir, or Mod Menu" />
+    <label for="wiki-q">Rechercher</label>
+    <input id="wiki-q" type="search" placeholder="Un mod, un objet, un bloc, un mob…" autocomplete="off" />
   </form>
-  <div class="filters" role="group" aria-label="Filter by kind">
-    <button class="btn secondary" type="button" data-kind-filter="all" aria-pressed="true">All</button>
-    <button class="btn secondary" type="button" data-kind-filter="mod" aria-pressed="false">Mods</button>
-    <button class="btn secondary" type="button" data-kind-filter="item" aria-pressed="false">Items</button>
-    <button class="btn secondary" type="button" data-kind-filter="block" aria-pressed="false">Blocks</button>
+  <div class="filters" role="group" aria-label="Filtrer">
+    <button class="btn secondary" type="button" data-kind-filter="mod" aria-pressed="true">Mods</button>
+    <button class="btn secondary" type="button" data-kind-filter="item" aria-pressed="false">Objets</button>
+    <button class="btn secondary" type="button" data-kind-filter="block" aria-pressed="false">Blocs</button>
     <button class="btn secondary" type="button" data-kind-filter="mob" aria-pressed="false">Mobs</button>
   </div>
-  <p id="wiki-empty" class="callout" hidden>No custom mobs. This pack does not add creatures.</p>
-  <div class="wiki-grid" id="wiki-grid">
+  <p id="wiki-empty" class="callout" hidden></p>
+  <div class="mod-index" id="wiki-mods">
     {
-      wiki.entries.map((entry) => (
-        <a
-          class="tile"
-          data-kind={entry.kind}
-          data-text={`${entry.title} ${entry.modName} ${entry.description}`}
-          href={`${base}wiki/${entry.kind}/${entry.slug}/`}
-        >
-          <span class:list={["sprite", { sheet: entry.sheet }]}>
-            {entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="64" height="64" /> : <span />}
-          </span>
+      all.map((mod) => (
+        <a class="card mod-tile" data-text={`${mod.name} ${mod.description} ${mod.authors.join(" ")}`} href={`${base}wiki/mod/${mod.slug}/`}>
+          {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="44" height="44" loading="lazy" /> : <span class="ph"></span>}
           <span>
-            <strong>{entry.title}</strong>
-            <br />
-            <span class="muted">
-              {entry.kind} · {entry.modName}
-            </span>
+            <b>{mod.name}</b>
+            <small>{mod.version}{mod.manual ? " · à installer à la main" : ""}</small>
+            {mod.wiki?.url && <small class="wk-dot">wiki externe</small>}
           </span>
         </a>
       ))
     }
   </div>
-  <script src={`${base}search.js`} defer></script>
+  <div class="wiki-grid" id="wiki-results" hidden></div>
+  <p class="muted" id="wiki-more" hidden></p>
+  <script is:inline define:vars={{ base }}>
+    (function () {
+      const mods = document.getElementById("wiki-mods");
+      const results = document.getElementById("wiki-results");
+      const input = document.getElementById("wiki-q");
+      const empty = document.getElementById("wiki-empty");
+      const more = document.getElementById("wiki-more");
+      const buttons = Array.from(document.querySelectorAll("[data-kind-filter]"));
+      const names = { mod: "mod", item: "objet", block: "bloc", mob: "mob" };
+      let index = null, loading = null;
+      const params = new URLSearchParams(location.search);
+      if (params.get("q")) input.value = params.get("q");
+      const kind = () => buttons.find((b) => b.getAttribute("aria-pressed") === "true").getAttribute("data-kind-filter");
+      function load() {
+        loading = loading || fetch(base + "search-index.json").then((r) => r.json()).then((d) => (index = d));
+        return loading;
+      }
+      function esc(v) { return String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+      async function apply() {
+        const q = input.value.trim().toLowerCase();
+        const k = kind();
+        empty.hidden = true; more.hidden = true;
+        if (k === "mod") {
+          results.hidden = true; mods.hidden = false;
+          let shown = 0;
+          mods.querySelectorAll(".mod-tile").forEach((t) => { const ok = !q || t.getAttribute("data-text").toLowerCase().includes(q); t.hidden = !ok; if (ok) shown++; });
+          if (!shown) { empty.hidden = false; empty.textContent = "Aucun mod ne correspond."; }
+          return;
+        }
+        mods.hidden = true; results.hidden = false;
+        results.innerHTML = '<p class="muted">Chargement…</p>';
+        await load();
+        const list = index.filter((e) => e.k === k && (!q || (e.t + " " + e.m + " " + e.d).toLowerCase().includes(q)));
+        const shown = list.slice(0, 60);
+        results.innerHTML = shown.map((e) => '<a class="tile" href="' + base + e.h + '"><span class="sprite' + (e.s ? " sheet" : "") + '">' + (e.i ? '<img src="' + base + esc(e.i) + '" alt="" width="64" height="64" loading="lazy">' : "<span></span>") + '</span><span><strong>' + esc(e.t) + '</strong><br><span class="muted">' + names[e.k] + " · " + esc(e.m) + "</span></span></a>").join("");
+        if (!list.length) { empty.hidden = false; empty.textContent = k === "mob" && !q ? "Aucun mob dans cette liste." : "Rien ne correspond."; }
+        if (list.length > shown.length) { more.hidden = false; more.textContent = shown.length + " résultats affichés sur " + list.length + ". Précise ta recherche pour voir les autres."; }
+      }
+      buttons.forEach((b) => b.addEventListener("click", () => { buttons.forEach((o) => o.setAttribute("aria-pressed", o === b ? "true" : "false")); apply(); }));
+      input.addEventListener("input", () => {
+        if (input.value.trim() && kind() === "mod" && false) return;
+        apply();
+      });
+      // A search from the header form searches everything: if no mod matches, switch to items.
+      if (input.value) apply();
+    })();
+  </script>
 </Base>

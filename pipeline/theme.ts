@@ -125,6 +125,37 @@ export function scoreThemes(input: {
   return detectionFromScores(scores, "Keyword scoring of mod names, descriptions, and categories.");
 }
 
+/**
+ * When the per-mod scores are ambiguous, weigh the creator's declared name and description heavily.
+ * Each theme's share from the identity text counts IDENTITY_WEIGHT times as much as its share from the mods.
+ */
+export const IDENTITY_WEIGHT = 3;
+
+export function applyIdentity(modDetection: Detection, identityText: string): Detection {
+  const idDetection = scoreThemes({ mods: [], extraText: identityText });
+  const idHasSignal = Object.values(idDetection.scores).some((value) => value > 0);
+  const base = {
+    modOnlySharePercent: modDetection.sharePercent,
+    identitySharePercent: idDetection.sharePercent,
+    weight: IDENTITY_WEIGHT,
+  };
+  if (!modDetection.ambiguous) {
+    return { ...modDetection, identity: { used: false, reason: "Mod scores were clear, so the declared identity was only recorded.", ...base } };
+  }
+  if (!idHasSignal) {
+    return { ...modDetection, identity: { used: false, reason: "The declared name and description carry no theme words.", ...base } };
+  }
+  const combined: Record<string, number> = {};
+  for (const theme of Object.keys(modDetection.sharePercent)) {
+    combined[theme] = (modDetection.sharePercent[theme] ?? 0) + IDENTITY_WEIGHT * (idDetection.sharePercent[theme] ?? 0);
+  }
+  const merged = detectionFromScores(combined, `${modDetection.method} Declared name and description weighed ${IDENTITY_WEIGHT}x because the mod scores were close.`);
+  return {
+    ...merged,
+    identity: { used: true, reason: `Mod scores were ambiguous (${modDetection.dominant} vs ${modDetection.runnerUp}); the declared identity decided it.`, ...base },
+  };
+}
+
 export function detectionFromScores(scores: Record<string, number>, method: string): Detection {
   const ranked = Object.entries(scores).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   const total = ranked.reduce((sum, [, value]) => sum + Math.max(0, value), 0);

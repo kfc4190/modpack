@@ -1,0 +1,33 @@
+---
+import Base from "../layouts/Base.astro";
+import ModLinks from "../components/ModLinks.astro";
+import added from "../data/added.json";
+import mods from "../data/mods.json";
+
+const base = import.meta.env.BASE_URL;
+const bySlug = new Map((mods.mods as any[]).map((mod) => [mod.slug, mod]));
+const list = added.added.map((slug) => bySlug.get(slug)).filter(Boolean) as any[];
+---
+
+<Base title="Mods ajoutés" description="Mods ajoutés depuis la version précédente du modpack.">
+  <h1 class="page-title">Mods ajoutés</h1>
+  {
+    list.length > 0 && (
+      <>
+        <p class="lede">Nouveaux depuis la v{added.previousVersion} ({list.length}). Version actuelle : v{added.version}.</p>
+        <div class="added-list">
+          {list.map((mod) => (
+            <article class="card added-item">
+              {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="44" height="44" loading="lazy" /> : <img src={`${base}favicon.png`} alt="" width="44" height="44" />}
+              <div>
+                <b><a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></b>
+                <small>{mod.version}{mod.manual ? " · à installer à la main" : ""}</small>
+                <ModLinks links={mod.links} wiki={mod.wiki?.url} />
+              </div>
+            </article>
+          ))}
+        </div>
+      </>
+    )
+  }
+</Base>

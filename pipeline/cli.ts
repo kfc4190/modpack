@@ -6,8 +6,12 @@ import { connectFtp, downloadToBuffer, listTree } from "./ftp.ts";
 import { HttpModrinth } from "./modrinth.ts";
 import { jarAssets } from "./jarassets.ts";
 import { readPackMeta, type PackMeta } from "./packmeta.ts";
-import { scoreThemes } from "./theme.ts";
-import { readLinkCache, resolveLinks, writeLinkCache, type ModLinks } from "./links.ts";
+import { applyIdentity, scoreThemes } from "./theme.ts";
+import { resolveIdentity, type Identity } from "./identity.ts";
+import { domainResolves } from "./dns.ts";
+import { fetchIcons, readLinkCache, resolveLinks, writeLinkCache, type ModLinks } from "./links.ts";
+import { jarAssets as jarAssetsForIcons } from "./jarassets.ts";
+import { slugify } from "./util.ts";
 import { redact, secretsFromEnv } from "./redact.ts";
 import { runPipeline, type Phase } from "./run.ts";
 import { loadExport, scanLocal, scanRemote } from "./scan.ts";
@@ -140,6 +144,18 @@ async function main(): Promise<void> {
     });
     scan.detection.method += packMeta.source ? ` Pack metadata from ${packMeta.source}.` : " No pack metadata file on the server.";
   }
+  // Declared identity: the creator's pack name and description, looked up online (cached for a day).
+  let identity: Identity | null = null;
+  const declared = config.identity?.name || packMeta.name;
+  if (declared && mode !== "export") {
+    identity = await resolveIdentity({ ...config.identity, name: declared }, now, join(root, "src", "data", "identity.json"));
+    if (scan.detection) {
+      scan.detection = applyIdentity(scan.detection, `${identity.name}. ${identity.description}`);
+      if (scan.detection.identity) scan.detection.identity.reason += ` Source: ${identity.source}${identity.pageUrl ? ` (${identity.pageUrl})` : ""}.`;
+    }
+  }
+  // Domain check for the warning banner. Skipped for the offline snapshot.
+  const dnsResolves = mode === "export" ? null : await domainResolves(config.serverHost);
   const linkCachePath = join(root, "src", "data", "links.json");
   const linkCache = readLinkCache(linkCachePath);
   const linkInputs = scan.mods.map((mod) => ({
@@ -155,10 +171,21 @@ async function main(): Promise<void> {
   } else {
     links = await resolveLinks(linkInputs, linkCache, now, fetch, config.curseforgeProjectIds ?? {});
     writeLinkCache(linkCachePath, linkCache);
+    await fetchIcons(
+      scan.mods.map((mod) => ({
+        name: mod.name,
+        slug: slugify(mod.name),
+        hasIcon: Boolean(mod.bytes && jarAssetsForIcons(mod.bytes, scan.minecraft).icon),
+        iconUrl: links.get(mod.sha1)?.iconUrl ?? null,
+      })),
+      join(root, "public"),
+    );
   }
   const result = await runPipeline({
     links,
     packMeta,
+    identity,
+    dnsResolves,
     config,
     scan,
     exportDir,

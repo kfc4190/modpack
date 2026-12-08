@@ -14,55 +14,72 @@ export function getStaticPaths() {
 const { entry } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const mod = mods.mods.find((item) => item.id === entry.modId);
+const related = entry.kind === "mod" ? wiki.entries.filter((e: any) => e.modId === entry.modId && e.kind !== "mod") : [];
 const kindLabel = entry.kind === "mod" ? "Mod" : entry.kind === "item" ? "Item" : entry.kind === "block" ? "Block" : "Mob";
 ---
 
 <Base title={entry.title} description={entry.description}>
-  <p><a href={`${base}wiki/`}>Wiki</a></p>
-  <article class="entry-page">
-    <span class:list={["sprite", { sheet: entry.sheet }]}>
-      {entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="96" height="96" /> : <span />}
-    </span>
-    <div>
-      <p class="eyebrow">{kindLabel}</p>
-      <h1 class="page-title">{entry.title}</h1>
-      {
-        entry.kind === "mod" ? (
-          <p class="muted">
-            {mod?.version} · {mod?.authors.join(", ")}
-            {mod?.license ? ` · ${mod.license}` : ""}
-          </p>
-        ) : (
-          <p class="muted">
-            From <a href={`${base}wiki/mod/${entry.modSlug}/`}>{entry.modName}</a>
-          </p>
-        )
-      }
-      <p>{entry.description}</p>
-      {
-        mod?.manual && (
-          <p class="callout">
-            Not included in the Modpack download. Install {entry.title} yourself
-            {mod.authors.length ? ` (${mod.authors.join(", ")})` : ""}.
-            {mod.links && (mod.links.modrinth || mod.links.curseforge) ? <ModLinks links={mod.links} /> : " No public download page was found."}
-          </p>
-        )
-      }
-      {
-        mod && entry.kind === "mod" && !mod.manual && <ModLinks links={mod.links} />
-      }
-      {
-        entry.extra.length > 0 && (
-          <section>
-            <h2>Skills</h2>
-            <ul>
-              {entry.extra.map((line) => (
-                <li>{line}</li>
-              ))}
-            </ul>
-          </section>
-        )
-      }
-    </div>
-  </article>
+  <p><a href={`${base}wiki/`}>Wiki</a>{entry.kind !== "mod" && mod ? <> › <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></> : null}</p>
+  {
+    entry.kind === "mod" && mod ? (
+      <>
+      <article class="panel mod-hero">
+        <span class="sprite">{entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="96" height="96" /> : <span />}</span>
+        <div style="flex:1;min-width:240px">
+          <p class="eyebrow">Mod · {mod.version}{mod.manual ? " · à installer à la main" : " · dans le pack"}</p>
+          <h1 class="page-title">{entry.title}</h1>
+          <p>{entry.description}</p>
+          <div class="ext">
+            {mod.wiki?.url && <a class="btn wiki-btn" href={mod.wiki.url} target="_blank" rel="noopener">Wiki du mod ↗</a>}
+            {mod.links?.modrinth && <a class="btn" href={mod.links.modrinth} target="_blank" rel="noopener">Modrinth ↗</a>}
+            {mod.links?.curseforge && <a class="btn secondary" href={mod.links.curseforge} target="_blank" rel="noopener">CurseForge ↗</a>}
+          </div>
+          {!mod.wiki?.url && <p class="small-note">Pas de wiki externe trouvé pour ce mod.</p>}
+          <table>
+            <tbody>
+              <tr><th>Auteur(s)</th><td>{mod.authors.join(", ") || "inconnu"}</td></tr>
+              <tr><th>Licence</th><td>{mod.license || "inconnue"}</td></tr>
+              <tr><th>Côté</th><td>client {mod.clientSide} · serveur {mod.serverSide}</td></tr>
+              <tr><th>Fichier</th><td><code>{mod.fileName}</code></td></tr>
+              <tr><th>Source de la description</th><td>{mod.descriptionSource === "jar" ? "métadonnées du jar (aucune page vérifiée)" : mod.descriptionSource ? `page ${mod.descriptionSource === "modrinth" ? "Modrinth" : "CurseForge"} vérifiée` : "aucune"}{mod.wiki?.from ? ` · lien wiki : ${mod.wiki.from}` : ""}</td></tr>
+            </tbody>
+          </table>
+          {mod.manual && !(mod.links?.modrinth || mod.links?.curseforge) && <p class="callout">Ce mod n'est pas dans le pack et aucune page de téléchargement publique n'a été trouvée.</p>}
+          {mod.manual && (mod.links?.modrinth || mod.links?.curseforge) && <p class="callout">Ce mod n'est pas dans le pack (licence). Télécharge-le depuis un des liens ci-dessus et mets le jar dans le dossier <code>mods</code>.</p>}
+        </div>
+      </article>
+      {related.length > 0 && (
+        <section class="section">
+          <h2>Contenu ajouté ({related.length})</h2>
+          <div class="wiki-grid">
+            {related.slice(0, 48).map((e: any) => (
+              <a class="tile" href={`${base}wiki/${e.kind}/${e.slug}/`}>
+                <span class:list={["sprite", { sheet: e.sheet }]}>{e.icon ? <img src={`${base}${e.icon}`} alt="" width="64" height="64" loading="lazy" /> : <span />}</span>
+                <span><strong>{e.title}</strong><br /><span class="muted">{e.kind}</span></span>
+              </a>
+            ))}
+          </div>
+          {related.length > 48 && <p class="muted">{related.length - 48} autres : utilise la recherche du <a href={`${base}wiki/?q=${encodeURIComponent(entry.title)}`}>wiki</a>.</p>}
+        </section>
+      )}
+      </>
+    ) : (
+      <article class="entry-page">
+        <span class:list={["sprite", { sheet: entry.sheet }]}>{entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="96" height="96" /> : <span />}</span>
+        <div>
+          <p class="eyebrow">{kindLabel}</p>
+          <h1 class="page-title">{entry.title}</h1>
+          <p class="muted">Ajouté par <a href={`${base}wiki/mod/${entry.modSlug}/`}>{entry.modName}</a></p>
+          <p>{entry.description}</p>
+          {mod?.wiki?.url && <p><a class="btn wiki-btn" href={mod.wiki.url} target="_blank" rel="noopener">Wiki de {mod.name} ↗</a></p>}
+          {entry.extra.length > 0 && (
+            <section>
+              <h2>Compétences</h2>
+              <ul>{entry.extra.map((line: string) => <li>{line}</li>)}</ul>
+            </section>
+          )}
+        </div>
+      </article>
+    )
+  }
 </Base>

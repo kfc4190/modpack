@@ -33,10 +33,35 @@ function speed(bytes: number | null) {
       Active skin: <strong>{theme.applied}</strong> ({theme.selection}). Needs confirmation: {theme.needsConfirmation ? "yes" : "no"}.
     </p>
     <p class="muted">
-      Detection is still recorded. Last result was {theme.detection?.ambiguous ? "ambiguous" : "clear"}
-      {theme.detection?.dominant ? `, top score ${theme.detection.dominant}` : ""}.
-      Switch skins by changing <code>"theme"</code> in <code>site.config.json</code> to one of {theme.availableSkins.join(", ")}.
+      Last detection: {theme.detection?.ambiguous ? "ambiguous" : "clear"}{theme.detection?.dominant ? `, top theme ${theme.detection.dominant}` : ""}.
+      {theme.detection?.reason}
     </p>
+    {
+      theme.detection?.identity && (
+        <p>
+          <strong>Declared identity:</strong> {theme.detection.identity.used ? "used to decide" : "recorded only"}. {theme.detection.identity.reason}
+          Mods alone: {Object.entries(theme.detection.identity.modOnlySharePercent ?? {}).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([n, v]) => `${n} ${v}%`).join(", ")}.
+          Identity text alone: {Object.entries(theme.detection.identity.identitySharePercent ?? {}).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([n, v]) => `${n} ${v}%`).join(", ")}.
+          Weight {theme.detection.identity.weight}x.
+        </p>
+      )
+    }
+    {
+      theme.identity && (
+        <p>
+          <strong>Pack page lookup:</strong> {theme.identity.name} ({theme.identity.source}, {theme.identity.verified ? "verified" : "not found online"})
+          {theme.identity.pageUrl ? <> · <a href={theme.identity.pageUrl}>{theme.identity.pageUrl}</a></> : null}
+          <br /><span class="muted">{(theme.identity.notes ?? []).join(" · ")}</span>
+        </p>
+      )
+    }
+    {
+      theme.dns && (
+        <p>
+          <strong>Domain check:</strong> {theme.dns.host} {theme.dns.resolves === null ? "not checked" : theme.dns.resolves ? "resolves" : "does not resolve"}; banner {theme.dns.warningShown ? "shown" : "hidden"}.
+        </p>
+      )
+    }
     <table>
       <thead>
         <tr><th>Theme</th><th>Share</th></tr>

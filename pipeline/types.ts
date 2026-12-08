@@ -50,6 +50,12 @@ export type SiteConfig = {
     localPath: string;
   };
   manualModLinks: Record<string, string>;
+  /** The pack's declared identity (creator's name and description). Outweighs per-mod scoring when scores are close. */
+  identity?: import("./identity.ts").IdentityConfig;
+  /** Connection address shown next to the main one, for example the raw DatHost host. */
+  fallbackAddress?: string;
+  /** "auto" checks DNS for serverHost in the pipeline; "on" always shows the warning; "off" never does. */
+  dnsWarning?: "auto" | "on" | "off";
   /** Optional CurseForge project ids by mod id or Modrinth slug, still verified by jar file name. */
   curseforgeProjectIds?: Record<string, number>;
   licenseAllowlist: string[];
@@ -103,6 +109,14 @@ export type Detection = {
   reason: string;
   scores: Record<string, number>;
   sharePercent: Record<string, number>;
+  /** Present when the pack's declared name and description were weighed in. */
+  identity?: {
+    used: boolean;
+    reason: string;
+    modOnlySharePercent: Record<string, number>;
+    identitySharePercent: Record<string, number>;
+    weight: number;
+  };
 };
 
 export type ScanResult = {

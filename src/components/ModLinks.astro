@@ -1,10 +1,11 @@
 ---
-interface Props { links?: { modrinth: string | null; curseforge: string | null } | null }
-const { links } = Astro.props;
+interface Props { links?: { modrinth: string | null; curseforge: string | null } | null; wiki?: string | null }
+const { links, wiki } = Astro.props;
 ---
-{links && (links.modrinth || links.curseforge) && (
+{((links && (links.modrinth || links.curseforge)) || wiki) && (
   <span class="links">
-    {links.modrinth && <a class="mr" href={links.modrinth} target="_blank" rel="noopener">Modrinth</a>}
-    {links.curseforge && <a class="cf" href={links.curseforge} target="_blank" rel="noopener">CurseForge</a>}
+    {links?.modrinth && <a class="mr" href={links.modrinth} target="_blank" rel="noopener">Modrinth</a>}
+    {links?.curseforge && <a class="cf" href={links.curseforge} target="_blank" rel="noopener">CurseForge</a>}
+    {wiki && <a class="wk" href={wiki} target="_blank" rel="noopener">Wiki</a>}
   </span>
 )}

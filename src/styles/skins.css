@@ -40,23 +40,23 @@
 }
 
 [data-skin="horror"] {
-  --bg: #120c0e;
-  --text: #f3e8e2;
-  --muted: #d5c2ba;
-  --link: #ffb4b0;
-  --card: #1c1214;
-  --button-bg: #9b2c3a;
+  --bg: #0d0809;
+  --text: #f1e6e1;
+  --muted: #d3bfb7;
+  --link: #ff9a92;
+  --card: #170d0f;
+  --button-bg: #a3202e;
   --button-text: #fff8f6;
-  --header-bg: #1a0c0e;
+  --header-bg: #140708;
   --header-text: #f6e7e1;
-  --banner-bg: #9b2c3a;
+  --banner-bg: #8f1d2a;
   --banner-text: #fff8f6;
-  --accent: #7a1e2c;
-  --line: #3a2428;
+  --accent: #b3202f;
+  --line: #3d2227;
   --radius: 2px;
   --font-body: "Source Sans 3", "Segoe UI", sans-serif;
   --font-display: "IM Fell English", Georgia, serif;
-  --shadow: 0 0 0 1px #3a2428;
+  --shadow: 0 0 0 1px #3d2227;
 }
 
 [data-skin="magic"] {
@@ -166,16 +166,7 @@
     linear-gradient(#f6f0e4, #f6f0e4);
 }
 
-[data-skin="horror"] body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at center, transparent 42%, rgba(0, 0, 0, 0.62) 100%),
-    repeating-linear-gradient(115deg, transparent 0 18px, rgba(90, 20, 24, 0.08) 18px 19px);
-  z-index: 0;
-}
+
 
 [data-skin="magic"] body {
   background-image:

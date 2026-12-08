@@ -41,5 +41,15 @@
   "curseforgeProjectIds": {
     "cloth-config": 348521,
     "voicechat": 416089
-  }
+  },
+  "identity": {
+    "name": "Cave Horror Project 1",
+    "description": "",
+    "modrinthSlug": "cave-horror-project-modpack",
+    "curseforgeSlug": "cave-horror-project",
+    "curseforgeId": 952976,
+    "lookup": true
+  },
+  "fallbackAddress": "cosmos.dathost.net:17094",
+  "dnsWarning": "auto"
 }

@@ -2,43 +2,26 @@
 
 Community site and update pipeline for a friends' Minecraft server. The site is static and is meant to be hosted at [https://kfc4190.github.io/modpack/](https://kfc4190.github.io/modpack/).
 
-Minecraft **1.21.11**, Fabric Loader **0.20.1**, Java **21**. Players join `cosmos.dathost.net:17094`. Simple Voice Chat uses UDP port **17096**.
+Minecraft **1.20.1**, Forge **47.4.29**, Java **17** (read from the server on every run, so this changes when the pack changes). Players join `baka.dat.gg:17094`; if the domain does not resolve yet, `cosmos.dathost.net:17094` works. Simple Voice Chat uses UDP port **17096**.
 
-Nothing in this repository contacts the live server. The committed site is built from a read-only snapshot in `fixtures/export`.
+## How it runs
 
-## What the site shows
+- `.github/workflows/update.yml` runs every 5 minutes (`*/5`), on manual dispatch (with a `force` checkbox), and on pushes that touch `src/`, `public/`, `pipeline/`, `site.config.json`, `astro.config.mjs`, `package.json` or the workflow.
+- Pages source: **GitHub Actions** (artifact deploy). Nothing built is committed. `dist/` is uploaded and deployed.
+- A run with no change exits after the detect step. A pack change builds `Modpack.mrpack`, publishes release `modpack-vMAJOR.MINOR.PATCH` (asset always `Modpack.mrpack`, so `/releases/latest/download/Modpack.mrpack` is stable), regenerates the whole site (wiki, "Mods ajoutés", changelog, theme), commits `src/data`, and deploys.
+- The pipeline only reads from DatHost (GET). It never writes to the server.
+- Release tags: `major` = Minecraft or loader changed, `minor` = mods added or removed, `patch` = mod updates only.
+- Theme: `"theme": "auto"`. Mod scores first. When they are close (top under 45% or lead under 12 points), the declared pack name and description (config `identity`, looked up on Modrinth/CurseForge) are weighed 3x and decide. Result, scores and the identity lookup: `src/data/theme.json`, each entry of `src/data/runs.json`, the release notes, and the unlisted log page.
+- DNS banner: `dnsWarning: "auto"` in `site.config.json` checks whether the server host resolves on every run (DNS-over-HTTPS, so a sandbox resolver cannot lie) and shows a banner with the fallback address until it does. `"on"` / `"off"` force it. The page also re-checks in the browser and hides the banner when the domain resolves.
+- Fallback for a machine that holds the secrets: `scripts/box-update.sh`.
 
-- **Home** — game version, pack version, the server address with a copy button, and join steps for the Modrinth App and Prism Launcher.
-- **Modpack** — one download of `Modpack.mrpack` from the latest GitHub Release, plus every mod and its version.
-- **Changelog** — added, removed, and updated mods.
-- **Wiki** — a page per mod, item, and block, with a client-side search. This pack adds no custom mobs, so the Mobs filter says so instead of showing an empty grid with no explanation.
-- **Pipeline log** — unlisted. See below.
+## Install (already done for kfc4190/modpack)
 
-The active skin is **classic** (green, brown, blocky type for the name, readable text everywhere else). Other skins ship in the CSS: `cosmic`, `chill`, `horror`, `magic`, `pvp`, `christmas`.
-
-## Run it locally
-
-Node 22 or newer.
-
-```bash
-npm ci
-npm test
-npm run seed
-npm run build
-npm run preview
-```
-
-Open `http://127.0.0.1:4321/modpack/`.
-
-`npm run seed` rebuilds the site data, wiki icons, and `release/Modpack.mrpack` from `fixtures/export`. `npm test` runs the pipeline against that snapshot and against a temporary server folder. Neither command uses the network.
-
-To scan a server directory you already have on disk:
-
-```bash
-npm run pipeline -- --source local --local-path /path/to/server
-```
-
-That path needs the mods folder, configs, and the loader files the detector understands (Fabric, Quilt, Forge, or NeoForge version JSON or library paths). Modrinth lookups happen only in this live mode.
+1. Push this repo to `github.com/kfc4190/modpack` with a token that has `repo` and `workflow`.
+2. Settings → Pages → Source: **GitHub Actions** (API: `PUT /repos/kfc4190/modpack/pages` with `build_type=workflow`).
+3. Settings → Secrets and variables → Actions: add `DATHOST_EMAIL`, `DATHOST_PASSWORD`, `DATHOST_SERVER_ID` (see the table below). Optional: `MC_FTP_*`, variable `MC_SOURCE` (`dathost` default, `ftp` to read over FTP).
+4. Actions → Update Modpack → Run workflow (tick *force* for the first deploy).
+5. Check: `gh run list -R kfc4190/modpack --workflow update.yml`.
 
 ## Enable GitHub Pages
 

@@ -43,672 +43,1476 @@
     "98e4af60aa0f272105b7ffcdf154d7ab670a73bc": {
       "modrinth": "https://modrinth.com/mod/security-craft",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/security-craft",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/Geforce132/SecurityCraft/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Adds plenty of blocks and items to defend and secure your base with.",
+      "iconUrl": "https://cdn.modrinth.com/data/v8jzRtAt/5752f0894c70259757239dd128574c44f512de3f.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "7477a3b4f63dbcfe596b0cd017ceec44cefc93be": {
       "modrinth": "https://modrinth.com/mod/addonslib",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/addonslib",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A library to facilitate registration between mods, in particular macaw's bridges/roofs/fences/etc...",
+      "iconUrl": "https://cdn.modrinth.com/data/cl5ec0Qm/5321c775f2d494d75acd7b2a3fe0905e01314bfe_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "ef7049ba6f16df22c8d98dd4dad2d9dc2aa6b6ba": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f": {
       "modrinth": "https://modrinth.com/mod/alexs-mobs",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "85+ New mobs with stylistic quality above the default game.",
+      "iconUrl": "https://cdn.modrinth.com/data/2cMuAZAp/fbe04602fb0fb336be05e7c40378156b49d50156_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "b969a44446e2a4acbed231520682fc6037ce372c": {
       "modrinth": "https://modrinth.com/mod/almanac",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Almanac is a library used by my mods with mostly loader independent shared code between multiple mods to avoid duplication of code.",
+      "iconUrl": "https://cdn.modrinth.com/data/Gi02250Z/f0bb3148fcb735bb989ef5723d199114e1f24542.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "8eb826b57a575538d4e2b1925d4ba31c8c1bcefa": {
       "modrinth": "https://modrinth.com/mod/the-anomaly",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A strange anomaly in the files of minecraft has come to life, hide from it. (Horror) (Red's Anomaly on curseforge)",
+      "iconUrl": "https://cdn.modrinth.com/data/xGZQ2Gvn/9a7d4572afedf93555c3cfa23dfe2c86f8a135bc_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c8d39f5f43852ac428f079b7e98591d4aab7425f": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/apollyon",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A horror mod designed to add a dangerous entity to your world.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/946/455/256/256/638432294094685596.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "81919356f84eab14258db98924b66c3c38e372b1": {
       "modrinth": "https://modrinth.com/mod/appleskin",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/appleskin",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://minecraft.wiki/w/Hunger#Mechanics",
+      "wikiFrom": "modrinth description",
+      "summary": "Food/hunger-related HUD improvements",
+      "iconUrl": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a52918a500ff421180a1cbd1a0cabee712134ec4": {
       "modrinth": "https://modrinth.com/mod/architectury-api",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "An intermediary api aimed to ease developing multiplatform mods.",
+      "iconUrl": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "cb754075e0ca32c46da38a38de0abb589eb5460c": {
       "modrinth": "https://modrinth.com/mod/arphex",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/arphex",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://arphex.miraheze.org",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "ArPhEx horror mod - realistic, intricate, phobia-inducing entities and supernatural bosses",
+      "iconUrl": "https://cdn.modrinth.com/data/k0RPP4IO/5384f109c75cd5f50a060830afa9ebb647d965c1.gif",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "5da404bafbc6772e9a4b8e2ce9417efd7b9421af": {
       "modrinth": "https://modrinth.com/mod/arphex-bop-integration",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/arphex-bop-integration",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Integrates ArPhEx with Biomes O' Plenty by assigning mobs to fitting biomes.",
+      "iconUrl": "https://cdn.modrinth.com/data/HaL2N8Kv/8db122f8a07cf63960c10b029dce419831ee6cb6_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "8f5e3d11e3d93e0a25c6ecf32a6f7e0f6cf96591": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/backpacked",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A vanilla-friendly backpack mod, featuring unlock-based progression, an augment system, customisation, pickpocketing, and addon support!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1623/383/256/256/639043293014076242.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "389dea6290a0f2bf129ba8aec45fdbc15568acd7": {
       "modrinth": "https://modrinth.com/mod/bandwidthoptimizer",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bandwidthoptimizer",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Save your MC bandwidth with big quantities.",
+      "iconUrl": "https://cdn.modrinth.com/data/9fzjUecF/6b8f94734746feb4ba35fcdbb9e10ae9e3801424_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "01492298f5d84bceaf5e7de9605999dd72f36c45": {
       "modrinth": "https://modrinth.com/mod/keerdms-binoculars",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/keerdms-binoculars",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A mod that adds a realistic binoculars item.",
+      "iconUrl": "https://cdn.modrinth.com/data/3Y0p3nM2/606e179d7cc466aab7d75ee1d2bbe8f43c6197d2_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "957adcd274e7c64853c93293976ecdd388a3b7fe": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/477/194/256/256/637771671789296797.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "7cec406c736997eea5c7be0e88f625d64313e362": {
       "modrinth": "https://modrinth.com/mod/biomespy",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomespy",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Rewrites search algorithm for /locate and Nature Compass — 97% less time costs.",
+      "iconUrl": "https://cdn.modrinth.com/data/OieZFwRr/2c7bd8c580c8257f06ce4915867536692ad0fc38_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "9df4908f606c6dc62a358b3e04e3fdedba59a12c": {
       "modrinth": "https://modrinth.com/mod/bookshelf-lib",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bookshelf",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Commands",
+      "wikiFrom": "modrinth description",
+      "summary": "An open source library for other mods!",
+      "iconUrl": "https://cdn.modrinth.com/data/uy4Cnpcm/002e73d916fb63c9c85e212ac47fde4ef9c4a65f.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "4d616e1ccef4c55e14b04ca63228d826f4fdda5e": {
       "modrinth": "https://modrinth.com/mod/borninchaos",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/born-in-chaos",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://borninchaosmod.fandom.com/wiki/Born_in_Chaos_Minecraft_Mod_Wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Adds a lot of aggressive mobs, with their unique properties that can diversify and complicate your survival. Also adds new structures, equipment, blocks and achievements.",
+      "iconUrl": "https://cdn.modrinth.com/data/1kcHy4de/2681453b4ba4b411834b0941149dd6abbe8cb3ea_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "bcd51694634275ed8920832f04da6b178df2046b": {
       "modrinth": "https://modrinth.com/mod/carrasconlib",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carrasconlib",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A library for ECarrascon Mods",
+      "iconUrl": "https://cdn.modrinth.com/data/QpsOhpBa/7a6af010bb3c3f6b56c3466ed72db31104025632_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "9999714ca3dd2f2401f0396ca44f3b27c3784c4f": {
       "modrinth": "https://modrinth.com/mod/carry-on",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carry-on",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/Tschipp/CarryOn/wiki/Scripting",
+      "wikiFrom": "modrinth description",
+      "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+      "iconUrl": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "bc766548aad0c3b1d07fb9a50e41d367f716d774": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "62bd5fabdddb7fa2e697b5b5187f5c925a8cafac": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cave-horror-sounds",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Scary cave sounds. Forge Fabric and NeoForge versions available",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1531/951/256/256/638994850153345684.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "51cf380df1e8aeb3c983dd7b6ba5d0bd61aa2e57": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chamelemobs",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Allows mobs to blend into the background",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/2004/682/256/256/639231861760665895.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "37c2860309cd715d6db3af0a8596e8a4f989c283": {
       "modrinth": "https://modrinth.com/mod/chp-core",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chp-core",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Core mod for Cave Horror Project.",
+      "iconUrl": "https://cdn.modrinth.com/data/6VnpOVJ8/dd7bb5281c239de908f68b7df707f2c4b5279342_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "0b782d12b4ac3b03a94c28f32e9b2d5587d1dd50": {
       "modrinth": "https://modrinth.com/mod/chunky",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/pop4959/Chunky/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Pre-generates chunks, quickly and efficiently",
+      "iconUrl": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316": {
       "modrinth": "https://modrinth.com/mod/citadel",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/citadel",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/Alex-the-666/Citadel/wiki/Getting-Started",
+      "wikiFrom": "modrinth description",
+      "summary": "A Lightweight Library",
+      "iconUrl": "https://cdn.modrinth.com/data/jJfV67b1/0aa5d9f63754fa9a39b9d3deff95e5819fa5b721_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c128e24c47ab4a389b3868ff6913ee0631f254e8": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Hit your Enemies even in Grass",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/880/242/256/256/638309008314655528.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c65d07748acc57ceb45d53b3964368b84f34d54f": {
       "modrinth": "https://modrinth.com/mod/cloth-config",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://shedaniel.gitbook.io/cloth-config/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Configuration Library for Minecraft Mods",
+      "iconUrl": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "86de515018d3bb853cf0a91c026acde748c3e29c": {
       "modrinth": "https://modrinth.com/mod/collective",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/collective",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
+      "iconUrl": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e7b9fe89566bb1ee013e33745f22f309f679536e": {
       "modrinth": "https://modrinth.com/mod/comforts",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/comforts",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/illusivesoulworks/comforts/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!",
+      "iconUrl": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "065c2d287a52f52fc8d33d780192325ee6f4b6ae": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "2f65edcf4faed33979d5dec81597b472abf17325": {
       "modrinth": "https://modrinth.com/mod/connected-glass",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/connected-glass",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Connected Glass adds new types of glass with connecting textures!",
+      "iconUrl": "https://cdn.modrinth.com/data/DghO0R02/icon.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "843b16ca88bc5c390bb22a2a84437e6bffdd43dd": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/corpse",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Never lose your items again!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/194/489/256/256/636873305017840968.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e13d5c490b438c93a7d7169454fc12821efd6471": {
       "modrinth": "https://modrinth.com/mod/crashexploitfixer",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/crashexploitfixer",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This mod fixes a bunch of crash exploits discovered in Minecraft.",
+      "iconUrl": "https://cdn.modrinth.com/data/Z5GdSH3X/651cccc26df71e75bdf4ce4d43a0b1fba029e9fd_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "1df289c0ac3ffb4b924eb73dc3d673af961479a8": {
       "modrinth": "https://modrinth.com/mod/creativecore",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creativecore",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A core mod",
+      "iconUrl": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "cbfff88d2a1beef5b106e6fcce41b86403a1c766": {
       "modrinth": "https://modrinth.com/mod/creepy-decorations",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creepy-decorations",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Add a chilling atmosphere to your world with a mod designed to bring horror-themed decorative blocks to Minecraft!",
+      "iconUrl": "https://cdn.modrinth.com/data/DneL9xAa/50ea906a69297b82d5870295ddd06baf2af2eaab_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cupboard",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Cupboard provides code, frameworks, and utilities for minecraft mods",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/852/567/256/256/638255508280634753.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480": {
       "modrinth": "https://modrinth.com/mod/curios",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/curios",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://docs.illusivesoulworks.com/category/curios",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A flexible and expandable accessory/equipment API for users and developers.",
+      "iconUrl": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "10263d3e99807662ff065edce0e470fe62e84b30": {
       "modrinth": "https://modrinth.com/mod/decorative-blocks",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/decorative-blocks",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Some new blocks to build with",
+      "iconUrl": "https://cdn.modrinth.com/data/t6BIRVZn/3e537abf5cdb9f897636e126acd460d9575b2d06.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "becf37cff58552afd29bf66867cf3bb65765323b": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dixtas-armory",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This Vanilla-style weapon mod aims to improve the combat experience by greatly enhancing the arsenal of gear that the player can choose from.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/827/737/256/256/638214969451108810.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "22f8460831cc245abdd3ae32004c266f14410e64": {
       "modrinth": "https://modrinth.com/mod/double-doors",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/double-doors",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "🚪 Multiple identical double doors, trapdoors and fence gates can be opened simultaneously.",
+      "iconUrl": "https://cdn.modrinth.com/data/JrvR9OHr/bf25550d32342e00b8a8065a99f83f22e34b3d88_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "33405d4201ceac7ac6df135b29e0248787972082": {
       "modrinth": "https://modrinth.com/mod/dropthemeat",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/drop-the-meat",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds meat for neutral and passive mobs",
+      "iconUrl": "https://cdn.modrinth.com/data/Qgn68FJf/708c6f33ce2d77884f4fd96780c1716fe21aee6d.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "18a8163d7b9128959091d9cc95d9a14bd1db25bf": {
       "modrinth": "https://modrinth.com/mod/dungeons-enhanced",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "a world worth exploring - vanilla friendly structure expansion",
+      "iconUrl": "https://cdn.modrinth.com/data/3IAJcJXa/8a6204ec27f2bf0e6f6d1e4ac73915d51f4d5ab3_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e0611ef10f809f093c2ae8b91f2bf12739e73afa": {
       "modrinth": "https://modrinth.com/mod/dusty-decorations",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dusty-decorations",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A decoration mod mostly themed around ports and markets but with varied additions!",
+      "iconUrl": "https://cdn.modrinth.com/data/KgFOuaiZ/1377fa0846cbf231f10d048dbcb31fa52a484703_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "ea320200878e4a49196760234a22da763671520a": {
       "modrinth": "https://modrinth.com/mod/emi",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/emi",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/emilyploszaj/emi/wiki/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A featureful and accessible item and recipe viewer",
+      "iconUrl": "https://cdn.modrinth.com/data/fRiHVvU7/395fe5302b2bab612ef0623509f768f3c5a5ee0f.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "23b7544ab3ebd1ab9c88255434ff9dc7f217766b": {
       "modrinth": "https://modrinth.com/mod/explorers-compass",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/explorers-compass",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Allows you to locate structures anywhere in the world.",
+      "iconUrl": "https://cdn.modrinth.com/data/RV1qfVQ8/8f36254e98a4caa95684fcf4dbe72c2264c98cfc.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "652fb3e1942c9069a2071316d02eacfab2653aa5": {
       "modrinth": "https://modrinth.com/mod/exposure-catalog",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/exposure-catalog",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Creative-mode tool to view and manage exposures",
+      "iconUrl": "https://cdn.modrinth.com/data/PWcQ3kcp/2c38900da2c0ac8bc140abb4b3ae3c1aa2b34601.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "5af123b2ac6e553d7fbd13491487b8e35a9b621d": {
       "modrinth": "https://modrinth.com/mod/exposure",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/exposure",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://moddedmc.wiki/en/project/exposure/latest/docs",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Camera mod with focus on process and aesthetics",
+      "iconUrl": "https://cdn.modrinth.com/data/hB899VmG/58e78eeca0f5185ac349e8d08a3aafdc0a96180d.gif",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "5e0998c09cac3200c488d84203fadab6f0120d94": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/eyes-in-the-darkness",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A small spooky mod for the MMD Spookyjam",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/174/248/256/256/636749563929423282.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "26f615fd35f652021f5b0f1cba68afa7d578fe15": {
       "modrinth": "https://modrinth.com/mod/farmers-delight",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/vectorwing/FarmersDelight/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A cozy expansion to farming and cooking!",
+      "iconUrl": "https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "9ae5bc246cb1a8f3573ab685a4e9ddfaf869e2de": {
       "modrinth": "https://modrinth.com/mod/farmers-respite",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-respite",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Tea addon for Farmer's Delight",
+      "iconUrl": "https://cdn.modrinth.com/data/fasdaXH5/edba350f7617b0b0d724d6fcd7b432acd8f48de3_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "b144b8599acd3fac3f8f9d31fa217a4a5b942f61": {
       "modrinth": "https://modrinth.com/mod/fastfurnace",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fastfurnace",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Performance optimizations for the furnace",
+      "iconUrl": "https://cdn.modrinth.com/data/9X0318ev/8f3f68b3fa6495c068b5a70fd104ecbf90bb0d0a_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "32ea4495b0e646f8f060e4e97d17044dd9fdefbd": {
       "modrinth": "https://modrinth.com/mod/fastsuite",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Optimizations for the entire recipe system!",
+      "iconUrl": "https://cdn.modrinth.com/data/roccmqou/af9b4dce576c03f5c9337938b49a468f89a826c8_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "1a322a85e7c7024b8a0715c12d27b5ed0930d729": {
       "modrinth": "https://modrinth.com/mod/fastworkbench",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fastworkbench",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A major optimization for the Crafting Table!",
+      "iconUrl": "https://cdn.modrinth.com/data/5NYPwQRn/70ab92df539e20898489cbbf126605df581bf90d_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a73cf616fa7dfb4163f1a64428f41aedeba271d4": {
       "modrinth": "https://modrinth.com/mod/fathomless-crimson",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fathomless-crimson",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A horror mod with a focus on practical usage and providing equipment for general usage outside of the mod itself",
+      "iconUrl": "https://cdn.modrinth.com/data/peFeF6AS/760c00e4964432d40354eec939a2ac92a7a83da9_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "417fb6ce8f52abf40bd9d0390371790f9576f8ba": {
       "modrinth": "https://modrinth.com/mod/ferrite-core",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Memory usage optimizations",
+      "iconUrl": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "27347879f8760a7bc0b4bd71977abc50e498811c": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/framework",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A common library powering all of MrCrayfish's Mods",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/871/312/256/256/638288810018379517.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "8508868b645b4c8bcdfef1437f0278173eaadbbb": {
       "modrinth": "https://modrinth.com/mod/from-the-fog",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/from-the-fog",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://lunareclipse.studio/creations/from-the-fog",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Enter a world of fear and mystery with From The Fog, a Minecraft mod that brings the legendary Herobrine to life in a spooky and immersive way true to the legend.",
+      "iconUrl": "https://cdn.modrinth.com/data/p1WH6sHr/bb4b839b9cd0f1dc51ee5ac08081fb76df42ebe1_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a5427d5ff07eb044144ed0b54308370d88bce17e": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Questing Mod by FTB",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/972/571/256/256/638474884805475097.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c49023f5d471aa1ba7fc624d2565fe9e82b7117e": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Library for mods that can utilize team progression",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/972/581/256/256/638474887222710106.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "0584f628d2bc6a612d79dee368324357ebae1423": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Official multi-mod integrations support for the FTB Mods",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/850/409/256/256/638251965015898859.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "9c2dbd6a540815bdadb51f098cca6b4c9e72143f": {
       "modrinth": "https://modrinth.com/mod/fusion-connected-textures",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/SuperMartijn642/Fusion/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Fusion allows resource packs to use additional texture and model types such as connected textures!",
+      "iconUrl": "https://cdn.modrinth.com/data/p19vrgc2/8a9940a468bb536f7402b389d583e7f070ee14fb_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "cf77a8ca63389304ffd754c4741fd4c15996e264": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geckolib-fabric",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This page is up for legacy reason to not break existing modpacks, all new releases on main page.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/610/295/256/256/637992132011410133.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "81982cc287f80ffabb2fd36d22cc95e4255c739d": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/bernie-g/geckolib/wiki/Installation-(Geckolib4",
+      "wikiFrom": "curseforge description",
+      "summary": "A 3D animation library for entities, blocks, items, armor, and more!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1081/393/256/256/638621132937140582.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "412650ce355803e91d54ad8c44cdcf8857c09e2a": {
       "modrinth": "https://modrinth.com/mod/geophilic-reforged",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geophilic-reforged",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A subtle overhaul of vanilla and mod Overworld biomes",
+      "iconUrl": "https://cdn.modrinth.com/data/d47NdDkH/f7674acb9e2539409e75ebcfe3379d8ef0d8de03_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "1a0aaf7c33b9acb26bf75899a43e8941cac1f6e7": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e11d7055d8bfab6ea477e1f61b7252fa8ef04b68": {
       "modrinth": "https://modrinth.com/mod/the-graveyard-forge",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-graveyard-forge",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A mod that adds structures, mobs, bosses and blocks themed around the graveyard.",
+      "iconUrl": "https://cdn.modrinth.com/data/U1jdQuSf/0549285b940156bca595f49a05aaf22916e87b0f_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "cfe065e33dd567debf303f49dca199a65a3ba889": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/haunted-house",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds a new Haunted House to Plains, Forest and Dark Forest Biomes",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1185/129/256/256/638759109846859073.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "00e2cd3bf7508695b151d963afe2e14906f83f54": {
       "modrinth": "https://modrinth.com/mod/horror-element-mod",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This mod adds gore and horror themed blocks for your horror maps as well as horror themed structures spawning naturally for your survival worlds",
+      "iconUrl": "https://cdn.modrinth.com/data/x9UbUYtK/042f459148ea818065762725afc848e49bd633f2_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "57db24e561a4aa373ca6832816e010ed03bd6a1a": {
       "modrinth": "https://modrinth.com/mod/in-control",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/in-control",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://www.mcjty.eu/docs/mods/control-mods/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Be In Control of mob spawns",
+      "iconUrl": "https://cdn.modrinth.com/data/KpICtuVx/044e413fb2edae8da9b16bbc8f0970e525cf25fa_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "d08e64e66521d69e083c8525f1fc507f1c202384": {
       "modrinth": "https://modrinth.com/mod/jade",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jade",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+      "iconUrl": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "1ae408badfe8b57417f465a06fc4d03215dba993": {
       "modrinth": "https://modrinth.com/mod/jei",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jei",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/mezz/JustEnoughItems/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "View Items and Recipes",
+      "iconUrl": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "2019d821bed9071daabed43979433a5473ceee49": {
       "modrinth": "https://modrinth.com/mod/konkrete",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/konkrete",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Just another boring library mod.",
+      "iconUrl": "https://cdn.modrinth.com/data/J81TRJWm/f27c753fd9ec7944b49f4fe2d7cfd32527340183_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "8b0cc9797d4ed00fd2d1002d58960af8b32012ae": {
       "modrinth": "https://modrinth.com/mod/kubejs",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/kubejs",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://kubejs.com/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Edit recipes, add new custom items, script world events, all in JavaScript!",
+      "iconUrl": "https://cdn.modrinth.com/data/umyGl7zF/ced768ee05e293837a24eacf00838061e02964a0_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "d4f37b22af12aaaf8f9ca857e545b6b5058816da": {
       "modrinth": "https://modrinth.com/mod/lexiconfig",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lexiconfig",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This is a config API that aims to provide many integrations alongside other libraries, and to be as easy as possible to use, for both developers and users alike.",
+      "iconUrl": "https://cdn.modrinth.com/data/D157Rgyf/bafaa390dd900ce4f2074fd37c753a6753c67858_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "804deb0bd34d69cad873170642b9d7e47fa0d6ad": {
       "modrinth": "https://modrinth.com/mod/lootjs",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lootjs",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/AlmostReliable/lootjs/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A Minecraft mod for packdevs to easily modify the loot system with KubeJS.",
+      "iconUrl": "https://cdn.modrinth.com/data/fJFETWDN/icon.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "80d20e9f48359df6da84fe962990883edea7c807": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "3766a7dec34fa4b140bcbcae3dd0c45a86d7663a": {
       "modrinth": "https://modrinth.com/mod/spooky-foods",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-foods",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds spooky snacks with creepy effects",
+      "iconUrl": "https://cdn.modrinth.com/data/Iab86Kv6/cf202f7b12daea6964bd07a1fd8e8f0098dee197_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "1f3cbca59df4b3d5fcecab904ac91c616a335871": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "285e98df71ec2cefe882210c1866cad509e1bd14": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-paintings",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds 27 new spooky paintings",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1582/138/256/256/639024284143548668.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "d8da30fe30d4bd7f51035be4b7943ddc1c1438d4": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lunar",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds lunar events to Minecraft",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/528/415/256/256/637851131360273490.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "24f30313977ec61520a2adab321188b51c208d16": {
       "modrinth": "https://modrinth.com/mod/macaws-bridges",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/sketchmacaw/MacawsModsIssues/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "A simple mod that adds a lot of bridges!",
+      "iconUrl": "https://cdn.modrinth.com/data/GURcjz8O/5cd0895fdcde03f1d970ef910dd9287fb881bdc6_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "fe6a9eb2fbc78300a6286fd25854c9f087e689a6": {
       "modrinth": "https://modrinth.com/mod/macaws-doors",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-doors",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/sketchmacaw/MacawsModsIssues/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Adds vanilla doors with every wood color and new unique doors!\nSuch as western, garage, shoji and more...!",
+      "iconUrl": "https://cdn.modrinth.com/data/kNxa8z3e/ced8fa00264400cbe06d622b92a6d1106cedc65d_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "d24bc6e1ba7f04e058db019ae5ca3d10edd9510a": {
       "modrinth": "https://modrinth.com/mod/macaws-fences-and-walls",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/sketchmacaw/MacawsModsIssues/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Adds new vanilla styled fences, walls and gates!",
+      "iconUrl": "https://cdn.modrinth.com/data/GmwLse2I/ebe4d2375e0a402e5587665ba9da5eb50f37422a_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "214da89b2153d496343bde8626283975e358edbd": {
       "modrinth": "https://modrinth.com/mod/macaws-windows",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-windows",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/sketchmacaw/MacawsModsIssues/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Adds lots of Windows, Mosaic Glass, Blinds, Shutters, Curtains and more...!",
+      "iconUrl": "https://cdn.modrinth.com/data/C7I0BCni/7eb5e7816f887154e69a4001bee5bcc143242b32_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "2b02beb2bd177aa695dc6fc030fc3bb230ca96b1": {
       "modrinth": "https://modrinth.com/mod/macaws-roofs",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-roofs",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/sketchmacaw/MacawsModsIssues/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Build roofs with actual roofs instead of stairs!",
+      "iconUrl": "https://cdn.modrinth.com/data/B8jaH3P1/e6652e3ddfe1cc21188c7bf354a4570292791864_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "1b3b4b40041346b19bc9ab280b288a9f6b77b513": {
       "modrinth": "https://modrinth.com/mod/macaws-trapdoors",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/sketchmacaw/MacawsModsIssues/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Adds vanila trapdoors in every plank variation, and some new trapdoors too!",
+      "iconUrl": "https://cdn.modrinth.com/data/n2fvCDlM/e764bf33a0a9d94fd33af84a63d8a47da7c85561_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "b92f490bedfe588a1d5d9db4239083b582667ce1": {
       "modrinth": "https://modrinth.com/mod/macaws-biomes-o-plenty",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-biomes-o-plenty",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A compatibility between Macaw's Mods and the different woods of Biomes O' Plenty",
+      "iconUrl": "https://cdn.modrinth.com/data/Tanquv9C/eb432f672a6fc809a24f5b29234ef7d697749402_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e0942d396a70c09038e6c2e5e1da6505178249b8": {
       "modrinth": "https://modrinth.com/mod/melody",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/melody",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "OpenAL-based library mod for playing background music.",
+      "iconUrl": "https://cdn.modrinth.com/data/CVT4pFB2/87ac2562f06b104c827d322b4b937bad8fac5fbc_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "5d2dca2a9dba0857c7227bc130812eb6d9187136": {
       "modrinth": "https://modrinth.com/mod/midnight-nightmares",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/midnight-nightmares",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://iliiasik.github.io/MThoughts-Wiki/sleep-overlay",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Bring dread to every bed in your horror modpack",
+      "iconUrl": "https://cdn.modrinth.com/data/1sbqFSzs/e7f5f610f98ee0794f2089cf813d0082804259d6.gif",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a8589de59cdd8fed9c29610e624063a2990e422b": {
       "modrinth": "https://modrinth.com/mod/natures-compass",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/natures-compass",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Allows you to locate biomes anywhere in the world.",
+      "iconUrl": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "2ad4ffa0fb087e4467c6f7496d456fc1ac949ebf": {
       "modrinth": "https://modrinth.com/mod/necronomicon",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/necronomicon",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A personal utility library for my mods.",
+      "iconUrl": "https://cdn.modrinth.com/data/P1Kv5EAO/45ae65c167af03db946bbd0e84ba5d2dcbc91138.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c6da9c681bf2ec1d7b3e96db739c2b1113f6b838": {
       "modrinth": "https://modrinth.com/mod/nethers-delight",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nethers-delight",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A spicy expansion bringing the nether to Farmer's Delight!",
+      "iconUrl": "https://cdn.modrinth.com/data/Vv0RM7WN/bcc7b753ece2584ea956888971a98dc7f3045319.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "afaa5071d50689705625bd2eb243bd97ef353f66": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nexus-layer",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Library and compatibility layer to ensure function between my mods. Primarily adds status effects.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1729/3/256/256/639100247892057695.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "6dfaee0568fe608b1cb5ceaaf5444e27221522f9": {
       "modrinth": "https://modrinth.com/mod/nyfs-spiders",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Modifes spiders to be more realistic",
+      "iconUrl": "https://cdn.modrinth.com/data/dOGM7ccu/771035cbfcfb17fb1c3d9b3337557f1b3eaeb95d_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "d395153341a9a732fc80463c475b202d78675e28": {
       "modrinth": "https://modrinth.com/mod/obscure-api",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/obscure-api",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Auxiliary Library",
+      "iconUrl": "https://cdn.modrinth.com/data/fU7jbFHc/f0a6e137f945eb676d46f6aec31681fe288d0ca9.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "181438fbafb28bbde07c2879da6d688f943c0a9f": {
       "modrinth": "https://modrinth.com/mod/open-parties-and-claims",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds the ability to claim chunks and make player parties, integrates with Xaero's Minimap and World Map",
+      "iconUrl": "https://cdn.modrinth.com/data/gF3BGWvG/410c5443b268912b11709e7d03dd9ec3fda38ea5.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "54a5964c89ed073a2856d22799ceb174febd9329": {
       "modrinth": "https://modrinth.com/mod/ping-wheel",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ping-wheel",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Allows players to temporarily mark locations and entities",
+      "iconUrl": "https://cdn.modrinth.com/data/QQXAdCzh/6d15088ddd1e07abcba1a2e796d1f9c7a3138b1d_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f": {
       "modrinth": "https://modrinth.com/mod/placebo",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/placebo",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save for maybe a couple debug commands).",
+      "iconUrl": "https://cdn.modrinth.com/data/tCkE8p2N/f5a71de378c2cc940efaa812da151c480cfdbbb6_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "4f464a183a2df82978c3f6cf55e714bde694af68": {
       "modrinth": "https://modrinth.com/mod/polymorph",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/polymorph",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+      "iconUrl": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "74c79ed55cadcb659e05be47caddf18999f818fc": {
       "modrinth": "https://modrinth.com/mod/reddens-stone-lanterns",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/reddens-stone-lanterns",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Another decoration mod",
+      "iconUrl": "https://cdn.modrinth.com/data/plgWdsGJ/9fa842b5a9eb337a2385987a474d65d5dfacb043_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "ffb68135b88bdbb25224378c76daf922c3f4c322": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "The next generation of MrCrayfish's Furniture Mod, redesigned from the ground up with new models, sounds, and more!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/934/904/256/256/638411339753659456.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "597d40920dcc935f963842c817dcc4901862ab14": {
       "modrinth": "https://modrinth.com/mod/resourceful-config",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://config.wiki.teamresourceful.com/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Resourceful Config is a mod that allows for developers to make cross-platform configs",
+      "iconUrl": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1": {
       "modrinth": "https://modrinth.com/mod/rhino",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rhino",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://kubejs.com/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A fork of Mozilla's Rhino library, modified for use in mods",
+      "iconUrl": "https://cdn.modrinth.com/data/sk9knFPE/fd4ab05472a7e28fbd62054e5640ef61308cc4a6_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "7dcf6ab62e5a824141024d044b05a8062b71b70a": {
       "modrinth": "https://modrinth.com/mod/simple-radio",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://simpleradio.codinglitch.com/wiki/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "This mod adds a simple radio you can use to communicate with your friends while far away!",
+      "iconUrl": "https://cdn.modrinth.com/data/S7b8mMXS/1b65a263007514900c55b224e33edf024f5a63c6_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "09f0e3093ab5fcc0f2f7b0e962c2b80c01003f59": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/375/56/256/256/637549610342642859.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a0fcc390565dd31c7cca958f73e81e79d22a3c5a": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a97b5248068088850858302e2d887b321c401161": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Storage mod with multiple tiers and functional upgrades",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/543/206/256/256/637872959580005837.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "629e987b2a0c9342a31dfdef67590f228d949c34": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/442/531/256/256/637694502660771592.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "0a5f422d88d53032ccc6228aa8f1f058155c9168": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-campsite",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds a new Spooky Campsite structure to Plains, Taiga & Dark Forest",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1174/134/256/256/638746143664617144.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "0c64816399a48f0cd521883bcd1918eaa943e46b": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-mobs",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This mod adds new Spooky Mobs to your Minecraft World",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1204/167/256/256/638781846997988351.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "74808169be4382ac1c0b620f67269130412e96f5": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-witch-pot",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds a spooky witch pot to the swamp biome",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1648/567/256/256/639052257441714664.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "46fadc66566c15ce6b2200d820a71c79531a0b3c": {
       "modrinth": "https://modrinth.com/mod/spooky-trees",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-trees",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds spooky trees to forest biomes",
+      "iconUrl": "https://cdn.modrinth.com/data/Bf0Bim5p/1fd1ee8f9a29239e70ecf09c73b9fc6287785a4e_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "ec8c59d2a69eca3249a8da673f572b40b6d59895": {
       "modrinth": "https://modrinth.com/mod/structure-gel-api",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/structure-gel-api",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "An API for simplifying the developer end of creating generated structures.",
+      "iconUrl": "https://cdn.modrinth.com/data/T8TGycIQ/80dbc0d2d3acadcfcfc1bfa79488f0d353bac1ea.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "c2f2d42c987a611c6a14769ec02099e3439dc0f3": {
       "modrinth": "https://modrinth.com/mod/structure-layout-optimizer",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Attempts to optimize the generation of Jigsaw Structures and NBT pieces",
+      "iconUrl": "https://cdn.modrinth.com/data/ayPU0OHc/0e99f63cf0ba0080df6c35ca50731a849a9decbb_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "7ba008bc067c0ace2e81fe2112327f74f95a41b5": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/structure-credits",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Automatically displays the name and mod source of any structure upon entry",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1156/901/256/256/638724796475545514.jpg",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "60137bb03fe7dec06dad5ad88d729e993c619df4": {
       "modrinth": "https://modrinth.com/mod/supermartijn642s-core-lib",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions!",
+      "iconUrl": "https://cdn.modrinth.com/data/rOUBggPv/e745e719d7fe2aa0335d819ca9c97defbf2e0bcb_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e0ea12d9abd933b50f24432d5eac4920b979764c": {
       "modrinth": "https://modrinth.com/mod/taxcavereader",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/taxcavereader",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Cave Reader is a Minecraft modification aims to add horror themed lore. The legendary story of Playa, rare records (audiobooks) said to exist only in dungeon chests.",
+      "iconUrl": "https://cdn.modrinth.com/data/6PUleEM8/3712a963966394b423387a23eda9a9fd0328cd23_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "d523f26b4d0ba87f8a4206e17da6b5d32c7e84b5": {
       "modrinth": "https://modrinth.com/mod/taxcavewriter",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/taxcavewriter",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Cave Writer is a Minecraft modification aims to add horror themed lore.",
+      "iconUrl": "https://cdn.modrinth.com/data/5quKCo8J/c7fbe70e8ae92f664f54f97d4df0e4dba1e68020_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "3bd99fb59e8b06b04e78b5153790c1e08b2be5dc": {
       "modrinth": null,
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a4689f41093be3a5c86b5731c1bcde98f4d25aed": {
       "modrinth": "https://modrinth.com/mod/the-knocker",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-knocker",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This mod adds an unpredictable human like stalker which follows every of your steps and may visit you while sleeping...",
+      "iconUrl": "https://cdn.modrinth.com/data/hTju2zcV/085706f10cfb615e1a22cc4833e80d8fbb6b2a63_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "43c2f44caaeb1f3e23901c4a812062ca4a03d87e": {
       "modrinth": "https://modrinth.com/mod/obsessed",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/obsessed",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "It stalks you with deranged fascination, each encounter driving its nightmarish obsession further…",
+      "iconUrl": "https://cdn.modrinth.com/data/e2UrUTKG/75ae75b799cff98398f96674c6fa8cb81b5ccd7b.gif",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "a6f5b667e10bc5ac24230b541f1f356dae1a42b1": {
       "modrinth": "https://modrinth.com/mod/the-man-from-the-fog",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-man-from-the-fog",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A horror mod that adds a creature stalking you",
+      "iconUrl": "https://cdn.modrinth.com/data/hIZHlLOF/794dadc14713834f951409d25c926dfbda07f9d4.png",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "ea81b5ceff4f2216d17b786a99968134e00f1fcf": {
       "modrinth": "https://modrinth.com/mod/tree-harvester",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/tree-harvester",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "🌲 Harvest full trees and huge mushrooms instantly with an axe. Includes fast leaf decay and sapling placement.",
+      "iconUrl": "https://cdn.modrinth.com/data/abooMhox/d23c284917ab08182332006fd0e1dc62d258c99d_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "e5ff2f088cc2b8a257bd6cb496ce577bfe3634db": {
       "modrinth": "https://modrinth.com/mod/villagerstradingplus",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/villagerstradingplus",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Add or replace the trades of any villager, change the currency, gate trades behind conditions and reprice them, all from a datapack.",
+      "iconUrl": "https://cdn.modrinth.com/data/DhOXUfnP/2317e2820a4ecff978b3972814311b2760e38eb8_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "cc94c3eecc325ea3066ee3cd8bf57142d1b11762": {
       "modrinth": null,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://modrepo.de/minecraft/voicechat/wiki",
+      "wikiFrom": "curseforge description",
+      "summary": "A working voice chat in Minecraft!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/391/367/256/256/637584172062782791.png",
+      "metaSource": "curseforge",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "81068f93fa0a38ff339751ecfc8680e896d020fc": {
       "modrinth": "https://modrinth.com/mod/variant-tools-and-weaponry-more-weapons",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/variant-tools-and-weaponry-more-weapons",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "This mod gives 10 extra weapons to craft and fight with.",
+      "iconUrl": "https://cdn.modrinth.com/data/oqKSI6b9/77eb7546f47342cd5a83b6972d93b408fdf7a880_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "61952fb248a9689fe46d5ffb223fcc41e31fef1a": {
       "modrinth": "https://modrinth.com/mod/waystones",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waystones",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": "https://mods.twelveiterations.com/minecraft/waystones",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Teleport from waystone to waystone or craft magical scrolls to warp.",
+      "iconUrl": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "824bb69cdd8966def2487e6640fd6a25de13f403": {
       "modrinth": "https://modrinth.com/mod/weeping-angels",
       "curseforge": null,
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Don't Blink!",
+      "iconUrl": "https://cdn.modrinth.com/data/TEzJJY7H/73ea98307ef30dc31168d1a52bb1e9fe9c9fcf79_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa": {
       "modrinth": "https://modrinth.com/mod/xaeros-minimap",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.",
+      "iconUrl": "https://cdn.modrinth.com/data/1bokaNcj/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "6715c1d3758a3805589d82c41dc581537fe185cd": {
       "modrinth": "https://modrinth.com/mod/xaeros-world-map",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.",
+      "iconUrl": "https://cdn.modrinth.com/data/NcUtCpym/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     },
     "2edf78b0b62eafbbd92c7c268997072e10c14163": {
       "modrinth": "https://modrinth.com/mod/you-shall-not-spawn",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/you-shall-not-spawn",
-      "checkedAt": "2026-12-08T10:56:36.432Z"
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A modpack utility mod that allows to disable spawning of any entity.",
+      "iconUrl": "https://cdn.modrinth.com/data/EjXcpmEA/1cc970f7ae183342d4adc6d8c87cd24cba3cb3ab_96.webp",
+      "metaSource": "modrinth",
+      "checkedAt": "2026-12-08T11:19:44.604Z",
+      "v": 2
     }
   }
 }

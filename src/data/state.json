@@ -1,8 +1,8 @@
 {
   "packVersion": "2.0.0",
   "packFingerprint": "25e7ea2ab3fa2b345112e10b40b78c6c09600626f0d0daccbce69e06854e837a",
-  "siteFingerprint": "350d44b407f5c0b331c906a266af37e1e9e852d4958bcb652c3a4c1e13876edf",
-  "appliedTheme": "classic",
+  "siteFingerprint": "b7ab5e9a2816a114b63dd50e7277f004356849b271f158c4b64da023a1f025ed",
+  "appliedTheme": "horror",
   "minecraft": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.29",

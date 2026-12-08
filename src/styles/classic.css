@@ -51,103 +51,19 @@
 [data-skin="classic"] .footer .ambience { display: none; }
 [data-skin="classic"] code { background: #00000080; color: #fff; padding: 0 0.3em; border: 1px solid #000; }
 
-/* ---------- Install links ---------- */
-.links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0 0; }
-.links a {
-  display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; font-weight: 700;
-  padding: 0.2rem 0.55rem; border: 2px solid #000; color: #fff; text-decoration: none; box-shadow: 2px 2px 0 #000;
-  transition: transform 0.12s;
-}
-.links a:hover { transform: translateY(-1px); }
-.links .mr { background: #137a43; }
-.links .cf { background: #b9461f; }
 
-/* ---------- Homepage ---------- */
-.home-hero {
-  position: relative; display: grid; grid-template-columns: 1.25fr 1fr; gap: 2rem; align-items: center;
-  padding: 2.4rem 2rem; margin: 0.5rem 0 1.6rem; overflow: hidden;
+[data-skin="classic"] {
+  --cube-top: url("/textures/grass-top.png");
+  --cube-side: url("/textures/grass.png");
+}
+[data-skin="classic"] .addr-hero {
   background: linear-gradient(180deg, #0c1a2acc, #10141ccc 60%, #1b1a17), url("/textures/stone.png");
   background-size: auto, 64px; border: 4px solid #000; box-shadow: 6px 6px 0 #000;
 }
-.home-hero::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 32px;
-  background: url("/textures/grass.png") top / 32px repeat-x; image-rendering: pixelated; border-top: 3px solid #000;
-}
-.home-hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1; margin: 0.3rem 0 0.8rem; color: #fff; }
-.home-hero h1 span { color: #a6e070; }
-.home-hero .lede { font-size: 1.15rem; color: #e8e2d4; max-width: 34rem; }
-.kicker { font-family: "Silkscreen", monospace; color: #fcdb4f; text-shadow: 2px 2px 0 #000; margin: 0; font-size: 0.9rem; }
-.address {
-  display: flex; flex-wrap: wrap; align-items: stretch; gap: 0; margin: 1.2rem 0 0.6rem; max-width: 34rem;
-  border: 3px solid #000; box-shadow: 4px 4px 0 #000;
-}
-.address .label { font-family: "Silkscreen", monospace; font-size: 0.7rem; background: #000; color: #a6e070; padding: 0.55rem 0.6rem; display: flex; align-items: center; }
-.address code { flex: 1; font-size: 1.35rem; padding: 0.45rem 0.8rem; border: 0; background: #0b0b0b; color: #fff; display: flex; align-items: center; min-width: 12rem; }
-.address .btn { border-width: 0 0 0 3px; box-shadow: none; }
-.cta { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.2rem; padding-bottom: 1.6rem; }
-.cta .btn { font-size: 1.05rem; padding: 0.85rem 1.3rem; }
-.btn.big-join { background: #3b7a1c url("/textures/grass-top.png"); background-size: 48px; }
-.scene { position: relative; height: 300px; perspective: 900px; }
-.cube {
-  --s: 150px; position: absolute; left: 50%; top: 46%; width: var(--s); height: var(--s);
-  transform-style: preserve-3d; transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-38deg);
-  animation: bob 5s ease-in-out infinite;
-}
-.cube i { position: absolute; inset: 0; image-rendering: pixelated; background-size: cover; border: 2px solid #0006; }
-.cube .t { background-image: url("/textures/grass-top.png"); transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
-.cube .f { background-image: url("/textures/grass.png"); transform: translateZ(calc(var(--s) / 2)); filter: brightness(0.9); }
-.cube .r { background-image: url("/textures/grass.png"); transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); filter: brightness(0.72); }
-.float { position: absolute; width: 56px; height: 56px; image-rendering: pixelated; filter: drop-shadow(3px 3px 0 #000); animation: drift 6s ease-in-out infinite; }
-.float.a { left: 6%; top: 8%; animation-delay: -1s; }
-.float.b { right: 4%; top: 16%; animation-delay: -3s; width: 48px; height: 48px; }
-.float.c { left: 14%; bottom: 10%; animation-delay: -2s; width: 44px; height: 44px; }
-.float.d { right: 12%; bottom: 4%; animation-delay: -4s; }
-@keyframes bob { 50% { transform: translate(-50%, calc(-50% - 12px)) rotateX(-24deg) rotateY(-38deg); } }
-@keyframes drift { 50% { transform: translateY(-14px) rotate(6deg); } }
-.versions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.6rem; }
-.vcard { padding: 1rem 1.1rem; display: flex; gap: 0.8rem; align-items: center; }
-.vcard img, .vcard .ic { width: 40px; height: 40px; image-rendering: pixelated; flex: none; border: 2px solid #000; }
-.vcard .k { font-family: "Silkscreen", monospace; font-size: 0.72rem; color: var(--muted); margin: 0; }
-.vcard .v { font-size: 1.5rem; font-weight: 700; margin: 0; line-height: 1.1; }
-.home-cols { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.2rem; margin-bottom: 1.6rem; }
-.dl-card { padding: 1.4rem; background: linear-gradient(#00000055, #00000055), url("/textures/dirt.png") !important; background-size: auto, 64px !important; }
-.dl-card .file { display: flex; gap: 1rem; align-items: center; margin: 0.6rem 0 1rem; }
-.dl-card .file .ic { width: 64px; height: 64px; background: url("/textures/grass.png") center / cover; image-rendering: pixelated; border: 3px solid #000; flex: none; }
-.dl-card .meta { color: #efe6d2; font-size: 0.92rem; margin: 0.2rem 0; overflow-wrap: anywhere; }
-.side-card { padding: 1.4rem; }
-.voice { display: flex; gap: 1rem; align-items: flex-start; }
-.voice img { width: 48px; height: 48px; border: 2px solid #000; flex: none; }
-.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 0.8rem 0 1.6rem; }
-.hl { padding: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; transition: transform 0.15s; }
-.hl:hover { transform: translateY(-4px); }
-.hl .top-row { display: flex; gap: 0.8rem; align-items: center; }
-.hl .top-row img { width: 56px; height: 56px; border: 2px solid #000; image-rendering: pixelated; }
-.hl h3 { margin: 0; font-size: 1.05rem; }
-.hl p { margin: 0; color: var(--muted); }
-.hl .tag { font-family: "Silkscreen", monospace; font-size: 0.65rem; padding: 0.15rem 0.4rem; border: 2px solid #000; background: #8a5a12; color: #fff; align-self: flex-start; }
-.hl .tag.ok { background: #2f6a16; }
-.items { display: flex; gap: 0.4rem; flex-wrap: wrap; }
-.items img { width: 32px; height: 32px; image-rendering: pixelated; background: #000; border: 2px solid #000; object-fit: cover; object-position: top; }
-.modstrip { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.8rem; margin-bottom: 1.6rem; }
-.chip { display: flex; gap: 0.7rem; align-items: center; padding: 0.7rem 0.8rem; transition: transform 0.15s, background 0.15s; }
-.chip:hover { transform: translateY(-2px); background: #34302a; }
-.chip img { width: 40px; height: 40px; border: 2px solid #000; flex: none; image-rendering: pixelated; }
-.chip b { display: block; line-height: 1.2; }
-.chip a.name { color: var(--text); text-decoration: none; }
-.chip small { color: var(--muted); }
-.section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
-.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
-.reveal.in { opacity: 1; transform: none; }
-@media (max-width: 900px) {
-  .home-hero { grid-template-columns: 1fr; padding: 1.6rem 1.2rem; }
-  .scene { height: 220px; }
-  .cube { --s: 110px; }
-  .versions { grid-template-columns: repeat(2, 1fr); }
-  .home-cols, .highlights { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cube, .float { animation: none !important; }
-  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
-  .btn, .hl, .chip, .nav a, .links a { transition: none !important; }
-}
-.hl p{display:-webkit-box;-webkit-line-clamp:4;line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+[data-skin="classic"] .addr-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 32px; background: url("/textures/grass.png") top / 32px repeat-x; image-rendering: pixelated; border-top: 3px solid #000; }
+[data-skin="classic"] .addr-hero > div:first-child { padding-bottom: 1.6rem; }
+[data-skin="classic"] .kicker { font-family: "Silkscreen", monospace; color: #fcdb4f; text-shadow: 2px 2px 0 #000; }
+[data-skin="classic"] .bigaddr { box-shadow: 4px 4px 0 #000; }
+[data-skin="classic"] .bigaddr .label { font-family: "Silkscreen", monospace; color: #a6e070; }
+[data-skin="classic"] .bigaddr code { font-family: "Silkscreen", monospace; font-size: clamp(1.3rem, 4vw, 2.3rem); }
+[data-skin="classic"] .btn.big-join { background: #3b7a1c url("/textures/grass-top.png"); background-size: 48px; }

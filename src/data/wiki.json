@@ -44,7 +44,7 @@
       "modName": "Alex's Mobs",
       "modSlug": "alexs-mobs",
       "description": "85+ New mobs with stylistic quality above the default game.",
-      "icon": null,
+      "icon": "mod-icons/alexs-mobs.webp",
       "sheet": false,
       "extra": []
     },
@@ -68,7 +68,7 @@
       "modName": "The Anomaly",
       "modSlug": "the-anomaly",
       "description": "A strange anomaly in the files of minecraft has come to life, hide from it. (Horror) (Red's Anomaly on curseforge)",
-      "icon": null,
+      "icon": "mod-icons/the-anomaly.webp",
       "sheet": false,
       "extra": []
     },
@@ -79,7 +79,7 @@
       "modId": "apollyon",
       "modName": "Apollyon",
       "modSlug": "apollyon",
-      "description": "The Beckoning Of The World's End.",
+      "description": "A horror mod designed to add a dangerous entity to your world.",
       "icon": "mod-icons/apollyon.png",
       "sheet": false,
       "extra": []
@@ -139,7 +139,7 @@
       "modId": "backpacked",
       "modName": "Backpacked",
       "modSlug": "backpacked",
-      "description": "A vanilla-friendly backpack mod, featuring an unlock-based progression system, special augments that can be applied to backpacks to enhance gameplay, and a data-driven cosmetic system to unlock new backpack styles.",
+      "description": "A vanilla-friendly backpack mod, featuring unlock-based progression, an augment system, customisation, pickpocketing, and addon support!",
       "icon": "mod-icons/backpacked.png",
       "sheet": false,
       "extra": []
@@ -176,7 +176,7 @@
       "modName": "Keerdm's Binoculars",
       "modSlug": "keerdms-binoculars",
       "description": "A mod that adds a realistic binoculars item.",
-      "icon": null,
+      "icon": "mod-icons/keerdms-binoculars.webp",
       "sheet": false,
       "extra": []
     },
@@ -187,7 +187,7 @@
       "modId": "biomesoplenty",
       "modName": "Biomes O' Plenty",
       "modSlug": "biomes-o-plenty",
-      "description": "Adds over 50 new biomes, blocks, and more!",
+      "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
       "icon": "mod-icons/biomes-o-plenty.png",
       "sheet": false,
       "extra": []
@@ -200,7 +200,7 @@
       "modName": "BiomeSpy",
       "modSlug": "biomespy",
       "description": "Rewrites search algorithm for /locate and Nature Compass — 97% less time costs.",
-      "icon": null,
+      "icon": "mod-icons/biomespy.webp",
       "sheet": false,
       "extra": []
     },
@@ -271,8 +271,8 @@
       "modId": "ambientsounds",
       "modName": "AmbientSounds",
       "modSlug": "ambientsounds",
-      "description": "Expands minecraft's ambient sounds.",
-      "icon": null,
+      "description": "Scary cave sounds. Forge Fabric and NeoForge versions available",
+      "icon": "mod-icons/ambientsounds.png",
       "sheet": false,
       "extra": []
     },
@@ -284,7 +284,7 @@
       "modName": "Chamelemobs",
       "modSlug": "chamelemobs",
       "description": "Allows mobs to blend into the background",
-      "icon": null,
+      "icon": "mod-icons/chamelemobs.png",
       "sheet": false,
       "extra": []
     },
@@ -331,8 +331,8 @@
       "modId": "cleanswing",
       "modName": "Clean Swing Through Grass",
       "modSlug": "clean-swing-through-grass",
-      "description": "Cleanly swing your sword through Grass",
-      "icon": null,
+      "description": "Hit your Enemies even in Grass",
+      "icon": "mod-icons/clean-swing-through-grass.png",
       "sheet": false,
       "extra": []
     },
@@ -403,7 +403,7 @@
       "modId": "corpse",
       "modName": "Corpse",
       "modSlug": "corpse",
-      "description": "This mod brings a corpse into the game.\nIt will spawn upon your death containing all items that you had in your inventory.",
+      "description": "Never lose your items again!",
       "icon": "mod-icons/corpse.png",
       "sheet": false,
       "extra": []
@@ -451,8 +451,8 @@
       "modId": "cupboard",
       "modName": "Cupboard utilities",
       "modSlug": "cupboard-utilities",
-      "description": "Cupboard mod providing utilities",
-      "icon": null,
+      "description": "Cupboard provides code, frameworks, and utilities for minecraft mods",
+      "icon": "mod-icons/cupboard-utilities.png",
       "sheet": false,
       "extra": []
     },
@@ -476,7 +476,7 @@
       "modName": "Decorative Blocks",
       "modSlug": "decorative-blocks",
       "description": "Some new blocks to build with",
-      "icon": null,
+      "icon": "mod-icons/decorative-blocks.png",
       "sheet": false,
       "extra": []
     },
@@ -487,7 +487,7 @@
       "modId": "dixtas_armory",
       "modName": "dixta's Armory",
       "modSlug": "dixtas-armory",
-      "description": "dixta's Armory aims to improve the combat experience by greatly enhancing the arsenal of gear that the player can choose from. The mod currently adds 14 brand new Vanilla-styled weapons for all materials. All of them have different stats, properties and abilities that make every weapon feel unique while still fitting in with the rest of the game. Their abilities allow them to be useful in different situations, so there will no longer be one weapon, which is the best for every situation. Instead, you can thoughtfully pick a weapon, which suits your need, and often even use multiple weapons for a powerful combination.",
+      "description": "This Vanilla-style weapon mod aims to improve the combat experience by greatly enhancing the arsenal of gear that the player can choose from.",
       "icon": "mod-icons/dixtas-armory.png",
       "sheet": false,
       "extra": []
@@ -560,7 +560,7 @@
       "modName": "Explorer's Compass",
       "modSlug": "explorers-compass",
       "description": "Allows you to locate structures anywhere in the world.",
-      "icon": null,
+      "icon": "mod-icons/explorers-compass.png",
       "sheet": false,
       "extra": []
     },
@@ -595,7 +595,7 @@
       "modId": "eyesinthedarkness",
       "modName": "Eyes in the Darkness",
       "modSlug": "eyes-in-the-darkness",
-      "description": "Those eyes you think you saw when walking through the forest at night. No, you did not imagine them.",
+      "description": "A small spooky mod for the MMD Spookyjam",
       "icon": "mod-icons/eyes-in-the-darkness.png",
       "sheet": false,
       "extra": []
@@ -632,7 +632,7 @@
       "modName": "FastFurnace",
       "modSlug": "fastfurnace",
       "description": "Performance optimizations for the furnace",
-      "icon": null,
+      "icon": "mod-icons/fastfurnace.webp",
       "sheet": false,
       "extra": []
     },
@@ -644,7 +644,7 @@
       "modName": "FastSuite",
       "modSlug": "fastsuite",
       "description": "Optimizations for the entire recipe system!",
-      "icon": null,
+      "icon": "mod-icons/fastsuite.webp",
       "sheet": false,
       "extra": []
     },
@@ -656,7 +656,7 @@
       "modName": "FastWorkbench",
       "modSlug": "fastworkbench",
       "description": "A major optimization for the Crafting Table!",
-      "icon": null,
+      "icon": "mod-icons/fastworkbench.webp",
       "sheet": false,
       "extra": []
     },
@@ -691,7 +691,7 @@
       "modId": "framework",
       "modName": "Framework",
       "modSlug": "framework",
-      "description": "A library providing powerful utilities for developers",
+      "description": "A common library powering all of MrCrayfish's Mods",
       "icon": "mod-icons/framework.png",
       "sheet": false,
       "extra": []
@@ -727,8 +727,8 @@
       "modId": "ftbquests",
       "modName": "FTB Quests",
       "modSlug": "ftb-quests",
-      "description": "Lets you easily create and play with quests",
-      "icon": null,
+      "description": "Questing Mod by FTB",
+      "icon": "mod-icons/ftb-quests.png",
       "sheet": false,
       "extra": []
     },
@@ -739,8 +739,8 @@
       "modId": "ftbteams",
       "modName": "FTB Teams",
       "modSlug": "ftb-teams",
-      "description": "FTB Teams adds ability to create your own teams that can be used for quests etc.",
-      "icon": null,
+      "description": "Library for mods that can utilize team progression",
+      "icon": "mod-icons/ftb-teams.png",
       "sheet": false,
       "extra": []
     },
@@ -751,8 +751,8 @@
       "modId": "ftbxmodcompat",
       "modName": "FTB XMod Compat",
       "modSlug": "ftb-xmod-compat",
-      "description": "Provides cross-mod compatibilty/integration for all main FTB mods",
-      "icon": null,
+      "description": "Official multi-mod integrations support for the FTB Mods",
+      "icon": "mod-icons/ftb-xmod-compat.png",
       "sheet": false,
       "extra": []
     },
@@ -775,7 +775,7 @@
       "modId": "geckolib3",
       "modName": "Geckolib",
       "modSlug": "geckolib",
-      "description": "Geckolib is a forward-kinematic animation engine for Minecraft Java Edition, which lets you export bedrock animations and play them automatically. You can export bedrock animations from blockbench and apply them to entities with GeckoLib. Geckolib also supports sound keyframes, particle keyframes, and custom events. The library is currently available on Forge 1.12, 1.15, 1.16, and Fabric 1.16.",
+      "description": "This page is up for legacy reason to not break existing modpacks, all new releases on main page.",
       "icon": "mod-icons/geckolib.png",
       "sheet": false,
       "extra": []
@@ -787,7 +787,7 @@
       "modId": "geckolib",
       "modName": "GeckoLib 4",
       "modSlug": "geckolib-4",
-      "description": "GeckoLib is an animation engine for Minecraft Mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation support, sound and particle keyframes, event keyframes, and more.",
+      "description": "A 3D animation library for entities, blocks, items, armor, and more!",
       "icon": "mod-icons/geckolib-4.png",
       "sheet": false,
       "extra": []
@@ -835,8 +835,8 @@
       "modId": "haunted_house",
       "modName": "Haunted House",
       "modSlug": "haunted-house",
-      "description": "Adds a new Haunted House",
-      "icon": null,
+      "description": "Adds a new Haunted House to Plains, Forest and Dark Forest Biomes",
+      "icon": "mod-icons/haunted-house.png",
       "sheet": false,
       "extra": []
     },
@@ -848,7 +848,7 @@
       "modName": "Horror Element Mod",
       "modSlug": "horror-element-mod",
       "description": "This mod adds gore and horror themed blocks for your horror maps as well as horror themed structures spawning naturally for your survival worlds",
-      "icon": null,
+      "icon": "mod-icons/horror-element-mod.webp",
       "sheet": false,
       "extra": []
     },
@@ -860,7 +860,7 @@
       "modName": "In Control!",
       "modSlug": "in-control",
       "description": "Be In Control of mob spawns",
-      "icon": null,
+      "icon": "mod-icons/in-control.webp",
       "sheet": false,
       "extra": []
     },
@@ -896,7 +896,7 @@
       "modName": "Konkrete",
       "modSlug": "konkrete",
       "description": "Just another boring library mod.",
-      "icon": null,
+      "icon": "mod-icons/konkrete.webp",
       "sheet": false,
       "extra": []
     },
@@ -920,7 +920,7 @@
       "modName": "Lexiconfig",
       "modSlug": "lexiconfig",
       "description": "This is a config API that aims to provide many integrations alongside other libraries, and to be as easy as possible to use, for both developers and users alike.",
-      "icon": null,
+      "icon": "mod-icons/lexiconfig.webp",
       "sheet": false,
       "extra": []
     },
@@ -932,7 +932,7 @@
       "modName": "LootJS: KubeJS Addon",
       "modSlug": "lootjs-kubejs-addon",
       "description": "A Minecraft mod for packdevs to easily modify the loot system with KubeJS.",
-      "icon": null,
+      "icon": "mod-icons/lootjs-kubejs-addon.png",
       "sheet": false,
       "extra": []
     },
@@ -979,7 +979,7 @@
       "modId": "ls_spooky_paintings",
       "modName": "Spooky Paintings",
       "modSlug": "spooky-paintings",
-      "description": "Adds 26 new spooky paintings",
+      "description": "Adds 27 new spooky paintings",
       "icon": "mod-icons/spooky-paintings.png",
       "sheet": false,
       "extra": []
@@ -991,8 +991,8 @@
       "modId": "lunar",
       "modName": "Lunar",
       "modSlug": "lunar",
-      "description": "Adding Lunar events to the game",
-      "icon": null,
+      "description": "Adds lunar events to Minecraft",
+      "icon": "mod-icons/lunar.png",
       "sheet": false,
       "extra": []
     },
@@ -1112,7 +1112,7 @@
       "modName": "Nature's Compass",
       "modSlug": "natures-compass",
       "description": "Allows you to locate biomes anywhere in the world.",
-      "icon": null,
+      "icon": "mod-icons/natures-compass.png",
       "sheet": false,
       "extra": []
     },
@@ -1124,7 +1124,7 @@
       "modName": "Necronomicon API",
       "modSlug": "necronomicon-api",
       "description": "A personal utility library for my mods.",
-      "icon": null,
+      "icon": "mod-icons/necronomicon-api.png",
       "sheet": false,
       "extra": []
     },
@@ -1147,7 +1147,7 @@
       "modId": "nexuslayer",
       "modName": "Nexus Layer",
       "modSlug": "nexus-layer",
-      "description": "Adds a compatibility layer in order to share effects and provide features between my mods with common functions.",
+      "description": "Library and compatibility layer to ensure function between my mods. Primarily adds status effects.",
       "icon": "mod-icons/nexus-layer.png",
       "sheet": false,
       "extra": []
@@ -1160,7 +1160,7 @@
       "modName": "Nyf's Spiders",
       "modSlug": "nyfs-spiders",
       "description": "Modifes spiders to be more realistic",
-      "icon": null,
+      "icon": "mod-icons/nyfs-spiders.webp",
       "sheet": false,
       "extra": []
     },
@@ -1172,7 +1172,7 @@
       "modName": "Obscure API",
       "modSlug": "obscure-api",
       "description": "Auxiliary Library",
-      "icon": null,
+      "icon": "mod-icons/obscure-api.png",
       "sheet": false,
       "extra": []
     },
@@ -1208,7 +1208,7 @@
       "modName": "Placebo",
       "modSlug": "placebo",
       "description": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save for maybe a couple debug commands).",
-      "icon": null,
+      "icon": "mod-icons/placebo.webp",
       "sheet": false,
       "extra": []
     },
@@ -1243,7 +1243,7 @@
       "modId": "refurbished_furniture",
       "modName": "MrCrayfish's Furniture Mod: Refurbished",
       "modSlug": "mrcrayfishs-furniture-mod-refurbished",
-      "description": "The next generation of MrCrayfish's Furniture Mod, built from the ground up with brand-new blocks, models, original sounds, and gameplay mechanics. Experience the new yet familiar charm of the original mod, and furnish your house with the hundreds of new and original decorations and functional blocks. Jump into new gameplay mechanics with the introduction of the electricity system to power all your appliances and electronics.",
+      "description": "The next generation of MrCrayfish's Furniture Mod, redesigned from the ground up with new models, sounds, and more!",
       "icon": "mod-icons/mrcrayfishs-furniture-mod-refurbished.png",
       "sheet": false,
       "extra": []
@@ -1256,7 +1256,7 @@
       "modName": "Resourceful Config",
       "modSlug": "resourceful-config",
       "description": "Resourceful Config is a mod that allows for developers to make cross-platform configs",
-      "icon": null,
+      "icon": "mod-icons/resourceful-config.webp",
       "sheet": false,
       "extra": []
     },
@@ -1280,7 +1280,7 @@
       "modName": "Simple Radio",
       "modSlug": "simple-radio",
       "description": "This mod adds a simple radio you can use to communicate with your friends while far away!",
-      "icon": null,
+      "icon": "mod-icons/simple-radio.webp",
       "sheet": false,
       "extra": []
     },
@@ -1291,7 +1291,7 @@
       "modId": "sophisticatedbackpacks",
       "modName": "Sophisticated Backpacks",
       "modSlug": "sophisticated-backpacks",
-      "description": "Fancy and functional backpacks.",
+      "description": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
       "icon": "mod-icons/sophisticated-backpacks.png",
       "sheet": false,
       "extra": []
@@ -1315,7 +1315,7 @@
       "modId": "sophisticatedstorage",
       "modName": "Sophisticated Storage",
       "modSlug": "sophisticated-storage",
-      "description": "Fancy and functional storage containers.",
+      "description": "Storage mod with multiple tiers and functional upgrades",
       "icon": "mod-icons/sophisticated-storage.png",
       "sheet": false,
       "extra": []
@@ -1327,7 +1327,7 @@
       "modId": "sound_physics_remastered",
       "modName": "Sound Physics Remastered",
       "modSlug": "sound-physics-remastered",
-      "description": "Provides realistic sound attenuation, reverberation, and absorption through blocks.",
+      "description": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
       "icon": "mod-icons/sound-physics-remastered.png",
       "sheet": false,
       "extra": []
@@ -1339,8 +1339,8 @@
       "modId": "spooky_campsite",
       "modName": "Spooky Campsite",
       "modSlug": "spooky-campsite",
-      "description": "Adds a Spooky Campsite Structure",
-      "icon": null,
+      "description": "Adds a new Spooky Campsite structure to Plains, Taiga & Dark Forest",
+      "icon": "mod-icons/spooky-campsite.png",
       "sheet": false,
       "extra": []
     },
@@ -1351,8 +1351,8 @@
       "modId": "spooky_mobs",
       "modName": "Spooky Mobs",
       "modSlug": "spooky-mobs",
-      "description": "Adds new SpookyMobs",
-      "icon": null,
+      "description": "This mod adds new Spooky Mobs to your Minecraft World",
+      "icon": "mod-icons/spooky-mobs.png",
       "sheet": false,
       "extra": []
     },
@@ -1363,8 +1363,8 @@
       "modId": "spooky_witch_pot",
       "modName": "Spooky Witch Pot",
       "modSlug": "spooky-witch-pot",
-      "description": "Adds a spooky witch pot to swamp biomes",
-      "icon": null,
+      "description": "Adds a spooky witch pot to the swamp biome",
+      "icon": "mod-icons/spooky-witch-pot.png",
       "sheet": false,
       "extra": []
     },
@@ -1376,7 +1376,7 @@
       "modName": "Spooky Trees",
       "modSlug": "spooky-trees",
       "description": "Adds spooky trees to forest biomes",
-      "icon": null,
+      "icon": "mod-icons/spooky-trees.webp",
       "sheet": false,
       "extra": []
     },
@@ -1411,7 +1411,7 @@
       "modId": "structurecredits",
       "modName": "Structure Credits",
       "modSlug": "structure-credits",
-      "description": "Automatically displays the name and mod source of any structure upon entry, ensuring easy recognition and credit for mod creators.",
+      "description": "Automatically displays the name and mod source of any structure upon entry",
       "icon": "mod-icons/structure-credits.png",
       "sheet": false,
       "extra": []
@@ -1544,7 +1544,7 @@
       "modName": "Variant Tools and Weaponry - More Weapons",
       "modSlug": "variant-tools-and-weaponry-more-weapons",
       "description": "This mod gives 10 extra weapons to craft and fight with.",
-      "icon": null,
+      "icon": "mod-icons/variant-tools-and-weaponry-more-weapons.webp",
       "sheet": false,
       "extra": []
     },
@@ -1580,7 +1580,7 @@
       "modName": "Xaero's Minimap",
       "modSlug": "xaeros-minimap",
       "description": "Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.",
-      "icon": null,
+      "icon": "mod-icons/xaeros-minimap.webp",
       "sheet": false,
       "extra": []
     },
@@ -1592,7 +1592,7 @@
       "modName": "Xaero's World Map",
       "modSlug": "xaeros-world-map",
       "description": "Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.",
-      "icon": null,
+      "icon": "mod-icons/xaeros-world-map.webp",
       "sheet": false,
       "extra": []
     },
@@ -1604,7 +1604,7 @@
       "modName": "You Shall Not Spawn!",
       "modSlug": "you-shall-not-spawn",
       "description": "A modpack utility mod that allows to disable spawning of any entity.",
-      "icon": null,
+      "icon": "mod-icons/you-shall-not-spawn.webp",
       "sheet": false,
       "extra": []
     },

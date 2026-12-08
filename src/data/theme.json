@@ -1,7 +1,7 @@
 {
-  "applied": "classic",
-  "needsConfirmation": true,
-  "selection": "fallback",
+  "applied": "horror",
+  "needsConfirmation": false,
+  "selection": "auto",
   "availableSkins": [
     "classic",
     "cosmic",
@@ -12,23 +12,13 @@
     "christmas"
   ],
   "detection": {
-    "method": "Keyword scoring of mod names, descriptions, and categories. No pack metadata file on the server.",
+    "method": "Keyword scoring of mod names, descriptions, and categories. No pack metadata file on the server. Declared name and description weighed 3x because the mod scores were close.",
     "dominant": "horror",
     "runnerUp": "chill",
-    "ambiguous": true,
-    "reason": "Top theme horror has 32.7% of the score, lead 5.5000000000000036 points. That is not a clear winner, so the site keeps the fallback skin until the config names one.",
+    "ambiguous": false,
+    "reason": "horror leads with 83.2% of the score.",
     "scores": {
-      "pvp": 65.25,
-      "tech": 16,
-      "horror": 149.25,
-      "adventure": 47,
-      "magic": 40,
-      "chill": 124,
-      "christmas": 6,
-      "cosmic": 9
-    },
-    "sharePercent": {
-      "horror": 32.7,
+      "horror": 332.7,
       "chill": 27.2,
       "pvp": 14.3,
       "adventure": 10.3,
@@ -36,6 +26,62 @@
       "tech": 3.5,
       "cosmic": 2,
       "christmas": 1.3
+    },
+    "sharePercent": {
+      "horror": 83.2,
+      "chill": 6.8,
+      "pvp": 3.6,
+      "adventure": 2.6,
+      "magic": 2.2,
+      "tech": 0.9,
+      "cosmic": 0.5,
+      "christmas": 0.3
+    },
+    "identity": {
+      "used": true,
+      "reason": "Mod scores were ambiguous (horror vs chill); the declared identity decided it. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
+      "modOnlySharePercent": {
+        "horror": 32.7,
+        "chill": 27.2,
+        "pvp": 14.3,
+        "adventure": 10.3,
+        "magic": 8.8,
+        "tech": 3.5,
+        "cosmic": 2,
+        "christmas": 1.3
+      },
+      "identitySharePercent": {
+        "horror": 100,
+        "adventure": 0,
+        "chill": 0,
+        "christmas": 0,
+        "cosmic": 0,
+        "magic": 0,
+        "pvp": 0,
+        "tech": 0
+      },
+      "weight": 3
     }
+  },
+  "identity": {
+    "key": "[\"Cave Horror Project 1\",\"cave-horror-project-modpack\",\"cave-horror-project\",952976,\"\",null]",
+    "name": "Cave Horror Project 1",
+    "description": "Forge 1.20.1 | Chapter 6 is out! | Best horror modpack with quests and story! PLAY NOW!",
+    "pageUrl": "https://modrinth.com/modpack/cave-horror-project-modpack",
+    "modrinthUrl": "https://modrinth.com/modpack/cave-horror-project-modpack",
+    "curseforgeUrl": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
+    "source": "modrinth",
+    "verified": true,
+    "lookedUpAt": "2026-12-08T11:19:44.604Z",
+    "notes": [
+      "Modrinth page found: cave-horror-project-modpack",
+      "CurseForge page found: https://www.curseforge.com/minecraft/modpacks/cave-horror-project"
+    ]
+  },
+  "dns": {
+    "host": "baka.dat.gg",
+    "resolves": true,
+    "warningShown": false,
+    "checkedAt": "2026-12-08T11:19:44.604Z"
   }
 }

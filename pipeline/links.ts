@@ -1,7 +1,20 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 /** Verified install links for one jar. A link is stored only after it was checked. */
-export type ModLinks = { modrinth: string | null; curseforge: string | null; checkedAt: string };
+export type ModLinks = {
+  modrinth: string | null;
+  curseforge: string | null;
+  /** External wiki for the mod (Modrinth wiki_url, or a wiki link in the Modrinth/CurseForge description). */
+  wiki: string | null;
+  wikiFrom: "modrinth wiki_url" | "modrinth description" | "curseforge description" | null;
+  /** Verified descriptions and icon from the project pages. */
+  summary: string | null;
+  iconUrl: string | null;
+  metaSource: "modrinth" | "curseforge" | null;
+  checkedAt: string;
+  v: number;
+};
+export const LINKS_VERSION = 2;
 export type LinkCache = { bySha1: Record<string, ModLinks> };
 
 export type LinkInput = { sha1: string; fileName: string; name: string; modId: string; modrinthSlug: string | null };
@@ -56,22 +69,53 @@ async function getJson(fetchImpl: Fetch, url: string, tries = 3): Promise<unknow
   return null;
 }
 
-/** Modrinth: the project was already matched by the jar's sha1; confirm the project page exists. */
-export async function verifyModrinth(fetchImpl: Fetch, slug: string | null): Promise<string | null> {
+type MrProject = {
+  slug?: string;
+  project_type?: string;
+  description?: string;
+  icon_url?: string | null;
+  wiki_url?: string | null;
+  body?: string;
+};
+
+const WIKI_HOSTS = /(\.fandom\.com|\.wiki\.gg|\.miraheze\.org|\.gamepedia\.com|\.wikia\.com|\.github\.io|wiki)/i;
+
+/** First link in a block of text or HTML whose address looks like a wiki. */
+export function findWikiLink(text: string | undefined | null): string | null {
+  if (!text) return null;
+  for (const match of text.matchAll(/https?:\/\/[^\s)"'<>\]]+/g)) {
+    const url = match[0].replace(/[.,;]+$/, "");
+    let host = "";
+    let path = "";
+    try {
+      const parsed = new URL(url);
+      host = parsed.hostname;
+      path = parsed.pathname;
+    } catch {
+      continue;
+    }
+    if (/(^|\.)(modrinth|curseforge|discord|github|youtube|patreon|ko-fi)\.(com|gg)$/.test(host) && !/wiki/i.test(path)) continue;
+    if (/^cdn\.|forgecdn|\.(png|jpe?g|gif|webp)$/i.test(url)) continue;
+    if (/wiki/i.test(host) || /\/wiki(\/|$)/i.test(path) || /\.(fandom|wiki\.gg|miraheze\.org|gamepedia|wikia)/i.test(host)) return url;
+  }
+  return null;
+}
+
+/** Modrinth: the project was already matched by the jar's sha1; confirm the project page exists and keep its metadata. */
+export async function verifyModrinth(fetchImpl: Fetch, slug: string | null): Promise<{ url: string; project: MrProject } | null> {
   if (!slug) return null;
-  const project = (await getJson(fetchImpl, `https://api.modrinth.com/v2/project/${encodeURIComponent(slug)}`)) as {
-    slug?: string;
-    project_type?: string;
-  } | null;
+  const project = (await getJson(fetchImpl, `https://api.modrinth.com/v2/project/${encodeURIComponent(slug)}`)) as MrProject | null;
   if (!project?.slug) return null;
-  return `https://modrinth.com/${project.project_type === "modpack" ? "modpack" : "mod"}/${project.slug}`;
+  return { url: `https://modrinth.com/${project.project_type === "modpack" ? "modpack" : "mod"}/${project.slug}`, project };
 }
 
 /**
  * CurseForge: the official API needs a key, so this uses the public CFWidget mirror.
  * A project counts only when one of its files has exactly the server jar's file name.
  */
-export async function findCurseForge(fetchImpl: Fetch, input: LinkInput, knownIds: number[] = []): Promise<string | null> {
+export type CurseForgeHit = { url: string; summary: string | null; thumbnail: string | null; description: string | null };
+
+export async function findCurseForge(fetchImpl: Fetch, input: LinkInput, knownIds: number[] = []): Promise<CurseForgeHit | null> {
   // Known project ids first (CFWidget maps a few slugs to old projects), then slug guesses.
   const urls = [
     ...knownIds.map((id) => `https://api.cfwidget.com/${id}`),
@@ -81,9 +125,14 @@ export async function findCurseForge(fetchImpl: Fetch, input: LinkInput, knownId
     const project = (await getJson(fetchImpl, url, 2)) as {
       urls?: { curseforge?: string };
       files?: Array<{ name?: string }>;
+      summary?: string;
+      thumbnail?: string;
+      description?: string;
     } | null;
     if (!project?.urls?.curseforge || !Array.isArray(project.files)) continue;
-    if (project.files.some((file) => file.name === input.fileName)) return project.urls.curseforge;
+    if (project.files.some((file) => file.name === input.fileName)) {
+      return { url: project.urls.curseforge, summary: project.summary ?? null, thumbnail: project.thumbnail ?? null, description: project.description ?? null };
+    }
   }
   return null;
 }
@@ -98,17 +147,58 @@ export async function resolveLinks(
   const out = new Map<string, ModLinks>();
   for (const input of inputs) {
     const cached = cache.bySha1[input.sha1];
-    if (cached) {
+    if (cached && cached.v === LINKS_VERSION) {
       out.set(input.sha1, cached);
       continue;
     }
+    const mr = await verifyModrinth(fetchImpl, input.modrinthSlug);
+    const cfIds = [curseforgeIds[input.modId], curseforgeIds[input.modrinthSlug ?? ""]].filter((id): id is number => typeof id === "number");
+    const cf = await findCurseForge(fetchImpl, input, cfIds);
+    const modrinthWiki = mr?.project.wiki_url?.trim() || null;
+    const mrBodyWiki = modrinthWiki ? null : findWikiLink(mr?.project.body);
+    const cfBodyWiki = modrinthWiki || mrBodyWiki ? null : findWikiLink(cf?.description);
     const links: ModLinks = {
-      modrinth: await verifyModrinth(fetchImpl, input.modrinthSlug),
-      curseforge: await findCurseForge(fetchImpl, input, [curseforgeIds[input.modId], curseforgeIds[input.modrinthSlug ?? ""]].filter((id): id is number => typeof id === "number")),
+      modrinth: mr?.url ?? null,
+      curseforge: cf?.url ?? null,
+      wiki: modrinthWiki ?? mrBodyWiki ?? cfBodyWiki,
+      wikiFrom: modrinthWiki ? "modrinth wiki_url" : mrBodyWiki ? "modrinth description" : cfBodyWiki ? "curseforge description" : null,
+      summary: mr?.project.description?.trim() || cf?.summary?.trim() || null,
+      iconUrl: mr?.project.icon_url ?? cf?.thumbnail ?? null,
+      metaSource: mr ? "modrinth" : cf ? "curseforge" : null,
       checkedAt: now.toISOString(),
+      v: LINKS_VERSION,
     };
     cache.bySha1[input.sha1] = links;
     out.set(input.sha1, links);
   }
   return out;
+}
+
+/** Save the project-page icon for mods whose jar has no icon. Only verified Modrinth/CurseForge icons are used. */
+export async function fetchIcons(
+  items: Array<{ name: string; slug: string; hasIcon: boolean; iconUrl: string | null }>,
+  publicDir: string,
+  fetchImpl: Fetch = fetch,
+): Promise<number> {
+  const { existsSync, mkdirSync, writeFileSync } = await import("node:fs");
+  const { join } = await import("node:path");
+  mkdirSync(join(publicDir, "mod-icons"), { recursive: true });
+  let saved = 0;
+  for (const item of items) {
+    if (item.hasIcon || !item.iconUrl) continue;
+    const ext = (new URL(item.iconUrl).pathname.match(/\.(png|webp|jpe?g|gif)$/i)?.[0] ?? ".png").toLowerCase();
+    const rel = join("mod-icons", `${item.slug}${ext}`);
+    if (existsSync(join(publicDir, rel))) continue;
+    try {
+      const response = await fetchImpl(item.iconUrl, { headers: { "user-agent": UA } });
+      if (!response.ok) continue;
+      const bytes = Buffer.from(await response.arrayBuffer());
+      if (bytes.length < 80 || bytes.length > 600_000) continue;
+      writeFileSync(join(publicDir, rel), bytes);
+      saved += 1;
+    } catch {
+      /* icon is optional */
+    }
+  }
+  return saved;
 }

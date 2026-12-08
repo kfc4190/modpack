@@ -5,6 +5,7 @@ import { diffMods, type ModSnap } from "./changelog.ts";
 import { historyFromDownloadStats, mergeHistory, estimateEta, type EtaHistory } from "./eta.ts";
 import { decideMod } from "./license.ts";
 import { jarAssets } from "./jarassets.ts";
+import type { ModLinks } from "./links.ts";
 import { assertValidIndex, buildIndex, buildMrpack, overrideFiles } from "./mrpack.ts";
 import { redact, type SecretBag } from "./redact.ts";
 import type { ConfigFile, Decision, ScanResult, SiteConfig, SkinId } from "./types.ts";
@@ -29,9 +30,13 @@ export type RunOptions = {
   onStatus?: (status: StatusFile) => void;
   wikiHash?: string;
   /** Verified install links keyed by jar sha1 (see links.ts). */
-  links?: Map<string, { modrinth: string | null; curseforge: string | null }>;
+  links?: Map<string, ModLinks>;
   /** Pack name/summary found on the server (modrinth.index.json, pack.toml, motd). */
   packMeta?: { name: string | null; summary: string | null; source: string | null };
+  /** The pack's declared identity as found online (or from config). */
+  identity?: import("./identity.ts").Identity | null;
+  /** Whether config.serverHost resolves in DNS right now. null when unknown or not checked. */
+  dnsResolves?: boolean | null;
 };
 
 export type StatusFile = {
@@ -89,6 +94,7 @@ function fingerprints(input: {
   configs: ConfigFile[];
   config: SiteConfig;
   wikiHash: string;
+  extra?: unknown;
 }): { pack: string; site: string } {
   const pack = {
     mc: input.scan.minecraft,
@@ -110,6 +116,9 @@ function fingerprints(input: {
     links: input.config.manualModLinks,
     summary: input.config.summary,
     wiki: input.wikiHash,
+    extra: input.extra ?? null,
+    fallback: input.config.fallbackAddress ?? null,
+    dnsWarning: input.config.dnsWarning ?? "auto",
   };
   return { pack: sha256(JSON.stringify(pack)), site: sha256(JSON.stringify(site)) };
 }
@@ -257,7 +266,15 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     includedPath(file.path, config.configInclude, config.configExclude),
   );
   const decisions = scan.mods.map((mod) => decideMod(mod, config));
-  const prints = fingerprints({ scan, decisions, configs: keptConfigs, config, wikiHash });
+  const showDnsWarning = config.dnsWarning === "on" ? true : config.dnsWarning === "off" ? false : options.dnsResolves === false;
+  const prints = fingerprints({
+    scan,
+    decisions,
+    configs: keptConfigs,
+    config,
+    wikiHash,
+    extra: { showDnsWarning, identity: options.identity ? [options.identity.name, options.identity.description, options.identity.pageUrl] : null, dominant: scan.detection?.dominant, ambiguous: scan.detection?.ambiguous },
+  });
   const statePath = join(out.dataDir, "state.json");
   const statusPath = join(out.dataDir, "status.json");
   const previous = readJson<StateFile | null>(statePath, null);
@@ -269,7 +286,8 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
       history = mergeHistory(history, historyFromDownloadStats(JSON.parse(readFileSync(statsPath, "utf8"))));
     }
   }
-  const same = previous?.packFingerprint === prints.pack && previous.siteFingerprint === prints.site;
+  const forced = process.env.FORCE_SITE === "true";
+  const same = !forced && previous?.packFingerprint === prints.pack && previous.siteFingerprint === prints.site;
   if (same && options.phase !== "build") {
     return { changed: false, packChanged: false, version: previous?.packVersion ?? null, action: "none" };
   }
@@ -371,6 +389,17 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     writeFileSync(dest, assets.icon);
     iconFor.set(mod.modId, destRel);
   }
+  // Icons downloaded from the verified Modrinth/CurseForge page (see links.ts fetchIcons) when the jar has none.
+  for (const mod of scan.mods) {
+    if (iconFor.has(mod.modId)) continue;
+    for (const ext of [".png", ".webp", ".jpg", ".jpeg", ".gif"]) {
+      const rel = `mod-icons/${slugify(mod.name)}${ext}`;
+      if (existsSync(join(out.publicDir, rel))) {
+        iconFor.set(mod.modId, rel);
+        break;
+      }
+    }
+  }
   if (options.exportDir) {
     for (const mod of scan.mods) {
       if (!mod.iconPath) continue;
@@ -384,7 +413,11 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     }
   }
   for (const entry of entries) {
-    if (entry.kind === "mod") entry.icon = iconFor.get(entry.modId) ?? null;
+    if (entry.kind !== "mod") continue;
+    entry.icon = iconFor.get(entry.modId) ?? null;
+    const verified = scan.mods.find((mod) => mod.modId === entry.modId);
+    const summary = verified ? options.links?.get(verified.sha1)?.summary : null;
+    if (summary) entry.description = summary;
   }
   writeFileSync(join(out.publicDir, "favicon.png"), faviconPng());
   writeFileSync(join(out.publicDir, "icons", "generic-mob.png"), genericMobPng());
@@ -400,7 +433,11 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
       version: decision.mod.version.includes("${")
         ? (decision.mod.fileName.replace(/\.jar$/, "").match(/[-_](v?\d[\w.+-]*)$/)?.[1] ?? "?")
         : decision.mod.version,
-      description: decision.mod.description,
+      description: options.links?.get(decision.mod.sha1)?.summary || decision.mod.description,
+      descriptionSource: options.links?.get(decision.mod.sha1)?.summary ? options.links?.get(decision.mod.sha1)?.metaSource : decision.mod.description ? "jar" : null,
+      wiki: options.links?.get(decision.mod.sha1)?.wiki
+        ? { url: options.links?.get(decision.mod.sha1)?.wiki, from: options.links?.get(decision.mod.sha1)?.wikiFrom }
+        : null,
       authors: decision.mod.authors,
       license: decision.mod.license,
       icon: iconFor.get(decision.mod.modId) ?? null,
@@ -445,12 +482,28 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     k: entry.kind,
     m: entry.modName,
     h: `wiki/${entry.kind}/${entry.slug}/`,
-    d: entry.description.slice(0, 180),
+    d: entry.description.slice(0, 110),
+    i: entry.icon,
+    s: entry.sheet ? 1 : 0,
   }));
 
   writeJson(join(out.dataDir, "pack.json"), {
     name: config.packName,
     summary: packSummary,
+    identity: options.identity
+      ? {
+          name: options.identity.name,
+          description: options.identity.description,
+          pageUrl: options.identity.pageUrl,
+          modrinthUrl: options.identity.modrinthUrl,
+          curseforgeUrl: options.identity.curseforgeUrl,
+          source: options.identity.source,
+          verified: options.identity.verified,
+        }
+      : null,
+    fallbackAddress: config.fallbackAddress ?? null,
+    domainResolves: options.dnsResolves ?? null,
+    showDnsWarning,
     contentName: options.packMeta?.name ?? null,
     contentSource: options.packMeta?.source ?? null,
     version,
@@ -471,6 +524,20 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     manualCount: manual.length,
     theme: theme.applied,
   });
+  // "Mods ajoutés": every mod on the server now that the previous pack version did not have (manual installs included).
+  const addedPath = join(out.dataDir, "added.json");
+  const previousMods = readJson<{ mods: Array<{ slug: string }> }>(join(out.dataDir, "mods.json"), { mods: [] });
+  if (packChanged || !existsSync(addedPath)) {
+    // Compared by name slug: the same mod can carry a different mod id on another loader (cloth-config vs cloth_config).
+    const before = new Set(previousMods.mods.map((mod) => mod.slug));
+    const addedNow = previous ? modsOut.filter((mod) => !before.has(mod.slug)) : modsOut;
+    writeJson(addedPath, {
+      version,
+      previousVersion: previous?.packVersion ?? null,
+      comparedAt: options.now.toISOString(),
+      added: addedNow.map((mod) => mod.slug),
+    });
+  }
   writeJson(join(out.dataDir, "mods.json"), { mods: modsOut });
   writeJson(join(out.dataDir, "changelog.json"), changelog);
   writeJson(join(out.dataDir, "wiki.json"), { entries });
@@ -482,6 +549,8 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     selection: theme.selection,
     availableSkins: SKINS,
     detection: scan.detection,
+    identity: options.identity ?? null,
+    dns: { host: config.serverHost, resolves: options.dnsResolves ?? null, warningShown: showDnsWarning, checkedAt: options.now.toISOString() },
   });
   writeJson(historyPath, history);
   const idle: StatusFile = { state: "idle", message: "", startedAt: null, etaSeconds: null, etaLabel: null };
@@ -531,6 +600,10 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
       selection: theme.selection,
       sharePercent: scan.detection?.sharePercent ?? {},
       scores: scan.detection?.scores ?? {},
+      modOnlySharePercent: scan.detection?.identity?.modOnlySharePercent ?? scan.detection?.sharePercent ?? {},
+      identity: scan.detection?.identity ?? null,
+      identityPage: options.identity ? { name: options.identity.name, url: options.identity.pageUrl, source: options.identity.source, verified: options.identity.verified, notes: options.identity.notes } : null,
+      dns: { host: config.serverHost, resolves: options.dnsResolves ?? null, warningShown: showDnsWarning },
     },
   });
   writeJson(join(out.dataDir, "runs.json"), runs);
@@ -548,7 +621,17 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     "",
     `Theme scores: ${share.map(([name, pct]) => `${name} ${pct}%`).join(", ") || "none"}`,
     "",
-    `Server: \`${config.serverHost}:${config.serverPort}\``,
+    ...(scan.detection?.identity
+      ? [
+          `Mods alone: ${Object.entries(scan.detection.identity.modOnlySharePercent).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([name, pct]) => `${name} ${pct}%`).join(", ")}. ${scan.detection.identity.reason}`,
+          "",
+        ]
+      : []),
+    ...(options.identity
+      ? [`Declared pack: ${options.identity.name} (${options.identity.source}${options.identity.verified ? ", verified" : ", not found online"})${options.identity.pageUrl ? ` ${options.identity.pageUrl}` : ""}`, ""]
+      : []),
+    "",
+    `Server: \`${config.serverHost}:${config.serverPort}\`${config.fallbackAddress ? ` (fallback \`${config.fallbackAddress}\`${options.dnsResolves === false ? `; ${config.serverHost} does not resolve yet` : ""})` : ""}`,
     "",
   ];
   writeFileSync(join(out.releaseDir, "release-notes.md"), notes.join("\n"));

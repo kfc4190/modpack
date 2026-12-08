@@ -1,0 +1,170 @@
+name: Update Modpack
+
+on:
+  schedule:
+    # GitHub may delay scheduled runs, and disables them after 60 days without a commit.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild and redeploy the site even when nothing changed"
+        type: boolean
+        default: false
+  # Code or design changes pushed by a person redeploy the site. Commits made by this
+  # workflow use GITHUB_TOKEN, which does not trigger runs, so there is no loop.
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "public/**"
+      - "pipeline/**"
+      - "site.config.json"
+      - "astro.config.mjs"
+      - "package.json"
+      - ".github/workflows/update.yml"
+
+# A long build must finish. Later ticks wait, they do not cancel it.
+env:
+  FORCE_SITE: ${{ (github.event_name == 'push' || inputs.force) && 'true' || 'false' }}
+
+concurrency:
+  group: modpack-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    outputs:
+      changed: ${{ steps.detect.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Detect changes
+        id: detect
+        env:
+          MC_SOURCE: ${{ vars.MC_SOURCE || 'dathost' }}
+          DATHOST_EMAIL: ${{ secrets.DATHOST_EMAIL }}
+          DATHOST_PASSWORD: ${{ secrets.DATHOST_PASSWORD }}
+          DATHOST_SERVER_ID: ${{ secrets.DATHOST_SERVER_ID }}
+          MC_SSH_HOST: ${{ secrets.MC_SSH_HOST }}
+          MC_SSH_PORT: ${{ secrets.MC_SSH_PORT }}
+          MC_SSH_USER: ${{ secrets.MC_SSH_USER }}
+          MC_SSH_KEY: ${{ secrets.MC_SSH_KEY }}
+          MC_SSH_PASSWORD: ${{ secrets.MC_SSH_PASSWORD }}
+          MC_FTP_HOST: ${{ secrets.MC_FTP_HOST }}
+          MC_FTP_PORT: ${{ secrets.MC_FTP_PORT }}
+          MC_FTP_USER: ${{ secrets.MC_FTP_USER }}
+          MC_FTP_PASSWORD: ${{ secrets.MC_FTP_PASSWORD }}
+          MC_SERVER_DIR: ${{ secrets.MC_SERVER_DIR }}
+          MC_LOCAL_PATH: ${{ vars.MC_LOCAL_PATH }}
+        run: node --experimental-strip-types pipeline/cli.ts --phase detect
+
+      - name: Publish the updating banner
+        if: steps.detect.outputs.changed == 'true'
+        run: |
+          git config user.name "modpack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/status.json
+          git diff --cached --quiet || git commit -m "Show that Modpack is being prepared"
+          git push
+          npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.detect.outputs.changed == 'true'
+        with:
+          path: dist
+
+      - uses: actions/deploy-pages@v4
+        if: steps.detect.outputs.changed == 'true'
+
+      - name: Record a new pipeline error
+        if: failure()
+        run: |
+          git config user.name "modpack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/runs.json src/data/status.json
+          git diff --cached --quiet || git commit -m "Record a Modpack pipeline error"
+          git push
+
+  publish:
+    needs: detect
+    if: needs.detect.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Use the banner commit
+        run: git pull --ff-only origin "${{ github.ref_name }}"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build the new pack
+        id: build
+        env:
+          MC_SOURCE: ${{ vars.MC_SOURCE || 'dathost' }}
+          DATHOST_EMAIL: ${{ secrets.DATHOST_EMAIL }}
+          DATHOST_PASSWORD: ${{ secrets.DATHOST_PASSWORD }}
+          DATHOST_SERVER_ID: ${{ secrets.DATHOST_SERVER_ID }}
+          MC_SSH_HOST: ${{ secrets.MC_SSH_HOST }}
+          MC_SSH_PORT: ${{ secrets.MC_SSH_PORT }}
+          MC_SSH_USER: ${{ secrets.MC_SSH_USER }}
+          MC_SSH_KEY: ${{ secrets.MC_SSH_KEY }}
+          MC_SSH_PASSWORD: ${{ secrets.MC_SSH_PASSWORD }}
+          MC_FTP_HOST: ${{ secrets.MC_FTP_HOST }}
+          MC_FTP_PORT: ${{ secrets.MC_FTP_PORT }}
+          MC_FTP_USER: ${{ secrets.MC_FTP_USER }}
+          MC_FTP_PASSWORD: ${{ secrets.MC_FTP_PASSWORD }}
+          MC_SERVER_DIR: ${{ secrets.MC_SERVER_DIR }}
+          MC_LOCAL_PATH: ${{ vars.MC_LOCAL_PATH }}
+        run: node --experimental-strip-types pipeline/cli.ts --phase build
+
+      - name: Publish the release
+        if: steps.build.outputs.pack_changed == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: modpack-v${{ steps.build.outputs.version }}
+          name: Modpack ${{ steps.build.outputs.version }}
+          files: release/Modpack.mrpack
+          body_path: release/release-notes.md
+          make_latest: true
+          fail_on_unmatched_files: true
+
+      - name: Commit the idle site
+        run: |
+          git config user.name "modpack-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update Modpack to ${{ steps.build.outputs.version }}"
+          git push
+          npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

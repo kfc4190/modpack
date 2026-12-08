@@ -8,10 +8,13 @@ import "@fontsource/nunito/700.css";
 import "@fontsource/fraunces/700.css";
 import "@fontsource/im-fell-english/400.css";
 import "@fontsource/cinzel/600.css";
+import "@fontsource/pirata-one/400.css";
 import "@fontsource/oswald/600.css";
 import "../styles/skins.css";
 import "../styles/global.css";
+import "../styles/layout.css";
 import "../styles/classic.css";
+import "../styles/horror.css";
 import pack from "../data/pack.json";
 import status from "../data/status.json";
 import mods from "../data/mods.json";
@@ -27,8 +30,9 @@ const base = import.meta.env.BASE_URL;
 const here = Astro.url.pathname;
 const pageTitle = title === "Home" ? "Modpack" : `${title} · Modpack`;
 const links = [
-  { href: base, label: "Home" },
+  { href: base, label: "Accueil" },
   { href: `${base}pack/`, label: "Modpack" },
+  { href: `${base}added/`, label: "Mods ajoutés" },
   { href: `${base}changelog/`, label: "Changelog" },
   { href: `${base}wiki/`, label: "Wiki" },
 ];
@@ -36,7 +40,7 @@ const manual = mods.mods.filter((mod) => mod.manual);
 ---
 
 <!doctype html>
-<html lang="en" data-skin={pack.theme}>
+<html lang="fr" data-skin={pack.theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -46,17 +50,31 @@ const manual = mods.mods.filter((mod) => mod.manual);
     <title>{pageTitle}</title>
   </head>
   <body data-base={base}>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main">Aller au contenu</a>
     {
       status.state === "updating" && (
         <div class="banner" role="status">
           <p>
-            <strong>The new modpack is being prepared.</strong>
-            {status.etaLabel ? ` Estimated time: ${status.etaLabel}.` : ""} The current pack stays available to download.
+            <strong>Le nouveau modpack est en préparation.</strong>
+            {status.etaLabel ? ` Temps estimé : ${status.etaLabel}.` : ""} Le pack actuel reste téléchargeable.
           </p>
           <p>
-            <a href={`${base}pack/`}>Get the current pack</a>
+            <a href={`${base}pack/`}>Télécharger le pack actuel</a>
           </p>
+        </div>
+      )
+    }
+    {
+      pack.showDnsWarning && (
+        <div class="dns-warn" id="dns-warn" role="alert" data-host={pack.serverAddress.split(":")[0]}>
+          <strong>{pack.serverAddress.split(":")[0]}</strong> ne répond pas encore : le DNS n'est pas configuré (à régler dans le panneau DatHost).
+          {pack.fallbackAddress && (
+            <>
+              {" "}
+              En attendant, connecte-toi avec <code>{pack.fallbackAddress}</code>
+              <button class="btn small" type="button" data-copy={pack.fallbackAddress}>Copier</button>
+            </>
+          )}
         </div>
       )
     }
@@ -78,8 +96,8 @@ const manual = mods.mods.filter((mod) => mod.manual);
         }
       </nav>
       <form class="nav-search" action={`${base}wiki/`} method="get" role="search">
-        <label class="vh" for="nav-q">Search the wiki</label>
-        <input id="nav-q" name="q" type="search" placeholder="Search wiki" />
+        <label class="vh" for="nav-q">Chercher dans le wiki</label>
+        <input id="nav-q" name="q" type="search" placeholder="Rechercher…" />
       </form>
       <svg class="constellation" viewBox="0 0 320 100" aria-hidden="true">
         <g fill="none" stroke="#ffe08a" stroke-width="1.4">
@@ -102,55 +120,77 @@ const manual = mods.mods.filter((mod) => mod.manual);
       <slot />
     </main>
     <footer class="footer">
-      <p>Modpack {pack.version} · updated {pack.updatedLabel}. Not an official Minecraft site.</p>
-      <button class="btn secondary ambience" id="ambience" type="button" aria-pressed="false">Calm sounds</button>
+      <p>Modpack {pack.version} · mis à jour le {pack.updatedLabel}. Site non officiel, sans lien avec Mojang ou Microsoft.</p>
+      <button class="btn secondary ambience" id="ambience" type="button" aria-pressed="false">Sons calmes</button>
     </footer>
     <dialog id="join-dialog" aria-labelledby="join-title">
-      <h2 id="join-title">How to join</h2>
-      <p>You need Java {pack.java}. The Minecraft address is <strong>{pack.serverAddress}</strong>.</p>
-      <h3>Install by hand</h3>
-      <p>These mods are on the server and are not inside the download. Their license does not let us redistribute the jars.</p>
+      <h2 id="join-title">Comment rejoindre</h2>
+      <p>
+        Il te faut Java {pack.java}. Adresse du serveur : <strong>{pack.serverAddress}</strong>
+        <button class="btn small" type="button" data-copy={pack.serverAddress}>Copier</button>
+      </p>
+      {
+        pack.fallbackAddress && (
+          <p>
+            {pack.showDnsWarning ? "Le nom de domaine ne répond pas encore. " : "Si le nom de domaine ne marche pas, "}Adresse de secours : <strong>{pack.fallbackAddress}</strong>
+            <button class="btn small" type="button" data-copy={pack.fallbackAddress}>Copier</button>
+          </p>
+        )
+      }
+      <h3>1. Installer le pack</h3>
+      <h4>Modrinth App</h4>
+      <ol class="steps">
+        <li>Télécharge <a href={pack.downloadUrl}><code>Modpack.mrpack</code></a>.</li>
+        <li>Dans la Modrinth App : bouton +, puis Importer (ou glisse le fichier dans l'app).</li>
+        <li>Lance l'instance une première fois.</li>
+      </ol>
+      <h4>Prism Launcher</h4>
+      <ol class="steps">
+        <li>Ajouter une instance, puis Importer, et choisis le fichier <code>.mrpack</code>.</li>
+      </ol>
+      <h3>2. Ajouter les mods à la main</h3>
+      <p>Ces mods sont sur le serveur, mais leur licence interdit de les mettre dans le pack. Télécharge-les et mets les <code>.jar</code> dans le dossier <code>mods</code> de l'instance (clic droit sur l'instance, ouvrir le dossier).</p>
       <ul>
         {
           manual.map((mod) => (
             <li>
-              <strong>{mod.name}</strong> by {mod.authors.join(", ") || "the author"}
-              {mod.manualLink ? (
+              <strong>{mod.name}</strong> {mod.version}
+              {mod.links && (mod.links.modrinth || mod.links.curseforge) ? (
                 <>
                   {" "}
-                  · <a href={mod.manualLink} target="_blank" rel="noopener">Download page</a>
+                  · {mod.links.modrinth && <a href={mod.links.modrinth} target="_blank" rel="noopener">Modrinth</a>}
+                  {mod.links.modrinth && mod.links.curseforge ? " · " : ""}
+                  {mod.links.curseforge && <a href={mod.links.curseforge} target="_blank" rel="noopener">CurseForge</a>}
                 </>
               ) : (
-                ". No public download page was found."
+                " · aucune page de téléchargement publique trouvée"
               )}
             </li>
           ))
         }
       </ul>
-      <h3>Modrinth App</h3>
+      <h3>3. Se connecter</h3>
       <ol class="steps">
-        <li>Download <code>Modpack.mrpack</code>.</li>
-        <li>In the Modrinth App, choose the plus button, then Import. You can also drop the file onto the app.</li>
-        <li>Put the mods listed above into the instance <code>mods</code> folder (right-click the instance, open its folder).</li>
-        <li>Launch Modpack.</li>
-        <li>In Minecraft: Multiplayer, Add Server, name it Modpack, address <code>{pack.serverAddress}</code>, then join.</li>
-      </ol>
-      <h3>Prism Launcher</h3>
-      <ol class="steps">
-        <li>Add Instance, then Import, and choose the <code>.mrpack</code> file.</li>
-        <li>Add the same hand-installed mods to that instance's <code>mods</code> folder.</li>
-        <li>Launch, then add the server with the address above.</li>
+        <li>Lance l'instance, puis Multijoueur, Ajouter un serveur.</li>
+        <li>Nom : Modpack. Adresse : <code>{pack.serverAddress}</code>{pack.fallbackAddress ? <> (ou <code>{pack.fallbackAddress}</code> en secours)</> : ""}.</li>
       </ol>
       <p>
-        {pack.voiceMod} uses UDP port <strong>{pack.voicePort}</strong>. You still join the world on {pack.serverAddress}. If voice
-        does not connect, allow port {pack.voicePort}.
+        Chat vocal ({pack.voiceMod}) : port UDP <strong>{pack.voicePort}</strong>. Tu rejoins quand même le monde sur l'adresse ci-dessus. Si la voix ne marche pas, autorise le port {pack.voicePort}.
       </p>
       <form method="dialog">
-        <button class="btn" type="submit">Close</button>
+        <button class="btn" type="submit">Fermer</button>
       </form>
     </dialog>
     <p id="copy-status" class="vh" role="status"></p>
     <script>
+      // The banner is rendered at build time; hide it live as soon as the domain resolves (DNS over HTTPS).
+      const warn = document.getElementById("dns-warn");
+      if (warn?.dataset.host) {
+        fetch(`https://dns.google/resolve?name=${encodeURIComponent(warn.dataset.host)}&type=A`)
+          .then((r) => r.json())
+          .then((d) => { if (d.Status === 0 && Array.isArray(d.Answer) && d.Answer.length) warn.hidden = true; })
+          .catch(() => {});
+      }
       const dialog = document.getElementById("join-dialog");
       document.querySelectorAll("[data-open-join]").forEach((button) => {
         button.addEventListener("click", () => {
@@ -171,9 +211,9 @@ const manual = mods.mods.filter((mod) => mod.manual);
             area.remove();
           }
           const live = document.getElementById("copy-status");
-          if (live) live.textContent = `Copied ${value}`;
+          if (live) live.textContent = `Copié : ${value}`;
           const previous = button.textContent;
-          button.textContent = "Copied";
+          button.textContent = "Copié";
           window.setTimeout(() => {
             button.textContent = previous;
           }, 1600);

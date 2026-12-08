@@ -1,0 +1,78 @@
+/* Horror skin: cracked dark stone, blood-red accents, eerie serif type, slow fog and a vignette. Only for data-skin="horror". */
+[data-skin="horror"] {
+  --cube-top: url("/textures/h-top.png");
+  --cube-side: url("/textures/h-cracked.png");
+  --blood: #b3202f;
+}
+[data-skin="horror"] body {
+  background: #0d0809 url("/textures/h-bg.png") 0 0 / 512px;
+  position: relative;
+}
+/* Vignette */
+[data-skin="horror"] body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 1;
+  background: radial-gradient(ellipse at center, transparent 38%, rgba(0, 0, 0, 0.72) 100%);
+}
+/* Fog: two slow drifting layers. Static when motion is reduced. */
+[data-skin="horror"] body::after {
+  content: ""; position: fixed; inset: -20%; pointer-events: none; z-index: 1; opacity: 0.32;
+  background: url("/textures/h-fog.png") 0 0 / 640px repeat, url("/textures/h-fog.png") 200px 120px / 960px repeat;
+  animation: fog-drift 90s linear infinite;
+}
+@keyframes fog-drift { to { transform: translate3d(-640px, -120px, 0); } }
+[data-skin="horror"] .top, [data-skin="horror"] main, [data-skin="horror"] .footer, [data-skin="horror"] .dns-warn { position: relative; z-index: 2; }
+[data-skin="horror"] .top {
+  background: linear-gradient(#1a0809, #0e0506); border-bottom: 2px solid var(--blood);
+  box-shadow: 0 6px 24px #000;
+}
+[data-skin="horror"] .top::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -20px; height: 22px; pointer-events: none;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='22' viewBox='0 0 260 22'><path fill='%23a31c2a' d='M0 0h260v3c-6 0-6 5-10 5s-5 12-9 12-4-12-9-12-4-3-12-3-6 8-9 8-3-8-12-8-6 2-9 2-4 14-8 14-4-14-9-14-5-4-13-4-5 9-8 9-4-9-9-9-5 3-12 3-4 6-8 6-3-6-10-6-4 3-9 3-5 18-9 18-4-18-8-18-4-3-12-3-5 10-9 10-3-10-8-10S42 3 36 3 31 8 27 8s-4 9-8 9-3-9-8-9S7 3 0 3z'/></svg>") repeat-x 0 0 / 260px 22px;
+  filter: drop-shadow(0 2px 3px #000);
+}
+[data-skin="horror"] .wordmark { font-family: "Pirata One", "IM Fell English", serif; font-size: 2rem; letter-spacing: 0.04em; color: #ffd9d4; text-shadow: 0 0 14px #b3202f99, 2px 2px 0 #000; }
+[data-skin="horror"] .eyebrow { color: #d9a39d; }
+[data-skin="horror"] .mark { background: radial-gradient(circle at 50% 50%, #ff3b4a 0 3px, #1b0508 4px 9px, #5b0d16 10px 100%); box-shadow: 0 0 12px #b3202f, inset 0 0 0 3px #000; border-radius: 50%; }
+[data-skin="horror"] .nav a { font-family: "IM Fell English", serif; font-size: 1.1rem; letter-spacing: 0.03em; transition: color 0.2s, text-shadow 0.2s, border-color 0.2s; }
+[data-skin="horror"] .nav a:hover { color: #fff; text-shadow: 0 0 10px #ff3b4a; border-color: var(--blood); }
+[data-skin="horror"] .nav a[aria-current="page"] { border-color: transparent; border-bottom-color: var(--blood); }
+[data-skin="horror"] .nav-search input { background: #0a0506; color: var(--text); border: 1px solid #5a2a31; }
+[data-skin="horror"] h1, [data-skin="horror"] h2, [data-skin="horror"] h3 { font-family: "IM Fell English", Georgia, serif; font-weight: 400; letter-spacing: 0.01em; text-shadow: 0 2px 0 #000; }
+[data-skin="horror"] h1 { font-family: "Pirata One", "IM Fell English", serif; letter-spacing: 0.03em; }
+[data-skin="horror"] .btn {
+  font-family: "IM Fell English", serif; font-size: 1.1rem; background: linear-gradient(#b3202f, #7d1520); border: 1px solid #ff6b78; border-radius: 2px;
+  box-shadow: 0 0 0 2px #000, 0 4px 14px #b3202f66; text-shadow: 0 1px 0 #000; transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
+}
+[data-skin="horror"] .btn:hover { transform: translateY(-2px); filter: brightness(1.15); box-shadow: 0 0 0 2px #000, 0 6px 22px #ff3b4a80; }
+[data-skin="horror"] .btn.secondary { background: linear-gradient(#2a1a1d, #170d0f); border-color: #6b3a41; box-shadow: 0 0 0 2px #000; }
+[data-skin="horror"] .card, [data-skin="horror"] .callout, [data-skin="horror"] .tile, [data-skin="horror"] .mod-row, [data-skin="horror"] .panel, [data-skin="horror"] dialog {
+  background: linear-gradient(#1b1013f2, #120a0cf2); border: 1px solid #4a2a30; border-radius: 2px;
+  box-shadow: 0 0 0 1px #000, 0 10px 28px #000a, inset 0 0 40px #00000080;
+}
+[data-skin="horror"] dialog { color: var(--text); }
+[data-skin="horror"] .addr-hero {
+  background: radial-gradient(ellipse at 70% 30%, #4a0c1488, transparent 60%), linear-gradient(#150a0cf0, #0b0607f5);
+  border: 1px solid #5a2229; box-shadow: 0 0 0 1px #000, 0 14px 40px #000, inset 0 0 80px #000;
+}
+[data-skin="horror"] .kicker { font-family: "IM Fell English", serif; font-style: italic; text-transform: none; font-size: 1.05rem; color: #e0a9a3; letter-spacing: 0.03em; }
+[data-skin="horror"] .bigaddr { border: 1px solid #7d1520; box-shadow: 0 0 0 2px #000, 0 0 28px #b3202f55; }
+[data-skin="horror"] .bigaddr .label { font-family: "IM Fell English", serif; font-size: 1rem; color: #ff6b78; background: #0a0405; }
+[data-skin="horror"] .bigaddr code { font-family: "Pirata One", "IM Fell English", serif; letter-spacing: 0.04em; background: #080405; color: #ffe9e5; text-shadow: 0 0 18px #b3202f; border: 0; }
+[data-skin="horror"] .bigaddr .btn { border-radius: 0; border-width: 0 0 0 1px; box-shadow: none; }
+[data-skin="horror"] code { background: #00000099; border: 1px solid #3d2227; color: #ffe9e5; padding: 0 0.3em; }
+[data-skin="horror"] .links a { border-color: #000; box-shadow: none; border-radius: 2px; }
+[data-skin="horror"] .links .mr { background: #14663a; }
+[data-skin="horror"] .links .cf { background: #9c3b1a; }
+[data-skin="horror"] .nav-card .big { filter: drop-shadow(0 0 10px #b3202f); }
+[data-skin="horror"] .nav-card:hover { box-shadow: 0 0 0 1px #000, 0 10px 34px #b3202f66, inset 0 0 40px #00000080; }
+[data-skin="horror"] .float { filter: drop-shadow(0 0 8px #b3202f) drop-shadow(2px 2px 0 #000); opacity: 0.92; }
+[data-skin="horror"] .cube { filter: drop-shadow(0 0 22px #b3202f99); }
+[data-skin="horror"] .cube i { border-color: #000a; }
+[data-skin="horror"] .footer { background: linear-gradient(#0e0506, #070304); border-top: 2px solid var(--blood); color: var(--muted); }
+[data-skin="horror"] .dns-warn { background: linear-gradient(#8f1d2a, #6a1019); }
+[data-skin="horror"] .banner { position: relative; z-index: 3; }
+[data-skin="horror"] .identity { border-top-color: #4a2a30; }
+@media (prefers-reduced-motion: reduce) {
+  [data-skin="horror"] body::after { animation: none; }
+  [data-skin="horror"] .btn, [data-skin="horror"] .nav a { transition: none; }
+}
