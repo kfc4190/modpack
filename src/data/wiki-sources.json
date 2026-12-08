@@ -1,13 +1,124 @@
 {
   "sources": [
-    { "id": "born-in-chaos", "name": "Born in Chaos Minecraft Mod Wiki", "api": "https://borninchaosmod.fandom.com/api.php", "base": "https://borninchaosmod.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["born-in-chaos"] },
-    { "id": "alexs-mobs", "name": "Alex's Mobs Unofficial Wiki", "api": "https://alexs-mobs-unofficial.fandom.com/api.php", "base": "https://alexs-mobs-unofficial.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["alexs-mobs"] },
-    { "id": "farmers-delight", "name": "Farmer's Delight Wiki", "api": "https://farmersdelight.fandom.com/api.php", "base": "https://farmersdelight.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["farmers-delight"] },
-    { "id": "arphex", "name": "Vllax Mods Wiki (Arachnophobia / Arphex)", "api": "https://arphex.miraheze.org/w/api.php", "base": "https://arphex.miraheze.org/wiki/", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "mods": ["arthropod-phobia-expansions-horror-bosses-arachnophobia"] },
-    { "id": "refurbished-furniture", "name": "MrCrayfish's Furniture Mod Wiki", "api": "https://mrcrayfishs-furniture-mod.fandom.com/api.php", "base": "https://mrcrayfishs-furniture-mod.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["mrcrayfishs-furniture-mod-refurbished"] },
-    { "id": "biomes-o-plenty", "name": "Biomes O' Plenty Wiki", "api": "https://biomesoplenty.fandom.com/api.php", "base": "https://biomesoplenty.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["biomes-o-plenty"] },
-    { "id": "mcmobs-man-from-the-fog", "name": "Minecraft Mobs Wiki", "api": "https://mcmobs.fandom.com/api.php", "base": "https://mcmobs.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["the-man-from-the-fog"], "titles": ["The Man from the Fog"] },
-    { "id": "mchorror-cave-dweller", "name": "Minecraft Horror Wiki", "api": "https://minecraft-horror.fandom.com/api.php", "base": "https://minecraft-horror.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["cave-dweller"], "titles": ["Cave Dweller"], "aliases": { "cave_dweller": "Cave Dweller", "cave dweller": "Cave Dweller" } },
-    { "id": "velox-graveyard", "name": "Velox Wiki", "api": "https://velox.fandom.com/api.php", "base": "https://velox.fandom.com/wiki/", "license": "CC BY-SA", "licenseUrl": "https://www.fandom.com/licensing", "mods": ["the-graveyard-forge"], "titles": ["The Graveyard"], "aliases": { "the graveyard (forge)": "The Graveyard", "the graveyard": "The Graveyard" } }
+    {
+      "id": "born-in-chaos",
+      "name": "Born in Chaos Minecraft Mod Wiki",
+      "api": "https://borninchaosmod.fandom.com/api.php",
+      "base": "https://borninchaosmod.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "born-in-chaos"
+      ]
+    },
+    {
+      "id": "alexs-mobs",
+      "name": "Alex's Mobs Unofficial Wiki",
+      "api": "https://alexs-mobs-unofficial.fandom.com/api.php",
+      "base": "https://alexs-mobs-unofficial.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "alexs-mobs"
+      ]
+    },
+    {
+      "id": "farmers-delight",
+      "name": "Farmer's Delight Wiki",
+      "api": "https://farmersdelight.fandom.com/api.php",
+      "base": "https://farmersdelight.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "farmers-delight"
+      ]
+    },
+    {
+      "id": "arphex",
+      "name": "Vllax Mods Wiki (Arachnophobia / Arphex)",
+      "api": "https://arphex.miraheze.org/w/api.php",
+      "base": "https://arphex.miraheze.org/wiki/",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "mods": [
+        "arthropod-phobia-expansions-horror-bosses-arachnophobia"
+      ]
+    },
+    {
+      "id": "refurbished-furniture",
+      "name": "MrCrayfish's Furniture Mod Wiki",
+      "api": "https://mrcrayfishs-furniture-mod.fandom.com/api.php",
+      "base": "https://mrcrayfishs-furniture-mod.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "mrcrayfishs-furniture-mod-refurbished"
+      ]
+    },
+    {
+      "id": "biomes-o-plenty",
+      "name": "Biomes O' Plenty Wiki",
+      "api": "https://biomesoplenty.fandom.com/api.php",
+      "base": "https://biomesoplenty.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "biomes-o-plenty"
+      ]
+    },
+    {
+      "id": "mcmobs-man-from-the-fog",
+      "name": "Minecraft Mobs Wiki",
+      "api": "https://mcmobs.fandom.com/api.php",
+      "base": "https://mcmobs.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "the-man-from-the-fog"
+      ],
+      "titles": [
+        "The Man from the Fog"
+      ],
+      "aliases": {
+        "man from the fog": "The Man from the Fog",
+        "the man from the fog": "The Man from the Fog"
+      }
+    },
+    {
+      "id": "mchorror-cave-dweller",
+      "name": "Minecraft Horror Wiki",
+      "api": "https://minecraft-horror.fandom.com/api.php",
+      "base": "https://minecraft-horror.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "cave-dweller"
+      ],
+      "titles": [
+        "Cave Dweller"
+      ],
+      "aliases": {
+        "cave_dweller": "Cave Dweller",
+        "cave dweller": "Cave Dweller"
+      }
+    },
+    {
+      "id": "velox-graveyard",
+      "name": "Velox Wiki",
+      "api": "https://velox.fandom.com/api.php",
+      "base": "https://velox.fandom.com/wiki/",
+      "license": "CC BY-SA",
+      "licenseUrl": "https://www.fandom.com/licensing",
+      "mods": [
+        "the-graveyard-forge"
+      ],
+      "titles": [
+        "The Graveyard"
+      ],
+      "aliases": {
+        "the graveyard (forge)": "The Graveyard",
+        "the graveyard": "The Graveyard"
+      }
+    }
   ]
 }
