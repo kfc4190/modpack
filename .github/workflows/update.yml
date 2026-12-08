@@ -83,13 +83,17 @@ jobs:
           git push
           npm run build
 
+      # The banner site and the final site are separate artifacts: one run cannot hold two named "github-pages".
       - uses: actions/upload-pages-artifact@v3
         if: steps.detect.outputs.changed == 'true'
         with:
+          name: banner-site
           path: dist
 
       - uses: actions/deploy-pages@v4
         if: steps.detect.outputs.changed == 'true'
+        with:
+          artifact_name: banner-site
 
       - name: Record a new pipeline error
         if: failure()
