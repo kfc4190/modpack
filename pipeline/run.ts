@@ -1,0 +1,600 @@
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, copyFileSync } from "node:fs";
+import { dirname, extname, join } from "node:path";
+import { announceDiscord } from "./announce.ts";
+import { diffMods, type ModSnap } from "./changelog.ts";
+import { historyFromDownloadStats, mergeHistory, estimateEta, type EtaHistory } from "./eta.ts";
+import { decideMod } from "./license.ts";
+import { jarAssets } from "./jarassets.ts";
+import { assertValidIndex, buildIndex, buildMrpack, overrideFiles } from "./mrpack.ts";
+import { redact, type SecretBag } from "./redact.ts";
+import type { ConfigFile, Decision, ScanResult, SiteConfig, SkinId } from "./types.ts";
+import { SKINS } from "./types.ts";
+import { resolveTheme } from "./theme.ts";
+import { faviconPng, formatDate, formatEta, genericMobPng, includedPath, sha1, sha256, slugify } from "./util.ts";
+import { bump, classifyBump } from "./version.ts";
+import { loadLang, wikiFromLang, type TextureFile, type WikiEntry } from "./wiki.ts";
+import { unzipSync, strFromU8 } from "fflate";
+
+export type Phase = "all" | "detect" | "build";
+
+export type RunOptions = {
+  config: SiteConfig;
+  scan: ScanResult;
+  exportDir?: string;
+  out: { dataDir: string; publicDir: string; releaseDir: string };
+  now: Date;
+  phase: Phase;
+  sourceKind: string;
+  secrets?: SecretBag;
+  onStatus?: (status: StatusFile) => void;
+  wikiHash?: string;
+  /** Verified install links keyed by jar sha1 (see links.ts). */
+  links?: Map<string, { modrinth: string | null; curseforge: string | null }>;
+  /** Pack name/summary found on the server (modrinth.index.json, pack.toml, motd). */
+  packMeta?: { name: string | null; summary: string | null; source: string | null };
+};
+
+export type StatusFile = {
+  state: "idle" | "updating";
+  message: string;
+  startedAt: string | null;
+  etaSeconds: number | null;
+  etaLabel: string | null;
+};
+
+type StateFile = {
+  packVersion: string;
+  packFingerprint: string;
+  siteFingerprint: string;
+  appliedTheme: string;
+  minecraft: string;
+  loader: string;
+  loaderVersion: string;
+  mods: Record<string, ModSnap>;
+  packUpdatedAt: string;
+};
+
+export type RunResult = {
+  changed: boolean;
+  packChanged: boolean;
+  version: string | null;
+  action: "none" | "updated" | "site";
+};
+
+function readJson<T>(path: string, fallback: T): T {
+  if (!existsSync(path)) return fallback;
+  return JSON.parse(readFileSync(path, "utf8")) as T;
+}
+
+function writeJson(path: string, value: unknown): void {
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`);
+}
+
+function snaps(decisions: Decision[], actions: Array<Decision["action"]>): ModSnap[] {
+  return decisions
+    .filter((decision) => actions.includes(decision.action))
+    .map((decision) => ({
+      id: decision.mod.modId,
+      name: decision.mod.name,
+      version: decision.mod.version,
+      slug: slugify(decision.mod.name),
+    }))
+    .sort((a, b) => a.id.localeCompare(b.id));
+}
+
+function fingerprints(input: {
+  scan: ScanResult;
+  decisions: Decision[];
+  configs: ConfigFile[];
+  config: SiteConfig;
+  wikiHash: string;
+}): { pack: string; site: string } {
+  const pack = {
+    mc: input.scan.minecraft,
+    loader: input.scan.loader,
+    loaderVersion: input.scan.loaderVersion,
+    mods: snaps(input.decisions, ["cdn", "override"]).map((mod) => {
+      const decision = input.decisions.find((item) => item.mod.modId === mod.id);
+      return { ...mod, sha512: decision?.mod.sha512, action: decision?.action };
+    }),
+    configs: input.configs.map((config) => `${config.path}:${config.sha512}`).sort(),
+    manual: snaps(input.decisions, ["manual"]).map((mod) => mod.id),
+  };
+  const site = {
+    pack,
+    theme: input.config.theme,
+    host: input.config.serverHost,
+    port: input.config.serverPort,
+    voice: input.config.voiceChatPort,
+    links: input.config.manualModLinks,
+    summary: input.config.summary,
+    wiki: input.wikiHash,
+  };
+  return { pack: sha256(JSON.stringify(pack)), site: sha256(JSON.stringify(site)) };
+}
+
+function changedBytes(decisions: Decision[], previous: StateFile | null): number {
+  const prev = previous?.mods ?? {};
+  let bytes = 0;
+  for (const decision of decisions) {
+    if (decision.action !== "cdn" && decision.action !== "override") continue;
+    const old = prev[decision.mod.modId];
+    if (!old || old.version !== decision.mod.version) bytes += decision.mod.size;
+  }
+  if (!previous) {
+    bytes = decisions
+      .filter((decision) => decision.action === "cdn" || decision.action === "override")
+      .reduce((sum, decision) => sum + decision.mod.size, 0);
+  }
+  return bytes;
+}
+
+export function buildWikiEntries(scan: ScanResult, exportDir?: string): {
+  entries: WikiEntry[];
+  textures: Map<string, Buffer>;
+} {
+  const entries: WikiEntry[] = [];
+  const textures = new Map<string, Buffer>();
+  for (const mod of scan.mods) {
+    entries.push({
+      kind: "mod",
+      slug: slugify(mod.name),
+      title: mod.name,
+      modId: mod.modId,
+      modName: mod.name,
+      modSlug: slugify(mod.name),
+      description: mod.description || `${mod.name} is part of this server.`,
+      icon: null,
+      sheet: false,
+      extra: [],
+    });
+  }
+  const fromJars = scan.mods.some((mod) => mod.bytes);
+  if (fromJars) {
+    for (const mod of scan.mods) {
+      if (!mod.bytes) continue;
+      const assets = jarAssets(mod.bytes, scan.minecraft);
+      if (!Object.keys(assets.lang).length) continue;
+      const fromLang = wikiFromLang({ lang: assets.lang, modId: mod.modId, modName: mod.name, modSlug: slugify(mod.name), textures: assets.textures });
+      for (const entry of fromLang) {
+        const file = assets.textures.find((texture) => texture.name === entry.icon);
+        if (file && entry.icon) {
+          const dest = `wiki-icons/${entry.kind}-${entry.slug}.png`;
+          textures.set(dest, file.bytes);
+          entry.icon = dest;
+        } else {
+          entry.icon = null;
+        }
+        entries.push(entry);
+      }
+    }
+  } else if (exportDir) {
+    const langPath = join(exportDir, "wiki-content", "shooting-star-lang-en_us.json");
+    const textureDir = join(exportDir, "wiki-content", "shooting-star-textures");
+    if (existsSync(langPath) && existsSync(textureDir)) {
+      const files: TextureFile[] = readdirSync(textureDir)
+        .filter((name) => name.endsWith(".png"))
+        .map((name) => {
+          const bytes = readFileSync(join(textureDir, name));
+          return { name, relative: name, bytes };
+        });
+      const mod = scan.mods.find((item) => item.modId === "shooting_star_demo_multi");
+      const fromLang = wikiFromLang({
+        lang: loadLang(langPath),
+        modId: mod?.modId ?? "shooting_star_demo_multi",
+        modName: mod?.name ?? "The Shooting Star (Demo)",
+        modSlug: slugify(mod?.name ?? "The Shooting Star (Demo)"),
+        textures: files,
+      });
+      for (const entry of fromLang) {
+        const file = files.find((texture) => texture.name === entry.icon);
+        if (file && entry.icon) {
+          const dest = `wiki-icons/${entry.kind}-${entry.slug}.png`;
+          textures.set(dest, file.bytes);
+          entry.icon = dest;
+        } else {
+          entry.icon = null;
+        }
+        entries.push(entry);
+      }
+    }
+  }
+  for (const mod of scan.mods) {
+    if (!mod.bytes) continue;
+    let zip: Record<string, Uint8Array>;
+    try {
+      zip = unzipSync(mod.bytes);
+    } catch {
+      continue;
+    }
+    const langPath = Object.keys(zip).find((name) => name.endsWith("/lang/en_us.json"));
+    if (!langPath) continue;
+    const lang = JSON.parse(strFromU8(zip[langPath]!)) as Record<string, string>;
+    const textureFiles: TextureFile[] = Object.entries(zip)
+      .filter(([name]) => name.endsWith(".png"))
+      .map(([name, bytes]) => ({
+        name: name.split("/").pop() ?? name,
+        relative: name,
+        bytes: Buffer.from(bytes),
+      }));
+    const fromJar = wikiFromLang({
+      lang,
+      modId: mod.modId,
+      modName: mod.name,
+      modSlug: slugify(mod.name),
+      textures: textureFiles,
+    });
+    for (const entry of fromJar) {
+      if (entries.some((have) => have.kind === entry.kind && have.slug === entry.slug)) continue;
+      const file = textureFiles.find((texture) => texture.name === entry.icon);
+      if (file) {
+        const dest = `wiki-icons/${entry.kind}-${entry.slug}.png`;
+        textures.set(dest, file.bytes);
+        entry.icon = dest;
+      } else entry.icon = null;
+      entries.push(entry);
+    }
+  }
+  return { entries, textures };
+}
+
+function loaderLabel(loader: string): string {
+  if (loader === "fabric") return "Fabric";
+  if (loader === "quilt") return "Quilt";
+  if (loader === "forge") return "Forge";
+  if (loader === "neoforge") return "NeoForge";
+  return loader;
+}
+
+export async function runPipeline(options: RunOptions): Promise<RunResult> {
+  const started = Date.now();
+  const { config, scan, out } = options;
+  const secrets = options.secrets ?? {};
+  const safe = (text: string) => redact(text, secrets);
+  const wikiHash = options.wikiHash ?? (options.exportDir ? sha1(readFileSync(join(options.exportDir, "wiki-content", "shooting-star-lang-en_us.json"))) : "none");
+  const keptConfigs = scan.configs.filter((file) =>
+    includedPath(file.path, config.configInclude, config.configExclude),
+  );
+  const decisions = scan.mods.map((mod) => decideMod(mod, config));
+  const prints = fingerprints({ scan, decisions, configs: keptConfigs, config, wikiHash });
+  const statePath = join(out.dataDir, "state.json");
+  const statusPath = join(out.dataDir, "status.json");
+  const previous = readJson<StateFile | null>(statePath, null);
+  const historyPath = join(out.dataDir, "eta-history.json");
+  let history = readJson<EtaHistory>(historyPath, { samples: [] });
+  if (options.exportDir) {
+    const statsPath = join(options.exportDir, "download-stats.json");
+    if (existsSync(statsPath)) {
+      history = mergeHistory(history, historyFromDownloadStats(JSON.parse(readFileSync(statsPath, "utf8"))));
+    }
+  }
+  const same = previous?.packFingerprint === prints.pack && previous.siteFingerprint === prints.site;
+  if (same && options.phase !== "build") {
+    return { changed: false, packChanged: false, version: previous?.packVersion ?? null, action: "none" };
+  }
+  if (same && options.phase === "build") {
+    const status = readJson<StatusFile | null>(statusPath, null);
+    if (status?.state === "idle") {
+      return { changed: false, packChanged: false, version: previous?.packVersion ?? null, action: "none" };
+    }
+  }
+
+  const bytes = changedBytes(decisions, previous);
+  const etaSource = history.samples.some((sample) => sample.source === "dathost") ? "dathost" : options.sourceKind;
+  const eta = estimateEta({
+    source: etaSource,
+    bytes: bytes || scan.mods.reduce((sum, mod) => sum + mod.size, 0),
+    mods: Math.max(1, decisions.filter((decision) => decision.action === "cdn" || decision.action === "override").length),
+    history,
+  });
+  const updating: StatusFile = {
+    state: "updating",
+    message: "The new modpack is being prepared",
+    startedAt: options.now.toISOString(),
+    etaSeconds: Math.round(eta.seconds),
+    etaLabel: formatEta(eta.seconds),
+  };
+  options.onStatus?.(updating);
+  if (options.phase === "detect") {
+    writeJson(statusPath, updating);
+    return { changed: true, packChanged: prints.pack !== previous?.packFingerprint, version: previous?.packVersion ?? null, action: "updated" };
+  }
+
+  const packChanged = !previous || previous.packFingerprint !== prints.pack;
+  const included = snaps(decisions, ["cdn", "override"]);
+  const diff = diffMods(Object.values(previous?.mods ?? {}), included);
+  let kind = classifyBump({
+    hadPrevious: Boolean(previous),
+    minecraftChanged: Boolean(previous && previous.minecraft !== scan.minecraft),
+    loaderChanged: Boolean(
+      previous && (previous.loader !== scan.loader || previous.loaderVersion !== scan.loaderVersion),
+    ),
+    added: diff.added.length,
+    removed: diff.removed.length,
+    updated: diff.updated.length,
+    configChanged: false,
+  });
+  if (packChanged && previous && kind === "none") kind = "patch";
+  const version = packChanged ? bump(previous?.packVersion ?? null, previous ? kind : "initial") : previous?.packVersion ?? "1.0.0";
+  const theme = resolveTheme({
+    detection:
+      scan.detection ?? {
+        method: "No detection file.",
+        dominant: "classic",
+        runnerUp: null,
+        ambiguous: true,
+        reason: "No theme scores were produced.",
+        scores: {},
+        sharePercent: {},
+      },
+    config,
+    previousApplied: previous?.appliedTheme ?? null,
+  });
+  const manual = decisions.filter((decision) => decision.action === "manual");
+  const packSummary = options.packMeta?.summary || config.summary || derivedSummary(scan, included.length + manual.length);
+  const index = buildIndex({
+    name: config.packName,
+    summary: packSummary,
+    version,
+    minecraft: scan.minecraft,
+    loader: scan.loader,
+    loaderVersion: scan.loaderVersion,
+    decisions,
+  });
+  assertValidIndex(index);
+  let mrpack = buildMrpack({ index, overrides: overrideFiles({ decisions, configs: keptConfigs }) });
+  // Zip timestamps differ on every build. When the pack content did not change, keep the
+  // published bytes so the SHA1 on the site matches the GitHub Release asset.
+  const publishedPath = join(out.releaseDir, config.packAssetName);
+  if (!packChanged && existsSync(publishedPath)) mrpack = readFileSync(publishedPath);
+  mkdirSync(out.releaseDir, { recursive: true });
+  mkdirSync(join(out.publicDir, "downloads"), { recursive: true });
+  mkdirSync(join(out.publicDir, "icons"), { recursive: true });
+  const mrpackPath = join(out.releaseDir, config.packAssetName);
+  writeFileSync(mrpackPath, mrpack);
+
+  const { entries, textures } = buildWikiEntries(scan, options.exportDir);
+  for (const [path, bytes] of textures) {
+    const dest = join(out.publicDir, path);
+    mkdirSync(dirname(dest), { recursive: true });
+    writeFileSync(dest, bytes);
+  }
+  const iconFor = new Map<string, string>();
+  for (const mod of scan.mods) {
+    if (!mod.bytes) continue;
+    const assets = jarAssets(mod.bytes, scan.minecraft);
+    if (!assets.icon) continue;
+    const destRel = `mod-icons/${slugify(mod.name)}${assets.iconExt}`;
+    const dest = join(out.publicDir, destRel);
+    mkdirSync(dirname(dest), { recursive: true });
+    writeFileSync(dest, assets.icon);
+    iconFor.set(mod.modId, destRel);
+  }
+  if (options.exportDir) {
+    for (const mod of scan.mods) {
+      if (!mod.iconPath) continue;
+      const source = join(options.exportDir, mod.iconPath);
+      if (!existsSync(source)) continue;
+      const destRel = `mod-icons/${slugify(mod.name)}${extname(mod.iconPath)}`;
+      const dest = join(out.publicDir, destRel);
+      mkdirSync(dirname(dest), { recursive: true });
+      copyFileSync(source, dest);
+      iconFor.set(mod.modId, destRel);
+    }
+  }
+  for (const entry of entries) {
+    if (entry.kind === "mod") entry.icon = iconFor.get(entry.modId) ?? null;
+  }
+  writeFileSync(join(out.publicDir, "favicon.png"), faviconPng());
+  writeFileSync(join(out.publicDir, "icons", "generic-mob.png"), genericMobPng());
+
+  const address = `${config.serverHost}:${config.serverPort}`;
+  const downloadUrl = `https://github.com/${config.githubRepo}/releases/latest/download/${config.packAssetName}`;
+  const packUpdatedAt = packChanged ? options.now.toISOString() : previous?.packUpdatedAt ?? options.now.toISOString();
+  const modsOut = decisions
+    .map((decision) => ({
+      id: decision.mod.modId,
+      slug: slugify(decision.mod.name),
+      name: decision.mod.name,
+      version: decision.mod.version.includes("${")
+        ? (decision.mod.fileName.replace(/\.jar$/, "").match(/[-_](v?\d[\w.+-]*)$/)?.[1] ?? "?")
+        : decision.mod.version,
+      description: decision.mod.description,
+      authors: decision.mod.authors,
+      license: decision.mod.license,
+      icon: iconFor.get(decision.mod.modId) ?? null,
+      categories: decision.mod.categories,
+      clientSide: decision.mod.clientSide,
+      serverSide: decision.mod.serverSide,
+      inPack: decision.action === "cdn" || decision.action === "override",
+      packAction: decision.action,
+      manual: decision.action === "manual",
+      manualLink:
+        decision.manualLink ||
+        (decision.action === "manual" ? options.links?.get(decision.mod.sha1)?.curseforge || options.links?.get(decision.mod.sha1)?.modrinth || "" : ""),
+      links: {
+        modrinth: options.links?.get(decision.mod.sha1)?.modrinth ?? (decision.mod.modrinth ? `https://modrinth.com/mod/${decision.mod.modrinth.slug}` : null),
+        curseforge: options.links?.get(decision.mod.sha1)?.curseforge ?? null,
+      },
+      reason: decision.reason,
+      projectUrl: decision.mod.modrinth ? `https://modrinth.com/mod/${decision.mod.modrinth.slug}` : null,
+      fileName: decision.mod.fileName,
+    }))
+    .sort((a, b) => Number(a.manual) - Number(b.manual) || a.name.localeCompare(b.name));
+
+  const changelog = readJson<{ entries: unknown[] }>(join(out.dataDir, "changelog.json"), { entries: [] });
+  if (packChanged) {
+    changelog.entries.unshift({
+      version,
+      date: options.now.toISOString().slice(0, 10),
+      added: diff.added,
+      removed: diff.removed,
+      updated: diff.updated,
+      manual: manual.map((decision) => ({
+        name: decision.mod.name,
+        version: decision.mod.version,
+        authors: decision.mod.authors,
+        slug: slugify(decision.mod.name),
+      })),
+    });
+  }
+
+  const search = entries.map((entry) => ({
+    t: entry.title,
+    k: entry.kind,
+    m: entry.modName,
+    h: `wiki/${entry.kind}/${entry.slug}/`,
+    d: entry.description.slice(0, 180),
+  }));
+
+  writeJson(join(out.dataDir, "pack.json"), {
+    name: config.packName,
+    summary: packSummary,
+    contentName: options.packMeta?.name ?? null,
+    contentSource: options.packMeta?.source ?? null,
+    version,
+    minecraft: scan.minecraft,
+    loader: loaderLabel(scan.loader),
+    loaderId: scan.loader,
+    loaderVersion: scan.loaderVersion,
+    java: javaFor(scan.minecraft, config.javaVersion),
+    serverAddress: address,
+    voicePort: config.voiceChatPort,
+    voiceMod: config.voiceChatMod,
+    updatedAt: packUpdatedAt,
+    updatedLabel: formatDate(packUpdatedAt),
+    downloadUrl,
+    // Unchanged pack: keep the SHA1 of the published asset (zip timestamps differ between builds).
+    mrpackSha1: packChanged ? sha1(mrpack) : readJson<{ mrpackSha1?: string }>(join(out.dataDir, "pack.json"), {}).mrpackSha1 ?? sha1(mrpack),
+    modCountInPack: included.length,
+    manualCount: manual.length,
+    theme: theme.applied,
+  });
+  writeJson(join(out.dataDir, "mods.json"), { mods: modsOut });
+  writeJson(join(out.dataDir, "changelog.json"), changelog);
+  writeJson(join(out.dataDir, "wiki.json"), { entries });
+  writeJson(join(out.dataDir, "search-index.json"), search);
+  writeJson(join(out.publicDir, "search-index.json"), search);
+  writeJson(join(out.dataDir, "theme.json"), {
+    applied: theme.applied,
+    needsConfirmation: theme.needsConfirmation,
+    selection: theme.selection,
+    availableSkins: SKINS,
+    detection: scan.detection,
+  });
+  writeJson(historyPath, history);
+  const idle: StatusFile = { state: "idle", message: "", startedAt: null, etaSeconds: null, etaLabel: null };
+  writeJson(statusPath, idle);
+  writeJson(statePath, {
+    packVersion: version,
+    packFingerprint: prints.pack,
+    siteFingerprint: prints.site,
+    appliedTheme: theme.applied,
+    minecraft: scan.minecraft,
+    loader: scan.loader,
+    loaderVersion: scan.loaderVersion,
+    mods: Object.fromEntries(included.map((mod) => [mod.id, mod])),
+    packUpdatedAt,
+  } satisfies StateFile);
+
+  const finished = Date.now();
+  const runs = readJson<{ runs: unknown[] }>(join(out.dataDir, "runs.json"), { runs: [] });
+  runs.runs.unshift({
+    startedAt: options.now.toISOString(),
+    finishedAt: new Date(options.now.getTime() + (finished - started)).toISOString(),
+    durationMs: finished - started,
+    result: packChanged ? "updated" : "site",
+    changes: {
+      added: diff.added.length,
+      removed: diff.removed.length,
+      updated: diff.updated.length,
+      manual: manual.length,
+    },
+    download: {
+      bytes: 0,
+      seconds: 0,
+      bytesPerSecond: null,
+      note: safe(
+        options.sourceKind === "export" || options.sourceKind === "local"
+          ? "Read from the local snapshot. Nothing was downloaded from the server. The DatHost speed samples are kept in the ETA history."
+          : "Remote bytes are counted when a live source is used.",
+      ),
+    },
+    eta: { seconds: Math.round(eta.seconds), label: formatEta(eta.seconds), basis: safe(eta.basis) },
+    errors: [],
+    theme: {
+      applied: theme.applied,
+      needsConfirmation: theme.needsConfirmation,
+      detectionAmbiguous: Boolean(scan.detection?.ambiguous),
+      dominant: scan.detection?.dominant ?? null,
+      selection: theme.selection,
+      sharePercent: scan.detection?.sharePercent ?? {},
+      scores: scan.detection?.scores ?? {},
+    },
+  });
+  writeJson(join(out.dataDir, "runs.json"), runs);
+  const share = Object.entries(scan.detection?.sharePercent ?? {}).sort((a, b) => b[1] - a[1]);
+  const notes = [
+    `## ${config.packName} ${version}`,
+    "",
+    `Minecraft ${scan.minecraft} · ${loaderLabel(scan.loader)} ${scan.loaderVersion}${options.packMeta?.name ? ` · pack on the server: ${options.packMeta.name}` : ""}`,
+    "",
+    ...(diff.added.length ? ["**Added**", ...diff.added.map((m) => `- ${m.name} ${m.version}`), ""] : []),
+    ...(diff.removed.length ? ["**Removed**", ...diff.removed.map((m) => `- ${m.name} ${m.version}`), ""] : []),
+    ...(diff.updated.length ? ["**Updated**", ...diff.updated.map((m) => `- ${m.name} ${m.from} → ${m.version}`), ""] : []),
+    ...(manual.length ? ["**Install by hand** (not redistributable)", ...manual.map((d) => `- ${d.mod.name} ${d.mod.version}${options.links?.get(d.mod.sha1)?.curseforge ? ` · ${options.links.get(d.mod.sha1)!.curseforge}` : ""}`), ""] : []),
+    `**Site theme:** ${theme.applied} (${theme.selection}${scan.detection?.ambiguous ? ", scores ambiguous" : ""}; top score: ${scan.detection?.dominant ?? "none"})`,
+    "",
+    `Theme scores: ${share.map(([name, pct]) => `${name} ${pct}%`).join(", ") || "none"}`,
+    "",
+    `Server: \`${config.serverHost}:${config.serverPort}\``,
+    "",
+  ];
+  writeFileSync(join(out.releaseDir, "release-notes.md"), notes.join("\n"));
+
+  const base = config.basePath.endsWith("/") ? config.basePath : `${config.basePath}/`;
+  const origin = config.siteUrl.replace(/\/$/, "");
+  const urls = ["", "pack/", "changelog/", "wiki/", ...entries.map((entry) => `wiki/${entry.kind}/${entry.slug}/`)];
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((path) => `  <url><loc>${origin}${base}${path}</loc></url>`)
+    .join("\n")}\n</urlset>\n`;
+  writeFileSync(join(out.publicDir, "sitemap.xml"), sitemap);
+  writeFileSync(
+    join(out.publicDir, "robots.txt"),
+    `User-agent: *\nDisallow: ${base}${config.adminPath}\n`,
+  );
+  await announceDiscord({
+    version,
+    added: diff.added.length,
+    removed: diff.removed.length,
+    updated: diff.updated.length,
+  });
+  return { changed: true, packChanged, version, action: packChanged ? "updated" : "site" };
+}
+
+const THEME_WORDS: Record<string, string> = {
+  horror: "horror", chill: "cozy building", pvp: "combat", adventure: "adventure", magic: "magic",
+  tech: "tech", christmas: "winter", cosmic: "space",
+};
+
+export function javaFor(minecraft: string, fallback: string): string {
+  const [major, minor = 0, patch = 0] = minecraft.split(".").map(Number);
+  if (major !== 1 || Number.isNaN(minor)) return fallback;
+  if (minor > 20 || (minor === 20 && patch >= 5)) return "21";
+  if (minor >= 18) return "17";
+  if (minor === 17) return "16";
+  return "8";
+}
+
+export function derivedSummary(scan: ScanResult, modCount: number): string {
+  const share = Object.entries(scan.detection?.sharePercent ?? {}).sort((a, b) => b[1] - a[1]).filter(([, pct]) => pct >= 15);
+  const vibe = share.slice(0, 2).map(([name]) => THEME_WORDS[name] ?? name);
+  return `A friends' ${loaderLabel(scan.loader)} ${scan.minecraft} server with ${modCount} mods${vibe.length ? `, leaning ${vibe.join(" and ")}` : ""}.`;
+}
+
+export function assertTheme(theme: string): asserts theme is SkinId | "auto" {
+  if (theme !== "auto" && !(SKINS as string[]).includes(theme)) {
+    throw new Error(`Unknown theme ${theme}`);
+  }
+}

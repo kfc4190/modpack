@@ -1,0 +1,262 @@
+{
+  "generated_from": "DatHost mods/ read-only snapshot, 2026-12-08",
+  "minecraft_version": "1.21.11",
+  "loader": "fabric",
+  "loader_version": "0.20.1",
+  "jar_count": 8,
+  "on_modrinth": 6,
+  "not_on_modrinth": 2,
+  "loaded_by_dedicated_server": 6,
+  "mods": [
+    {
+      "file_name": "cloth-config-21.11.153-fabric.jar",
+      "size_bytes": 1148427,
+      "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee",
+      "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51",
+      "mod_id": "cloth-config",
+      "name": "Cloth Config API",
+      "jar_metadata_name": "Cloth Config v20",
+      "version": "21.11.153",
+      "modrinth_version_id": "xuX40TN5",
+      "modrinth_version_number": "21.11.153+fabric",
+      "modrinth_project_id": "9s6osm5g",
+      "modrinth_slug": "cloth-config",
+      "description": "Configuration Library for Minecraft Mods",
+      "categories": [
+        "library"
+      ],
+      "additional_categories": [],
+      "client_side": "optional",
+      "server_side": "optional",
+      "jar_environment": null,
+      "icon_url": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+      "icon_source": "modrinth",
+      "modrinth_download_url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar",
+      "metadata_source": "modrinth (sha1 match)",
+      "license": "GNU LGPLv3",
+      "authors": [
+        "shedaniel"
+      ]
+    },
+    {
+      "file_name": "dnstnotb-1.0.0.jar",
+      "size_bytes": 4789878,
+      "sha1": "01420bd60a947c961e23d85c4158366e5db1de24",
+      "sha512": "d4fe6cbef6a4c92840e2f3df795971fc9a886235e6066b11014e78b313a2bf8e0a3e0a703dd0528473716fb3970c88d1a942eafac70331b0251c3266c64875ac",
+      "mod_id": "dnstnotb",
+      "name": "DO NOT SAY THE NAME OF THIS BLOCK!",
+      "jar_metadata_name": "DO NOT SAY THE NAME OF THIS BLOCK!",
+      "version": "1.0.0",
+      "modrinth_version_id": "84rEJe3B",
+      "modrinth_version_number": "1.0.0",
+      "modrinth_project_id": "uvFDbqAG",
+      "modrinth_slug": "do-not-say-the-name-of-this-block",
+      "description": "Removes ALL blocks in a chunk if you say its name!",
+      "categories": [
+        "cursed",
+        "social"
+      ],
+      "additional_categories": [
+        "game-mechanics",
+        "minigame"
+      ],
+      "client_side": "required",
+      "server_side": "required",
+      "jar_environment": "client",
+      "icon_url": "https://cdn.modrinth.com/data/uvFDbqAG/d9ea2ba7c59597bcf8db6ea5f39fae893414e8bd_96.webp",
+      "icon_source": "modrinth",
+      "modrinth_download_url": "https://cdn.modrinth.com/data/uvFDbqAG/versions/84rEJe3B/dnstnotb-1.0.0.jar",
+      "metadata_source": "modrinth (sha1 match)",
+      "license": "CC0-1.0",
+      "authors": [
+        "FNN"
+      ],
+      "notes": "Client-only per fabric.mod.json (environment=client) and not loaded by the dedicated server (absent from server logs). Party/cursed mod: saying a block's name out loud (speech recognition) deletes all blocks of that type in the chunk."
+    },
+    {
+      "file_name": "fabric-api-0.141.6+1.21.11.jar",
+      "size_bytes": 2426039,
+      "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+      "sha512": "852d3682c4f353fd0ca86546af8578513e8bcf628377fa9d49c556bc59c5024c69ab56c92fc6dfba11fed19e4316a3f5636e7e07fd3d96f7043b531aef59b637",
+      "mod_id": "fabric-api",
+      "name": "Fabric API",
+      "jar_metadata_name": "Fabric API",
+      "version": "0.141.6+1.21.11",
+      "modrinth_version_id": "6qAuTtLR",
+      "modrinth_version_number": "0.141.6+1.21.11",
+      "modrinth_project_id": "P7dR8mSH",
+      "modrinth_slug": "fabric-api",
+      "description": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
+      "categories": [
+        "library"
+      ],
+      "additional_categories": [],
+      "client_side": "optional",
+      "server_side": "optional",
+      "jar_environment": "*",
+      "icon_url": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+      "icon_source": "modrinth",
+      "modrinth_download_url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+      "metadata_source": "modrinth (sha1 match)",
+      "license": "Apache-2.0",
+      "authors": [
+        "FabricMC"
+      ]
+    },
+    {
+      "file_name": "modmenu-17.0.1.jar",
+      "size_bytes": 960882,
+      "sha1": "d5612d70bda58e0179b177ca9990e57471e67d19",
+      "sha512": "cb68cc39c8da66d05a1d2054a0e7b62144881e0cdb5fd681bc4f337b1313fafac394246f4e0aa0c4b6343db9e9750250a00c1bb72689b762da685ce1ccfee51f",
+      "mod_id": "modmenu",
+      "name": "Mod Menu",
+      "jar_metadata_name": "Mod Menu",
+      "version": "17.0.1",
+      "modrinth_version_id": "cLkYaVuL",
+      "modrinth_version_number": "17.0.1",
+      "modrinth_project_id": "mOgUt4GM",
+      "modrinth_slug": "modmenu",
+      "description": "Adds a mod menu to view the list of mods you have installed.",
+      "categories": [
+        "utility"
+      ],
+      "additional_categories": [],
+      "client_side": "required",
+      "server_side": "unsupported",
+      "jar_environment": "client",
+      "icon_url": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
+      "icon_source": "modrinth",
+      "modrinth_download_url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar",
+      "metadata_source": "modrinth (sha1 match)",
+      "license": "MIT",
+      "authors": [
+        "Prospector",
+        "haykam821",
+        "TerraformersMC"
+      ],
+      "notes": "Client-only (Modrinth server_side=unsupported); not loaded by the dedicated server."
+    },
+    {
+      "file_name": "placeholder-api-2.8.2+1.21.10.jar",
+      "size_bytes": 268662,
+      "sha1": "bbdc920ecff993148cd6e81a208536132245ce40",
+      "sha512": "507ab10b7938dcd14d33121b8462649bdbe575cef248e917dfdf7566078ab5d0195ca1add95eae4863de3f652eb56db0a8669a67d5b5344e094d086f9dab5a08",
+      "mod_id": "placeholder-api",
+      "name": "Text Placeholder API",
+      "jar_metadata_name": "Placeholder API",
+      "version": "2.8.2+1.21.10",
+      "modrinth_version_id": "qxjzQ9xY",
+      "modrinth_version_number": "2.8.2+1.21.10",
+      "modrinth_project_id": "eXts2L7r",
+      "modrinth_slug": "placeholder-api",
+      "description": "Placeholder and Text manipulation library for your Minecraft mods.",
+      "categories": [
+        "library"
+      ],
+      "additional_categories": [
+        "management"
+      ],
+      "client_side": "optional",
+      "server_side": "optional",
+      "jar_environment": "*",
+      "icon_url": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png",
+      "icon_source": "modrinth",
+      "modrinth_download_url": "https://cdn.modrinth.com/data/eXts2L7r/versions/qxjzQ9xY/placeholder-api-2.8.2%2B1.21.10.jar",
+      "metadata_source": "modrinth (sha1 match)",
+      "license": "LGPLv3",
+      "authors": [
+        "Patbox"
+      ]
+    },
+    {
+      "file_name": "rimulib-1.3.1-fabric.jar",
+      "size_bytes": 3689130,
+      "sha1": "a3a50929addf17ad129a4b649826c7837ea76a96",
+      "sha512": "f3576324693ac733d6d3fc06dc944fefcab8a208f064ddbf46a617dd3f80d8c1eeec812eca0c98d01f650b25675bc0f7a113327659dcfcf308ebcbc4850459cf",
+      "mod_id": "rimulib_multi",
+      "name": "Rimulib",
+      "jar_metadata_name": "Rimulib",
+      "version": "1.3.1",
+      "modrinth_version_id": null,
+      "modrinth_version_number": null,
+      "modrinth_project_id": null,
+      "modrinth_slug": null,
+      "description": "Shared menus, effects and tools used by rimuru.dev's mods. Install it next to any of them.",
+      "categories": [],
+      "additional_categories": [],
+      "client_side": null,
+      "server_side": null,
+      "jar_environment": "*",
+      "icon_url": "icons/rimulib-1.3.1-fabric.png",
+      "icon_source": "embedded in jar (rimulib.png)",
+      "modrinth_download_url": null,
+      "metadata_source": "jar (fabric.mod.json)",
+      "license": "All-Rights-Reserved",
+      "authors": [
+        "rimuru.dev"
+      ],
+      "notes": "Shared library (menus, effects, tools) for rimuru.dev mods. Multi-version bundle. Not on Modrinth."
+    },
+    {
+      "file_name": "the-shooting-star-demo-1.6.1-fabric.jar",
+      "size_bytes": 39187527,
+      "sha1": "1e32e46aec6875def2f3a5242f4fab69e71ac7f4",
+      "sha512": "56da8b3d32f41d4f3811d135a13d1d684a1725cc11b453d640065efbea305971284020e2f961f98f3adb011d7f2df2889c32feebc0463ec22765dd0c8349120d",
+      "mod_id": "shooting_star_demo_multi",
+      "name": "The Shooting Star (Demo)",
+      "jar_metadata_name": "The Shooting Star (Demo)",
+      "version": "1.6.1-demo",
+      "modrinth_version_id": null,
+      "modrinth_version_number": null,
+      "modrinth_project_id": null,
+      "modrinth_slug": null,
+      "description": "A demo of the Stellar Remote: SS-01 The Shooting Star, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract and SS-06 Gravitia. Demo made by tiktok.com/@rimuru.dev - All rights reserved.",
+      "categories": [],
+      "additional_categories": [],
+      "client_side": null,
+      "server_side": null,
+      "jar_environment": "*",
+      "icon_url": "icons/the-shooting-star-demo-1.6.1-fabric.png",
+      "icon_source": "embedded in jar (shooting_star_demo_multi.png)",
+      "modrinth_download_url": null,
+      "metadata_source": "jar (fabric.mod.json)",
+      "license": "All-Rights-Reserved",
+      "authors": [
+        "rimuru.dev"
+      ],
+      "notes": "Main content mod. Multi-version bundle jar with nested jars for 1.20.1, 1.21.1, 1.21.11 and 26.3. Not on Modrinth (checked by sha1 and by name search). By rimuru.dev (tiktok), All-Rights-Reserved. Six 'Stellar Remote' skills: SS-01 The Shooting Star (orbital railgun), SS-02 Meridian, SS-03 Gungnir, SS-04 Seven Stars, SS-05 Tesseract, SS-06 Gravitia (sends the whole world into 'Imaginary Space')."
+    },
+    {
+      "file_name": "voicechat-fabric-1.21.11-2.6.27.jar",
+      "size_bytes": 5609606,
+      "sha1": "44f9697b0cbbd66201dba295093cdb758cffc029",
+      "sha512": "d20183ff6de8248ed7d55492bf3e620fd9531fa1eebcf2992c72e3b530a72fc459499fa6ed7feeb09be845ad5b70f175445690bb8ee5eec182ada564b429e36a",
+      "mod_id": "voicechat",
+      "name": "Simple Voice Chat",
+      "jar_metadata_name": "Simple Voice Chat",
+      "version": "1.21.11-2.6.27",
+      "modrinth_version_id": "arpQQSyx",
+      "modrinth_version_number": "fabric-1.21.11-2.6.27",
+      "modrinth_project_id": "9eGKb6K1",
+      "modrinth_slug": "simple-voice-chat",
+      "description": "A working voice chat in Minecraft!",
+      "categories": [
+        "adventure",
+        "social",
+        "utility"
+      ],
+      "additional_categories": [],
+      "client_side": "optional",
+      "server_side": "optional",
+      "jar_environment": "*",
+      "icon_url": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+      "icon_source": "modrinth",
+      "modrinth_download_url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/arpQQSyx/voicechat-fabric-1.21.11-2.6.27.jar",
+      "metadata_source": "modrinth (sha1 match)",
+      "license": "All Rights Reserved",
+      "authors": [
+        "Max Henkel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+---
+import Base from "../../../layouts/Base.astro";
+import wiki from "../../../data/wiki.json";
+import mods from "../../../data/mods.json";
+import ModLinks from "../../../components/ModLinks.astro";
+
+export function getStaticPaths() {
+  return wiki.entries.map((entry) => ({
+    params: { kind: entry.kind, slug: entry.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const mod = mods.mods.find((item) => item.id === entry.modId);
+const kindLabel = entry.kind === "mod" ? "Mod" : entry.kind === "item" ? "Item" : entry.kind === "block" ? "Block" : "Mob";
+---
+
+<Base title={entry.title} description={entry.description}>
+  <p><a href={`${base}wiki/`}>Wiki</a></p>
+  <article class="entry-page">
+    <span class:list={["sprite", { sheet: entry.sheet }]}>
+      {entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="96" height="96" /> : <span />}
+    </span>
+    <div>
+      <p class="eyebrow">{kindLabel}</p>
+      <h1 class="page-title">{entry.title}</h1>
+      {
+        entry.kind === "mod" ? (
+          <p class="muted">
+            {mod?.version} · {mod?.authors.join(", ")}
+            {mod?.license ? ` · ${mod.license}` : ""}
+          </p>
+        ) : (
+          <p class="muted">
+            From <a href={`${base}wiki/mod/${entry.modSlug}/`}>{entry.modName}</a>
+          </p>
+        )
+      }
+      <p>{entry.description}</p>
+      {
+        mod?.manual && (
+          <p class="callout">
+            Not included in the Modpack download. Install {entry.title} yourself
+            {mod.authors.length ? ` (${mod.authors.join(", ")})` : ""}.
+            {mod.links && (mod.links.modrinth || mod.links.curseforge) ? <ModLinks links={mod.links} /> : " No public download page was found."}
+          </p>
+        )
+      }
+      {
+        mod && entry.kind === "mod" && !mod.manual && <ModLinks links={mod.links} />
+      }
+      {
+        entry.extra.length > 0 && (
+          <section>
+            <h2>Skills</h2>
+            <ul>
+              {entry.extra.map((line) => (
+                <li>{line}</li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+    </div>
+  </article>
+</Base>

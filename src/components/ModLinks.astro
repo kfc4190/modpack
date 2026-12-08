@@ -1,0 +1,10 @@
+---
+interface Props { links?: { modrinth: string | null; curseforge: string | null } | null }
+const { links } = Astro.props;
+---
+{links && (links.modrinth || links.curseforge) && (
+  <span class="links">
+    {links.modrinth && <a class="mr" href={links.modrinth} target="_blank" rel="noopener">Modrinth</a>}
+    {links.curseforge && <a class="cf" href={links.curseforge} target="_blank" rel="noopener">CurseForge</a>}
+  </span>
+)}

@@ -1,0 +1,134 @@
+export type Side = "required" | "optional" | "unsupported" | "unknown";
+
+export type LoaderName = "fabric" | "quilt" | "forge" | "neoforge";
+
+export type SourceMode = "export" | "local" | "dathost" | "ssh" | "ftp";
+
+export type SkinId =
+  | "classic"
+  | "cosmic"
+  | "chill"
+  | "horror"
+  | "magic"
+  | "pvp"
+  | "christmas";
+
+export const SKINS: SkinId[] = [
+  "classic",
+  "cosmic",
+  "chill",
+  "horror",
+  "magic",
+  "pvp",
+  "christmas",
+];
+
+export type ClientModSpec = {
+  path?: string;
+  modrinth?: string;
+  version?: string;
+  env?: { client: Side; server: Side };
+};
+
+export type SiteConfig = {
+  packName: string;
+  summary: string;
+  serverHost: string;
+  serverPort: number;
+  voiceChatPort: number;
+  voiceChatMod: string;
+  javaVersion: string;
+  theme: "auto" | SkinId;
+  adminPath: string;
+  githubRepo: string;
+  siteUrl: string;
+  basePath: string;
+  packAssetName: string;
+  source: {
+    mode: SourceMode;
+    exportDir: string;
+    localPath: string;
+  };
+  manualModLinks: Record<string, string>;
+  /** Optional CurseForge project ids by mod id or Modrinth slug, still verified by jar file name. */
+  curseforgeProjectIds?: Record<string, number>;
+  licenseAllowlist: string[];
+  excludeMods: string[];
+  clientMods: ClientModSpec[];
+  configInclude: string[];
+  configExclude: string[];
+};
+
+export type ModRecord = {
+  fileName: string;
+  modId: string;
+  name: string;
+  version: string;
+  sha1: string;
+  sha512: string;
+  size: number;
+  description: string;
+  authors: string[];
+  license: string | null;
+  categories: string[];
+  clientSide: Side;
+  serverSide: Side;
+  jarEnvironment: string | null;
+  modrinth: null | {
+    projectId: string;
+    slug: string;
+    versionId: string;
+    downloadUrl: string;
+  };
+  /** Path relative to the export or server root, when an icon file exists. */
+  iconPath: string | null;
+  source: "modrinth" | "jar";
+  /** Jar bytes, present only when we have the file locally. */
+  bytes?: Buffer;
+};
+
+export type ConfigFile = {
+  path: string;
+  sha1: string;
+  sha512: string;
+  size: number;
+  bytes: Buffer;
+};
+
+export type Detection = {
+  method: string;
+  dominant: string;
+  runnerUp: string | null;
+  ambiguous: boolean;
+  reason: string;
+  scores: Record<string, number>;
+  sharePercent: Record<string, number>;
+};
+
+export type ScanResult = {
+  minecraft: string;
+  loader: LoaderName;
+  loaderVersion: string;
+  java: string | null;
+  mods: ModRecord[];
+  configs: ConfigFile[];
+  detection: Detection | null;
+};
+
+export type PackAction = "cdn" | "override" | "manual" | "exclude-server" | "exclude-config";
+
+export type Decision = {
+  mod: ModRecord;
+  action: PackAction;
+  reason: string;
+  manualLink: string;
+};
+
+export type ListedFile = {
+  path: string;
+  size: number;
+  modifiedAt: number | null;
+  isDir: boolean;
+  sha1?: string;
+  sha512?: string;
+};

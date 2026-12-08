@@ -1,0 +1,45 @@
+{
+  "packName": "Modpack",
+  "summary": "",
+  "serverHost": "baka.dat.gg",
+  "serverPort": 17094,
+  "voiceChatPort": 17096,
+  "voiceChatMod": "Simple Voice Chat",
+  "javaVersion": "21",
+  "theme": "auto",
+  "adminPath": "ops-b07e98bc8513b7cfdf2aa89affa8eb49",
+  "githubRepo": "KFC4190/modpack",
+  "siteUrl": "https://kfc4190.github.io",
+  "basePath": "/modpack/",
+  "packAssetName": "Modpack.mrpack",
+  "source": {
+    "mode": "export",
+    "exportDir": "fixtures/export",
+    "localPath": ""
+  },
+  "manualModLinks": {
+    "shooting_star_demo_multi": "",
+    "rimulib_multi": ""
+  },
+  "licenseAllowlist": [],
+  "excludeMods": [],
+  "clientMods": [],
+  "configInclude": [
+    "config/**"
+  ],
+  "configExclude": [
+    "**/*server*.toml",
+    "**/*.log",
+    "**/auth*",
+    "**/*password*",
+    "**/whitelist*",
+    "**/ops.json",
+    "**/banned-*",
+    "**/*server*.properties",
+    "**/*server*.yml"
+  ],
+  "curseforgeProjectIds": {
+    "cloth-config": 348521,
+    "voicechat": 416089
+  }
+}

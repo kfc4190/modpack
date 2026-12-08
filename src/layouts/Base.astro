@@ -1,0 +1,185 @@
+---
+import "@fontsource/silkscreen/400.css";
+import "@fontsource/source-sans-3/400.css";
+import "@fontsource/source-sans-3/600.css";
+import "@fontsource/source-sans-3/700.css";
+import "@fontsource/nunito/400.css";
+import "@fontsource/nunito/700.css";
+import "@fontsource/fraunces/700.css";
+import "@fontsource/im-fell-english/400.css";
+import "@fontsource/cinzel/600.css";
+import "@fontsource/oswald/600.css";
+import "../styles/skins.css";
+import "../styles/global.css";
+import "../styles/classic.css";
+import pack from "../data/pack.json";
+import status from "../data/status.json";
+import mods from "../data/mods.json";
+
+interface Props {
+  title: string;
+  description?: string;
+  robots?: string;
+}
+
+const { title, description = pack.summary, robots = "index,follow" } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const here = Astro.url.pathname;
+const pageTitle = title === "Home" ? "Modpack" : `${title} · Modpack`;
+const links = [
+  { href: base, label: "Home" },
+  { href: `${base}pack/`, label: "Modpack" },
+  { href: `${base}changelog/`, label: "Changelog" },
+  { href: `${base}wiki/`, label: "Wiki" },
+];
+const manual = mods.mods.filter((mod) => mod.manual);
+---
+
+<!doctype html>
+<html lang="en" data-skin={pack.theme}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <link rel="icon" href={`${base}favicon.png`} />
+    <title>{pageTitle}</title>
+  </head>
+  <body data-base={base}>
+    <a class="skip" href="#main">Skip to content</a>
+    {
+      status.state === "updating" && (
+        <div class="banner" role="status">
+          <p>
+            <strong>The new modpack is being prepared.</strong>
+            {status.etaLabel ? ` Estimated time: ${status.etaLabel}.` : ""} The current pack stays available to download.
+          </p>
+          <p>
+            <a href={`${base}pack/`}>Get the current pack</a>
+          </p>
+        </div>
+      )
+    }
+    <header class="top">
+      <a class="brand" href={base}>
+        <span class="mark" aria-hidden="true"></span>
+        <span>
+          <p class="eyebrow">Minecraft {pack.minecraft} · {pack.loader}</p>
+          <p class="wordmark">Modpack</p>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        {
+          links.map((link) => (
+            <a href={link.href} aria-current={here === link.href ? "page" : undefined}>
+              {link.label}
+            </a>
+          ))
+        }
+      </nav>
+      <form class="nav-search" action={`${base}wiki/`} method="get" role="search">
+        <label class="vh" for="nav-q">Search the wiki</label>
+        <input id="nav-q" name="q" type="search" placeholder="Search wiki" />
+      </form>
+      <svg class="constellation" viewBox="0 0 320 100" aria-hidden="true">
+        <g fill="none" stroke="#ffe08a" stroke-width="1.4">
+          <path d="M16 78 L68 36 L118 58 L176 18 L236 46 L292 24"></path>
+          <path d="M68 36 L96 84 L150 90 L176 18"></path>
+        </g>
+        <polygon fill="#ffe08a" points="176,8 181,20 194,20 184,28 188,40 176,33 164,40 168,28 158,20 171,20"></polygon>
+      </svg>
+      <svg class="swords" viewBox="0 0 120 80" aria-hidden="true">
+        <g fill="none" stroke="#ffc857" stroke-width="4" stroke-linecap="round">
+          <path d="M18 64 L78 10"></path>
+          <path d="M102 64 L42 10"></path>
+        </g>
+      </svg>
+      <svg class="dragon" viewBox="0 0 160 80" aria-hidden="true">
+        <path fill="#b9a0e8" d="M10 58 C30 20 58 18 78 34 C90 14 120 12 148 28 C130 30 118 40 112 48 C130 46 146 56 140 66 C110 58 86 62 70 54 C60 68 30 70 10 58Z"></path>
+      </svg>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="footer">
+      <p>Modpack {pack.version} · updated {pack.updatedLabel}. Not an official Minecraft site.</p>
+      <button class="btn secondary ambience" id="ambience" type="button" aria-pressed="false">Calm sounds</button>
+    </footer>
+    <dialog id="join-dialog" aria-labelledby="join-title">
+      <h2 id="join-title">How to join</h2>
+      <p>You need Java {pack.java}. The Minecraft address is <strong>{pack.serverAddress}</strong>.</p>
+      <h3>Install by hand</h3>
+      <p>These mods are on the server and are not inside the download. Their license does not let us redistribute the jars.</p>
+      <ul>
+        {
+          manual.map((mod) => (
+            <li>
+              <strong>{mod.name}</strong> by {mod.authors.join(", ") || "the author"}
+              {mod.manualLink ? (
+                <>
+                  {" "}
+                  · <a href={mod.manualLink} target="_blank" rel="noopener">Download page</a>
+                </>
+              ) : (
+                ". No public download page was found."
+              )}
+            </li>
+          ))
+        }
+      </ul>
+      <h3>Modrinth App</h3>
+      <ol class="steps">
+        <li>Download <code>Modpack.mrpack</code>.</li>
+        <li>In the Modrinth App, choose the plus button, then Import. You can also drop the file onto the app.</li>
+        <li>Put the mods listed above into the instance <code>mods</code> folder (right-click the instance, open its folder).</li>
+        <li>Launch Modpack.</li>
+        <li>In Minecraft: Multiplayer, Add Server, name it Modpack, address <code>{pack.serverAddress}</code>, then join.</li>
+      </ol>
+      <h3>Prism Launcher</h3>
+      <ol class="steps">
+        <li>Add Instance, then Import, and choose the <code>.mrpack</code> file.</li>
+        <li>Add the same hand-installed mods to that instance's <code>mods</code> folder.</li>
+        <li>Launch, then add the server with the address above.</li>
+      </ol>
+      <p>
+        {pack.voiceMod} uses UDP port <strong>{pack.voicePort}</strong>. You still join the world on {pack.serverAddress}. If voice
+        does not connect, allow port {pack.voicePort}.
+      </p>
+      <form method="dialog">
+        <button class="btn" type="submit">Close</button>
+      </form>
+    </dialog>
+    <p id="copy-status" class="vh" role="status"></p>
+    <script>
+      const dialog = document.getElementById("join-dialog");
+      document.querySelectorAll("[data-open-join]").forEach((button) => {
+        button.addEventListener("click", () => {
+          if (dialog instanceof HTMLDialogElement) dialog.showModal();
+        });
+      });
+      document.querySelectorAll("[data-copy]").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const value = button.getAttribute("data-copy") || "";
+          try {
+            await navigator.clipboard.writeText(value);
+          } catch {
+            const area = document.createElement("textarea");
+            area.value = value;
+            document.body.append(area);
+            area.select();
+            document.execCommand("copy");
+            area.remove();
+          }
+          const live = document.getElementById("copy-status");
+          if (live) live.textContent = `Copied ${value}`;
+          const previous = button.textContent;
+          button.textContent = "Copied";
+          window.setTimeout(() => {
+            button.textContent = previous;
+          }, 1600);
+        });
+      });
+    </script>
+    <script src={`${import.meta.env.BASE_URL}ambience.js`} defer></script>
+  </body>
+</html>

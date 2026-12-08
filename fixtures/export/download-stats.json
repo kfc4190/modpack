@@ -1,0 +1,64 @@
+{
+  "source": "DatHost API GET /api/0.1/game-servers/{id}/files/{path} (directory => zip), HTTPS from the agent box",
+  "measured_at": "2026-12-08 ~11:18-11:20 Europe/Brussels (UTC+1)",
+  "runs": [
+    {
+      "run": 1,
+      "label": "initial snapshot (mods/ + config/ directory zips via DatHost API)",
+      "files": [
+        {
+          "path": "mods",
+          "http_status": 200,
+          "bytes": 57625859,
+          "seconds": 2.931115,
+          "curl_speed_bytes_per_sec": 19660047,
+          "bytes_per_second": 19660047
+        },
+        {
+          "path": "config",
+          "http_status": 200,
+          "bytes": 3272,
+          "seconds": 0.394487,
+          "curl_speed_bytes_per_sec": 8294,
+          "bytes_per_second": 8294
+        }
+      ],
+      "total_bytes": 57629131,
+      "total_seconds": 3.325602,
+      "bytes_per_second": 17328932,
+      "megabytes_per_second": 17.33
+    },
+    {
+      "run": 2,
+      "label": "timing re-download of the same directory zips",
+      "files": [
+        {
+          "path": "mods",
+          "http_status": 200,
+          "bytes": 57625859,
+          "seconds": 3.017234,
+          "time_to_first_byte_seconds": 1.301029,
+          "curl_speed_bytes_per_sec": 19098902,
+          "bytes_per_second": 19098903
+        },
+        {
+          "path": "config",
+          "http_status": 200,
+          "bytes": 3272,
+          "seconds": 0.33857,
+          "time_to_first_byte_seconds": 0.338321,
+          "curl_speed_bytes_per_sec": 9664,
+          "bytes_per_second": 9664
+        }
+      ],
+      "total_bytes": 57629131,
+      "total_seconds": 3.355804,
+      "bytes_per_second": 17172973,
+      "megabytes_per_second": 17.17
+    }
+  ],
+  "mods_uncompressed_bytes": 58080151,
+  "mods_jar_count": 8,
+  "average_mods_download_bytes_per_second": 19379475,
+  "note": "Small sample (~57.6 MB, 2 runs). The mods zip is deflate-compressed; uncompressed jar total is 58,080,151 bytes. Useful as a baseline for the 'pack updating' ETA, but with only 8 small jars the ETA for a 300-mod pack should be refined after real runs."
+}

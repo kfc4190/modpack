@@ -1,0 +1,714 @@
+{
+  "bySha1": {
+    "01420bd60a947c961e23d85c4158366e5db1de24": {
+      "modrinth": "https://modrinth.com/mod/do-not-say-the-name-of-this-block",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/do-not-say-the-name-of-this-block",
+      "checkedAt": "2026-12-08T10:52:21.567Z"
+    },
+    "c98467cbbaf4d197377266795ae015f4130d65b6": {
+      "modrinth": "https://modrinth.com/mod/fabric-api",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fabric-api",
+      "checkedAt": "2026-12-08T10:52:21.567Z"
+    },
+    "d5612d70bda58e0179b177ca9990e57471e67d19": {
+      "modrinth": "https://modrinth.com/mod/modmenu",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/modmenu",
+      "checkedAt": "2026-12-08T10:52:21.567Z"
+    },
+    "bbdc920ecff993148cd6e81a208536132245ce40": {
+      "modrinth": "https://modrinth.com/mod/placeholder-api",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/text-placeholder-api",
+      "checkedAt": "2026-12-08T10:52:21.567Z"
+    },
+    "a3a50929addf17ad129a4b649826c7837ea76a96": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rimulib",
+      "checkedAt": "2026-12-08T10:52:21.567Z"
+    },
+    "1e32e46aec6875def2f3a5242f4fab69e71ac7f4": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-shooting-star-demo",
+      "checkedAt": "2026-12-08T10:52:21.567Z"
+    },
+    "4c224606a963bce223db5b27edb4959ecf40d4ee": {
+      "modrinth": "https://modrinth.com/mod/cloth-config",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
+      "checkedAt": "2026-12-08T10:53:01.037Z"
+    },
+    "44f9697b0cbbd66201dba295093cdb758cffc029": {
+      "modrinth": "https://modrinth.com/mod/simple-voice-chat",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
+      "checkedAt": "2026-12-08T10:53:01.037Z"
+    },
+    "98e4af60aa0f272105b7ffcdf154d7ab670a73bc": {
+      "modrinth": "https://modrinth.com/mod/security-craft",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/security-craft",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "7477a3b4f63dbcfe596b0cd017ceec44cefc93be": {
+      "modrinth": "https://modrinth.com/mod/addonslib",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/addonslib",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "ef7049ba6f16df22c8d98dd4dad2d9dc2aa6b6ba": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f": {
+      "modrinth": "https://modrinth.com/mod/alexs-mobs",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "b969a44446e2a4acbed231520682fc6037ce372c": {
+      "modrinth": "https://modrinth.com/mod/almanac",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "8eb826b57a575538d4e2b1925d4ba31c8c1bcefa": {
+      "modrinth": "https://modrinth.com/mod/the-anomaly",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c8d39f5f43852ac428f079b7e98591d4aab7425f": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/apollyon",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "81919356f84eab14258db98924b66c3c38e372b1": {
+      "modrinth": "https://modrinth.com/mod/appleskin",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/appleskin",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a52918a500ff421180a1cbd1a0cabee712134ec4": {
+      "modrinth": "https://modrinth.com/mod/architectury-api",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "cb754075e0ca32c46da38a38de0abb589eb5460c": {
+      "modrinth": "https://modrinth.com/mod/arphex",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/arphex",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "5da404bafbc6772e9a4b8e2ce9417efd7b9421af": {
+      "modrinth": "https://modrinth.com/mod/arphex-bop-integration",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/arphex-bop-integration",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "8f5e3d11e3d93e0a25c6ecf32a6f7e0f6cf96591": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/backpacked",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "389dea6290a0f2bf129ba8aec45fdbc15568acd7": {
+      "modrinth": "https://modrinth.com/mod/bandwidthoptimizer",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bandwidthoptimizer",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "01492298f5d84bceaf5e7de9605999dd72f36c45": {
+      "modrinth": "https://modrinth.com/mod/keerdms-binoculars",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/keerdms-binoculars",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "957adcd274e7c64853c93293976ecdd388a3b7fe": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "7cec406c736997eea5c7be0e88f625d64313e362": {
+      "modrinth": "https://modrinth.com/mod/biomespy",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomespy",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "9df4908f606c6dc62a358b3e04e3fdedba59a12c": {
+      "modrinth": "https://modrinth.com/mod/bookshelf-lib",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bookshelf",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "4d616e1ccef4c55e14b04ca63228d826f4fdda5e": {
+      "modrinth": "https://modrinth.com/mod/borninchaos",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/born-in-chaos",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "bcd51694634275ed8920832f04da6b178df2046b": {
+      "modrinth": "https://modrinth.com/mod/carrasconlib",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carrasconlib",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "9999714ca3dd2f2401f0396ca44f3b27c3784c4f": {
+      "modrinth": "https://modrinth.com/mod/carry-on",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carry-on",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "bc766548aad0c3b1d07fb9a50e41d367f716d774": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "62bd5fabdddb7fa2e697b5b5187f5c925a8cafac": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cave-horror-sounds",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "51cf380df1e8aeb3c983dd7b6ba5d0bd61aa2e57": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chamelemobs",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "37c2860309cd715d6db3af0a8596e8a4f989c283": {
+      "modrinth": "https://modrinth.com/mod/chp-core",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chp-core",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "0b782d12b4ac3b03a94c28f32e9b2d5587d1dd50": {
+      "modrinth": "https://modrinth.com/mod/chunky",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316": {
+      "modrinth": "https://modrinth.com/mod/citadel",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/citadel",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c128e24c47ab4a389b3868ff6913ee0631f254e8": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c65d07748acc57ceb45d53b3964368b84f34d54f": {
+      "modrinth": "https://modrinth.com/mod/cloth-config",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "86de515018d3bb853cf0a91c026acde748c3e29c": {
+      "modrinth": "https://modrinth.com/mod/collective",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/collective",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e7b9fe89566bb1ee013e33745f22f309f679536e": {
+      "modrinth": "https://modrinth.com/mod/comforts",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/comforts",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "065c2d287a52f52fc8d33d780192325ee6f4b6ae": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "2f65edcf4faed33979d5dec81597b472abf17325": {
+      "modrinth": "https://modrinth.com/mod/connected-glass",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/connected-glass",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "843b16ca88bc5c390bb22a2a84437e6bffdd43dd": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/corpse",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e13d5c490b438c93a7d7169454fc12821efd6471": {
+      "modrinth": "https://modrinth.com/mod/crashexploitfixer",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/crashexploitfixer",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "1df289c0ac3ffb4b924eb73dc3d673af961479a8": {
+      "modrinth": "https://modrinth.com/mod/creativecore",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creativecore",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "cbfff88d2a1beef5b106e6fcce41b86403a1c766": {
+      "modrinth": "https://modrinth.com/mod/creepy-decorations",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creepy-decorations",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cupboard",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480": {
+      "modrinth": "https://modrinth.com/mod/curios",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/curios",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "10263d3e99807662ff065edce0e470fe62e84b30": {
+      "modrinth": "https://modrinth.com/mod/decorative-blocks",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/decorative-blocks",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "becf37cff58552afd29bf66867cf3bb65765323b": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dixtas-armory",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "22f8460831cc245abdd3ae32004c266f14410e64": {
+      "modrinth": "https://modrinth.com/mod/double-doors",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/double-doors",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "33405d4201ceac7ac6df135b29e0248787972082": {
+      "modrinth": "https://modrinth.com/mod/dropthemeat",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/drop-the-meat",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "18a8163d7b9128959091d9cc95d9a14bd1db25bf": {
+      "modrinth": "https://modrinth.com/mod/dungeons-enhanced",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e0611ef10f809f093c2ae8b91f2bf12739e73afa": {
+      "modrinth": "https://modrinth.com/mod/dusty-decorations",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dusty-decorations",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "ea320200878e4a49196760234a22da763671520a": {
+      "modrinth": "https://modrinth.com/mod/emi",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/emi",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "23b7544ab3ebd1ab9c88255434ff9dc7f217766b": {
+      "modrinth": "https://modrinth.com/mod/explorers-compass",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/explorers-compass",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "652fb3e1942c9069a2071316d02eacfab2653aa5": {
+      "modrinth": "https://modrinth.com/mod/exposure-catalog",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/exposure-catalog",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "5af123b2ac6e553d7fbd13491487b8e35a9b621d": {
+      "modrinth": "https://modrinth.com/mod/exposure",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/exposure",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "5e0998c09cac3200c488d84203fadab6f0120d94": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/eyes-in-the-darkness",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "26f615fd35f652021f5b0f1cba68afa7d578fe15": {
+      "modrinth": "https://modrinth.com/mod/farmers-delight",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "9ae5bc246cb1a8f3573ab685a4e9ddfaf869e2de": {
+      "modrinth": "https://modrinth.com/mod/farmers-respite",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-respite",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "b144b8599acd3fac3f8f9d31fa217a4a5b942f61": {
+      "modrinth": "https://modrinth.com/mod/fastfurnace",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fastfurnace",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "32ea4495b0e646f8f060e4e97d17044dd9fdefbd": {
+      "modrinth": "https://modrinth.com/mod/fastsuite",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "1a322a85e7c7024b8a0715c12d27b5ed0930d729": {
+      "modrinth": "https://modrinth.com/mod/fastworkbench",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fastworkbench",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a73cf616fa7dfb4163f1a64428f41aedeba271d4": {
+      "modrinth": "https://modrinth.com/mod/fathomless-crimson",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fathomless-crimson",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "417fb6ce8f52abf40bd9d0390371790f9576f8ba": {
+      "modrinth": "https://modrinth.com/mod/ferrite-core",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "27347879f8760a7bc0b4bd71977abc50e498811c": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/framework",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "8508868b645b4c8bcdfef1437f0278173eaadbbb": {
+      "modrinth": "https://modrinth.com/mod/from-the-fog",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/from-the-fog",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a5427d5ff07eb044144ed0b54308370d88bce17e": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c49023f5d471aa1ba7fc624d2565fe9e82b7117e": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "0584f628d2bc6a612d79dee368324357ebae1423": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "9c2dbd6a540815bdadb51f098cca6b4c9e72143f": {
+      "modrinth": "https://modrinth.com/mod/fusion-connected-textures",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "cf77a8ca63389304ffd754c4741fd4c15996e264": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geckolib-fabric",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "81982cc287f80ffabb2fd36d22cc95e4255c739d": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "412650ce355803e91d54ad8c44cdcf8857c09e2a": {
+      "modrinth": "https://modrinth.com/mod/geophilic-reforged",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geophilic-reforged",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "1a0aaf7c33b9acb26bf75899a43e8941cac1f6e7": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e11d7055d8bfab6ea477e1f61b7252fa8ef04b68": {
+      "modrinth": "https://modrinth.com/mod/the-graveyard-forge",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-graveyard-forge",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "cfe065e33dd567debf303f49dca199a65a3ba889": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/haunted-house",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "00e2cd3bf7508695b151d963afe2e14906f83f54": {
+      "modrinth": "https://modrinth.com/mod/horror-element-mod",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "57db24e561a4aa373ca6832816e010ed03bd6a1a": {
+      "modrinth": "https://modrinth.com/mod/in-control",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/in-control",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "d08e64e66521d69e083c8525f1fc507f1c202384": {
+      "modrinth": "https://modrinth.com/mod/jade",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jade",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "1ae408badfe8b57417f465a06fc4d03215dba993": {
+      "modrinth": "https://modrinth.com/mod/jei",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jei",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "2019d821bed9071daabed43979433a5473ceee49": {
+      "modrinth": "https://modrinth.com/mod/konkrete",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/konkrete",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "8b0cc9797d4ed00fd2d1002d58960af8b32012ae": {
+      "modrinth": "https://modrinth.com/mod/kubejs",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/kubejs",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "d4f37b22af12aaaf8f9ca857e545b6b5058816da": {
+      "modrinth": "https://modrinth.com/mod/lexiconfig",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lexiconfig",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "804deb0bd34d69cad873170642b9d7e47fa0d6ad": {
+      "modrinth": "https://modrinth.com/mod/lootjs",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lootjs",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "80d20e9f48359df6da84fe962990883edea7c807": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "3766a7dec34fa4b140bcbcae3dd0c45a86d7663a": {
+      "modrinth": "https://modrinth.com/mod/spooky-foods",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-foods",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "1f3cbca59df4b3d5fcecab904ac91c616a335871": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "285e98df71ec2cefe882210c1866cad509e1bd14": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-paintings",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "d8da30fe30d4bd7f51035be4b7943ddc1c1438d4": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lunar",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "24f30313977ec61520a2adab321188b51c208d16": {
+      "modrinth": "https://modrinth.com/mod/macaws-bridges",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "fe6a9eb2fbc78300a6286fd25854c9f087e689a6": {
+      "modrinth": "https://modrinth.com/mod/macaws-doors",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-doors",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "d24bc6e1ba7f04e058db019ae5ca3d10edd9510a": {
+      "modrinth": "https://modrinth.com/mod/macaws-fences-and-walls",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "214da89b2153d496343bde8626283975e358edbd": {
+      "modrinth": "https://modrinth.com/mod/macaws-windows",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-windows",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "2b02beb2bd177aa695dc6fc030fc3bb230ca96b1": {
+      "modrinth": "https://modrinth.com/mod/macaws-roofs",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-roofs",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "1b3b4b40041346b19bc9ab280b288a9f6b77b513": {
+      "modrinth": "https://modrinth.com/mod/macaws-trapdoors",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "b92f490bedfe588a1d5d9db4239083b582667ce1": {
+      "modrinth": "https://modrinth.com/mod/macaws-biomes-o-plenty",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/macaws-biomes-o-plenty",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e0942d396a70c09038e6c2e5e1da6505178249b8": {
+      "modrinth": "https://modrinth.com/mod/melody",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/melody",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "5d2dca2a9dba0857c7227bc130812eb6d9187136": {
+      "modrinth": "https://modrinth.com/mod/midnight-nightmares",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/midnight-nightmares",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a8589de59cdd8fed9c29610e624063a2990e422b": {
+      "modrinth": "https://modrinth.com/mod/natures-compass",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/natures-compass",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "2ad4ffa0fb087e4467c6f7496d456fc1ac949ebf": {
+      "modrinth": "https://modrinth.com/mod/necronomicon",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/necronomicon",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c6da9c681bf2ec1d7b3e96db739c2b1113f6b838": {
+      "modrinth": "https://modrinth.com/mod/nethers-delight",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nethers-delight",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "afaa5071d50689705625bd2eb243bd97ef353f66": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nexus-layer",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "6dfaee0568fe608b1cb5ceaaf5444e27221522f9": {
+      "modrinth": "https://modrinth.com/mod/nyfs-spiders",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "d395153341a9a732fc80463c475b202d78675e28": {
+      "modrinth": "https://modrinth.com/mod/obscure-api",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/obscure-api",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "181438fbafb28bbde07c2879da6d688f943c0a9f": {
+      "modrinth": "https://modrinth.com/mod/open-parties-and-claims",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "54a5964c89ed073a2856d22799ceb174febd9329": {
+      "modrinth": "https://modrinth.com/mod/ping-wheel",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ping-wheel",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f": {
+      "modrinth": "https://modrinth.com/mod/placebo",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/placebo",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "4f464a183a2df82978c3f6cf55e714bde694af68": {
+      "modrinth": "https://modrinth.com/mod/polymorph",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/polymorph",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "74c79ed55cadcb659e05be47caddf18999f818fc": {
+      "modrinth": "https://modrinth.com/mod/reddens-stone-lanterns",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/reddens-stone-lanterns",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "ffb68135b88bdbb25224378c76daf922c3f4c322": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "597d40920dcc935f963842c817dcc4901862ab14": {
+      "modrinth": "https://modrinth.com/mod/resourceful-config",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1": {
+      "modrinth": "https://modrinth.com/mod/rhino",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rhino",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "7dcf6ab62e5a824141024d044b05a8062b71b70a": {
+      "modrinth": "https://modrinth.com/mod/simple-radio",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "09f0e3093ab5fcc0f2f7b0e962c2b80c01003f59": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a0fcc390565dd31c7cca958f73e81e79d22a3c5a": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a97b5248068088850858302e2d887b321c401161": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "629e987b2a0c9342a31dfdef67590f228d949c34": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "0a5f422d88d53032ccc6228aa8f1f058155c9168": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-campsite",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "0c64816399a48f0cd521883bcd1918eaa943e46b": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-mobs",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "74808169be4382ac1c0b620f67269130412e96f5": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-witch-pot",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "46fadc66566c15ce6b2200d820a71c79531a0b3c": {
+      "modrinth": "https://modrinth.com/mod/spooky-trees",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spooky-trees",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "ec8c59d2a69eca3249a8da673f572b40b6d59895": {
+      "modrinth": "https://modrinth.com/mod/structure-gel-api",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/structure-gel-api",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "c2f2d42c987a611c6a14769ec02099e3439dc0f3": {
+      "modrinth": "https://modrinth.com/mod/structure-layout-optimizer",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "7ba008bc067c0ace2e81fe2112327f74f95a41b5": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/structure-credits",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "60137bb03fe7dec06dad5ad88d729e993c619df4": {
+      "modrinth": "https://modrinth.com/mod/supermartijn642s-core-lib",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e0ea12d9abd933b50f24432d5eac4920b979764c": {
+      "modrinth": "https://modrinth.com/mod/taxcavereader",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/taxcavereader",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "d523f26b4d0ba87f8a4206e17da6b5d32c7e84b5": {
+      "modrinth": "https://modrinth.com/mod/taxcavewriter",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/taxcavewriter",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "3bd99fb59e8b06b04e78b5153790c1e08b2be5dc": {
+      "modrinth": null,
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a4689f41093be3a5c86b5731c1bcde98f4d25aed": {
+      "modrinth": "https://modrinth.com/mod/the-knocker",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-knocker",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "43c2f44caaeb1f3e23901c4a812062ca4a03d87e": {
+      "modrinth": "https://modrinth.com/mod/obsessed",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/obsessed",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "a6f5b667e10bc5ac24230b541f1f356dae1a42b1": {
+      "modrinth": "https://modrinth.com/mod/the-man-from-the-fog",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-man-from-the-fog",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "ea81b5ceff4f2216d17b786a99968134e00f1fcf": {
+      "modrinth": "https://modrinth.com/mod/tree-harvester",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/tree-harvester",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "e5ff2f088cc2b8a257bd6cb496ce577bfe3634db": {
+      "modrinth": "https://modrinth.com/mod/villagerstradingplus",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/villagerstradingplus",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "cc94c3eecc325ea3066ee3cd8bf57142d1b11762": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "81068f93fa0a38ff339751ecfc8680e896d020fc": {
+      "modrinth": "https://modrinth.com/mod/variant-tools-and-weaponry-more-weapons",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/variant-tools-and-weaponry-more-weapons",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "61952fb248a9689fe46d5ffb223fcc41e31fef1a": {
+      "modrinth": "https://modrinth.com/mod/waystones",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waystones",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "824bb69cdd8966def2487e6640fd6a25de13f403": {
+      "modrinth": "https://modrinth.com/mod/weeping-angels",
+      "curseforge": null,
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa": {
+      "modrinth": "https://modrinth.com/mod/xaeros-minimap",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "6715c1d3758a3805589d82c41dc581537fe185cd": {
+      "modrinth": "https://modrinth.com/mod/xaeros-world-map",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    },
+    "2edf78b0b62eafbbd92c7c268997072e10c14163": {
+      "modrinth": "https://modrinth.com/mod/you-shall-not-spawn",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/you-shall-not-spawn",
+      "checkedAt": "2026-12-08T10:56:36.432Z"
+    }
+  }
+}

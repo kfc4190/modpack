@@ -1,0 +1,232 @@
+:root,
+[data-skin="classic"] {
+  --bg: #1b1a17;
+  --text: #f1ede4;
+  --muted: #cfc7b6;
+  --link: #a6e070;
+  --card: #2a2722;
+  --button-bg: #3b7a1c;
+  --button-text: #ffffff;
+  --header-bg: #3a6a1a;
+  --header-text: #f6ffec;
+  --banner-bg: #6b4423;
+  --banner-text: #fff8ee;
+  --accent: #8a5a32;
+  --line: #4a4337;
+  --radius: 0px;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Silkscreen", "Source Sans 3", monospace;
+  --shadow: 4px 4px 0 #000000;
+}
+
+[data-skin="chill"] {
+  --bg: #f6f0e4;
+  --text: #1c2b22;
+  --muted: #3e5346;
+  --link: #145c38;
+  --card: #fffbf4;
+  --button-bg: #1f6a45;
+  --button-text: #ffffff;
+  --header-bg: #6a432c;
+  --header-text: #fff8ee;
+  --banner-bg: #1f6a45;
+  --banner-text: #ffffff;
+  --accent: #c4784a;
+  --line: #e4d3bc;
+  --radius: 16px;
+  --font-body: "Nunito", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --shadow: 0 10px 30px rgba(80, 50, 20, 0.08);
+}
+
+[data-skin="horror"] {
+  --bg: #120c0e;
+  --text: #f3e8e2;
+  --muted: #d5c2ba;
+  --link: #ffb4b0;
+  --card: #1c1214;
+  --button-bg: #9b2c3a;
+  --button-text: #fff8f6;
+  --header-bg: #1a0c0e;
+  --header-text: #f6e7e1;
+  --banner-bg: #9b2c3a;
+  --banner-text: #fff8f6;
+  --accent: #7a1e2c;
+  --line: #3a2428;
+  --radius: 2px;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "IM Fell English", Georgia, serif;
+  --shadow: 0 0 0 1px #3a2428;
+}
+
+[data-skin="magic"] {
+  --bg: #160e24;
+  --text: #f6f0ff;
+  --muted: #ddd0f5;
+  --link: #f0d78c;
+  --card: #241536;
+  --button-bg: #e0c36a;
+  --button-text: #1a1020;
+  --header-bg: #120a1c;
+  --header-text: #f6f0ff;
+  --banner-bg: #e0c36a;
+  --banner-text: #1a1020;
+  --accent: #b9a0e8;
+  --line: #3a2a55;
+  --radius: 12px;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+}
+
+[data-skin="pvp"] {
+  --bg: #14171c;
+  --text: #f4f7fb;
+  --muted: #c9d2de;
+  --link: #ffc857;
+  --card: #1e242e;
+  --button-bg: #ffb020;
+  --button-text: #1a1204;
+  --header-bg: #101318;
+  --header-text: #f4f7fb;
+  --banner-bg: #ffb020;
+  --banner-text: #1a1204;
+  --accent: #ffb020;
+  --line: #343b48;
+  --radius: 2px;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --shadow: 6px 6px 0 #000;
+}
+
+[data-skin="christmas"] {
+  --bg: #f4f8fb;
+  --text: #14261f;
+  --muted: #3d5248;
+  --link: #0f5132;
+  --card: #ffffff;
+  --button-bg: #9e2430;
+  --button-text: #ffffff;
+  --header-bg: #0f5132;
+  --header-text: #f4fff8;
+  --banner-bg: #9e2430;
+  --banner-text: #ffffff;
+  --accent: #9e2430;
+  --line: #d5e2ea;
+  --radius: 14px;
+  --font-body: "Nunito", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --shadow: 0 8px 24px rgba(15, 60, 40, 0.08);
+}
+
+[data-skin="cosmic"] {
+  --bg: #100e22;
+  --text: #f7f4ff;
+  --muted: #d9d4f2;
+  --link: #ffe08a;
+  --card: #1c1838;
+  --button-bg: #e6c36a;
+  --button-text: #1b1406;
+  --header-bg: #0b0918;
+  --header-text: #f7f4ff;
+  --banner-bg: #e6c36a;
+  --banner-text: #1b1406;
+  --accent: #ffe08a;
+  --line: #332c58;
+  --radius: 12px;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+[data-skin="classic"] .top {
+  background:
+    linear-gradient(#67a33a, #67a33a) top / 100% 8px no-repeat,
+    linear-gradient(#3e6b1c, #3e6b1c);
+  border-bottom: 8px solid #6b4423;
+}
+
+[data-skin="classic"] .wordmark,
+[data-skin="classic"] .hero h1 {
+  font-family: "Silkscreen", "Source Sans 3", monospace;
+  letter-spacing: 0.04em;
+}
+
+[data-skin="classic"] .btn,
+[data-skin="classic"] .card,
+[data-skin="classic"] .tile,
+[data-skin="classic"] .sign {
+  box-shadow: inset -3px -3px 0 #1c1c1c, inset 3px 3px 0 #ffffff, 4px 4px 0 #2a2a2a;
+}
+
+[data-skin="chill"] body {
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(90, 140, 80, 0.16), transparent 28%),
+    radial-gradient(circle at 80% 0%, rgba(196, 120, 74, 0.12), transparent 26%),
+    linear-gradient(#f6f0e4, #f6f0e4);
+}
+
+[data-skin="horror"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at center, transparent 42%, rgba(0, 0, 0, 0.62) 100%),
+    repeating-linear-gradient(115deg, transparent 0 18px, rgba(90, 20, 24, 0.08) 18px 19px);
+  z-index: 0;
+}
+
+[data-skin="magic"] body {
+  background-image:
+    radial-gradient(circle at 80% 10%, rgba(180, 140, 255, 0.18), transparent 24%),
+    linear-gradient(#160e24, #160e24);
+}
+
+[data-skin="pvp"] .top {
+  background:
+    repeating-linear-gradient(-45deg, #101318, #101318 12px, #171b22 12px 14px);
+}
+
+[data-skin="christmas"] body {
+  background-image:
+    radial-gradient(circle at 10% 30%, #fff 1px, transparent 1.5px),
+    radial-gradient(circle at 30% 70%, #fff 1px, transparent 1.5px),
+    radial-gradient(circle at 70% 20%, #fff 1.4px, transparent 2px),
+    radial-gradient(circle at 90% 60%, #fff 1px, transparent 1.5px),
+    linear-gradient(#f4f8fb, #e7f2ea);
+}
+
+[data-skin="cosmic"] body {
+  background-color: #100e22;
+  background-image:
+    radial-gradient(1.5px 1.5px at 8% 18%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 18% 62%, #fff 50%, transparent 52%),
+    radial-gradient(1.2px 1.2px at 32% 28%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 46% 74%, #d7dcff 50%, transparent 52%),
+    radial-gradient(1.4px 1.4px at 62% 16%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 74% 48%, #fff 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 88% 22%, #fff 50%, transparent 52%),
+    radial-gradient(1px 1px at 92% 78%, #fff 50%, transparent 52%),
+    linear-gradient(180deg, #16122e 0%, #100e22 42%);
+}
+
+.constellation,
+.swords,
+.dragon {
+  display: none;
+}
+
+[data-skin="cosmic"] .constellation,
+[data-skin="pvp"] .swords,
+[data-skin="magic"] .dragon {
+  display: block;
+}
+
+.ambience {
+  display: none;
+}
+
+[data-skin="chill"] .ambience {
+  display: inline-flex;
+}

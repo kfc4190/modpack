@@ -1,0 +1,22 @@
+{
+  "name": "Modpack",
+  "summary": "A friends' Forge 1.20.1 server with 125 mods, leaning horror and cozy building.",
+  "contentName": null,
+  "contentSource": null,
+  "version": "2.0.0",
+  "minecraft": "1.20.1",
+  "loader": "Forge",
+  "loaderId": "forge",
+  "loaderVersion": "47.4.29",
+  "java": "17",
+  "serverAddress": "baka.dat.gg:17094",
+  "voicePort": 17096,
+  "voiceMod": "Simple Voice Chat",
+  "updatedAt": "2026-12-08T11:03:42.390Z",
+  "updatedLabel": "8 December 2026",
+  "downloadUrl": "https://github.com/KFC4190/modpack/releases/latest/download/Modpack.mrpack",
+  "mrpackSha1": "d5d73ba421a2fee909c91c17e5f80c0eac39f29e",
+  "modCountInPack": 107,
+  "manualCount": 18,
+  "theme": "classic"
+}

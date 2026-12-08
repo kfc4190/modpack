@@ -1,0 +1,194 @@
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { loadClientMods } from "./client-mods.ts";
+import { DatHostClient } from "./dathost.ts";
+import { connectFtp, downloadToBuffer, listTree } from "./ftp.ts";
+import { HttpModrinth } from "./modrinth.ts";
+import { jarAssets } from "./jarassets.ts";
+import { readPackMeta, type PackMeta } from "./packmeta.ts";
+import { scoreThemes } from "./theme.ts";
+import { readLinkCache, resolveLinks, writeLinkCache, type ModLinks } from "./links.ts";
+import { redact, secretsFromEnv } from "./redact.ts";
+import { runPipeline, type Phase } from "./run.ts";
+import { loadExport, scanLocal, scanRemote } from "./scan.ts";
+import { connectSsh, scanSsh } from "./ssh.ts";
+import type { SiteConfig } from "./types.ts";
+
+function arg(name: string): string | undefined {
+  const index = process.argv.indexOf(`--${name}`);
+  if (index < 0) return undefined;
+  return process.argv[index + 1];
+}
+
+function output(key: string, value: string): void {
+  console.error(`${key}=${value}`);
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `${key}=${value}\n`);
+}
+
+function recordError(dataDir: string, message: string, now: Date): void {
+  mkdirSync(dataDir, { recursive: true });
+  const path = join(dataDir, "runs.json");
+  const runs = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as { runs: Array<Record<string, unknown>> }) : { runs: [] };
+  const last = runs.runs[0];
+  const lastError = Array.isArray(last?.errors) ? String(last.errors[0] ?? "") : "";
+  if (last?.result === "error" && lastError === message) return;
+  runs.runs.unshift({
+    startedAt: now.toISOString(),
+    finishedAt: now.toISOString(),
+    durationMs: 0,
+    result: "error",
+    changes: { added: 0, removed: 0, updated: 0, manual: 0 },
+    download: { bytes: 0, seconds: 0, bytesPerSecond: null, note: "Failed before a measured download." },
+    errors: [message],
+    theme: { needsConfirmation: false },
+  });
+  writeFileSync(path, `${JSON.stringify(runs, null, 2)}\n`);
+  const statusPath = join(dataDir, "status.json");
+  writeFileSync(
+    statusPath,
+    `${JSON.stringify({ state: "idle", message: "", startedAt: null, etaSeconds: null, etaLabel: null }, null, 2)}\n`,
+  );
+}
+
+async function main(): Promise<void> {
+  const root = resolve(arg("root") ?? process.cwd());
+  const config = JSON.parse(readFileSync(join(root, "site.config.json"), "utf8")) as SiteConfig;
+  const phase = (arg("phase") ?? "all") as Phase;
+  const now = new Date(arg("now") ?? Date.now());
+  const mode = arg("source") ?? process.env.MC_SOURCE ?? config.source.mode;
+  const secrets = secretsFromEnv();
+  const modrinth = new HttpModrinth();
+  let exportDir: string | undefined;
+  let packMeta: PackMeta = { name: null, summary: null, source: null };
+  let scan;
+  if (mode === "export") {
+    exportDir = resolve(root, config.source.exportDir);
+    scan = loadExport(exportDir);
+  } else if (mode === "local") {
+    const localPath = arg("local-path") ?? process.env.MC_LOCAL_PATH ?? config.source.localPath;
+    if (!localPath) throw new Error("Local source needs --local-path, MC_LOCAL_PATH, or source.localPath.");
+    scan = await scanLocal(resolve(localPath), modrinth);
+  } else if (mode === "dathost") {
+    if (!secrets.email || !secrets.password || !secrets.serverId) {
+      throw new Error("DatHost source needs DATHOST_EMAIL, DATHOST_PASSWORD, and DATHOST_SERVER_ID.");
+    }
+    const client = new DatHostClient({
+      email: secrets.email,
+      password: secrets.password,
+      serverId: secrets.serverId,
+    });
+    scan = await scanRemote(client, modrinth);
+    packMeta = await readPackMeta(client);
+  } else if (mode === "ssh") {
+    if (!process.env.MC_SSH_HOST || !process.env.MC_SSH_USER || !process.env.MC_SERVER_DIR) {
+      throw new Error("SSH source needs MC_SSH_HOST, MC_SSH_USER, MC_SERVER_DIR, and MC_SSH_KEY or MC_SSH_PASSWORD.");
+    }
+    const remote = await connectSsh({
+      host: process.env.MC_SSH_HOST,
+      port: Number(process.env.MC_SSH_PORT || 22),
+      username: process.env.MC_SSH_USER,
+      privateKey: process.env.MC_SSH_KEY,
+      password: process.env.MC_SSH_PASSWORD,
+    });
+    try {
+      scan = await scanSsh(remote, process.env.MC_SERVER_DIR, modrinth, join(root, ".cache"));
+    } finally {
+      remote.end();
+    }
+  } else if (mode === "ftp") {
+    if (!process.env.MC_FTP_HOST || !process.env.MC_FTP_USER || !process.env.MC_FTP_PASSWORD) {
+      throw new Error("FTP source needs MC_FTP_HOST, MC_FTP_USER, and MC_FTP_PASSWORD.");
+    }
+    const ftp = await connectFtp({
+      host: process.env.MC_FTP_HOST,
+      port: Number(process.env.MC_FTP_PORT || 21),
+      user: process.env.MC_FTP_USER,
+      password: process.env.MC_FTP_PASSWORD,
+    });
+    try {
+      const prefix = (process.env.MC_SERVER_DIR ?? "").replace(/\/+$/, "");
+      const pathFor = (path: string) => (prefix ? `${prefix}/${path}` : path);
+      scan = await scanRemote(
+        {
+          list: (path, depth) => listTree(ftp, pathFor(path), depth ?? 2),
+          download: (path) => downloadToBuffer(ftp, path.startsWith(prefix) ? path : pathFor(path)),
+        },
+        modrinth,
+      );
+    } finally {
+      ftp.close();
+    }
+  } else {
+    throw new Error(`Unknown source "${mode}". Use export, local, dathost, ssh, or ftp.`);
+  }
+  if (!scan) throw new Error("No scan result.");
+  const extra = await loadClientMods(config, root, modrinth, new Set(scan.mods.map((mod) => mod.modId)));
+  scan.mods.push(...extra);
+  if (!scan.detection) {
+    // Live sources: score the theme from the mods themselves, their in-game text, and any pack metadata. No hint.
+    const langText = scan.mods
+      .map((mod) => (mod.bytes ? Object.entries(jarAssets(mod.bytes, scan.minecraft).lang).filter(([key]) => /^(item|block|entity|skill|subtitles)\./.test(key)).map(([, value]) => value).join(" ").slice(0, 6000) : ""))
+      .join("\n");
+    scan.detection = scoreThemes({
+      mods: scan.mods.map((mod) => ({
+        name: mod.name,
+        description: mod.description,
+        categories: mod.categories,
+        weight: mod.categories.includes("library") ? 0.25 : 1,
+      })),
+      extraText: [packMeta.name, packMeta.summary, langText].filter(Boolean).join("\n"),
+    });
+    scan.detection.method += packMeta.source ? ` Pack metadata from ${packMeta.source}.` : " No pack metadata file on the server.";
+  }
+  const linkCachePath = join(root, "src", "data", "links.json");
+  const linkCache = readLinkCache(linkCachePath);
+  const linkInputs = scan.mods.map((mod) => ({
+    sha1: mod.sha1,
+    fileName: mod.fileName,
+    name: mod.name,
+    modId: mod.modId,
+    modrinthSlug: mod.modrinth?.slug ?? null,
+  }));
+  let links: Map<string, ModLinks>;
+  if (mode === "export") {
+    links = new Map(linkInputs.filter((input) => linkCache.bySha1[input.sha1]).map((input) => [input.sha1, linkCache.bySha1[input.sha1]!]));
+  } else {
+    links = await resolveLinks(linkInputs, linkCache, now, fetch, config.curseforgeProjectIds ?? {});
+    writeLinkCache(linkCachePath, linkCache);
+  }
+  const result = await runPipeline({
+    links,
+    packMeta,
+    config,
+    scan,
+    exportDir,
+    out: {
+      dataDir: join(root, "src", "data"),
+      publicDir: join(root, "public"),
+      releaseDir: join(root, "release"),
+    },
+    now,
+    phase,
+    sourceKind: mode,
+    secrets,
+  });
+  output("changed", result.changed ? "true" : "false");
+  output("pack_changed", result.packChanged ? "true" : "false");
+  output("version", result.version ?? "");
+  output("action", result.action);
+  if (!result.changed) console.error("No changes detected.");
+  else console.error(`Action ${result.action}, pack ${result.version ?? ""}.`);
+}
+
+const now = new Date();
+main().catch((error: unknown) => {
+  const message = redact(error instanceof Error ? error.message : String(error), secretsFromEnv());
+  console.error(message);
+  try {
+    const root = resolve(arg("root") ?? process.cwd());
+    recordError(join(root, "src", "data"), message, now);
+  } catch {
+    /* nothing else to write */
+  }
+  process.exit(1);
+});

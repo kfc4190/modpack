@@ -1,0 +1,76 @@
+---
+import Base from "../layouts/Base.astro";
+import ModLinks from "../components/ModLinks.astro";
+import pack from "../data/pack.json";
+import mods from "../data/mods.json";
+
+const base = import.meta.env.BASE_URL;
+const manual = mods.mods.filter((mod) => mod.manual);
+const included = mods.mods.filter((mod) => mod.inPack);
+---
+
+<Base title="Modpack" description="Download Modpack and see every mod on the server.">
+  <p class="eyebrow">Pack {pack.version}</p>
+  <h1 class="page-title">Download Modpack</h1>
+  <p class="lede">Updated {pack.updatedLabel}. The file is the latest GitHub Release of <code>Modpack.mrpack</code>.</p>
+  <p>
+    <a class="btn" href={pack.downloadUrl}>Download Modpack.mrpack</a>
+  </p>
+  <p class="muted">SHA1 {pack.mrpackSha1}</p>
+  <section class="callout">
+    <h2>Install these manually</h2>
+    <p>These mods are on the server, but their license does not let us put the jars in the pack. Download each one from its page and drop it in your instance's <code>mods</code> folder.</p>
+    <ul>
+      {
+        manual.map((mod) => (
+          <li>
+            <strong>{mod.name}</strong> {mod.version} by {mod.authors.join(", ") || "the author"}
+            {mod.links && (mod.links.modrinth || mod.links.curseforge) ? <ModLinks links={mod.links} /> : <span class="muted"> · no public download page found</span>}
+          </li>
+        ))
+      }
+    </ul>
+    <button class="btn" type="button" data-open-join>Join instructions</button>
+  </section>
+  <section>
+    <h2>Mods in the pack</h2>
+    <label>
+      Filter
+      <input id="mod-filter" type="search" placeholder="Filter by name" />
+    </label>
+    <div class="mod-list" id="mod-list">
+      {
+        included.map((mod) => (
+          <article class="mod-row" data-name={`${mod.name} ${mod.description}`.toLowerCase()}>
+            <span class="sprite">
+              {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="64" height="64" /> : <span />}
+            </span>
+            <div>
+              <h3>
+                <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a>{" "}
+                <span class="muted">{mod.version}</span>
+              </h3>
+              <p>{mod.description}</p>
+              <ModLinks links={mod.links} />
+              <p class="muted">
+                Client {mod.clientSide} · Server {mod.serverSide}
+                {mod.serverSide === "unsupported" ? " · Client only" : ""}
+              </p>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+  <script>
+    const input = document.getElementById("mod-filter");
+    const rows = Array.from(document.querySelectorAll("#mod-list .mod-row"));
+    input?.addEventListener("input", () => {
+      const query = input.value.trim().toLowerCase();
+      for (const row of rows) {
+        const name = row.getAttribute("data-name") || "";
+        row.hidden = query.length > 0 && !name.includes(query);
+      }
+    });
+  </script>
+</Base>

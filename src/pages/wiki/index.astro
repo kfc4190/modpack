@@ -1,0 +1,53 @@
+---
+import Base from "../../layouts/Base.astro";
+import wiki from "../../data/wiki.json";
+
+const base = import.meta.env.BASE_URL;
+const counts = {
+  mod: wiki.entries.filter((entry) => entry.kind === "mod").length,
+  item: wiki.entries.filter((entry) => entry.kind === "item").length,
+  block: wiki.entries.filter((entry) => entry.kind === "block").length,
+  mob: wiki.entries.filter((entry) => entry.kind === "mob").length,
+};
+---
+
+<Base title="Wiki" description="Mods, items, and blocks on the Modpack server.">
+  <h1 class="page-title">Wiki</h1>
+  <p class="lede">{counts.mod} mods, {counts.item} items, {counts.block} blocks, {counts.mob} mobs.</p>
+  <form role="search" onsubmit="return false;">
+    <label for="wiki-q">Search</label>
+    <input id="wiki-q" type="search" placeholder="Try shield, Gungnir, or Mod Menu" />
+  </form>
+  <div class="filters" role="group" aria-label="Filter by kind">
+    <button class="btn secondary" type="button" data-kind-filter="all" aria-pressed="true">All</button>
+    <button class="btn secondary" type="button" data-kind-filter="mod" aria-pressed="false">Mods</button>
+    <button class="btn secondary" type="button" data-kind-filter="item" aria-pressed="false">Items</button>
+    <button class="btn secondary" type="button" data-kind-filter="block" aria-pressed="false">Blocks</button>
+    <button class="btn secondary" type="button" data-kind-filter="mob" aria-pressed="false">Mobs</button>
+  </div>
+  <p id="wiki-empty" class="callout" hidden>No custom mobs. This pack does not add creatures.</p>
+  <div class="wiki-grid" id="wiki-grid">
+    {
+      wiki.entries.map((entry) => (
+        <a
+          class="tile"
+          data-kind={entry.kind}
+          data-text={`${entry.title} ${entry.modName} ${entry.description}`}
+          href={`${base}wiki/${entry.kind}/${entry.slug}/`}
+        >
+          <span class:list={["sprite", { sheet: entry.sheet }]}>
+            {entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="64" height="64" /> : <span />}
+          </span>
+          <span>
+            <strong>{entry.title}</strong>
+            <br />
+            <span class="muted">
+              {entry.kind} · {entry.modName}
+            </span>
+          </span>
+        </a>
+      ))
+    }
+  </div>
+  <script src={`${base}search.js`} defer></script>
+</Base>

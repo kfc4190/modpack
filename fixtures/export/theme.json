@@ -1,0 +1,168 @@
+{
+  "method": "Keyword scoring over each mod's name, jar description, Modrinth description/categories, plus in-jar lang text (skills, lore, subtitles) and config/tss.yml for The Shooting Star. Content mods weighted higher (The Shooting Star x3, DNSTNOTB x2, libraries x0.25). Keyword repeat capped at 3 per mod.",
+  "owner_belief": "chill",
+  "raw_scores": {
+    "pvp/combat": 105.0,
+    "tech": 60.0,
+    "horror": 52.0,
+    "adventure": 44.0,
+    "magic": 11.0,
+    "chill/cozy": 0.0,
+    "christmas/winter": 0.0
+  },
+  "share_percent": {
+    "pvp/combat": 38.6,
+    "tech": 22.1,
+    "horror": 19.1,
+    "adventure": 16.2,
+    "magic": 4.0,
+    "chill/cozy": 0.0,
+    "christmas/winter": 0.0
+  },
+  "drivers": {
+    "pvp/combat": [
+      {
+        "mod": "The Shooting Star (Demo)",
+        "weight": 3.0,
+        "points": 105.0,
+        "matched_keywords": [
+          "weapon x9",
+          "weapons x1",
+          "strike x8",
+          "beam x9",
+          "damage x17",
+          "railgun x5",
+          "bombard x1",
+          "kinetic x1",
+          "erased x4",
+          "disintegrates x1",
+          "crater x1",
+          "shatters x2",
+          "attack x5",
+          "needle x5",
+          "tungsten x2",
+          "orbital x2"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "mod": "The Shooting Star (Demo)",
+        "weight": 3.0,
+        "points": 60.0,
+        "matched_keywords": [
+          "machine x17",
+          "engine x2",
+          "orbital x2",
+          "railgun x5",
+          "accelerator x1",
+          "tesseract x8",
+          "fourth-dimensional x1",
+          "hypercube x1",
+          "wormhole x2",
+          "shaders x2"
+        ]
+      }
+    ],
+    "horror": [
+      {
+        "mod": "DO NOT SAY THE NAME OF THIS BLOCK!",
+        "weight": 2.0,
+        "points": 4.0,
+        "matched_keywords": [
+          "cursed x2"
+        ]
+      },
+      {
+        "mod": "The Shooting Star (Demo)",
+        "weight": 3.0,
+        "points": 48.0,
+        "matched_keywords": [
+          "eerie x1",
+          "eerie silence x1",
+          "mṛtyu x1",
+          "black x1",
+          "void x3",
+          "erased x4",
+          "erasure x10",
+          "erases x3"
+        ]
+      }
+    ],
+    "adventure": [
+      {
+        "mod": "Rimulib",
+        "weight": 1.0,
+        "points": 1.0,
+        "matched_keywords": [
+          "space x1"
+        ]
+      },
+      {
+        "mod": "The Shooting Star (Demo)",
+        "weight": 3.0,
+        "points": 42.0,
+        "matched_keywords": [
+          "dimension x1",
+          "space x8",
+          "planet x1",
+          "stars x12",
+          "constellation x5",
+          "world x4"
+        ]
+      },
+      {
+        "mod": "Simple Voice Chat",
+        "weight": 1.0,
+        "points": 1.0,
+        "matched_keywords": [
+          "adventure x1"
+        ]
+      }
+    ],
+    "magic": [
+      {
+        "mod": "Rimulib",
+        "weight": 1.0,
+        "points": 2.0,
+        "matched_keywords": [
+          "spell x2"
+        ]
+      },
+      {
+        "mod": "The Shooting Star (Demo)",
+        "weight": 3.0,
+        "points": 9.0,
+        "matched_keywords": [
+          "spell x3"
+        ]
+      }
+    ],
+    "chill/cozy": [],
+    "christmas/winter": []
+  },
+  "dominant_theme": "pvp/combat",
+  "runner_up": "tech",
+  "top_two_gap_share_points": 16.5,
+  "ambiguous": true,
+  "ambiguity_reason": "Keyword counts put pvp/combat first (38.6% share) ahead of tech (22.1%), but the runner-ups are close together (tech 22.1, horror 19.1, adventure 16.2), and some keywords are generic: 'machine' is repeated in Shooting Star sound subtitles, and 'black'/'void' are biome names. None of the listed themes fits well on its own. The real identity is a sci-fi/cosmic spectacle theme: orbital super-weapons, stars, constellations, and a space dimension, with a purple/blue starry look (see the Shooting Star icon) and some dark 'erasure/void' flavour. Recommendation: propose a 'cosmic sci-fi spectacle' skin to the owner instead of plain pvp or the chill skin.",
+  "verdict_vs_owner": "The data does NOT support 'chill'. No chill/cozy keywords or mods (no farming, decoration, ambience). The pack is dominated by The Shooting Star (Demo), a set of orbital/cosmic super-weapons that erase terrain and even send the whole world into 'Imaginary Space', plus a cursed voice-activated block-deletion party mod.",
+  "classic_minecraft_fallback": false,
+  "suggested_skin": "cosmic sci-fi spectacle (deep space purples/blues, stars), not chill",
+  "content_vs_library": {
+    "content_mods": [
+      "The Shooting Star (Demo)",
+      "DO NOT SAY THE NAME OF THIS BLOCK! (party/cursed, client-side)"
+    ],
+    "social": [
+      "Simple Voice Chat"
+    ],
+    "libraries_or_client_ui": [
+      "Rimulib (shared lib for rimuru.dev mods)",
+      "Fabric API",
+      "Cloth Config API",
+      "Text Placeholder API",
+      "Mod Menu"
+    ]
+  }
+}

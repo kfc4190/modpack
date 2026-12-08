@@ -1,0 +1,26 @@
+{
+  "samples": [
+    {
+      "id": "dathost-download-1",
+      "at": "2026-12-08T10:20:00.000Z",
+      "source": "dathost",
+      "bytesDownloaded": 57629131,
+      "downloadSeconds": 3.325602,
+      "bytesPerSecond": 17328932,
+      "overheadSeconds": null,
+      "modsTouched": 8,
+      "note": "initial snapshot (mods/ + config/ directory zips via DatHost API)"
+    },
+    {
+      "id": "dathost-download-2",
+      "at": "2026-12-08T10:20:00.000Z",
+      "source": "dathost",
+      "bytesDownloaded": 57629131,
+      "downloadSeconds": 3.355804,
+      "bytesPerSecond": 17172973,
+      "overheadSeconds": null,
+      "modsTouched": 8,
+      "note": "timing re-download of the same directory zips"
+    }
+  ]
+}

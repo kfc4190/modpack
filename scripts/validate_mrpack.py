@@ -5,7 +5,7 @@ p = sys.argv[1]; check_dl = "--download" in sys.argv
 z = zipfile.ZipFile(p)
 idx = json.loads(z.read("modrinth.index.json"))
 assert idx["formatVersion"] == 1 and idx["game"] == "minecraft", "bad header"
-assert "minecraft" in idx["dependencies"] and "fabric-loader" in idx["dependencies"], "missing deps"
+assert "minecraft" in idx["dependencies"] and any(k in idx["dependencies"] for k in ("fabric-loader","forge","neoforge","quilt-loader")), "missing deps"
 for f in idx["files"]:
     assert f["path"].startswith("mods/") and ".." not in f["path"], f["path"]
     assert set(f["hashes"]) >= {"sha1", "sha512"} and f["downloads"], f["path"]

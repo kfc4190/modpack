@@ -1,0 +1,654 @@
+{
+  "packVersion": "2.0.0",
+  "packFingerprint": "25e7ea2ab3fa2b345112e10b40b78c6c09600626f0d0daccbce69e06854e837a",
+  "siteFingerprint": "350d44b407f5c0b331c906a266af37e1e9e852d4958bcb652c3a4c1e13876edf",
+  "appliedTheme": "classic",
+  "minecraft": "1.20.1",
+  "loader": "forge",
+  "loaderVersion": "47.4.29",
+  "mods": {
+    "addonslib": {
+      "id": "addonslib",
+      "name": "AddonsLib",
+      "version": "1.20.1-1.11",
+      "slug": "addonslib"
+    },
+    "alexsmobs": {
+      "id": "alexsmobs",
+      "name": "Alex's Mobs",
+      "version": "1.22.9",
+      "slug": "alexs-mobs"
+    },
+    "ambientsounds": {
+      "id": "ambientsounds",
+      "name": "AmbientSounds",
+      "version": "6.1.11",
+      "slug": "ambientsounds"
+    },
+    "anomaly": {
+      "id": "anomaly",
+      "name": "The Anomaly",
+      "version": "1.0.0",
+      "slug": "the-anomaly"
+    },
+    "apollyon": {
+      "id": "apollyon",
+      "name": "Apollyon",
+      "version": "1.1.1",
+      "slug": "apollyon"
+    },
+    "appleskin": {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "2.5.1+mc1.20.1",
+      "slug": "appleskin"
+    },
+    "architectury": {
+      "id": "architectury",
+      "name": "Architectury API",
+      "version": "9.2.14",
+      "slug": "architectury-api"
+    },
+    "arphex": {
+      "id": "arphex",
+      "name": "Arthropod Phobia Expansions + Horror Bosses / Arachnophobia",
+      "version": "5.0.2",
+      "slug": "arthropod-phobia-expansions-horror-bosses-arachnophobia"
+    },
+    "arphexbopintegration": {
+      "id": "arphexbopintegration",
+      "name": "ArPhEx: BOP Integration",
+      "version": "1.0.2",
+      "slug": "arphex-bop-integration"
+    },
+    "backpacked": {
+      "id": "backpacked",
+      "name": "Backpacked",
+      "version": "3.0.9",
+      "slug": "backpacked"
+    },
+    "bandwidthoptimizer": {
+      "id": "bandwidthoptimizer",
+      "name": "BandwidthOptimizer",
+      "version": "5.10.32.140",
+      "slug": "bandwidthoptimizer"
+    },
+    "binocularsmod": {
+      "id": "binocularsmod",
+      "name": "Keerdm's Binoculars",
+      "version": "1.02",
+      "slug": "keerdms-binoculars"
+    },
+    "bookshelf": {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "version": "20.2.15",
+      "slug": "bookshelf"
+    },
+    "born_in_chaos_v1": {
+      "id": "born_in_chaos_v1",
+      "name": "Born in Chaos",
+      "version": "1.7.5",
+      "slug": "born-in-chaos"
+    },
+    "carrasconlib": {
+      "id": "carrasconlib",
+      "name": "#CarrasconLib",
+      "version": "1.20.1-0.1",
+      "slug": "carrasconlib"
+    },
+    "carryon": {
+      "id": "carryon",
+      "name": "Carry On",
+      "version": "2.1.2.7",
+      "slug": "carry-on"
+    },
+    "cave_dweller": {
+      "id": "cave_dweller",
+      "name": "cave_dweller",
+      "version": "1.6.4",
+      "slug": "cave-dweller"
+    },
+    "chpcore": {
+      "id": "chpcore",
+      "name": "CHP: Core",
+      "version": "1.0.9",
+      "slug": "chp-core"
+    },
+    "chunky": {
+      "id": "chunky",
+      "name": "Chunky",
+      "version": "1.3.146",
+      "slug": "chunky"
+    },
+    "citadel": {
+      "id": "citadel",
+      "name": "Citadel",
+      "version": "2.6.3",
+      "slug": "citadel"
+    },
+    "cleanswing": {
+      "id": "cleanswing",
+      "name": "Clean Swing Through Grass",
+      "version": "1.8",
+      "slug": "clean-swing-through-grass"
+    },
+    "cloth_config": {
+      "id": "cloth_config",
+      "name": "Cloth Config API",
+      "version": "11.1.136",
+      "slug": "cloth-config-api"
+    },
+    "collective": {
+      "id": "collective",
+      "name": "Collective",
+      "version": "8.86",
+      "slug": "collective"
+    },
+    "comforts": {
+      "id": "comforts",
+      "name": "Comforts",
+      "version": "6.4.0+1.20.1",
+      "slug": "comforts"
+    },
+    "configured": {
+      "id": "configured",
+      "name": "Configured",
+      "version": "2.2.3",
+      "slug": "configured"
+    },
+    "connectedglass": {
+      "id": "connectedglass",
+      "name": "Connected Glass",
+      "version": "1.1.14",
+      "slug": "connected-glass"
+    },
+    "creativecore": {
+      "id": "creativecore",
+      "name": "CreativeCore",
+      "version": "2.12.42",
+      "slug": "creativecore"
+    },
+    "creepydecorations": {
+      "id": "creepydecorations",
+      "name": "Creepy Decorations",
+      "version": "1.0.4",
+      "slug": "creepy-decorations"
+    },
+    "curios": {
+      "id": "curios",
+      "name": "Curios API",
+      "version": "5.14.1+1.20.1",
+      "slug": "curios-api"
+    },
+    "decorative_blocks": {
+      "id": "decorative_blocks",
+      "name": "Decorative Blocks",
+      "version": "4.1.3",
+      "slug": "decorative-blocks"
+    },
+    "dixtas_armory": {
+      "id": "dixtas_armory",
+      "name": "dixta's Armory",
+      "version": "${file.jarVersion}",
+      "slug": "dixtas-armory"
+    },
+    "dropthemeat": {
+      "id": "dropthemeat",
+      "name": "Drop the Meat ",
+      "version": "1.7.1",
+      "slug": "drop-the-meat"
+    },
+    "dungeons_enhanced": {
+      "id": "dungeons_enhanced",
+      "name": "Dungeons Enhanced",
+      "version": "5.4.3",
+      "slug": "dungeons-enhanced"
+    },
+    "dustydecorations": {
+      "id": "dustydecorations",
+      "name": "Dusty Decorations",
+      "version": "1.12.1",
+      "slug": "dusty-decorations"
+    },
+    "emi": {
+      "id": "emi",
+      "name": "EMI",
+      "version": "1.1.24+1.20.1+forge",
+      "slug": "emi"
+    },
+    "explorerscompass": {
+      "id": "explorerscompass",
+      "name": "Explorer's Compass",
+      "version": "1.20.1-1.4.0-forge",
+      "slug": "explorers-compass"
+    },
+    "exposure": {
+      "id": "exposure",
+      "name": "Exposure",
+      "version": "1.9.24",
+      "slug": "exposure"
+    },
+    "exposure_catalog": {
+      "id": "exposure_catalog",
+      "name": "Exposure Catalog",
+      "version": "1.1.1",
+      "slug": "exposure-catalog"
+    },
+    "eyesinthedarkness": {
+      "id": "eyesinthedarkness",
+      "name": "Eyes in the Darkness",
+      "version": "${file.jarVersion}",
+      "slug": "eyes-in-the-darkness"
+    },
+    "farmersdelight": {
+      "id": "farmersdelight",
+      "name": "Farmer's Delight",
+      "version": "1.20.1-1.3.4",
+      "slug": "farmers-delight"
+    },
+    "farmersrespite": {
+      "id": "farmersrespite",
+      "name": "Farmer's Respite",
+      "version": "1.20.1-2.1",
+      "slug": "farmers-respite"
+    },
+    "fastbench": {
+      "id": "fastbench",
+      "name": "FastWorkbench",
+      "version": "8.0.4",
+      "slug": "fastworkbench"
+    },
+    "fastfurnace": {
+      "id": "fastfurnace",
+      "name": "FastFurnace",
+      "version": "8.0.2",
+      "slug": "fastfurnace"
+    },
+    "fastsuite": {
+      "id": "fastsuite",
+      "name": "FastSuite",
+      "version": "5.1.2",
+      "slug": "fastsuite"
+    },
+    "fathomless": {
+      "id": "fathomless",
+      "name": "Fathomless Crimson",
+      "version": "1.2.51",
+      "slug": "fathomless-crimson"
+    },
+    "ferritecore": {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "version": "6.0.1",
+      "slug": "ferritecore"
+    },
+    "framework": {
+      "id": "framework",
+      "name": "Framework",
+      "version": "0.8.0",
+      "slug": "framework"
+    },
+    "fusion": {
+      "id": "fusion",
+      "name": "Fusion (Connected Textures)",
+      "version": "1.3.15+a",
+      "slug": "fusion-connected-textures"
+    },
+    "geckolib": {
+      "id": "geckolib",
+      "name": "GeckoLib 4",
+      "version": "4.8.4",
+      "slug": "geckolib-4"
+    },
+    "geckolib3": {
+      "id": "geckolib3",
+      "name": "Geckolib",
+      "version": "3.0.42",
+      "slug": "geckolib"
+    },
+    "graveyard": {
+      "id": "graveyard",
+      "name": "The Graveyard (Forge)",
+      "version": "4.0.1+mc1.20.1",
+      "slug": "the-graveyard-forge"
+    },
+    "haunted_house": {
+      "id": "haunted_house",
+      "name": "Haunted House",
+      "version": "1.0.1",
+      "slug": "haunted-house"
+    },
+    "horror_element_mod": {
+      "id": "horror_element_mod",
+      "name": "Horror Element Mod",
+      "version": "1.6.2",
+      "slug": "horror-element-mod"
+    },
+    "jade": {
+      "id": "jade",
+      "name": "Jade 🔍",
+      "version": "11.13.3+forge",
+      "slug": "jade"
+    },
+    "jei": {
+      "id": "jei",
+      "name": "Just Enough Items (JEI)",
+      "version": "15.74.0.234",
+      "slug": "just-enough-items-jei"
+    },
+    "konkrete": {
+      "id": "konkrete",
+      "name": "Konkrete",
+      "version": "1.8.0",
+      "slug": "konkrete"
+    },
+    "kubejs": {
+      "id": "kubejs",
+      "name": "KubeJS",
+      "version": "2001.6.5-build.26",
+      "slug": "kubejs"
+    },
+    "lexiconfig": {
+      "id": "lexiconfig",
+      "name": "Lexiconfig",
+      "version": "1.4.22-epic",
+      "slug": "lexiconfig"
+    },
+    "ls_spooky_foods": {
+      "id": "ls_spooky_foods",
+      "name": "Spooky Foods",
+      "version": "1.0.2",
+      "slug": "spooky-foods"
+    },
+    "ls_spooky_music": {
+      "id": "ls_spooky_music",
+      "name": "Leon's Spooky Music",
+      "version": "1.0.1",
+      "slug": "leons-spooky-music"
+    },
+    "lunar": {
+      "id": "lunar",
+      "name": "Lunar",
+      "version": "${file.jarVersion}",
+      "slug": "lunar"
+    },
+    "man": {
+      "id": "man",
+      "name": "The Man From The Fog",
+      "version": "1.4",
+      "slug": "the-man-from-the-fog"
+    },
+    "mcwbiomesoplenty": {
+      "id": "mcwbiomesoplenty",
+      "name": "Macaw's Biomes O' Plenty",
+      "version": "1.20.1-1.6",
+      "slug": "macaws-biomes-o-plenty"
+    },
+    "mcwbridges": {
+      "id": "mcwbridges",
+      "name": "Macaw's Bridges",
+      "version": "3.1.2",
+      "slug": "macaws-bridges"
+    },
+    "mcwdoors": {
+      "id": "mcwdoors",
+      "name": "Macaw's Doors",
+      "version": "1.1.5",
+      "slug": "macaws-doors"
+    },
+    "mcwfences": {
+      "id": "mcwfences",
+      "name": "Macaw's Fences and Walls",
+      "version": "1.2.1",
+      "slug": "macaws-fences-and-walls"
+    },
+    "mcwroofs": {
+      "id": "mcwroofs",
+      "name": "Macaw's Roofs",
+      "version": "2.3.2",
+      "slug": "macaws-roofs"
+    },
+    "mcwtrpdoors": {
+      "id": "mcwtrpdoors",
+      "name": "Macaw's Trapdoors",
+      "version": "1.1.5",
+      "slug": "macaws-trapdoors"
+    },
+    "mcwwindows": {
+      "id": "mcwwindows",
+      "name": "Macaw's Windows",
+      "version": "2.4.2",
+      "slug": "macaws-windows"
+    },
+    "melody": {
+      "id": "melody",
+      "name": "Melody",
+      "version": "1.0.2",
+      "slug": "melody"
+    },
+    "mnightmares": {
+      "id": "mnightmares",
+      "name": "Midnight Nightmares",
+      "version": "1.1+forge.1.20.1",
+      "slug": "midnight-nightmares"
+    },
+    "naturescompass": {
+      "id": "naturescompass",
+      "name": "Nature's Compass",
+      "version": "1.20.1-1.12.0-forge",
+      "slug": "natures-compass"
+    },
+    "necronomicon": {
+      "id": "necronomicon",
+      "name": "Necronomicon API",
+      "version": "1.6.0",
+      "slug": "necronomicon-api"
+    },
+    "nethersdelight": {
+      "id": "nethersdelight",
+      "name": "Nether's Delight",
+      "version": "1.20.1-4.0",
+      "slug": "nethers-delight"
+    },
+    "nyfsspiders": {
+      "id": "nyfsspiders",
+      "name": "Nyf's Spiders",
+      "version": "3.0.2",
+      "slug": "nyfs-spiders"
+    },
+    "obscure_api": {
+      "id": "obscure_api",
+      "name": "Obscure API",
+      "version": "18",
+      "slug": "obscure-api"
+    },
+    "openpartiesandclaims": {
+      "id": "openpartiesandclaims",
+      "name": "Open Parties and Claims",
+      "version": "0.33.0",
+      "slug": "open-parties-and-claims"
+    },
+    "pingwheel": {
+      "id": "pingwheel",
+      "name": "Ping Wheel",
+      "version": "1.12.1",
+      "slug": "ping-wheel"
+    },
+    "placebo": {
+      "id": "placebo",
+      "name": "Placebo",
+      "version": "8.6.3",
+      "slug": "placebo"
+    },
+    "polymorph": {
+      "id": "polymorph",
+      "name": "Polymorph",
+      "version": "0.49.11+1.20.1",
+      "slug": "polymorph"
+    },
+    "reddensstonelantern": {
+      "id": "reddensstonelantern",
+      "name": "Redden's Stone Lanterns",
+      "version": "1.0.3",
+      "slug": "reddens-stone-lanterns"
+    },
+    "refurbished_furniture": {
+      "id": "refurbished_furniture",
+      "name": "MrCrayfish's Furniture Mod: Refurbished",
+      "version": "1.0.20",
+      "slug": "mrcrayfishs-furniture-mod-refurbished"
+    },
+    "resourcefulconfig": {
+      "id": "resourcefulconfig",
+      "name": "Resourceful Config",
+      "version": "2.1.3",
+      "slug": "resourceful-config"
+    },
+    "rhino": {
+      "id": "rhino",
+      "name": "Rhino",
+      "version": "2001.2.3-build.10",
+      "slug": "rhino"
+    },
+    "securitycraft": {
+      "id": "securitycraft",
+      "name": "SecurityCraft",
+      "version": "v1.10.1",
+      "slug": "securitycraft"
+    },
+    "simpleradio": {
+      "id": "simpleradio",
+      "name": "Simple Radio",
+      "version": "1.20.1-4.6.7.10",
+      "slug": "simple-radio"
+    },
+    "sound_physics_remastered": {
+      "id": "sound_physics_remastered",
+      "name": "Sound Physics Remastered",
+      "version": "1.20.1-1.4.10",
+      "slug": "sound-physics-remastered"
+    },
+    "spooky_campsite": {
+      "id": "spooky_campsite",
+      "name": "Spooky Campsite",
+      "version": "1.0.1",
+      "slug": "spooky-campsite"
+    },
+    "spooky_mobs": {
+      "id": "spooky_mobs",
+      "name": "Spooky Mobs",
+      "version": "1.0.3",
+      "slug": "spooky-mobs"
+    },
+    "spooky_witch_pot": {
+      "id": "spooky_witch_pot",
+      "name": "Spooky Witch Pot",
+      "version": "1.0.0",
+      "slug": "spooky-witch-pot"
+    },
+    "spookytrees": {
+      "id": "spookytrees",
+      "name": "Spooky Trees",
+      "version": "1.0.1",
+      "slug": "spooky-trees"
+    },
+    "structure_gel": {
+      "id": "structure_gel",
+      "name": "Structure Gel API",
+      "version": "2.16.2",
+      "slug": "structure-gel-api"
+    },
+    "structurecredits": {
+      "id": "structurecredits",
+      "name": "Structure Credits",
+      "version": "1.20.1-4.0",
+      "slug": "structure-credits"
+    },
+    "supermartijn642corelib": {
+      "id": "supermartijn642corelib",
+      "name": "SuperMartijn642's Core Lib",
+      "version": "1.1.26+a",
+      "slug": "supermartijn642s-core-lib"
+    },
+    "tax_cave_reader": {
+      "id": "tax_cave_reader",
+      "name": "Tax' Cave Reader",
+      "version": "1.0.0",
+      "slug": "tax-cave-reader"
+    },
+    "tax_cave_writer": {
+      "id": "tax_cave_writer",
+      "name": "Tax' Cave Writer",
+      "version": "1.0.1",
+      "slug": "tax-cave-writer"
+    },
+    "terrablender": {
+      "id": "terrablender",
+      "name": "TerraBlender",
+      "version": "${file.jarVersion}",
+      "slug": "terrablender"
+    },
+    "the_knocker": {
+      "id": "the_knocker",
+      "name": "The Knocker",
+      "version": "1.5.2",
+      "slug": "the-knocker"
+    },
+    "the_obsessed": {
+      "id": "the_obsessed",
+      "name": "The Obsessed - Advanced Psychological Horror, Arachnid Stalker",
+      "version": "1.5.2",
+      "slug": "the-obsessed-advanced-psychological-horror-arachnid-stalker"
+    },
+    "unknown": {
+      "id": "unknown",
+      "name": "Geophilic Reforged",
+      "version": "0.0.0",
+      "slug": "geophilic-reforged"
+    },
+    "villagertradingplus": {
+      "id": "villagertradingplus",
+      "name": "VillagersTradingPlus",
+      "version": "1.1.1+mc1.20.1",
+      "slug": "villagerstradingplus"
+    },
+    "vtaw_mw": {
+      "id": "vtaw_mw",
+      "name": "Variant Tools and Weaponry - More Weapons",
+      "version": "1.0.4",
+      "slug": "variant-tools-and-weaponry-more-weapons"
+    },
+    "watching": {
+      "id": "watching",
+      "name": "From The Fog",
+      "version": "1.9.2",
+      "slug": "from-the-fog"
+    },
+    "waystones": {
+      "id": "waystones",
+      "name": "Waystones",
+      "version": "14.1.21",
+      "slug": "waystones"
+    },
+    "weeping_angels": {
+      "id": "weeping_angels",
+      "name": "Doctor Who: Weeping Angels",
+      "version": "1",
+      "slug": "doctor-who-weeping-angels"
+    },
+    "xaerominimap": {
+      "id": "xaerominimap",
+      "name": "Xaero's Minimap",
+      "version": "26.6.0",
+      "slug": "xaeros-minimap"
+    },
+    "xaeroworldmap": {
+      "id": "xaeroworldmap",
+      "name": "Xaero's World Map",
+      "version": "1.47.0",
+      "slug": "xaeros-world-map"
+    }
+  },
+  "packUpdatedAt": "2026-12-08T11:03:42.390Z"
+}

@@ -1,0 +1,41 @@
+{
+  "applied": "classic",
+  "needsConfirmation": true,
+  "selection": "fallback",
+  "availableSkins": [
+    "classic",
+    "cosmic",
+    "chill",
+    "horror",
+    "magic",
+    "pvp",
+    "christmas"
+  ],
+  "detection": {
+    "method": "Keyword scoring of mod names, descriptions, and categories. No pack metadata file on the server.",
+    "dominant": "horror",
+    "runnerUp": "chill",
+    "ambiguous": true,
+    "reason": "Top theme horror has 32.7% of the score, lead 5.5000000000000036 points. That is not a clear winner, so the site keeps the fallback skin until the config names one.",
+    "scores": {
+      "pvp": 65.25,
+      "tech": 16,
+      "horror": 149.25,
+      "adventure": 47,
+      "magic": 40,
+      "chill": 124,
+      "christmas": 6,
+      "cosmic": 9
+    },
+    "sharePercent": {
+      "horror": 32.7,
+      "chill": 27.2,
+      "pvp": 14.3,
+      "adventure": 10.3,
+      "magic": 8.8,
+      "tech": 3.5,
+      "cosmic": 2,
+      "christmas": 1.3
+    }
+  }
+}

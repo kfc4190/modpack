@@ -1,0 +1,80 @@
+---
+import Base from "../layouts/Base.astro";
+import changelog from "../data/changelog.json";
+
+const base = import.meta.env.BASE_URL;
+function label(iso: string) {
+  return new Intl.DateTimeFormat("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${iso}T00:00:00Z`));
+}
+---
+
+<Base title="Changelog" description="What changed in each Modpack version.">
+  <h1 class="page-title">Changelog</h1>
+  <p class="lede">Added, removed, and updated mods for each published pack.</p>
+  {
+    changelog.entries.map((entry) => (
+      <article class="change">
+        <header>
+          <h2>{entry.version}</h2>
+          <p class="muted">
+            <time datetime={entry.date}>{label(entry.date)}</time>
+          </p>
+        </header>
+        {entry.added.length > 0 && (
+          <section>
+            <h3>Added</h3>
+            <ul>
+              {entry.added.map((mod) => (
+                <li>
+                  <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a> {mod.version}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {entry.removed.length > 0 && (
+          <section>
+            <h3>Removed</h3>
+            <ul>
+              {entry.removed.map((mod) => (
+                <li>
+                  {mod.name} {mod.version}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {entry.updated.length > 0 && (
+          <section>
+            <h3>Updated</h3>
+            <ul>
+              {entry.updated.map((mod) => (
+                <li>
+                  <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a> {mod.from} → {mod.version}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {entry.manual.length > 0 && (
+          <section>
+            <h3>Install by hand</h3>
+            <ul>
+              {entry.manual.map((mod) => (
+                <li>
+                  {mod.name} {mod.version}
+                  {mod.authors?.length ? ` by ${mod.authors.join(", ")}` : ""}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </article>
+    ))
+  }
+</Base>

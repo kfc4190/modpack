@@ -1,0 +1,90 @@
+---
+// Unlisted admin route. The path comes from site.config.json (adminPath).
+// It is not linked in the header, sitemap, or wiki search.
+import Base from "../layouts/Base.astro";
+import runs from "../data/runs.json";
+import theme from "../data/theme.json";
+import eta from "../data/eta-history.json";
+
+const shares = Object.entries(theme.detection?.sharePercent ?? {}).sort((a, b) => b[1] - a[1]);
+function speed(bytes: number | null) {
+  if (!bytes) return "n/a";
+  return `${(bytes / 1_000_000).toFixed(1)} MB/s`;
+}
+---
+
+<Base
+  title="Pipeline log"
+  description="Unlisted pipeline log."
+  robots="noindex, nofollow"
+>
+  <h1 class="page-title">Pipeline log</h1>
+  <section class="callout">
+    <h2>This page is not protected</h2>
+    <p>
+      GitHub Pages cannot password-protect a file. This address is only hard to guess, and only while the repository stays private.
+      If the repo is public, the path in <code>site.config.json</code> is visible to anyone who can read the code. Logs are redacted:
+      hosts, usernames, server ids, passwords, and filesystem paths are removed before they are written.
+    </p>
+  </section>
+  <section class="panel">
+    <h2>Theme</h2>
+    <p>
+      Active skin: <strong>{theme.applied}</strong> ({theme.selection}). Needs confirmation: {theme.needsConfirmation ? "yes" : "no"}.
+    </p>
+    <p class="muted">
+      Detection is still recorded. Last result was {theme.detection?.ambiguous ? "ambiguous" : "clear"}
+      {theme.detection?.dominant ? `, top score ${theme.detection.dominant}` : ""}.
+      Switch skins by changing <code>"theme"</code> in <code>site.config.json</code> to one of {theme.availableSkins.join(", ")}.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Theme</th><th>Share</th></tr>
+      </thead>
+      <tbody>
+        {shares.map(([name, value]) => (
+          <tr><td>{name}</td><td>{value}%</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <h2>Measured download speed</h2>
+    <table>
+      <thead>
+        <tr><th>Sample</th><th>Bytes</th><th>Speed</th><th>Note</th></tr>
+      </thead>
+      <tbody>
+        {eta.samples.map((sample) => (
+          <tr>
+            <td>{sample.id}</td>
+            <td>{sample.bytesDownloaded.toLocaleString("en-GB")}</td>
+            <td>{speed(sample.bytesPerSecond)}</td>
+            <td>{sample.note}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="muted">A full refresh of this pack at the measured speed is about 2 minutes, mostly fixed overhead. The download itself is a few seconds.</p>
+  </section>
+  <section class="panel">
+    <h2>Runs</h2>
+    <table>
+      <thead>
+        <tr><th>Started</th><th>Duration</th><th>Result</th><th>Changes</th><th>Download</th><th>Errors</th></tr>
+      </thead>
+      <tbody>
+        {runs.runs.map((run) => (
+          <tr>
+            <td>{run.startedAt}</td>
+            <td>{run.durationMs} ms</td>
+            <td>{run.result}</td>
+            <td>+{run.changes.added} −{run.changes.removed} Δ{run.changes.updated}</td>
+            <td>{run.download.note}</td>
+            <td>{run.errors.length ? run.errors.join("; ") : "none"}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+</Base>

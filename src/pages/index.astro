@@ -1,0 +1,151 @@
+---
+import Base from "../layouts/Base.astro";
+import ModLinks from "../components/ModLinks.astro";
+import pack from "../data/pack.json";
+import mods from "../data/mods.json";
+import wiki from "../data/wiki.json";
+import changelog from "../data/changelog.json";
+import theme from "../data/theme.json";
+
+const base = import.meta.env.BASE_URL;
+const all = mods.mods as any[];
+const manual = all.filter((mod) => mod.manual);
+const latest = (changelog.entries as any[])[0];
+const isLib = (mod: any) => (mod.categories || []).includes("library") || /\b(lib|api|core|config)\b/i.test(mod.name);
+const wikiCount = (wiki.entries as any[]).filter((entry) => entry.kind !== "mod").length;
+const contentCount = new Map<string, number>();
+for (const entry of wiki.entries as any[]) if (entry.kind !== "mod") contentCount.set(entry.modId, (contentCount.get(entry.modId) ?? 0) + 1);
+const featured = all
+  .filter((mod) => !isLib(mod) && mod.icon)
+  .sort((a, b) => (contentCount.get(b.id) ?? 0) - (contentCount.get(a.id) ?? 0))
+  .slice(0, 6);
+const itemsFor = (modId: string) => (wiki.entries as any[]).filter((entry) => entry.modId === modId && entry.icon && !entry.sheet).slice(0, 6);
+const floaters = (wiki.entries as any[]).filter((entry) => entry.icon && entry.kind === "item" && !entry.sheet).slice(0, 40);
+const pick = (i: number) => floaters.length ? floaters[(i * 7) % floaters.length] : null;
+const voice = all.find((mod) => /voice ?chat/i.test(mod.name));
+const strip = [...all].filter((mod) => !mod.manual).sort((a, b) => Number(isLib(a)) - Number(isLib(b)) || a.name.localeCompare(b.name)).slice(0, 24);
+const added = latest?.added?.length ?? 0, removed = latest?.removed?.length ?? 0, updated = latest?.updated?.length ?? 0;
+---
+
+<Base title="Home">
+  <section class="home-hero reveal in" aria-labelledby="hero-title">
+    <div>
+      <p class="kicker">Friends' Minecraft server · {pack.loader} {pack.minecraft}</p>
+      <h1 id="hero-title">Come play on <span>Modpack</span></h1>
+      <p class="lede">{pack.summary}</p>
+      <div class="address" role="group" aria-label="Server address">
+        <span class="label">IP</span>
+        <code id="server-address">{pack.serverAddress}</code>
+        <button class="btn" type="button" data-copy={pack.serverAddress}>Copy</button>
+      </div>
+      <div class="cta">
+        <button class="btn big-join" type="button" data-open-join>▶ Join the server</button>
+        <a class="btn secondary" href={pack.downloadUrl}>Download pack {pack.version}</a>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true" data-parallax>
+      <div class="cube" data-depth="0.6"><i class="t"></i><i class="f"></i><i class="r"></i></div>
+      {[0, 1, 2, 3].map((i) => pick(i) && <img class={`float ${"abcd"[i]}`} data-depth={0.2 + i * 0.15} src={`${base}${pick(i).icon}`} alt="" loading="lazy" />)}
+    </div>
+  </section>
+
+  <section class="versions" aria-label="Versions">
+    <article class="card vcard reveal"><span class="ic" style={`background:url(${base}textures/grass.png) center/cover`}></span><div><p class="k">Minecraft</p><p class="v">{pack.minecraft}</p></div></article>
+    <article class="card vcard reveal"><span class="ic" style={`background:url(${base}textures/stone.png) center/cover`}></span><div><p class="k">{pack.loader}</p><p class="v">{pack.loaderVersion}</p></div></article>
+    <article class="card vcard reveal"><span class="ic" style={`background:url(${base}textures/dirt.png) center/cover`}></span><div><p class="k">Pack</p><p class="v">v{pack.version}</p></div></article>
+    <article class="card vcard reveal"><span class="ic" style={`background:url(${base}textures/deepslate.png) center/cover`}></span><div><p class="k">Java</p><p class="v">{pack.java}</p></div></article>
+  </section>
+
+  <section class="home-cols">
+    <article class="card dl-card reveal" aria-labelledby="dl-title">
+      <h2 id="dl-title">Get the pack</h2>
+      <div class="file">
+        <span class="ic" aria-hidden="true"></span>
+        <div>
+          <strong>Modpack.mrpack</strong>
+          <p class="meta">Version {pack.version} · {pack.modCountInPack} mods inside · updated {pack.updatedLabel}</p>
+          <p class="meta">SHA1 {pack.mrpackSha1}</p>
+        </div>
+      </div>
+      <p>Import it in the <a href="https://modrinth.com/app" target="_blank" rel="noopener">Modrinth App</a> or <a href="https://prismlauncher.org" target="_blank" rel="noopener">Prism Launcher</a>. It sets the right Minecraft and {pack.loader} versions for you.</p>
+      {manual.length > 0 && <p class="meta">{manual.length} mods can't be redistributed and must be added by hand. The <a href={`${base}pack/`}>Modpack page</a> links each one.</p>}
+      <div class="cta" style="padding-bottom:0">
+        <a class="btn big-join" href={pack.downloadUrl}>Download</a>
+        <a class="btn secondary" href={`${base}pack/`}>All {all.length} mods</a>
+      </div>
+    </article>
+    <div style="display:grid;gap:1.2rem">
+      <article class="card side-card reveal">
+        <h2>Latest update</h2>
+        <p><strong>v{latest?.version}</strong> · {latest?.date}</p>
+        <p class="muted">{added} added · {removed} removed · {updated} updated</p>
+        <p><a href={`${base}changelog/`}>Read the changelog →</a></p>
+      </article>
+      {voice && (
+        <article class="card side-card voice reveal">
+          {voice.icon && <img src={`${base}${voice.icon}`} alt="" width="48" height="48" />}
+          <div>
+            <h2 style="margin-top:0">Voice chat</h2>
+            <p>{voice.name} is on. Press <code>V</code> in game to set your mic. It uses UDP port <strong>{pack.voicePort}</strong>; you still join on <code>{pack.serverAddress}</code>.</p>
+          </div>
+        </article>
+      )}
+    </div>
+  </section>
+
+  {featured.length > 0 && (
+    <section aria-labelledby="hl-title">
+      <div class="section-head"><h2 id="hl-title">Mod highlights</h2><a href={`${base}wiki/`}>Browse {wikiCount} wiki pages →</a></div>
+      <div class="highlights">
+        {featured.map((mod) => (
+          <article class="card hl reveal">
+            <div class="top-row">
+              <img src={`${base}${mod.icon}`} alt="" width="56" height="56" loading="lazy" />
+              <div><h3><a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></h3><span class="muted">{mod.version}</span></div>
+            </div>
+            <p>{mod.description}</p>
+            {itemsFor(mod.id).length > 0 && <div class="items">{itemsFor(mod.id).map((entry) => <img src={`${base}${entry.icon}`} alt={entry.title} title={entry.title} loading="lazy" />)}</div>}
+            <span class={mod.manual ? "tag" : "tag ok"}>{mod.manual ? "Install by hand" : "In the pack"}</span>
+            <ModLinks links={mod.links} />
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section aria-labelledby="mods-title">
+    <div class="section-head"><h2 id="mods-title">In the pack</h2><a href={`${base}pack/`}>Full list →</a></div>
+    <div class="modstrip">
+      {strip.map((mod) => (
+        <div class="card chip reveal">
+          {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="40" height="40" loading="lazy" /> : <img src={`${base}favicon.png`} alt="" width="40" height="40" />}
+          <div><b><a class="name" href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></b><small>{mod.version}</small><ModLinks links={mod.links} /></div>
+        </div>
+      ))}
+    </div>
+  </section>
+  <p class="muted">Site skin: {theme.applied}{theme.selection === "fallback" ? " (theme scores were not clear enough to switch)" : " (picked from the mods)"}.</p>
+
+  <script>
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const items = document.querySelectorAll(".reveal:not(.in)");
+    if (reduce || !("IntersectionObserver" in window)) {
+      items.forEach((el) => el.classList.add("in"));
+    } else {
+      const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
+      }, { rootMargin: "0px 0px -8% 0px" });
+      items.forEach((el) => io.observe(el));
+      const scene = document.querySelector("[data-parallax]");
+      if (scene) {
+        window.addEventListener("pointermove", (event) => {
+          const x = event.clientX / window.innerWidth - 0.5, y = event.clientY / window.innerHeight - 0.5;
+          scene.querySelectorAll("[data-depth]").forEach((el) => {
+            const d = Number((el as HTMLElement).dataset.depth || 0.3) * 24;
+            (el as HTMLElement).style.translate = `${-x * d}px ${-y * d}px`;
+          });
+        }, { passive: true });
+      }
+    }
+  </script>
+</Base>

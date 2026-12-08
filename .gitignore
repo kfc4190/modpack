@@ -1,2 +1,9 @@
+node_modules/
 dist/
-__pycache__/
+.astro/
+.cache/
+*.log
+.DS_Store
+pipeline-result.json
+release/*.mrpack
+public/downloads/
