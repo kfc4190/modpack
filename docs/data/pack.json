@@ -1,0 +1,25 @@
+{
+  "name": "Modpack",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "minecraft_version": "1.21.11",
+  "loader": "fabric",
+  "loader_version": "0.20.1",
+  "java": "21",
+  "server_address": "cosmos.dathost.net:17094",
+  "server_host": "cosmos.dathost.net",
+  "server_port": 17094,
+  "voice_chat_port": 17096,
+  "updated_at": "2026-12-08T10:46:18Z",
+  "release_url": "https://github.com/kfc4190/modpack/releases/tag/v1.0.0",
+  "download_url": "https://github.com/kfc4190/modpack/releases/download/v1.0.0/Modpack.mrpack",
+  "mrpack_size": 1393,
+  "mrpack_sha256": "ff91be779c67c265d0b8ec6050f0e874cce89597a99614a7f11fb8ca4ff61d46",
+  "mod_count": 8,
+  "mods_in_mrpack": 6,
+  "manual_mods": [
+    "Rimulib",
+    "The Shooting Star (Demo)"
+  ],
+  "source": "dathost-api"
+}

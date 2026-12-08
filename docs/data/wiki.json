@@ -1,0 +1,132 @@
+{
+  "updated_at": "2026-12-08T10:46:18Z",
+  "entries": [
+    {
+      "id": "shooting_star_demo:stellar_remote",
+      "kind": "item",
+      "name": "Stellar Remote",
+      "lore": [
+        "A weathered TV remote with a flip cover. Probably harmless... right?"
+      ],
+      "hint": "Press [%s] to open skill menu",
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__stellar_remote.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:stellar_core",
+      "kind": "item",
+      "name": "Stellar Core",
+      "lore": [
+        "A star's heart, torn from Mṛtyu's chest.",
+        "Output: ∞ — the meter never settles."
+      ],
+      "hint": "The power cell of a Stellar Remote.",
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__stellar_core.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:shield_module",
+      "kind": "item",
+      "name": "Shield Module",
+      "lore": [
+        "Hold it to survive a Shooting Star protocol."
+      ],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__shield_module.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:shield_module_cracked",
+      "kind": "item",
+      "name": "Shield Module (Cracked)",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__shield_module_cracked.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:shield_module_fractured",
+      "kind": "item",
+      "name": "Shield Module (Fractured)",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__shield_module_fractured.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:shield_plate",
+      "kind": "bloc",
+      "name": "Shield Plate",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__shield_plate.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:star_core",
+      "kind": "bloc",
+      "name": "Star Core",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__star_core.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:star_trace",
+      "kind": "bloc",
+      "name": "Star Trace",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__star_trace.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:gungnir_hull",
+      "kind": "bloc",
+      "name": "Block of Tungsten",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__gungnir_hull.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:gungnir_seam",
+      "kind": "bloc",
+      "name": "Thermal Conduit",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__gungnir_seam.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:lattice_edge",
+      "kind": "bloc",
+      "name": "Tesseract Lattice",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__lattice_edge.png",
+      "mod_name": "The Shooting Star (Demo)"
+    },
+    {
+      "id": "shooting_star_demo:gravitia_space_block",
+      "kind": "bloc",
+      "name": "Imaginary Space Block",
+      "lore": [],
+      "hint": null,
+      "mod": "shooting_star_demo_multi",
+      "texture": "data/textures/shooting_star_demo__gravitia_space_block.png",
+      "mod_name": "The Shooting Star (Demo)"
+    }
+  ]
+}

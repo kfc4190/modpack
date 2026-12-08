@@ -1,0 +1,45 @@
+{
+  "files": {
+    "cloth-config-21.11.153-fabric.jar": {
+      "size": 1148427,
+      "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee",
+      "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51"
+    },
+    "dnstnotb-1.0.0.jar": {
+      "size": 4789878,
+      "sha1": "01420bd60a947c961e23d85c4158366e5db1de24",
+      "sha512": "d4fe6cbef6a4c92840e2f3df795971fc9a886235e6066b11014e78b313a2bf8e0a3e0a703dd0528473716fb3970c88d1a942eafac70331b0251c3266c64875ac"
+    },
+    "fabric-api-0.141.6+1.21.11.jar": {
+      "size": 2426039,
+      "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+      "sha512": "852d3682c4f353fd0ca86546af8578513e8bcf628377fa9d49c556bc59c5024c69ab56c92fc6dfba11fed19e4316a3f5636e7e07fd3d96f7043b531aef59b637"
+    },
+    "modmenu-17.0.1.jar": {
+      "size": 960882,
+      "sha1": "d5612d70bda58e0179b177ca9990e57471e67d19",
+      "sha512": "cb68cc39c8da66d05a1d2054a0e7b62144881e0cdb5fd681bc4f337b1313fafac394246f4e0aa0c4b6343db9e9750250a00c1bb72689b762da685ce1ccfee51f"
+    },
+    "placeholder-api-2.8.2+1.21.10.jar": {
+      "size": 268662,
+      "sha1": "bbdc920ecff993148cd6e81a208536132245ce40",
+      "sha512": "507ab10b7938dcd14d33121b8462649bdbe575cef248e917dfdf7566078ab5d0195ca1add95eae4863de3f652eb56db0a8669a67d5b5344e094d086f9dab5a08"
+    },
+    "rimulib-1.3.1-fabric.jar": {
+      "size": 3689130,
+      "sha1": "a3a50929addf17ad129a4b649826c7837ea76a96",
+      "sha512": "f3576324693ac733d6d3fc06dc944fefcab8a208f064ddbf46a617dd3f80d8c1eeec812eca0c98d01f650b25675bc0f7a113327659dcfcf308ebcbc4850459cf"
+    },
+    "the-shooting-star-demo-1.6.1-fabric.jar": {
+      "size": 39187527,
+      "sha1": "1e32e46aec6875def2f3a5242f4fab69e71ac7f4",
+      "sha512": "56da8b3d32f41d4f3811d135a13d1d684a1725cc11b453d640065efbea305971284020e2f961f98f3adb011d7f2df2889c32feebc0463ec22765dd0c8349120d"
+    },
+    "voicechat-fabric-1.21.11-2.6.27.jar": {
+      "size": 5609606,
+      "sha1": "44f9697b0cbbd66201dba295093cdb758cffc029",
+      "sha512": "d20183ff6de8248ed7d55492bf3e620fd9531fa1eebcf2992c72e3b530a72fc459499fa6ed7feeb09be845ad5b70f175445690bb8ee5eec182ada564b429e36a"
+    }
+  },
+  "checked_at": "2026-12-08T10:46:18Z"
+}
