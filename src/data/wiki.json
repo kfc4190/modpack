@@ -448451,16 +448451,27 @@
       "modId": "man",
       "modName": "The Man From The Fog",
       "modSlug": "the-man-from-the-fog",
-      "description": "",
+      "description": "The Man from the Fog is a hostile mob from \"The Man From The Fog\" mod made by M_Productions. It is depicted as a very tall figure (reminiscent of an Enderman) with long arms and legs, glowing white eyes, and sharp bloodied fangs.",
       "icon": null,
       "sheet": false,
       "extra": [],
       "id": "man:manfromthefogback",
       "recipes": [],
       "facts": [],
-      "image": null,
+      "image": {
+        "src": "wiki-ext/mcmobs-man-from-the-fog/themanfromthefog.webp",
+        "kind": "wiki",
+        "credit": "https://mcmobs.fandom.com/wiki/File%3AThe_Man_from_the_Fog.png"
+      },
       "sheetImage": null,
-      "wiki": null
+      "wiki": {
+        "url": "https://mcmobs.fandom.com/wiki/The_Man_from_the_Fog",
+        "title": "The Man from the Fog",
+        "source": "Minecraft Mobs Wiki",
+        "sourceId": "mcmobs-man-from-the-fog",
+        "license": "CC BY-SA",
+        "licenseUrl": "https://www.fandom.com/licensing"
+      }
     },
     {
       "kind": "mob",

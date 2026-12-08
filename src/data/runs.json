@@ -1,6 +1,107 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-08T12:19:21.032Z",
+      "finishedAt": "2026-12-08T12:19:29.781Z",
+      "durationMs": 8749,
+      "result": "site",
+      "changes": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0,
+        "manual": 18
+      },
+      "download": {
+        "bytes": 0,
+        "seconds": 0,
+        "bytesPerSecond": null,
+        "note": "Remote bytes are counted when a live source is used."
+      },
+      "eta": {
+        "seconds": 163,
+        "label": "about 3 minutes",
+        "basis": "Measured dathost speed 17.3 MB/s from 2 sample(s), plus 144s overhead."
+      },
+      "errors": [],
+      "theme": {
+        "applied": "horror",
+        "needsConfirmation": false,
+        "detectionAmbiguous": false,
+        "dominant": "horror",
+        "selection": "auto",
+        "sharePercent": {
+          "horror": 83.2,
+          "chill": 6.8,
+          "pvp": 3.6,
+          "adventure": 2.6,
+          "magic": 2.2,
+          "tech": 0.9,
+          "cosmic": 0.5,
+          "christmas": 0.3
+        },
+        "scores": {
+          "horror": 332.7,
+          "chill": 27.2,
+          "pvp": 14.3,
+          "adventure": 10.3,
+          "magic": 8.8,
+          "tech": 3.5,
+          "cosmic": 2,
+          "christmas": 1.3
+        },
+        "modOnlySharePercent": {
+          "horror": 32.7,
+          "chill": 27.2,
+          "pvp": 14.3,
+          "adventure": 10.3,
+          "magic": 8.8,
+          "tech": 3.5,
+          "cosmic": 2,
+          "christmas": 1.3
+        },
+        "identity": {
+          "used": true,
+          "reason": "Mod scores were ambiguous (horror vs chill); the declared identity decided it. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
+          "modOnlySharePercent": {
+            "horror": 32.7,
+            "chill": 27.2,
+            "pvp": 14.3,
+            "adventure": 10.3,
+            "magic": 8.8,
+            "tech": 3.5,
+            "cosmic": 2,
+            "christmas": 1.3
+          },
+          "identitySharePercent": {
+            "horror": 100,
+            "adventure": 0,
+            "chill": 0,
+            "christmas": 0,
+            "cosmic": 0,
+            "magic": 0,
+            "pvp": 0,
+            "tech": 0
+          },
+          "weight": 3
+        },
+        "identityPage": {
+          "name": "Cave Horror Project 1",
+          "url": "https://modrinth.com/modpack/cave-horror-project-modpack",
+          "source": "modrinth",
+          "verified": true,
+          "notes": [
+            "Modrinth page found: cave-horror-project-modpack",
+            "CurseForge page found: https://www.curseforge.com/minecraft/modpacks/cave-horror-project"
+          ]
+        },
+        "dns": {
+          "host": "baka.dat.gg",
+          "resolves": true,
+          "warningShown": false
+        }
+      }
+    },
+    {
       "startedAt": "2026-12-08T12:07:26.440Z",
       "finishedAt": "2026-12-08T12:07:36.003Z",
       "durationMs": 9563,
