@@ -1,26 +1,6 @@
-## Modpack 3.4.0
+## Modpack 3.4.1
 
 Minecraft 1.21.1 · NeoForge 21.1.268
-
-**Added**
-- The Twilight Forest 4.8.3345
-
-**Removed**
-- Euphoria Patches 1.11.7-r5.10.1-neoforge
-- GUI Tween 3.4.5
-- Presence Footsteps (NeoForge) 1.21.1-1.12.0-beta.1
-- Punchy! 3.2c
-- Punchy! Moves 1.1
-- Sodium 0.8.14+mc1.21.1
-- Sodium Dynamic Lights 2.0.0+1.21.1-neoforge
-- Sodium Extra 0.9.6+mc1.21.1
-- Sodium Extras 2.0.0+1.21.1-neoforge
-- Sodium Leaf Culling 2.0.0+1.21.1-neoforge
-- Sodium Options API 2.0.0+1.21.1-neoforge
-- WATERFrAMES: Multimedia Displays 2.1.23
-- WATERMeDIA: Multimedia API 2.1.37
-- WATERMeDIA: Platform Extension 2.1.2
-- WATERViSION: VideoPlayer 0.1.0-alpha
 
 **Install by hand** (not redistributable)
 - Biomes O' Plenty 21.1.0.14 · https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty
