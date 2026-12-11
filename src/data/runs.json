@@ -1,6 +1,30 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-11T20:28:31.663Z",
+      "finishedAt": "2026-12-11T20:28:31.663Z",
+      "durationMs": 0,
+      "result": "error",
+      "changes": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0,
+        "manual": 0
+      },
+      "download": {
+        "bytes": 0,
+        "seconds": 0,
+        "bytesPerSecond": null,
+        "note": "Failed before a measured download."
+      },
+      "errors": [
+        "DatHost download failed (404) for [path]"
+      ],
+      "theme": {
+        "needsConfirmation": false
+      }
+    },
+    {
       "startedAt": "2026-12-11T20:20:23.270Z",
       "finishedAt": "2026-12-11T20:20:34.922Z",
       "durationMs": 11652,
