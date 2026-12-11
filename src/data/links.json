@@ -2306,6 +2306,93 @@
       "gallery": [],
       "checkedAt": "2026-12-08T11:56:36.422Z",
       "v": 3
+    },
+    "b9994fd16bac1f78633e17b69ea04b76c0f2654f": {
+      "modrinth": "https://modrinth.com/mod/veil",
+      "curseforge": null,
+      "wiki": "https://github.com/FoundryMC/Veil/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Upgrade your modding potential with cutting-edge rendering and game-engine features. Built for modders, by modders.",
+      "iconUrl": "https://cdn.modrinth.com/data/3KUWeVhG/bdbf851489b1ae47bee878c14a0c195fb63bf005_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/3KUWeVhG/images/bdbf851489b1ae47bee878c14a0c195fb63bf005.png",
+          "title": "Featured Image"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:06:09.410Z",
+      "v": 3
+    },
+    "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0": {
+      "modrinth": "https://modrinth.com/mod/simple-voice-chat",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
+      "wiki": "https://modrepo.de/minecraft/voicechat/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A working voice chat in Minecraft!",
+      "iconUrl": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/images/95490c1c7cf1be0d2981476efbc6acfe79c8b58b_350.webp",
+          "title": null
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/images/b67e87100eb56b0095efdb80a14e43a7cce812da_350.webp",
+          "title": "Voice chat menu"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/images/972b1b3ddd3d7a3305b018ac73b960378a034b34_350.webp",
+          "title": "Creating a group"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/images/e6b0a7cb2cfe84304906b684efdf37029b8b55f9_350.webp",
+          "title": "Group menu"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:06:09.410Z",
+      "v": 3
+    },
+    "855fad475a0a0be7a8ac20d70f2adc2d91ce0d0b": {
+      "modrinth": "https://modrinth.com/mod/waterframes",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waterframes",
+      "wiki": "https://github.com/SrRapero720/waterframes/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "This mod only adds a Frame and a Projector where you can put video or image URLs and frame shows it",
+      "iconUrl": "https://cdn.modrinth.com/data/eBzFuVTM/b356620619cbd63af459aa4f89a25caec13eb9df_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/eBzFuVTM/images/57ccd3e087dc2148647ea9ddcc1f7c949cf0d660_350.webp",
+          "title": "Presentation"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/eBzFuVTM/images/4354e9959ae0a0e8397ecc1c6b18d61ee7f94941_350.webp",
+          "title": "Frame Block"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/eBzFuVTM/images/7bc29e672634536101dac7f99cd4d5583a0339fe_350.webp",
+          "title": "Projector Block"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/eBzFuVTM/images/7a4f1068c86323fd7f3a7cf86b50030424f218b9_350.webp",
+          "title": "TV Block"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:06:09.410Z",
+      "v": 3
+    },
+    "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5": {
+      "modrinth": "https://modrinth.com/mod/watermedia-platform-extension",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/watermedia-platform-extension",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "WATERMEDIA's obsolete mod extension",
+      "iconUrl": "https://cdn.modrinth.com/data/P0w3IrnX/22ef77f6f79f80f47c02a0810a43a96c1e98da7b_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:06:09.410Z",
+      "v": 3
     }
   }
 }

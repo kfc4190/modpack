@@ -1,11 +1,36 @@
 {
-  "packVersion": "3.0.0",
-  "packFingerprint": "d42f478c6fdf3e08e30469d32cb6e8b6a7b3e3bfa2e6eee7dbf7bb8dc427b610",
-  "siteFingerprint": "da80ef0c698ab0afdb08dd9731480fb103b57f8941c6930bc16cf7c17195be2a",
-  "appliedTheme": "horror",
+  "packVersion": "3.1.0",
+  "packFingerprint": "7609e70c5d4e1cc580273babdae503e26a2545bfdd144c90d36e2d2425197cb2",
+  "siteFingerprint": "ec93d5ea66bcdb9c3cf8b59017676baf1c2a1f24ef25fa5e8faa8f458a648826",
+  "appliedTheme": "classic",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "mods": {},
-  "packUpdatedAt": "2026-12-11T19:40:59.698Z"
+  "mods": {
+    "veil": {
+      "id": "veil",
+      "name": "Veil",
+      "version": "4.5.2",
+      "slug": "veil"
+    },
+    "voicechat": {
+      "id": "voicechat",
+      "name": "Simple Voice Chat",
+      "version": "1.21.1-2.6.22",
+      "slug": "simple-voice-chat"
+    },
+    "waterframes": {
+      "id": "waterframes",
+      "name": "WATERFrAMES: Multimedia Displays",
+      "version": "2.1.23",
+      "slug": "waterframes-multimedia-displays"
+    },
+    "watermedia_youtube_plugin": {
+      "id": "watermedia_youtube_plugin",
+      "name": "WATERMeDIA: Platform Extension",
+      "version": "2.1.2",
+      "slug": "watermedia-platform-extension"
+    }
+  },
+  "packUpdatedAt": "2026-12-11T20:06:09.410Z"
 }

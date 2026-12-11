@@ -1,3 +1,462 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "kind": "mod",
+      "slug": "veil",
+      "title": "Veil",
+      "modId": "veil",
+      "modName": "Veil",
+      "modSlug": "veil",
+      "description": "Upgrade your modding potential with cutting-edge rendering and game-engine features. Built for modders, by modders.",
+      "icon": "mod-icons/veil.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "simple-voice-chat",
+      "title": "Simple Voice Chat",
+      "modId": "voicechat",
+      "modName": "Simple Voice Chat",
+      "modSlug": "simple-voice-chat",
+      "description": "A working voice chat in Minecraft!",
+      "icon": "mod-icons/simple-voice-chat.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "waterframes-multimedia-displays",
+      "title": "WATERFrAMES: Multimedia Displays",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "This mod only adds a Frame and a Projector where you can put video or image URLs and frame shows it",
+      "icon": "mod-icons/waterframes-multimedia-displays.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "watermedia-platform-extension",
+      "title": "WATERMeDIA: Platform Extension",
+      "modId": "watermedia_youtube_plugin",
+      "modName": "WATERMeDIA: Platform Extension",
+      "modSlug": "watermedia-platform-extension",
+      "description": "WATERMEDIA's obsolete mod extension",
+      "icon": "mod-icons/watermedia-platform-extension.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "item",
+      "slug": "remote",
+      "title": "Remote Control",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "",
+      "icon": "wiki-icons/waterframes__block__displays.png",
+      "sheet": false,
+      "extra": [],
+      "id": "waterframes:remote",
+      "recipes": [
+        {
+          "type": "shaped",
+          "label": "Établi",
+          "grid": [
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:copper_block",
+              "title": "Copper Block",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:redstone",
+              "title": "Redstone",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:stone_button",
+              "title": "Stone Button",
+              "icon": null
+            },
+            {
+              "id": "minecraft:stone_button",
+              "title": "Stone Button",
+              "icon": null
+            },
+            {
+              "id": "minecraft:stone_button",
+              "title": "Stone Button",
+              "icon": null
+            }
+          ],
+          "inputs": [],
+          "count": 1,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "block",
+      "slug": "big-tv",
+      "title": "Big Television",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "",
+      "icon": "wiki-icons/waterframes__block__displays.png",
+      "sheet": false,
+      "extra": [],
+      "id": "waterframes:big_tv",
+      "recipes": [
+        {
+          "type": "shaped",
+          "label": "Établi",
+          "grid": [
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_block",
+              "title": "Iron Block",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:tinted_glass",
+              "title": "Tinted Glass",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "waterframes:remote",
+              "title": "Remote Control",
+              "icon": "wiki-icons/waterframes__block__displays.png"
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            }
+          ],
+          "inputs": [],
+          "count": 1,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "block",
+      "slug": "tv-box",
+      "title": "Box Television",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "",
+      "icon": "wiki-icons/waterframes__block__tv_box.png",
+      "sheet": false,
+      "extra": [],
+      "id": "waterframes:tv_box",
+      "recipes": [
+        {
+          "type": "shapeless",
+          "label": "Établi (sans forme)",
+          "grid": [
+            {
+              "id": "minecraft:note_block",
+              "title": "Note Block",
+              "icon": null
+            },
+            {
+              "id": "waterframes:frame",
+              "title": "Frame",
+              "icon": "wiki-icons/waterframes__block__displays.png"
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "inputs": [],
+          "count": 1,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "block",
+      "slug": "frame",
+      "title": "Frame",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "",
+      "icon": "wiki-icons/waterframes__block__displays.png",
+      "sheet": false,
+      "extra": [],
+      "id": "waterframes:frame",
+      "recipes": [
+        {
+          "type": "shaped",
+          "label": "Établi",
+          "grid": [
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:glowstone",
+              "title": "Glowstone",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:tinted_glass",
+              "title": "Tinted Glass",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "waterframes:remote",
+              "title": "Remote Control",
+              "icon": "wiki-icons/waterframes__block__displays.png"
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            }
+          ],
+          "inputs": [],
+          "count": 1,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "block",
+      "slug": "projector",
+      "title": "Projector",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "",
+      "icon": "wiki-icons/waterframes__block__displays.png",
+      "sheet": false,
+      "extra": [],
+      "id": "waterframes:projector",
+      "recipes": [
+        {
+          "type": "shaped",
+          "label": "Établi",
+          "grid": [
+            {
+              "id": "minecraft:iron_block",
+              "title": "Iron Block",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_block",
+              "title": "Iron Block",
+              "icon": null
+            },
+            {
+              "id": "minecraft:amethyst_shard",
+              "title": "Amethyst Shard",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_block",
+              "title": "Iron Block",
+              "icon": null
+            },
+            {
+              "id": "minecraft:glowstone",
+              "title": "Glowstone",
+              "icon": null
+            },
+            {
+              "id": "minecraft:amethyst_shard",
+              "title": "Amethyst Shard",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_block",
+              "title": "Iron Block",
+              "icon": null
+            },
+            {
+              "id": "waterframes:remote",
+              "title": "Remote Control",
+              "icon": "wiki-icons/waterframes__block__displays.png"
+            },
+            {
+              "id": "minecraft:amethyst_shard",
+              "title": "Amethyst Shard",
+              "icon": null
+            }
+          ],
+          "inputs": [],
+          "count": 1,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    },
+    {
+      "kind": "block",
+      "slug": "tv",
+      "title": "Television",
+      "modId": "waterframes",
+      "modName": "WATERFrAMES: Multimedia Displays",
+      "modSlug": "waterframes-multimedia-displays",
+      "description": "",
+      "icon": "wiki-icons/waterframes__block__displays.png",
+      "sheet": false,
+      "extra": [],
+      "id": "waterframes:tv",
+      "recipes": [
+        {
+          "type": "shaped",
+          "label": "Établi",
+          "grid": [
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:tinted_glass",
+              "title": "Tinted Glass",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            },
+            {
+              "id": "waterframes:remote",
+              "title": "Remote Control",
+              "icon": "wiki-icons/waterframes__block__displays.png"
+            },
+            {
+              "id": "minecraft:iron_ingot",
+              "title": "Iron Ingot",
+              "icon": null
+            }
+          ],
+          "inputs": [],
+          "count": 1,
+          "note": null
+        }
+      ],
+      "facts": [],
+      "image": null,
+      "sheetImage": null,
+      "wiki": null
+    }
+  ]
 }

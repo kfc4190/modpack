@@ -1,6 +1,39 @@
 {
   "entries": [
     {
+      "version": "3.1.0",
+      "date": "2026-12-11",
+      "added": [
+        {
+          "id": "voicechat",
+          "name": "Simple Voice Chat",
+          "version": "1.21.1-2.6.22",
+          "slug": "simple-voice-chat"
+        },
+        {
+          "id": "veil",
+          "name": "Veil",
+          "version": "4.5.2",
+          "slug": "veil"
+        },
+        {
+          "id": "waterframes",
+          "name": "WATERFrAMES: Multimedia Displays",
+          "version": "2.1.23",
+          "slug": "waterframes-multimedia-displays"
+        },
+        {
+          "id": "watermedia_youtube_plugin",
+          "name": "WATERMeDIA: Platform Extension",
+          "version": "2.1.2",
+          "slug": "watermedia-platform-extension"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": []
+    },
+    {
       "version": "3.0.0",
       "date": "2026-12-11",
       "added": [],

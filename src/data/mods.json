@@ -1,3 +1,177 @@
 {
-  "mods": []
+  "mods": [
+    {
+      "id": "voicechat",
+      "slug": "simple-voice-chat",
+      "name": "Simple Voice Chat",
+      "version": "1.21.1-2.6.22",
+      "description": "A working voice chat in Minecraft!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://modrepo.de/minecraft/voicechat/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "All rights reserved",
+      "icon": "mod-icons/simple-voice-chat.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/simple-voice-chat-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/simple-voice-chat-2.webp",
+          "title": "Voice chat menu"
+        },
+        {
+          "src": "wiki-gallery/simple-voice-chat-3.webp",
+          "title": "Creating a group"
+        },
+        {
+          "src": "wiki-gallery/simple-voice-chat-4.webp",
+          "title": "Group menu"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "social",
+        "utility"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/simple-voice-chat",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/simple-voice-chat",
+      "fileName": "voicechat-neoforge-1.21.1-2.6.22.jar"
+    },
+    {
+      "id": "veil",
+      "slug": "veil",
+      "name": "Veil",
+      "version": "4.5.2",
+      "description": "Upgrade your modding potential with cutting-edge rendering and game-engine features. Built for modders, by modders.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/FoundryMC/Veil/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "LGPLv3",
+      "icon": "mod-icons/veil.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/veil-1.webp",
+          "title": "Featured Image"
+        }
+      ],
+      "categories": [
+        "library",
+        "optimization",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/veil",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/veil",
+      "fileName": "veil-neoforge-1.21.1-4.5.2.jar"
+    },
+    {
+      "id": "waterframes",
+      "slug": "waterframes-multimedia-displays",
+      "name": "WATERFrAMES: Multimedia Displays",
+      "version": "2.1.23",
+      "description": "This mod only adds a Frame and a Projector where you can put video or image URLs and frame shows it",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/SrRapero720/waterframes/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "All-Rights-Reserved",
+      "icon": "mod-icons/waterframes-multimedia-displays.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/waterframes-multimedia-displays-1.webp",
+          "title": "Presentation"
+        },
+        {
+          "src": "wiki-gallery/waterframes-multimedia-displays-2.webp",
+          "title": "Frame Block"
+        },
+        {
+          "src": "wiki-gallery/waterframes-multimedia-displays-3.webp",
+          "title": "Projector Block"
+        },
+        {
+          "src": "wiki-gallery/waterframes-multimedia-displays-4.webp",
+          "title": "TV Block"
+        }
+      ],
+      "categories": [
+        "social",
+        "technology",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/waterframes",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waterframes"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/waterframes",
+      "fileName": "waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar"
+    },
+    {
+      "id": "watermedia_youtube_plugin",
+      "slug": "watermedia-platform-extension",
+      "name": "WATERMeDIA: Platform Extension",
+      "version": "2.1.2",
+      "description": "WATERMEDIA's obsolete mod extension",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [
+        "SrRapero720"
+      ],
+      "license": "GNU General Public License v3.0",
+      "icon": "mod-icons/watermedia-platform-extension.png",
+      "gallery": [],
+      "categories": [
+        "social",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/watermedia-platform-extension",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/watermedia-platform-extension"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/watermedia-platform-extension",
+      "fileName": "watermedia_youtube_plugin-2.1.2.jar"
+    }
+  ]
 }

@@ -1,6 +1,11 @@
 {
-  "version": "3.0.0",
-  "previousVersion": "2.1.0",
-  "comparedAt": "2026-12-11T19:40:59.698Z",
-  "added": []
+  "version": "3.1.0",
+  "previousVersion": "3.0.0",
+  "comparedAt": "2026-12-11T20:06:09.410Z",
+  "added": [
+    "simple-voice-chat",
+    "veil",
+    "waterframes-multimedia-displays",
+    "watermedia-platform-extension"
+  ]
 }
