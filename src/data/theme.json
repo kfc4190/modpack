@@ -14,41 +14,41 @@
   "detection": {
     "method": "Keyword scoring of mod names, descriptions, and categories. No pack metadata file on the server. Declared name and description weighed 3x because the mod scores were close.",
     "dominant": "horror",
-    "runnerUp": "chill",
+    "runnerUp": null,
     "ambiguous": false,
-    "reason": "horror leads with 83.2% of the score.",
+    "reason": "horror leads with 100% of the score.",
     "scores": {
-      "horror": 332.7,
-      "chill": 27.2,
-      "pvp": 14.3,
-      "adventure": 10.3,
-      "magic": 8.8,
-      "tech": 3.5,
-      "cosmic": 2,
-      "christmas": 1.3
+      "adventure": 0,
+      "chill": 0,
+      "christmas": 0,
+      "cosmic": 0,
+      "horror": 300,
+      "magic": 0,
+      "pvp": 0,
+      "tech": 0
     },
     "sharePercent": {
-      "horror": 83.2,
-      "chill": 6.8,
-      "pvp": 3.6,
-      "adventure": 2.6,
-      "magic": 2.2,
-      "tech": 0.9,
-      "cosmic": 0.5,
-      "christmas": 0.3
+      "horror": 100,
+      "adventure": 0,
+      "chill": 0,
+      "christmas": 0,
+      "cosmic": 0,
+      "magic": 0,
+      "pvp": 0,
+      "tech": 0
     },
     "identity": {
       "used": true,
-      "reason": "Mod scores were ambiguous (horror vs chill); the declared identity decided it. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
+      "reason": "Mod scores were ambiguous (classic vs null); the declared identity decided it. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
       "modOnlySharePercent": {
-        "horror": 32.7,
-        "chill": 27.2,
-        "pvp": 14.3,
-        "adventure": 10.3,
-        "magic": 8.8,
-        "tech": 3.5,
-        "cosmic": 2,
-        "christmas": 1.3
+        "adventure": 0,
+        "chill": 0,
+        "christmas": 0,
+        "cosmic": 0,
+        "horror": 0,
+        "magic": 0,
+        "pvp": 0,
+        "tech": 0
       },
       "identitySharePercent": {
         "horror": 100,
@@ -72,7 +72,7 @@
     "curseforgeUrl": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
     "source": "modrinth",
     "verified": true,
-    "lookedUpAt": "2026-12-08T11:19:44.604Z",
+    "lookedUpAt": "2026-12-11T19:40:59.698Z",
     "notes": [
       "Modrinth page found: cave-horror-project-modpack",
       "CurseForge page found: https://www.curseforge.com/minecraft/modpacks/cave-horror-project"
@@ -82,6 +82,6 @@
     "host": "baka.dat.gg",
     "resolves": true,
     "warningShown": false,
-    "checkedAt": "2026-12-08T19:00:42.228Z"
+    "checkedAt": "2026-12-11T19:40:59.698Z"
   }
 }
