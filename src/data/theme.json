@@ -1,7 +1,7 @@
 {
-  "applied": "classic",
+  "applied": "horror",
   "needsConfirmation": false,
-  "selection": "fallback",
+  "selection": "auto",
   "availableSkins": [
     "classic",
     "cosmic",
@@ -12,43 +12,43 @@
     "christmas"
   ],
   "detection": {
-    "method": "Keyword scoring of mod names, descriptions, and categories. No pack metadata file on the server.",
-    "dominant": "tech",
-    "runnerUp": "adventure",
+    "method": "Keyword scoring of mod names, descriptions, and categories. No pack metadata file on the server. Declared name and description weighed 3x because the mod scores were close.",
+    "dominant": "horror",
+    "runnerUp": "chill",
     "ambiguous": false,
-    "reason": "tech leads with 63.6% of the score.",
+    "reason": "horror leads with 75.5% of the score.",
     "scores": {
-      "pvp": 0,
-      "tech": 3.5,
-      "horror": 0,
-      "adventure": 2,
-      "magic": 0,
-      "chill": 0,
-      "christmas": 0,
+      "chill": 37.6,
+      "tech": 25.2,
+      "magic": 13.2,
+      "adventure": 10.6,
+      "pvp": 9.7,
+      "christmas": 1.9,
+      "horror": 301.9,
       "cosmic": 0
     },
     "sharePercent": {
-      "tech": 63.6,
-      "adventure": 36.4,
-      "chill": 0,
-      "christmas": 0,
-      "cosmic": 0,
-      "horror": 0,
-      "magic": 0,
-      "pvp": 0
+      "horror": 75.5,
+      "chill": 9.4,
+      "tech": 6.3,
+      "magic": 3.3,
+      "adventure": 2.6,
+      "pvp": 2.4,
+      "christmas": 0.5,
+      "cosmic": 0
     },
     "identity": {
-      "used": false,
-      "reason": "Mod scores were clear, so the declared identity was only recorded. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
+      "used": true,
+      "reason": "Mod scores were ambiguous (chill vs tech); the declared identity decided it. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
       "modOnlySharePercent": {
-        "tech": 63.6,
-        "adventure": 36.4,
-        "chill": 0,
-        "christmas": 0,
-        "cosmic": 0,
-        "horror": 0,
-        "magic": 0,
-        "pvp": 0
+        "chill": 37.6,
+        "tech": 25.2,
+        "magic": 13.2,
+        "adventure": 10.6,
+        "pvp": 9.7,
+        "christmas": 1.9,
+        "horror": 1.9,
+        "cosmic": 0
       },
       "identitySharePercent": {
         "horror": 100,
@@ -82,6 +82,6 @@
     "host": "baka.dat.gg",
     "resolves": true,
     "warningShown": false,
-    "checkedAt": "2026-12-11T20:06:09.410Z"
+    "checkedAt": "2026-12-11T20:14:30.396Z"
   }
 }

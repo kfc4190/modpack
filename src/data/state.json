@@ -1,12 +1,330 @@
 {
-  "packVersion": "3.1.0",
-  "packFingerprint": "7609e70c5d4e1cc580273babdae503e26a2545bfdd144c90d36e2d2425197cb2",
-  "siteFingerprint": "ec93d5ea66bcdb9c3cf8b59017676baf1c2a1f24ef25fa5e8faa8f458a648826",
-  "appliedTheme": "classic",
+  "packVersion": "3.2.0",
+  "packFingerprint": "3cf28c105080046bdadf174b9df3844d97292e32cdc6a439d653e76aa3c52d01",
+  "siteFingerprint": "cf4fa5bd545908b548ea5103b98c3cdc84fe806885c30bb19192116ef542658b",
+  "appliedTheme": "horror",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
   "mods": {
+    "advancednetherite": {
+      "id": "advancednetherite",
+      "name": "Advanced Netherite",
+      "version": "2.3.1",
+      "slug": "advanced-netherite"
+    },
+    "aeronautics_bundled": {
+      "id": "aeronautics_bundled",
+      "name": "Create Aeronautics",
+      "version": "1.3.3",
+      "slug": "create-aeronautics"
+    },
+    "appleskin": {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "3.0.9+mc1.21",
+      "slug": "appleskin"
+    },
+    "architectury": {
+      "id": "architectury",
+      "name": "Architectury API",
+      "version": "13.0.12",
+      "slug": "architectury-api"
+    },
+    "artifacts": {
+      "id": "artifacts",
+      "name": "Artifacts",
+      "version": "13.2.5",
+      "slug": "artifacts"
+    },
+    "athena": {
+      "id": "athena",
+      "name": "Athena",
+      "version": "4.0.6",
+      "slug": "athena"
+    },
+    "azimuth": {
+      "id": "azimuth",
+      "name": "Azimuth API",
+      "version": "1.4.10",
+      "slug": "azimuth-api"
+    },
+    "balm": {
+      "id": "balm",
+      "name": "Balm",
+      "version": "21.0.68",
+      "slug": "balm"
+    },
+    "bellsandwhistles": {
+      "id": "bellsandwhistles",
+      "name": "Create: Bells & Whistles",
+      "version": "0.4.7-1.21.1",
+      "slug": "create-bells-whistles"
+    },
+    "bookshelf": {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "version": "21.1.81",
+      "slug": "bookshelf"
+    },
+    "carryon": {
+      "id": "carryon",
+      "name": "Carry On",
+      "version": "2.2.6",
+      "slug": "carry-on"
+    },
+    "chipped": {
+      "id": "chipped",
+      "name": "Chipped",
+      "version": "4.0.2",
+      "slug": "chipped"
+    },
+    "cloth_config": {
+      "id": "cloth_config",
+      "name": "Cloth Config API",
+      "version": "15.0.140",
+      "slug": "cloth-config-api"
+    },
+    "clumps": {
+      "id": "clumps",
+      "name": "Clumps",
+      "version": "19.0.0.1",
+      "slug": "clumps"
+    },
+    "comforts": {
+      "id": "comforts",
+      "name": "Comforts",
+      "version": "9.0.5+1.21.1",
+      "slug": "comforts"
+    },
+    "copycats": {
+      "id": "copycats",
+      "name": "Create: Copycats+",
+      "version": "3.0.11+mc.1.21.1-neoforge",
+      "slug": "create-copycats"
+    },
+    "corpse": {
+      "id": "corpse",
+      "name": "Corpse",
+      "version": "1.21.1-1.1.22",
+      "slug": "corpse"
+    },
+    "create": {
+      "id": "create",
+      "name": "Create",
+      "version": "6.0.10",
+      "slug": "create"
+    },
+    "create_dragons_plus": {
+      "id": "create_dragons_plus",
+      "name": "Create: Dragons Plus",
+      "version": "1.11.9",
+      "slug": "create-dragons-plus"
+    },
+    "create_enchantment_industry": {
+      "id": "create_enchantment_industry",
+      "name": "Create: Enchantment Industry",
+      "version": "2.4.2",
+      "slug": "create-enchantment-industry"
+    },
+    "create_structures_arise": {
+      "id": "create_structures_arise",
+      "name": "Create: Structures Arise",
+      "version": "176.49.50",
+      "slug": "create-structures-arise"
+    },
+    "create_submarine": {
+      "id": "create_submarine",
+      "name": "Create Deep Seas [BETA]",
+      "version": "3.4.8",
+      "slug": "create-deep-seas-beta"
+    },
+    "create_things_and_misc": {
+      "id": "create_things_and_misc",
+      "name": "Create: Misc and Things",
+      "version": "4.1.1",
+      "slug": "create-misc-and-things"
+    },
+    "create_ultimate_factory": {
+      "id": "create_ultimate_factory",
+      "name": "Create: Ultimate Factory",
+      "version": "2.2.4",
+      "slug": "create-ultimate-factory"
+    },
+    "create_waterparked": {
+      "id": "create_waterparked",
+      "name": "Create: Waterparked",
+      "version": "0.2.8-beta-hotfix1",
+      "slug": "create-waterparked"
+    },
+    "createaddition": {
+      "id": "createaddition",
+      "name": "Create Crafts & Additions",
+      "version": "1.7.2",
+      "slug": "create-crafts-additions"
+    },
+    "createbetterfps": {
+      "id": "createbetterfps",
+      "name": "CreateBetterFps",
+      "version": "1.1.6",
+      "slug": "createbetterfps"
+    },
+    "createbigcannons": {
+      "id": "createbigcannons",
+      "name": "Create Big Cannons",
+      "version": "5.11.7",
+      "slug": "create-big-cannons"
+    },
+    "createcasing": {
+      "id": "createcasing",
+      "name": "Create Encased",
+      "version": "1.10.1-fix1",
+      "slug": "create-encased"
+    },
+    "createdeco": {
+      "id": "createdeco",
+      "name": "Create Deco",
+      "version": "2.1.3",
+      "slug": "create-deco"
+    },
+    "createdieselgenerators": {
+      "id": "createdieselgenerators",
+      "name": "Create: Diesel Generators",
+      "version": "1.21.1-1.3.16",
+      "slug": "create-diesel-generators"
+    },
+    "creategoggles": {
+      "id": "creategoggles",
+      "name": "Create Goggles",
+      "version": "6.1.1",
+      "slug": "create-goggles"
+    },
+    "creatingspace": {
+      "id": "creatingspace",
+      "name": "Creating Space",
+      "version": "1.7.23",
+      "slug": "creating-space"
+    },
+    "creativecore": {
+      "id": "creativecore",
+      "name": "CreativeCore",
+      "version": "2.13.58",
+      "slug": "creativecore"
+    },
+    "cristellib": {
+      "id": "cristellib",
+      "name": "Cristel Lib",
+      "version": "3.1.7",
+      "slug": "cristel-lib"
+    },
+    "curios": {
+      "id": "curios",
+      "name": "Curios API",
+      "version": "9.6.1+1.21.1",
+      "slug": "curios-api"
+    },
+    "dndecor": {
+      "id": "dndecor",
+      "name": "Create: Design n' Decor",
+      "version": "2.2b",
+      "slug": "create-design-n-decor"
+    },
+    "dndesires": {
+      "id": "dndesires",
+      "name": "Create: Dreams & Desires",
+      "version": "2.3a-BETA",
+      "slug": "create-dreams-desires"
+    },
+    "enchdesc": {
+      "id": "enchdesc",
+      "name": "Enchantment Descriptions",
+      "version": "21.1.11",
+      "slug": "enchantment-descriptions"
+    },
+    "entityculling": {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "version": "1.12.3",
+      "slug": "entity-culling"
+    },
+    "escalated": {
+      "id": "escalated",
+      "name": "Create: Escalated",
+      "version": "1.3.2",
+      "slug": "create-escalated"
+    },
+    "euphoria_patcher": {
+      "id": "euphoria_patcher",
+      "name": "Euphoria Patches",
+      "version": "1.11.7-r5.10.1-neoforge",
+      "slug": "euphoria-patches"
+    },
+    "fabric_api": {
+      "id": "fabric_api",
+      "name": "Forgified Fabric API",
+      "version": "${file.jarVersion}",
+      "slug": "forgified-fabric-api"
+    },
+    "farmers_structures": {
+      "id": "farmers_structures",
+      "name": "FarmersStructures",
+      "version": "1.0.6",
+      "slug": "farmersstructures"
+    },
+    "farmersdelight": {
+      "id": "farmersdelight",
+      "name": "Farmer's Delight",
+      "version": "1.3.4",
+      "slug": "farmers-delight"
+    },
+    "ferritecore": {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "version": "7.0.3",
+      "slug": "ferritecore"
+    },
+    "footstepstrail": {
+      "id": "footstepstrail",
+      "name": "Footsteps Trail",
+      "version": "1.5.6",
+      "slug": "footsteps-trail"
+    },
+    "framework": {
+      "id": "framework",
+      "name": "Framework",
+      "version": "0.13.11",
+      "slug": "framework"
+    },
+    "fzzy_config": {
+      "id": "fzzy_config",
+      "name": "Fzzy Config",
+      "version": "0.7.7+fix1+1.21+neoforge",
+      "slug": "fzzy-config"
+    },
+    "geckolib": {
+      "id": "geckolib",
+      "name": "Geckolib",
+      "version": "4.9.6",
+      "slug": "geckolib"
+    },
+    "guitween": {
+      "id": "guitween",
+      "name": "GUI Tween",
+      "version": "3.4.5",
+      "slug": "gui-tween"
+    },
+    "handcrafted": {
+      "id": "handcrafted",
+      "name": "Handcrafted",
+      "version": "4.0.3",
+      "slug": "handcrafted"
+    },
+    "vanillabackport": {
+      "id": "vanillabackport",
+      "name": "Vanilla Backport",
+      "version": "1.2.2",
+      "slug": "vanilla-backport"
+    },
     "veil": {
       "id": "veil",
       "name": "Veil",
@@ -25,12 +343,42 @@
       "version": "2.1.23",
       "slug": "waterframes-multimedia-displays"
     },
+    "watermedia": {
+      "id": "watermedia",
+      "name": "WATERMeDIA: Multimedia API",
+      "version": "2.1.37",
+      "slug": "watermedia-multimedia-api"
+    },
     "watermedia_youtube_plugin": {
       "id": "watermedia_youtube_plugin",
       "name": "WATERMeDIA: Platform Extension",
       "version": "2.1.2",
       "slug": "watermedia-platform-extension"
+    },
+    "watervision": {
+      "id": "watervision",
+      "name": "WATERViSION: VideoPlayer",
+      "version": "0.1.0-alpha",
+      "slug": "watervision-videoplayer"
+    },
+    "waystones": {
+      "id": "waystones",
+      "name": "Waystones",
+      "version": "21.1.48",
+      "slug": "waystones"
+    },
+    "xaerominimap": {
+      "id": "xaerominimap",
+      "name": "Xaero's Minimap",
+      "version": "26.6.0",
+      "slug": "xaeros-minimap"
+    },
+    "yet_another_config_lib_v3": {
+      "id": "yet_another_config_lib_v3",
+      "name": "YetAnotherConfigLib (YACL)",
+      "version": "3.8.2+1.21.1-neoforge",
+      "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-11T20:06:09.410Z"
+  "packUpdatedAt": "2026-12-11T20:14:30.396Z"
 }

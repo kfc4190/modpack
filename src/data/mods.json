@@ -1,6 +1,2097 @@
 {
   "mods": [
     {
+      "id": "advancednetherite",
+      "slug": "advanced-netherite",
+      "name": "Advanced Netherite",
+      "version": "2.3.1",
+      "description": "A vanilla and add-on friendly, open-source mod that adds in more tiers of Netherite!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/Autovw/AdvancedNetherite/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "GNU General Public License v3.0",
+      "icon": "mod-icons/advanced-netherite.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/advanced-netherite-1.webp",
+          "title": "Netherite Blocks can be used to activate beacons!"
+        },
+        {
+          "src": "wiki-gallery/advanced-netherite-2.webp",
+          "title": "All of the items added by Advanced Netherite"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "equipment",
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/advanced-netherite",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/advanced-netherite"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/advanced-netherite",
+      "fileName": "advancednetherite-neoforge-2.3.1-1.21.1.jar"
+    },
+    {
+      "id": "appleskin",
+      "slug": "appleskin",
+      "name": "AppleSkin",
+      "version": "3.0.9+mc1.21",
+      "description": "Food/hunger-related HUD improvements",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://minecraft.wiki/w/Hunger#Mechanics",
+        "from": "modrinth description"
+      },
+      "authors": [],
+      "license": "The Unlicense",
+      "icon": "mod-icons/appleskin.png",
+      "gallery": [],
+      "categories": [
+        "food",
+        "utility"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/appleskin",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/appleskin"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/appleskin",
+      "fileName": "appleskin-neoforge-mc1.21-3.0.9.jar"
+    },
+    {
+      "id": "architectury",
+      "slug": "architectury-api",
+      "name": "Architectury API",
+      "version": "13.0.12",
+      "description": "An intermediary api aimed to ease developing multiplatform mods.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "GNU LGPLv3",
+      "icon": "mod-icons/architectury-api.png",
+      "gallery": [],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/architectury-api",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/architectury-api",
+      "fileName": "architectury-13.0.12-neoforge.jar"
+    },
+    {
+      "id": "artifacts",
+      "slug": "artifacts",
+      "name": "Artifacts",
+      "version": "13.2.5",
+      "description": "Adds various treasure items that can be found through exploration",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/ochotonida/artifacts/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/artifacts.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/artifacts-1.webp",
+          "title": "Umbrella"
+        },
+        {
+          "src": "wiki-gallery/artifacts-2.webp",
+          "title": "Umbrella (Blocking)"
+        },
+        {
+          "src": "wiki-gallery/artifacts-3.webp",
+          "title": "Everlasting Beef/Eternal Steak"
+        },
+        {
+          "src": "wiki-gallery/artifacts-4.webp",
+          "title": "Mimic"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "worldgen"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/artifacts",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/artifacts"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/artifacts",
+      "fileName": "artifacts-neoforge-13.2.5.jar"
+    },
+    {
+      "id": "athena",
+      "slug": "athena",
+      "name": "Athena",
+      "version": "4.0.6",
+      "description": "A crossplatform (Forge/Fabric) solution to connected block textures for 1.19.4+",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://wiki.terrarium.earth/athena",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/athena.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/athena-1.webp",
+          "title": "Full Cube CTM"
+        },
+        {
+          "src": "wiki-gallery/athena-2.webp",
+          "title": "Pillar CTM"
+        },
+        {
+          "src": "wiki-gallery/athena-3.webp",
+          "title": "Mural CTM"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/athena-ctm",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/athena"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/athena-ctm",
+      "fileName": "athena-neoforge-1.21.1-4.0.6.jar"
+    },
+    {
+      "id": "azimuth",
+      "slug": "azimuth-api",
+      "name": "Azimuth API",
+      "version": "1.4.10",
+      "description": "Create addon API focused on extending capabilities and improving accessibility to Create's systems",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/azimuth-api.webp",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/azimuth-api",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/azimuth-api"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/azimuth-api",
+      "fileName": "azimuth-1.4.10.jar"
+    },
+    {
+      "id": "balm",
+      "slug": "balm",
+      "name": "Balm",
+      "version": "21.0.68",
+      "description": "Abstraction Layer for Multi-Loader Mods",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://balm.twelveiterations.com/",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/balm.png",
+      "gallery": [],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/balm",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/balm",
+      "fileName": "balm-neoforge-1.21.1-21.0.68.jar"
+    },
+    {
+      "id": "bookshelf",
+      "slug": "bookshelf",
+      "name": "Bookshelf",
+      "version": "21.1.81",
+      "description": "An open source library for other mods!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/Darkhax-Minecraft/Bookshelf/wiki/Commands",
+        "from": "modrinth description"
+      },
+      "authors": [],
+      "license": "LGPL 2.1",
+      "icon": "mod-icons/bookshelf.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/bookshelf-1.webp",
+          "title": "Command: /bookshelf hand"
+        }
+      ],
+      "categories": [
+        "library",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/bookshelf-lib",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bookshelf"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/bookshelf-lib",
+      "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar"
+    },
+    {
+      "id": "carryon",
+      "slug": "carry-on",
+      "name": "Carry On",
+      "version": "2.2.6",
+      "description": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/Tschipp/CarryOn/wiki/Scripting",
+        "from": "modrinth description"
+      },
+      "authors": [],
+      "license": "GNU LGPLv3",
+      "icon": "mod-icons/carry-on.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/carry-on-1.webp",
+          "title": "Carrying a block from Actually Additions"
+        },
+        {
+          "src": "wiki-gallery/carry-on-2.webp",
+          "title": "Carrying a chest"
+        },
+        {
+          "src": "wiki-gallery/carry-on-3.webp",
+          "title": "Carrying a Wolf"
+        }
+      ],
+      "categories": [
+        "game-mechanics",
+        "storage",
+        "transportation"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/carry-on",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carry-on"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/carry-on",
+      "fileName": "carryon-neoforge-1.21.1-2.2.6.13.jar"
+    },
+    {
+      "id": "chipped",
+      "slug": "chipped",
+      "name": "Chipped",
+      "version": "4.0.2",
+      "description": "Every block deserves a friend.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "Terrarium License",
+      "icon": "mod-icons/chipped.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/chipped-1.webp",
+          "title": "Glassblower's Workbench"
+        },
+        {
+          "src": "wiki-gallery/chipped-2.webp",
+          "title": "Botanist's Workbench"
+        },
+        {
+          "src": "wiki-gallery/chipped-3.webp",
+          "title": "Shepherd's Workbench"
+        },
+        {
+          "src": "wiki-gallery/chipped-4.webp",
+          "title": "Carpenter's Workbench"
+        }
+      ],
+      "categories": [
+        "decoration"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/chipped",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/chipped",
+      "fileName": "chipped-neoforge-1.21.1-4.0.2.jar"
+    },
+    {
+      "id": "cloth_config",
+      "slug": "cloth-config-api",
+      "name": "Cloth Config API",
+      "version": "15.0.140",
+      "description": "Configuration Library for Minecraft Mods",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://shedaniel.gitbook.io/cloth-config/",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "GNU LGPLv3",
+      "icon": "mod-icons/cloth-config-api.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/cloth-config-api-1.webp",
+          "title": "Example Config Screen"
+        }
+      ],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/cloth-config",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cloth-config"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/cloth-config",
+      "fileName": "cloth-config-15.0.140-neoforge.jar"
+    },
+    {
+      "id": "clumps",
+      "slug": "clumps",
+      "name": "Clumps",
+      "version": "19.0.0.1",
+      "description": "Clumps XP orbs together to reduce lag",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/clumps.png",
+      "gallery": [],
+      "categories": [
+        "storage",
+        "utility"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/clumps",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/clumps"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/clumps",
+      "fileName": "Clumps-neoforge-1.21.1-19.0.0.1.jar"
+    },
+    {
+      "id": "comforts",
+      "slug": "comforts",
+      "name": "Comforts",
+      "version": "9.0.5+1.21.1",
+      "description": "Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/illusivesoulworks/comforts/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "LGPL-3.0-or-later",
+      "icon": "mod-icons/comforts.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/comforts-1.webp",
+          "title": "At Rest"
+        },
+        {
+          "src": "wiki-gallery/comforts-2.webp",
+          "title": "Sleeping Bags (Models)"
+        },
+        {
+          "src": "wiki-gallery/comforts-3.webp",
+          "title": "Sleeping Bags (Items)"
+        },
+        {
+          "src": "wiki-gallery/comforts-4.webp",
+          "title": "Hammocks (Models)"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "decoration"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/comforts",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/comforts"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/comforts",
+      "fileName": "comforts-neoforge-9.0.5+1.21.1.jar"
+    },
+    {
+      "id": "corpse",
+      "slug": "corpse",
+      "name": "Corpse",
+      "version": "1.21.1-1.1.22",
+      "description": "Never lose your items again!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All rights reserved",
+      "icon": "mod-icons/corpse.png",
+      "gallery": [],
+      "categories": [
+        "adventure",
+        "storage",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/corpse",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/corpse"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/corpse",
+      "fileName": "corpse-neoforge-1.21.1-1.1.22.jar"
+    },
+    {
+      "id": "create",
+      "slug": "create",
+      "name": "Create",
+      "version": "6.0.10",
+      "description": "Aesthetic Technology that empowers the Player",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://wiki.createmod.net",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "Read attached LICENSE.md",
+      "icon": "mod-icons/create.png",
+      "gallery": [],
+      "categories": [
+        "decoration",
+        "technology",
+        "utility"
+      ],
+      "clientSide": "optional",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create",
+      "fileName": "create-1.21.1-6.0.10.jar"
+    },
+    {
+      "id": "aeronautics_bundled",
+      "slug": "create-aeronautics",
+      "name": "Create Aeronautics",
+      "version": "1.3.3",
+      "description": "Build anything from airships to planes and cars!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "Read attached LICENSE.md",
+      "icon": "mod-icons/create-aeronautics.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-aeronautics-1.webp",
+          "title": "Cloud Skipper"
+        },
+        {
+          "src": "wiki-gallery/create-aeronautics-2.webp",
+          "title": "Airships"
+        },
+        {
+          "src": "wiki-gallery/create-aeronautics-3.webp",
+          "title": "Lonely Dock"
+        },
+        {
+          "src": "wiki-gallery/create-aeronautics-4.webp",
+          "title": "Big Car"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "technology",
+        "transportation"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-aeronautics",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-aeronautics",
+      "fileName": "create-aeronautics-bundled-1.21.1-1.3.3.jar"
+    },
+    {
+      "id": "createbigcannons",
+      "slug": "create-big-cannons",
+      "name": "Create Big Cannons",
+      "version": "5.11.7",
+      "description": "A Minecraft mod for building large cannons with the Create mod.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT and CC BY-NC-SA (see github for details)",
+      "icon": "mod-icons/create-big-cannons.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-big-cannons-1.webp",
+          "title": "Battleship using Big Cannons"
+        },
+        {
+          "src": "wiki-gallery/create-big-cannons-2.webp",
+          "title": "Battleship using Big Cannons"
+        },
+        {
+          "src": "wiki-gallery/create-big-cannons-3.webp",
+          "title": "Tank using Autocannons"
+        },
+        {
+          "src": "wiki-gallery/create-big-cannons-4.webp",
+          "title": "Airship using Big & Auto Cannons"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "equipment",
+        "technology"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-big-cannons",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-big-cannons"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-big-cannons",
+      "fileName": "createbigcannons-5.11.7+mc.1.21.1.jar"
+    },
+    {
+      "id": "createaddition",
+      "slug": "create-crafts-additions",
+      "name": "Create Crafts & Additions",
+      "version": "1.7.2",
+      "description": "Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/create-crafts-additions.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-crafts-additions-1.webp",
+          "title": "Blocks & Items"
+        }
+      ],
+      "categories": [
+        "storage",
+        "technology",
+        "transportation"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/createaddition",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/createaddition",
+      "fileName": "createaddition-1.7.2.jar"
+    },
+    {
+      "id": "createdeco",
+      "slug": "create-deco",
+      "name": "Create Deco",
+      "version": "2.1.3",
+      "description": "Industrial decoration themed around the aesthetics of the Create mod.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/create-deco.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-deco-1.webp",
+          "title": "Industrial Buildings"
+        },
+        {
+          "src": "wiki-gallery/create-deco-2.webp",
+          "title": "Factory Interior"
+        },
+        {
+          "src": "wiki-gallery/create-deco-3.webp",
+          "title": "Underground Industry"
+        },
+        {
+          "src": "wiki-gallery/create-deco-4.webp",
+          "title": "Shipping Containers and Decals"
+        }
+      ],
+      "categories": [
+        "decoration"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-deco",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-deco"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-deco",
+      "fileName": "createdeco-2.1.3.jar"
+    },
+    {
+      "id": "create_submarine",
+      "slug": "create-deep-seas-beta",
+      "name": "Create Deep Seas [BETA]",
+      "version": "3.4.8",
+      "description": "Submarine and boat in Create Aeronautics!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://create-deep-seas.gitbook.io/create-deep-seas-wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/create-deep-seas-beta.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-deep-seas-beta-1.webp",
+          "title": "Copper submarine"
+        },
+        {
+          "src": "wiki-gallery/create-deep-seas-beta-2.webp",
+          "title": "Submarin Iron lung"
+        },
+        {
+          "src": "wiki-gallery/create-deep-seas-beta-3.webp",
+          "title": "Submarin Iron lung destroy by pressure"
+        },
+        {
+          "src": "wiki-gallery/create-deep-seas-beta-4.webp",
+          "title": "Credit for autismtic"
+        }
+      ],
+      "categories": [
+        "game-mechanics",
+        "technology",
+        "worldgen"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-deep-seas",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-deep-seas"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-deep-seas",
+      "fileName": "create_submarine-3.4.8.jar"
+    },
+    {
+      "id": "createcasing",
+      "slug": "create-encased",
+      "name": "Create Encased",
+      "version": "1.10.1-fix1",
+      "description": "Allow to use all casing on shafts/cogwheels/pipes",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/iglee42/CreateCasing/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/create-encased.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-encased-1.webp",
+          "title": "Mod Review"
+        },
+        {
+          "src": "wiki-gallery/create-encased-2.webp",
+          "title": "Presses & Mixers"
+        },
+        {
+          "src": "wiki-gallery/create-encased-3.webp",
+          "title": "Gearboxs"
+        },
+        {
+          "src": "wiki-gallery/create-encased-4.webp",
+          "title": "Wooden Shafts"
+        }
+      ],
+      "categories": [
+        "decoration"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-encased",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-encased"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-encased",
+      "fileName": "Create-Encased-1.21.1-1.10.1-fix1.jar"
+    },
+    {
+      "id": "creategoggles",
+      "slug": "create-goggles",
+      "name": "Create Goggles",
+      "version": "6.1.1",
+      "description": "Adds Goggle Helmets and Armored Backtanks for Create Mod",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/create-goggles.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-goggles-1.webp",
+          "title": "Goggle Stats"
+        }
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-goggles",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-goggles"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-goggles",
+      "fileName": "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar"
+    },
+    {
+      "id": "bellsandwhistles",
+      "slug": "create-bells-whistles",
+      "name": "Create: Bells & Whistles",
+      "version": "0.4.7-1.21.1",
+      "description": "Additions and adornments for the modern Create engineer. Available for both Fabric & Forge!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "GPL-3.0",
+      "icon": "mod-icons/create-bells-whistles.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-bells-whistles-1.webp",
+          "title": "Train Build with Logo"
+        },
+        {
+          "src": "wiki-gallery/create-bells-whistles-2.webp",
+          "title": "All Additions"
+        },
+        {
+          "src": "wiki-gallery/create-bells-whistles-3.webp",
+          "title": "Train built with Create: Bells and Whistles"
+        },
+        {
+          "src": "wiki-gallery/create-bells-whistles-4.webp",
+          "title": "Grab Bar and Bogey Step block Showcase"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/bellsandwhistles",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/bellsandwhistles",
+      "fileName": "bellsandwhistles-0.4.7-1.21.1.jar"
+    },
+    {
+      "id": "copycats",
+      "slug": "create-copycats",
+      "name": "Create: Copycats+",
+      "version": "3.0.11+mc.1.21.1-neoforge",
+      "description": "All the copycats you've ever wanted, combined into a single mod!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/copycats-plus/copycats/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/create-copycats.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-copycats-1.webp",
+          "title": "Inventory - Functional"
+        },
+        {
+          "src": "wiki-gallery/create-copycats-2.webp",
+          "title": "All decorative copycats in v2.2"
+        },
+        {
+          "src": "wiki-gallery/create-copycats-3.webp",
+          "title": "All functional copycats in v2.2"
+        },
+        {
+          "src": "wiki-gallery/create-copycats-4.webp",
+          "title": "Inventory - Decorative"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/copycats",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/copycats"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/copycats",
+      "fileName": "copycats-3.0.11-mc.1.21.1-neoforge.jar"
+    },
+    {
+      "id": "dndecor",
+      "slug": "create-design-n-decor",
+      "name": "Create: Design n' Decor",
+      "version": "2.2b",
+      "description": "a create addon that adds decor blocks to spice up your factory!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT & ARR",
+      "icon": "mod-icons/create-design-n-decor.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-design-n-decor-1.webp",
+          "title": "Mod Logo"
+        },
+        {
+          "src": "wiki-gallery/create-design-n-decor-2.webp",
+          "title": "Blocks"
+        },
+        {
+          "src": "wiki-gallery/create-design-n-decor-3.webp",
+          "title": "Blocks in use!"
+        },
+        {
+          "src": "wiki-gallery/create-design-n-decor-4.webp",
+          "title": "Some More More Blocks!"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "economy",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-design-n-decor",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-design-n-decor"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-design-n-decor",
+      "fileName": "Design-n-Decor-1.21.1-2.2b.jar"
+    },
+    {
+      "id": "createdieselgenerators",
+      "slug": "create-diesel-generators",
+      "name": "Create: Diesel Generators",
+      "version": "1.21.1-1.3.16",
+      "description": "A Create addon that adds compact diesel generators (engines), simple industrial features and crude oil refinery",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/george8188625/Create-Diesel-Generators/wiki/Customization",
+        "from": "modrinth description"
+      },
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/create-diesel-generators.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-diesel-generators-1.webp",
+          "title": "Pumpjack"
+        },
+        {
+          "src": "wiki-gallery/create-diesel-generators-2.webp",
+          "title": "Diesel Engine"
+        },
+        {
+          "src": "wiki-gallery/create-diesel-generators-3.webp",
+          "title": "Fermenting"
+        },
+        {
+          "src": "wiki-gallery/create-diesel-generators-4.webp",
+          "title": "Huge Engines"
+        }
+      ],
+      "categories": [
+        "technology"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-diesel-generators",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-diesel-generators",
+      "fileName": "createdieselgenerators-1.21.1-1.3.16.jar"
+    },
+    {
+      "id": "create_dragons_plus",
+      "slug": "create-dragons-plus",
+      "name": "Create: Dragons Plus",
+      "version": "1.11.9",
+      "description": "Provide convenient features to players and dev utilities for Create addon developers.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "LGPL-3.0-or-later",
+      "icon": "mod-icons/create-dragons-plus.png",
+      "gallery": [],
+      "categories": [
+        "game-mechanics",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-dragons-plus",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-dragons-plus"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-dragons-plus",
+      "fileName": "CreateDragonsPlus-1.11.9.jar"
+    },
+    {
+      "id": "dndesires",
+      "slug": "create-dreams-desires",
+      "name": "Create: Dreams & Desires",
+      "version": "2.3a-BETA",
+      "description": "A mod that adds random stuff & that may try to fit within creates theme!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT & ARR",
+      "icon": "mod-icons/create-dreams-desires.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-dreams-desires-1.webp",
+          "title": "QoL"
+        },
+        {
+          "src": "wiki-gallery/create-dreams-desires-2.webp",
+          "title": "Logo"
+        },
+        {
+          "src": "wiki-gallery/create-dreams-desires-3.webp",
+          "title": "Items"
+        },
+        {
+          "src": "wiki-gallery/create-dreams-desires-4.webp",
+          "title": "Decor"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "equipment",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-dreams-and-desires",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-dreams-and-desires",
+      "fileName": "DnDesires-1.21.1-2.3a-BETA.jar"
+    },
+    {
+      "id": "create_enchantment_industry",
+      "slug": "create-enchantment-industry",
+      "name": "Create: Enchantment Industry",
+      "version": "2.4.2",
+      "description": "Automatic Enchanting, with Create",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "LGPL-3.0-or-later",
+      "icon": "mod-icons/create-enchantment-industry.png",
+      "gallery": [],
+      "categories": [
+        "storage",
+        "technology"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-enchantment-industry",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-enchantment-industry",
+      "fileName": "create-enchantment-industry-2.4.2.jar"
+    },
+    {
+      "id": "escalated",
+      "slug": "create-escalated",
+      "name": "Create: Escalated",
+      "version": "1.3.2",
+      "description": "A mod to add functional, aesthetic, and rotation-powered escalators to Create.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/create-escalated.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-escalated-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/create-escalated-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/create-escalated-3.webp",
+          "title": null
+        }
+      ],
+      "categories": [
+        "decoration",
+        "transportation"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/escalated",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-escalated"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/escalated",
+      "fileName": "escalated-1.3.2-mc.1.21.1.jar"
+    },
+    {
+      "id": "create_things_and_misc",
+      "slug": "create-misc-and-things",
+      "name": "Create: Misc and Things",
+      "version": "4.1.1",
+      "description": "🔧 Add useful and fun things to Create",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": " Creative Commons Attribution-NoDerivatives 4.0 International ",
+      "icon": "mod-icons/create-misc-and-things.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-misc-and-things-1.webp",
+          "title": null
+        }
+      ],
+      "categories": [
+        "decoration",
+        "technology",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-misc-and-things",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-misc-and-things"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-misc-and-things",
+      "fileName": "create_things_and_misc-4.1.1-neoforge-1.21.1.jar"
+    },
+    {
+      "id": "create_structures_arise",
+      "slug": "create-structures-arise",
+      "name": "Create: Structures Arise",
+      "version": "176.49.50",
+      "description": "This Mod Adds 28 New Create Structures To Your World!  Requires The  Create mod",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT License",
+      "icon": "mod-icons/create-structures-arise.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "override",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-structures-arise"
+      },
+      "reason": "License MIT License allows bundling the jar in overrides.",
+      "projectUrl": null,
+      "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar"
+    },
+    {
+      "id": "create_ultimate_factory",
+      "slug": "create-ultimate-factory",
+      "name": "Create: Ultimate Factory",
+      "version": "2.2.4",
+      "description": "An addon for the Create mod developed to increase automation possibilities, adding 30 (reasonably) balanced recipes to the game.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/create-ultimate-factory.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-ultimate-factory-1.webp",
+          "title": "Diamond Automation"
+        },
+        {
+          "src": "wiki-gallery/create-ultimate-factory-2.webp",
+          "title": "Compacting and Mixing recipes"
+        },
+        {
+          "src": "wiki-gallery/create-ultimate-factory-3.webp",
+          "title": "More Compacting and Mixing recipes"
+        },
+        {
+          "src": "wiki-gallery/create-ultimate-factory-4.webp",
+          "title": "Haunting and Splashing recipes"
+        }
+      ],
+      "categories": [
+        "management",
+        "technology",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-ultimate-factory",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-ultimate-factory"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-ultimate-factory",
+      "fileName": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+    },
+    {
+      "id": "create_waterparked",
+      "slug": "create-waterparked",
+      "name": "Create: Waterparked",
+      "version": "0.2.8-beta-hotfix1",
+      "description": "Build real waterparks with fully customizable slides!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/omorisunn/create-waterparked/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "CC BY-NC",
+      "icon": "mod-icons/create-waterparked.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/create-waterparked-1.webp",
+          "title": "Poolcore Room"
+        },
+        {
+          "src": "wiki-gallery/create-waterparked-2.webp",
+          "title": "0.2.0 Beta Release Trailer"
+        },
+        {
+          "src": "wiki-gallery/create-waterparked-3.webp",
+          "title": "Forest Slide"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "transportation",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/create-waterparked",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-waterparked"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/create-waterparked",
+      "fileName": "create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar"
+    },
+    {
+      "id": "createbetterfps",
+      "slug": "createbetterfps",
+      "name": "CreateBetterFps",
+      "version": "1.1.6",
+      "description": "Improve your Create FPS when shaderpack is on, up to 50%",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/createbetterfps.webp",
+      "gallery": [],
+      "categories": [
+        "optimization"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/createbetterfps",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/createbetterfps",
+      "fileName": "createbetterfps-1.21.1-1.1.6.jar"
+    },
+    {
+      "id": "creatingspace",
+      "slug": "creating-space",
+      "name": "Creating Space",
+      "version": "1.7.23",
+      "description": "Creating Space is a mod that allow you to create rocket using contraption and go to other planets.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://creating-space.fandom.com/wiki/Creating_Space_Wiki",
+        "from": "modrinth description"
+      },
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/creating-space.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/creating-space-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/creating-space-2.webp",
+          "title": "Roadmap"
+        }
+      ],
+      "categories": [
+        "technology",
+        "transportation"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/creating-space",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/creating-space",
+      "fileName": "creatingspace-1.21.1-1.7.23.jar"
+    },
+    {
+      "id": "creativecore",
+      "slug": "creativecore",
+      "name": "CreativeCore",
+      "version": "2.13.58",
+      "description": "A core mod",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "LGPL-3.0-only",
+      "icon": "mod-icons/creativecore.png",
+      "gallery": [],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/creativecore",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creativecore"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/creativecore",
+      "fileName": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar"
+    },
+    {
+      "id": "cristellib",
+      "slug": "cristel-lib",
+      "name": "Cristel Lib",
+      "version": "3.1.7",
+      "description": "A Library mod for easy structure config and runtime datapacks.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/Cristelknight999/Cristel-Lib/wiki/2.-Creating-a-structure-config#for-modpack-makers-advanced",
+        "from": "modrinth description"
+      },
+      "authors": [],
+      "license": "CC BY-NC-ND 4.0",
+      "icon": "mod-icons/cristel-lib.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/cristel-lib-1.webp",
+          "title": "Vanilla config"
+        },
+        {
+          "src": "wiki-gallery/cristel-lib-2.webp",
+          "title": "Built-in Vanilla Enable/Disable config"
+        },
+        {
+          "src": "wiki-gallery/cristel-lib-3.webp",
+          "title": "Built-in Vanilla placement config"
+        }
+      ],
+      "categories": [
+        "library",
+        "worldgen"
+      ],
+      "clientSide": "optional",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/cristel-lib",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/cristel-lib",
+      "fileName": "cristellib-neoforge-1.21.1-3.1.7.jar"
+    },
+    {
+      "id": "curios",
+      "slug": "curios-api",
+      "name": "Curios API",
+      "version": "9.6.1+1.21.1",
+      "description": "A flexible and expandable accessory/equipment API for users and developers.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://docs.illusivesoulworks.com/category/curios",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "LGPL-3.0-or-later",
+      "icon": "mod-icons/curios-api.png",
+      "gallery": [],
+      "categories": [
+        "equipment",
+        "library",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/curios",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/curios"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/curios",
+      "fileName": "curios-neoforge-9.6.1-1.21.1.jar"
+    },
+    {
+      "id": "enchdesc",
+      "slug": "enchantment-descriptions",
+      "name": "Enchantment Descriptions",
+      "version": "21.1.11",
+      "description": "Provides a way to get enchantment descriptions from enchanted books.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "LGPL 2.1",
+      "icon": "mod-icons/enchantment-descriptions.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/enchantment-descriptions-1.webp",
+          "title": "JEI Compatability: Descriptions"
+        },
+        {
+          "src": "wiki-gallery/enchantment-descriptions-2.webp",
+          "title": "JEI Compatability: Compatible Items"
+        },
+        {
+          "src": "wiki-gallery/enchantment-descriptions-3.webp",
+          "title": "Tooltip"
+        },
+        {
+          "src": "wiki-gallery/enchantment-descriptions-4.webp",
+          "title": "Tooltip Screenshot"
+        }
+      ],
+      "categories": [
+        "magic",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/enchantment-descriptions",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/enchantment-descriptions",
+      "fileName": "enchdesc-neoforge-1.21.1-21.1.11.jar"
+    },
+    {
+      "id": "entityculling",
+      "slug": "entity-culling",
+      "name": "Entity Culling",
+      "version": "1.12.3",
+      "description": "Using async path-tracing to hide Block-/Entities that are not visible",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "tr7zw Protective License",
+      "icon": "mod-icons/entity-culling.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/entity-culling-1.webp",
+          "title": "Example of F3 stats"
+        }
+      ],
+      "categories": [
+        "optimization"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/entityculling",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/entityculling",
+      "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar"
+    },
+    {
+      "id": "euphoria_patcher",
+      "slug": "euphoria-patches",
+      "name": "Euphoria Patches",
+      "version": "1.11.7-r5.10.1-neoforge",
+      "description": "Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://euphoriapatches.com",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "MPL-2.0",
+      "icon": "mod-icons/euphoria-patches.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/euphoria-patches-1.webp",
+          "title": "End Portal Room"
+        },
+        {
+          "src": "wiki-gallery/euphoria-patches-2.webp",
+          "title": "Crystals and Beams"
+        },
+        {
+          "src": "wiki-gallery/euphoria-patches-3.webp",
+          "title": "Moss Giant"
+        },
+        {
+          "src": "wiki-gallery/euphoria-patches-4.webp",
+          "title": "Colored Lighting Glass"
+        }
+      ],
+      "categories": [
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/euphoria-patches",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/euphoria-patches",
+      "fileName": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar"
+    },
+    {
+      "id": "farmersdelight",
+      "slug": "farmers-delight",
+      "name": "Farmer's Delight",
+      "version": "1.3.4",
+      "description": "A cozy expansion to farming and cooking!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/vectorwing/FarmersDelight/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "MIT License",
+      "icon": "mod-icons/farmers-delight.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/farmers-delight-1.webp",
+          "title": "Basic Crops"
+        },
+        {
+          "src": "wiki-gallery/farmers-delight-2.webp",
+          "title": "Straw, Rope and Compost"
+        },
+        {
+          "src": "wiki-gallery/farmers-delight-3.webp",
+          "title": "Cozy Decorations"
+        },
+        {
+          "src": "wiki-gallery/farmers-delight-4.webp",
+          "title": "Kitchenware"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "equipment",
+        "food"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/farmers-delight",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/farmers-delight",
+      "fileName": "FarmersDelight-1.21.1-1.3.4.jar"
+    },
+    {
+      "id": "farmers_structures",
+      "slug": "farmersstructures",
+      "name": "FarmersStructures",
+      "version": "1.0.6",
+      "description": "New structures for Farmers Delight that teach the player how to use the mechanics of this mod and are just beautiful!",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "All Right Reserved",
+      "icon": "mod-icons/farmersstructures.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "override",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures"
+      },
+      "reason": "License All Right Reserved allows bundling the jar in overrides.",
+      "projectUrl": null,
+      "fileName": "FarmersStructures-1.0.6-1.21.1_neoforge.jar"
+    },
+    {
+      "id": "ferritecore",
+      "slug": "ferritecore",
+      "name": "FerriteCore",
+      "version": "7.0.3",
+      "description": "Memory usage optimizations",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/ferritecore.png",
+      "gallery": [],
+      "categories": [
+        "optimization",
+        "utility"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/ferrite-core",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/ferrite-core",
+      "fileName": "ferritecore-7.0.3-neoforge.jar"
+    },
+    {
+      "id": "footstepstrail",
+      "slug": "footsteps-trail",
+      "name": "Footsteps Trail",
+      "version": "1.5.6",
+      "description": "Leave fading footprints behind you as you explore. Prints sink into sand, snow and mud, or use surface and classic markers. Client-side and fully configurable.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/footsteps-trail.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/footsteps-trail-1.webp",
+          "title": "Thumbnail"
+        },
+        {
+          "src": "wiki-gallery/footsteps-trail-2.webp",
+          "title": "Terrain Footsteps (v1.5+)"
+        },
+        {
+          "src": "wiki-gallery/footsteps-trail-3.webp",
+          "title": "Terrain Footsteps (v1.5+)"
+        },
+        {
+          "src": "wiki-gallery/footsteps-trail-4.webp",
+          "title": "Surface Footsteps style"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "decoration",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/footsteps-trail",
+        "curseforge": null
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/footsteps-trail",
+      "fileName": "footsteps-trail-1.5.6-1.21.1-neoforge.jar"
+    },
+    {
+      "id": "fabric_api",
+      "slug": "forgified-fabric-api",
+      "name": "Forgified Fabric API",
+      "version": "0.116.15+2.3.6+1.21.1",
+      "description": "Fabric API implemented on top of NeoForge",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "Apache-2.0",
+      "icon": "mod-icons/forgified-fabric-api.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "override",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api"
+      },
+      "reason": "License Apache-2.0 allows bundling the jar in overrides.",
+      "projectUrl": null,
+      "fileName": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
+    },
+    {
+      "id": "framework",
+      "slug": "framework",
+      "name": "Framework",
+      "version": "0.13.11",
+      "description": "A common library powering all of MrCrayfish's Mods",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "LGPLv2.1",
+      "icon": "mod-icons/framework.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "override",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/framework"
+      },
+      "reason": "License LGPLv2.1 allows bundling the jar in overrides.",
+      "projectUrl": null,
+      "fileName": "framework-neoforge-1.21.1-0.13.11.jar"
+    },
+    {
+      "id": "fzzy_config",
+      "slug": "fzzy-config",
+      "name": "Fzzy Config",
+      "version": "0.7.7+fix1+1.21+neoforge",
+      "description": "Config API with automatic GUIs, powerful validation options, server-client sync, and more!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/fzzyhmstrs/fconfig/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "TDL-M (https://github.com/fzzyhmstrs/Timefall-Development-Licence-Modified)",
+      "icon": "mod-icons/fzzy-config.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/fzzy-config-1.webp",
+          "title": "Config Command"
+        },
+        {
+          "src": "wiki-gallery/fzzy-config-2.webp",
+          "title": "Config List Screen"
+        },
+        {
+          "src": "wiki-gallery/fzzy-config-3.webp",
+          "title": "Config Screen"
+        },
+        {
+          "src": "wiki-gallery/fzzy-config-4.webp",
+          "title": "Change Manager"
+        }
+      ],
+      "categories": [
+        "game-mechanics",
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/fzzy-config",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fzzy-config"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/fzzy-config",
+      "fileName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
+    },
+    {
+      "id": "geckolib",
+      "slug": "geckolib",
+      "name": "Geckolib",
+      "version": "4.9.6",
+      "description": "A 3D animation library for entities, blocks, items, armor, and more!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/bernie-g/geckolib/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/geckolib.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/geckolib-1.webp",
+          "title": "GeckoLib"
+        }
+      ],
+      "categories": [
+        "game-mechanics",
+        "library",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/geckolib",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geckolib"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/geckolib",
+      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar"
+    },
+    {
+      "id": "guitween",
+      "slug": "gui-tween",
+      "name": "GUI Tween",
+      "version": "3.4.5",
+      "description": "Added some GUI animation effects.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/gui-tween.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/gui-tween-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/gui-tween-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/gui-tween-3.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/gui-tween-4.webp",
+          "title": null
+        }
+      ],
+      "categories": [
+        "decoration",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/gui-tween",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/gui-tween"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/gui-tween",
+      "fileName": "guitween-3.4.5-1.21.1+neoforge.jar"
+    },
+    {
+      "id": "handcrafted",
+      "slug": "handcrafted",
+      "name": "Handcrafted",
+      "version": "4.0.3",
+      "description": "Make your house a home!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "Terrarium Licence",
+      "icon": "mod-icons/handcrafted.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/handcrafted-1.webp",
+          "title": "Cherry Bedroom"
+        },
+        {
+          "src": "wiki-gallery/handcrafted-2.webp",
+          "title": "Cozy Home!"
+        },
+        {
+          "src": "wiki-gallery/handcrafted-3.webp",
+          "title": "Bedroom"
+        },
+        {
+          "src": "wiki-gallery/handcrafted-4.webp",
+          "title": "Kitchen"
+        }
+      ],
+      "categories": [
+        "decoration",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/handcrafted",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/handcrafted"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/handcrafted",
+      "fileName": "handcrafted-neoforge-1.21.1-4.0.3.jar"
+    },
+    {
       "id": "voicechat",
       "slug": "simple-voice-chat",
       "name": "Simple Voice Chat",
@@ -50,6 +2141,57 @@
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/simple-voice-chat",
       "fileName": "voicechat-neoforge-1.21.1-2.6.22.jar"
+    },
+    {
+      "id": "vanillabackport",
+      "slug": "vanilla-backport",
+      "name": "Vanilla Backport",
+      "version": "1.2.2",
+      "description": "Backports modern minecraft features to previous versions, trying to keep it as accurate as vanilla Minecraft",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/ItsBlackGear/VanillaBackport/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "https://github.com/ItsBlackGear/VanillaBackport/blob/1.20.1/LICENSE.txt",
+      "icon": "mod-icons/vanilla-backport.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/vanilla-backport-1.webp",
+          "title": "Copper Age"
+        },
+        {
+          "src": "wiki-gallery/vanilla-backport-2.webp",
+          "title": "Wilderness Bound"
+        },
+        {
+          "src": "wiki-gallery/vanilla-backport-3.webp",
+          "title": "Chaos Cubed"
+        },
+        {
+          "src": "wiki-gallery/vanilla-backport-4.webp",
+          "title": "Mounts of Mayhem"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "mobs",
+        "worldgen"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/vanillabackport",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/vanillabackport"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/vanillabackport",
+      "fileName": "VanillaBackport-neoforge-1.21.1-1.2.2.jar"
     },
     {
       "id": "veil",
@@ -142,6 +2284,41 @@
       "fileName": "waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar"
     },
     {
+      "id": "watermedia",
+      "slug": "watermedia-multimedia-api",
+      "name": "WATERMeDIA: Multimedia API",
+      "version": "2.1.37",
+      "description": "Multimedia Library with a well designed API. Play Video, Audio and Images, fast HW decoding, Vulkan and OpenGL rendering.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/WaterMediaTeam/watermedia/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [
+        "SrRapero720",
+        "Goedix"
+      ],
+      "license": "PolyForm Strict License 1.0.0",
+      "icon": "mod-icons/watermedia-multimedia-api.png",
+      "gallery": [],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/watermedia",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/watermedia"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/watermedia",
+      "fileName": "watermedia-2.1.37.jar"
+    },
+    {
       "id": "watermedia_youtube_plugin",
       "slug": "watermedia-platform-extension",
       "name": "WATERMeDIA: Platform Extension",
@@ -172,6 +2349,233 @@
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/watermedia-platform-extension",
       "fileName": "watermedia_youtube_plugin-2.1.2.jar"
+    },
+    {
+      "id": "watervision",
+      "slug": "watervision-videoplayer",
+      "name": "WATERViSION: VideoPlayer",
+      "version": "0.1.0-alpha",
+      "description": "Record, Watch and Broadcast multimedia in the game using commands",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "PolyForm Strict License 1.0.0",
+      "icon": "mod-icons/watervision-videoplayer.png",
+      "gallery": [],
+      "categories": [
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/watervision",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/watervision"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/watervision",
+      "fileName": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar"
+    },
+    {
+      "id": "waystones",
+      "slug": "waystones",
+      "name": "Waystones",
+      "version": "21.1.48",
+      "description": "Teleport from waystone to waystone or craft magical scrolls to warp.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://mods.twelveiterations.com/minecraft/waystones",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/waystones.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/waystones-1.webp",
+          "title": "Waystone Menu"
+        },
+        {
+          "src": "wiki-gallery/waystones-2.webp",
+          "title": "Inventory Button"
+        },
+        {
+          "src": "wiki-gallery/waystones-3.webp",
+          "title": "Waystone on a Mountaintop"
+        }
+      ],
+      "categories": [
+        "adventure",
+        "magic",
+        "transportation"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/waystones",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waystones"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/waystones",
+      "fileName": "waystones-neoforge-1.21.1-21.1.48.jar"
+    },
+    {
+      "id": "xaerominimap",
+      "slug": "xaeros-minimap",
+      "name": "Xaero's Minimap",
+      "version": "26.6.0",
+      "description": "Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/xaeros-minimap.webp",
+      "gallery": [],
+      "categories": [
+        "adventure",
+        "transportation",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/xaeros-minimap",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/xaeros-minimap",
+      "fileName": "xaerominimap-neoforge-1.21.1-26.6.0.jar"
+    },
+    {
+      "id": "yet_another_config_lib_v3",
+      "slug": "yetanotherconfiglib-yacl",
+      "name": "YetAnotherConfigLib (YACL)",
+      "version": "3.8.2+1.21.1-neoforge",
+      "description": "A builder-based configuration library for Minecraft!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://docs.isxander.dev/yet-another-config-lib",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": "LGPL-3.0-or-later",
+      "icon": "mod-icons/yetanotherconfiglib-yacl.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/yetanotherconfiglib-yacl-1.webp",
+          "title": "Preview"
+        }
+      ],
+      "categories": [
+        "library",
+        "management",
+        "utility"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/yacl",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/yacl"
+      },
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/yacl",
+      "fileName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
+    },
+    {
+      "id": "biomesoplenty",
+      "slug": "biomes-o-plenty",
+      "name": "Biomes O' Plenty",
+      "version": "21.1.0.14",
+      "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/biomes-o-plenty.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": false,
+      "packAction": "manual",
+      "manual": true,
+      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty"
+      },
+      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
+      "projectUrl": null,
+      "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
+    },
+    {
+      "id": "coolrain",
+      "slug": "cool-rain",
+      "name": "Cool Rain",
+      "version": "1.1.0",
+      "description": "Creates ambient sounds for certain blocks during rain",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "ARR",
+      "icon": "mod-icons/cool-rain.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": false,
+      "packAction": "manual",
+      "manual": true,
+      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/cool-rain",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cool-rain"
+      },
+      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
+      "projectUrl": null,
+      "fileName": "coolrain-1.1.0-1.21.1-neoforge.jar"
+    },
+    {
+      "id": "glitchcore",
+      "slug": "glitchcore",
+      "name": "GlitchCore",
+      "version": "2.1.0.2",
+      "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+      "descriptionSource": "jar",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/glitchcore.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": false,
+      "packAction": "manual",
+      "manual": true,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": null
+      },
+      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
+      "projectUrl": null,
+      "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
     }
   ]
 }

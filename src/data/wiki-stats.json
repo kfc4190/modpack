@@ -1,20 +1,23 @@
 {
-  "entries": 6,
-  "items": 1,
-  "blocks": 5,
-  "mobs": 0,
-  "withIcon": 6,
-  "placeholders": 0,
-  "recipes": 6,
-  "entriesWithRecipe": 6,
-  "withExternalPage": 0,
+  "entries": 12418,
+  "items": 971,
+  "blocks": 11430,
+  "mobs": 17,
+  "withIcon": 12152,
+  "placeholders": 266,
+  "recipes": 3865,
+  "entriesWithRecipe": 3366,
+  "withExternalPage": 173,
   "iconsFixed": 0,
   "iconsDropped": 0,
-  "iconsKept": 0,
+  "iconsKept": 6,
   "mobsRender": 0,
   "mobsWikiImage": 0,
-  "mobsEgg": 0,
-  "mobsNoImage": 0,
-  "externalBySource": {},
-  "generatedAt": "2026-12-11T20:06:19.318Z"
+  "mobsEgg": 9,
+  "mobsNoImage": 8,
+  "externalBySource": {
+    "Farmer's Delight Wiki": 107,
+    "Biomes O' Plenty Wiki": 66
+  },
+  "generatedAt": "2026-12-11T20:15:39.382Z"
 }
