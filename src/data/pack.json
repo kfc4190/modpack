@@ -15,7 +15,7 @@
   "showDnsWarning": false,
   "contentName": null,
   "contentSource": null,
-  "version": "3.4.3",
+  "version": "3.4.4",
   "minecraft": "1.21.1",
   "loader": "NeoForge",
   "loaderId": "neoforge",
@@ -24,14 +24,14 @@
   "serverAddress": "baka.dat.gg:17094",
   "voicePort": 17096,
   "voiceMod": "Simple Voice Chat",
-  "updatedAt": "2026-12-11T20:58:05.800Z",
+  "updatedAt": "2026-12-11T21:09:30.946Z",
   "updatedLabel": "11 December 2026",
   "downloadUrl": "https://github.com/KFC4190/modpack/releases/latest/download/Modpack.mrpack",
   "packLinks": {
     "curseforge": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
     "modrinth": "https://modrinth.com/modpack/cave-horror-project-modpack"
   },
-  "mrpackSha1": "225a20627c77f251906deac0a67263fd3b65e9d0",
+  "mrpackSha1": "1813eac9cd132a81e3759aac055c4e8a0b667c62",
   "modCountInPack": 96,
   "manualCount": 7,
   "theme": "chill"
