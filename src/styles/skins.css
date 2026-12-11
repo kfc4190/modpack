@@ -20,23 +20,23 @@
 }
 
 [data-skin="chill"] {
-  --bg: #f6f0e4;
-  --text: #1c2b22;
-  --muted: #3e5346;
-  --link: #145c38;
-  --card: #fffbf4;
-  --button-bg: #1f6a45;
+  --bg: #f3f0fb;
+  --text: #272c44;
+  --muted: #54597a;
+  --link: #1b6b73;
+  --card: #fdfcff;
+  --button-bg: #2a7c84;
   --button-text: #ffffff;
-  --header-bg: #6a432c;
-  --header-text: #fff8ee;
-  --banner-bg: #1f6a45;
+  --header-bg: #4d4b86;
+  --header-text: #fffaf5;
+  --banner-bg: #2a7c84;
   --banner-text: #ffffff;
-  --accent: #c4784a;
-  --line: #e4d3bc;
-  --radius: 16px;
+  --accent: #e8a07f;
+  --line: #ded9f0;
+  --radius: 20px;
   --font-body: "Nunito", "Segoe UI", sans-serif;
   --font-display: "Fraunces", Georgia, serif;
-  --shadow: 0 10px 30px rgba(80, 50, 20, 0.08);
+  --shadow: 0 12px 34px rgba(77, 75, 134, 0.10);
 }
 
 [data-skin="horror"] {
@@ -158,15 +158,6 @@
 [data-skin="classic"] .sign {
   box-shadow: inset -3px -3px 0 #1c1c1c, inset 3px 3px 0 #ffffff, 4px 4px 0 #2a2a2a;
 }
-
-[data-skin="chill"] body {
-  background-image:
-    radial-gradient(circle at 12% 20%, rgba(90, 140, 80, 0.16), transparent 28%),
-    radial-gradient(circle at 80% 0%, rgba(196, 120, 74, 0.12), transparent 26%),
-    linear-gradient(#f6f0e4, #f6f0e4);
-}
-
-
 
 [data-skin="magic"] body {
   background-image:

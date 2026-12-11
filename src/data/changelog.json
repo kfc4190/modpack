@@ -350,6 +350,18 @@
       "site": true,
       "version": null,
       "date": "2026-12-11",
+      "title": "Nouveau thème « chill » et actualisation du pack",
+      "notes": [
+        "Le site passe en thème « chill » : couleurs pastel (turquoise, lavande, pêche), cartes arrondies, animations lentes et douces, sans effets d'horreur. Le thème est fixé à « chill » et ne repasse plus en horreur tout seul.",
+        "La page d'accueil, le wiki, la page du modpack, le changelog et la liste des mods adoptent ce thème. Le nom Modpack, l'adresse baka.dat.gg:17094 et toutes les fonctions restent identiques.",
+        "Les « Sons calmes » (ambiance douce générée dans le navigateur, désactivée par défaut) sont disponibles en bas de page.",
+        "Les mods, versions et configurations ont été relus depuis le serveur en lecture seule ; une nouvelle version du pack apparaît ci-dessous si quelque chose avait changé."
+      ]
+    },
+    {
+      "site": true,
+      "version": null,
+      "date": "2026-12-11",
       "title": "Nouveau : tout télécharger en un clic",
       "notes": [
         "Page « Download Modpack » : un bouton « Télécharger le .mrpack » donne le pack complet de la dernière version.",
