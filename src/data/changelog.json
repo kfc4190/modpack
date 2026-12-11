@@ -1,6 +1,155 @@
 {
   "entries": [
     {
+      "version": "3.4.0",
+      "date": "2026-12-11",
+      "added": [
+        {
+          "id": "twilightforest",
+          "name": "The Twilight Forest",
+          "version": "4.8.3345",
+          "slug": "the-twilight-forest"
+        }
+      ],
+      "removed": [
+        {
+          "id": "euphoria_patcher",
+          "name": "Euphoria Patches",
+          "version": "1.11.7-r5.10.1-neoforge",
+          "slug": "euphoria-patches"
+        },
+        {
+          "id": "guitween",
+          "name": "GUI Tween",
+          "version": "3.4.5",
+          "slug": "gui-tween"
+        },
+        {
+          "id": "presencefootsteps",
+          "name": "Presence Footsteps (NeoForge)",
+          "version": "1.21.1-1.12.0-beta.1",
+          "slug": "presence-footsteps-neoforge"
+        },
+        {
+          "id": "punchy",
+          "name": "Punchy!",
+          "version": "3.2c",
+          "slug": "punchy"
+        },
+        {
+          "id": "punchy_moves",
+          "name": "Punchy! Moves",
+          "version": "1.1",
+          "slug": "punchy-moves"
+        },
+        {
+          "id": "sodium",
+          "name": "Sodium",
+          "version": "0.8.14+mc1.21.1",
+          "slug": "sodium"
+        },
+        {
+          "id": "sodium_dynamic_lights",
+          "name": "Sodium Dynamic Lights",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-dynamic-lights"
+        },
+        {
+          "id": "sodium_extra",
+          "name": "Sodium Extra",
+          "version": "0.9.6+mc1.21.1",
+          "slug": "sodium-extra"
+        },
+        {
+          "id": "sodium_extras",
+          "name": "Sodium Extras",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-extras"
+        },
+        {
+          "id": "sodium_leaf_culling",
+          "name": "Sodium Leaf Culling",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-leaf-culling"
+        },
+        {
+          "id": "sodium_options_api",
+          "name": "Sodium Options API",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-options-api"
+        },
+        {
+          "id": "waterframes",
+          "name": "WATERFrAMES: Multimedia Displays",
+          "version": "2.1.23",
+          "slug": "waterframes-multimedia-displays"
+        },
+        {
+          "id": "watermedia",
+          "name": "WATERMeDIA: Multimedia API",
+          "version": "2.1.37",
+          "slug": "watermedia-multimedia-api"
+        },
+        {
+          "id": "watermedia_youtube_plugin",
+          "name": "WATERMeDIA: Platform Extension",
+          "version": "2.1.2",
+          "slug": "watermedia-platform-extension"
+        },
+        {
+          "id": "watervision",
+          "name": "WATERViSION: VideoPlayer",
+          "version": "0.1.0-alpha",
+          "slug": "watervision-videoplayer"
+        }
+      ],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Biomes O' Plenty",
+          "version": "21.1.0.14",
+          "authors": [],
+          "slug": "biomes-o-plenty"
+        },
+        {
+          "name": "GlitchCore",
+          "version": "2.1.0.2",
+          "authors": [],
+          "slug": "glitchcore"
+        },
+        {
+          "name": "Migzu's HandyPhone",
+          "version": "1.7.0+1.21.1",
+          "authors": [],
+          "slug": "migzus-handyphone"
+        },
+        {
+          "name": "Sift's Delight",
+          "version": "0.0.2.2",
+          "authors": [],
+          "slug": "sifts-delight"
+        },
+        {
+          "name": "Sophisticated Backpacks",
+          "version": "3.26.27",
+          "authors": [],
+          "slug": "sophisticated-backpacks"
+        },
+        {
+          "name": "Sophisticated Core",
+          "version": "1.5.49",
+          "authors": [],
+          "slug": "sophisticated-core"
+        },
+        {
+          "name": "Sophisticated Storage",
+          "version": "1.6.28",
+          "authors": [],
+          "slug": "sophisticated-storage"
+        }
+      ]
+    },
+    {
       "version": "3.3.0",
       "date": "2026-12-11",
       "added": [

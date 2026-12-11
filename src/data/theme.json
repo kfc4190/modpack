@@ -1,7 +1,7 @@
 {
-  "applied": "horror",
+  "applied": "chill",
   "needsConfirmation": false,
-  "selection": "auto",
+  "selection": "config",
   "availableSkins": [
     "classic",
     "cosmic",
@@ -16,24 +16,24 @@
     "dominant": "horror",
     "runnerUp": "chill",
     "ambiguous": false,
-    "reason": "horror leads with 76.4% of the score.",
+    "reason": "horror leads with 76.3% of the score.",
     "scores": {
-      "chill": 35,
-      "tech": 23.2,
-      "pvp": 12.9,
-      "adventure": 12,
-      "magic": 10,
-      "horror": 305.6,
-      "christmas": 1.2,
+      "chill": 32.8,
+      "tech": 23.4,
+      "pvp": 13.6,
+      "adventure": 13,
+      "magic": 10.8,
+      "horror": 305.1,
+      "christmas": 1.3,
       "cosmic": 0
     },
     "sharePercent": {
-      "horror": 76.4,
-      "chill": 8.8,
+      "horror": 76.3,
+      "chill": 8.2,
       "tech": 5.8,
-      "pvp": 3.2,
-      "adventure": 3,
-      "magic": 2.5,
+      "pvp": 3.4,
+      "adventure": 3.2,
+      "magic": 2.7,
       "christmas": 0.3,
       "cosmic": 0
     },
@@ -41,13 +41,13 @@
       "used": true,
       "reason": "Mod scores were ambiguous (chill vs tech); the declared identity decided it. Source: modrinth (https://modrinth.com/modpack/cave-horror-project-modpack).",
       "modOnlySharePercent": {
-        "chill": 35,
-        "tech": 23.2,
-        "pvp": 12.9,
-        "adventure": 12,
-        "magic": 10,
-        "horror": 5.6,
-        "christmas": 1.2,
+        "chill": 32.8,
+        "tech": 23.4,
+        "pvp": 13.6,
+        "adventure": 13,
+        "magic": 10.8,
+        "horror": 5.1,
+        "christmas": 1.3,
         "cosmic": 0
       },
       "identitySharePercent": {
@@ -82,6 +82,6 @@
     "host": "baka.dat.gg",
     "resolves": true,
     "warningShown": false,
-    "checkedAt": "2026-12-11T20:20:23.270Z"
+    "checkedAt": "2026-12-11T20:36:36.156Z"
   }
 }

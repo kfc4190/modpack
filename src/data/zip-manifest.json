@@ -1,16 +1,16 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.3.0",
-  "zipName": "Modpack-mods-3.3.0.zip",
+  "packVersion": "3.4.0",
+  "zipName": "Modpack-mods-3.4.0.zip",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "total": 118,
-  "included": 102,
+  "total": 103,
+  "included": 87,
   "serverOnly": 0,
   "notOnModrinth": 16,
   "excluded": 0,
-  "totalBytes": 521792732,
+  "totalBytes": 460565592,
   "files": [
     {
       "name": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -333,14 +333,6 @@
       "size": 512624
     },
     {
-      "name": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
-      "modName": "Euphoria Patches",
-      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
-      "sha1": "3fba01a41d084248dd77c7f38a01804000b389b1",
-      "sha512": "1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208",
-      "size": 4077885
-    },
-    {
       "name": "FarmersDelight-1.21.1-1.3.4.jar",
       "modName": "Farmer's Delight",
       "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
@@ -379,14 +371,6 @@
       "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
       "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
       "size": 639024
-    },
-    {
-      "name": "guitween-3.4.5-1.21.1+neoforge.jar",
-      "modName": "GUI Tween",
-      "url": "https://cdn.modrinth.com/data/6aRXFBGk/versions/odzGb2aK/guitween-3.4.5-1.21.1%2Bneoforge.jar",
-      "sha1": "8a025120458b7b5aad9926c8a93f45f952031feb",
-      "sha512": "dd1a373962dcb55ac8148951d9e156e25f0ef7451dc4b9c3ccb7eae6076b12319cf85615de4da66b628e891873d3e94b0d1257278e5c399474617e60c408cbbe",
-      "size": 173384
     },
     {
       "name": "handcrafted-neoforge-1.21.1-4.0.3.jar",
@@ -541,36 +525,12 @@
       "size": 174972
     },
     {
-      "name": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
-      "modName": "Presence Footsteps (NeoForge)",
-      "url": "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
-      "sha1": "71bd6de2b01441d92be1e109879b76b7750bd787",
-      "sha512": "a3726621e16dc4724ac62e60c329490025df54c5f545ae26fb867b5ac5daa19cba7620d06fcbb451528b1d9368481f8e410545cd4730f73b7a2f6f21b1b589bf",
-      "size": 7096988
-    },
-    {
       "name": "prickle-neoforge-1.21.1-21.1.11.jar",
       "modName": "Prickle",
       "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
       "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
       "sha512": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5",
       "size": 84812
-    },
-    {
-      "name": "punchy-3.2c-neoforge-1.21.1.jar",
-      "modName": "Punchy!",
-      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar",
-      "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
-      "sha512": "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e",
-      "size": 4196618
-    },
-    {
-      "name": "punchy-moves-1.1-neoforge-1.21.1.jar",
-      "modName": "Punchy! Moves",
-      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar",
-      "sha1": "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00",
-      "sha512": "07b9a5856b5b02ef6b6516125d4add6c95ef13e715939ce155c500761d40569abf0b83062ec191a8481dd7bd9e77fbed4d76fe30e6692a5762c603a63ae2140a",
-      "size": 1283500
     },
     {
       "name": "railways-0.2.1+neoforge-mc1.21.1.jar",
@@ -619,54 +579,6 @@
       "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
       "sha512": "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3",
       "size": 1356389
-    },
-    {
-      "name": "sodium_dynamic_lights-2.0.0-1.21.1-neoforge.jar",
-      "modName": "Sodium Dynamic Lights",
-      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/k3rOTzbL/sodium_dynamic_lights-2.0.0%2B1.21.1-neoforge.jar",
-      "sha1": "d793984cdb897fca50fe8e63457ab95d32bacb44",
-      "sha512": "d4930c57927d3ee4361cf2004cfd986900829dc822667d37e4b22238301b2a7fe351498b8ea53dbd205e49c7314ba97ab8d677d729b37a5d70b9d566f2d23f40",
-      "size": 510293
-    },
-    {
-      "name": "sodium_extras-2.0.0-1.21.1-neoforge.jar",
-      "modName": "Sodium Extras",
-      "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/RQGEM3tb/sodium_extras-2.0.0%2B1.21.1-neoforge.jar",
-      "sha1": "fc4e6789cf46d5e4865c107e02bd0a54a08ef1fb",
-      "sha512": "950bfef4a37a64372fb2e732ea152b15bb72bba51e8b63e780b1f684df6336613ab7f59d86d4db249390d0ff1a0cc4fb1d42be70ebeea97ab5e48e4fe4536d98",
-      "size": 259674
-    },
-    {
-      "name": "sodium_leaf_culling-2.0.0-1.21.1-neoforge.jar",
-      "modName": "Sodium Leaf Culling",
-      "url": "https://cdn.modrinth.com/data/M25bkObt/versions/R0HN4YsJ/sodium_leaf_culling-2.0.0%2B1.21.1-neoforge.jar",
-      "sha1": "d9b919eee2a2546ee01b56636942abd4d70a6897",
-      "sha512": "125f632af4590ba924ec5759168c781384b1689d46e22cffcbb57494ffa84711df2785c9b51c38840ae39593d956220b734404bb376afd24be261ae0da301f42",
-      "size": 230343
-    },
-    {
-      "name": "sodium_options_api-2.0.0-1.21.1-neoforge.jar",
-      "modName": "Sodium Options API",
-      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/EAPDyOJZ/sodium_options_api-2.0.0%2B1.21.1-neoforge.jar",
-      "sha1": "d5dd256b2dad4860366a9712a31c9531c3f1ebab",
-      "sha512": "0000f7b7bd5d27cfa8ea36929fc60aeb570e80c271a2d485f1bcfd5624197f42b65a25962fda52e59d30d0dd0273caecbd053b9ee3fc63193bc70279743d7fe9",
-      "size": 404846
-    },
-    {
-      "name": "sodium-extra-neoforge-0.9.6-mc1.21.1.jar",
-      "modName": "Sodium Extra",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/LXeZRwFL/sodium-extra-neoforge-0.9.6%2Bmc1.21.1.jar",
-      "sha1": "9bbdea6e38ca5a14cd23ee45ea01465fa200659d",
-      "sha512": "26eeac1ca59a5bf7a4de6d592e66fbfa9993488a17a7e973bc3d0cb5871b3f84aa2d4d9d6abbc2f950fbff026e90300c2e703763d5f599c419180abd66cd2fec",
-      "size": 483383
-    },
-    {
-      "name": "sodium-neoforge-0.8.14-mc1.21.1.jar",
-      "modName": "Sodium",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/EC6PqiQw/sodium-neoforge-0.8.14%2Bmc1.21.1.jar",
-      "sha1": "5d6abdfe878164349caf0d5686c5e26da61fd22a",
-      "sha512": "209e11980c8146f32cbda826baf74c441c39ec192fad56b7d435e0eda97aacede688bf980ad274d950e75d065cfbfd8f7ad7b919a61929fb8505ff21f2f1d948",
-      "size": 1298422
     },
     {
       "name": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
@@ -771,38 +683,6 @@
       "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
       "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
       "size": 4918442
-    },
-    {
-      "name": "waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
-      "modName": "WATERFrAMES: Multimedia Displays",
-      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/ygogZrIE/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
-      "sha1": "855fad475a0a0be7a8ac20d70f2adc2d91ce0d0b",
-      "sha512": "cd924d55d23dcd8e5ff221a4f3bcc929018e9571f672dc390d000c977e3fba33ede885795d599a80f5ea5faac51258e34904487c2323d1281a6efb2ba54b0702",
-      "size": 256825
-    },
-    {
-      "name": "watermedia_youtube_plugin-2.1.2.jar",
-      "modName": "WATERMeDIA: Platform Extension",
-      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar",
-      "sha1": "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5",
-      "sha512": "9dd01e3768a10358d5262cd279227a622a7caf5fef67a66ba95d71b336403421cfd8c804b09c4bd0cc8fbac707ce1a403c69c8f46c62ae42534e801a2e235b86",
-      "size": 3830072
-    },
-    {
-      "name": "watermedia-2.1.37.jar",
-      "modName": "WATERMeDIA: Multimedia API",
-      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar",
-      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
-      "sha512": "d2bdadbb352c415e04aecf130759949f1081f8f410a4019b3b885a4e05a6ce9f6144dfb7c707685dad0f9b26c04e4a26dff5c3897d057b96cf4cec1384a148bb",
-      "size": 37046674
-    },
-    {
-      "name": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "modName": "WATERViSION: VideoPlayer",
-      "url": "https://cdn.modrinth.com/data/dGGbEGoV/versions/fYHfGRbK/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
-      "sha512": "747551417e2dcf82671062dda8028b340d4b4ca9ee02de081679e51a1966b996d50ba10a52232ed4e1c4db7d011a2268fbdae14633a485794df529b4c5460be3",
-      "size": 78233
     },
     {
       "name": "waystones-neoforge-1.21.1-21.1.48.jar",

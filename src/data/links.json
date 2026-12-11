@@ -4580,6 +4580,18 @@
       ],
       "checkedAt": "2026-12-11T20:20:23.270Z",
       "v": 3
+    },
+    "9cfd4154928433e2f1f6cfc3deb48c284debb580": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A realm basked in mystery and eerie twilight, you will overpower terrifying creatures and secure the adventure of a lifetime; in the Twilight Forest.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/14/212/256/256/635589178760357568.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:36:36.156Z",
+      "v": 3
     }
   }
 }
