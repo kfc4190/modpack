@@ -41,7 +41,7 @@ export class DatHostClient {
     const url = `${this.base}/game-servers/${encodeURIComponent(this.serverId)}/files/${encodeSegments(path)}`;
     const response = await this.fetchImpl(url, { method: "GET", headers: { authorization: this.auth, accept: "*/*" } });
     if (!response.ok) {
-      throw new Error(`DatHost download failed (${response.status}) for [path]`);
+      throw new Error(`DatHost download failed (${response.status}) for ${path.split("/").pop()}`);
     }
     return Buffer.from(await response.arrayBuffer());
   }

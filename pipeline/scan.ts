@@ -214,7 +214,37 @@ export type ReadOnlyFiles = {
   download(path: string): Promise<Buffer>;
 };
 
+/** A file listed a moment ago was removed or renamed before it could be read (the owner is editing mods/). */
+export function isVanishedFile(error: unknown): boolean {
+  return error instanceof Error && /\((404|410)\)|ENOENT|No such file|not found/i.test(error.message);
+}
+
+/**
+ * Scans the server read-only. When a mod disappears between the listing and its download (a 404),
+ * the whole scan starts again from a fresh listing instead of failing the run; the new listing no
+ * longer contains the removed file, so the pack always matches what is on the server now.
+ */
 export async function scanRemote(
+  files: ReadOnlyFiles,
+  modrinth: ModrinthClient,
+  options: { includeEvidence?: boolean; attempts?: number; waitMs?: number } = {},
+): Promise<ScanResult> {
+  const attempts = options.attempts ?? 4;
+  let last: unknown;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    try {
+      return await scanRemoteOnce(files, modrinth, options);
+    } catch (error) {
+      last = error;
+      if (!isVanishedFile(error) || attempt === attempts) throw error;
+      console.warn(`A file changed on the server during the scan (attempt ${attempt}/${attempts}); listing again.`);
+      await new Promise((resolve) => setTimeout(resolve, options.waitMs ?? 6000 * attempt));
+    }
+  }
+  throw last;
+}
+
+async function scanRemoteOnce(
   files: ReadOnlyFiles,
   modrinth: ModrinthClient,
   options: { includeEvidence?: boolean } = {},

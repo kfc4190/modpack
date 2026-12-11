@@ -350,12 +350,13 @@
       "site": true,
       "version": null,
       "date": "2026-12-11",
-      "title": "Nouveau thème « chill » et actualisation du pack",
+      "title": "Nouveau thème « chill » : décor, musique douce et actualisation du pack",
       "notes": [
-        "Le site passe en thème « chill » : couleurs pastel (turquoise, lavande, pêche), cartes arrondies, animations lentes et douces, sans effets d'horreur. Le thème est fixé à « chill » et ne repasse plus en horreur tout seul.",
-        "La page d'accueil, le wiki, la page du modpack, le changelog et la liste des mods adoptent ce thème. Le nom Modpack, l'adresse baka.dat.gg:17094 et toutes les fonctions restent identiques.",
-        "Les « Sons calmes » (ambiance douce générée dans le navigateur, désactivée par défaut) sont disponibles en bas de page.",
-        "Les mods, versions et configurations ont été relus depuis le serveur en lecture seule ; une nouvelle version du pack apparaît ci-dessous si quelque chose avait changé."
+        "Le site passe en thème « chill » : couleurs pastel au crépuscule, cartes arrondies, animations lentes et douces, sans effets d'horreur. Le thème est fixé à « chill » et ne repasse plus en horreur tout seul.",
+        "Nouveau décor en pixel art fait maison : ciel de crépuscule, nuages qui dérivent, collines en parallaxe, cabane aux fenêtres allumées, lucioles et feuilles qui tombent. Les animations s'arrêtent si ton système demande moins de mouvement.",
+        "Musique lo-fi douce en boucle (volume 20 %), créée pour le site. Elle démarre toute seule si le navigateur l'autorise, sinon au premier clic ou toucher. Un bouton « Musique » en bas à droite la coupe ou la relance, et ton choix est retenu sur toutes les pages.",
+        "Le nom Modpack, l'adresse baka.dat.gg:17094, le wiki, la liste des mods et le téléchargement restent identiques.",
+        "Les mods, versions et configurations sont relus depuis le serveur (lecture seule). Si un mod est retiré du serveur pendant la lecture, la mise à jour recommence maintenant avec une liste fraîche au lieu d'échouer."
       ]
     },
     {

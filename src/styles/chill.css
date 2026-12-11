@@ -1,23 +1,82 @@
 /* Chill skin: soft dusk pastels (teal, lavender, peach), rounded cards, slow gentle motion, relaxed type.
    Only for data-skin="chill". No textures, no dark vignettes, no horror effects. */
 [data-skin="chill"] body {
-  background:
-    radial-gradient(900px 520px at 8% -4%, #cfe9ea88, transparent 70%),
-    radial-gradient(800px 520px at 100% 8%, #e4d9fa99, transparent 70%),
-    radial-gradient(900px 600px at 50% 112%, #ffd9c48c, transparent 70%),
-    #f3f0fb;
-  background-attachment: fixed;
+  background: #6a68b0;
   line-height: 1.7;
 }
-/* Two very slow, soft glows drifting behind the page. Static when motion is reduced. */
-[data-skin="chill"] body::before,
-[data-skin="chill"] body::after {
-  content: ""; position: fixed; z-index: 0; pointer-events: none; border-radius: 50%; filter: blur(70px); opacity: 0.45;
+
+/* ---- Background scene: dusk sky, drifting blocky clouds, three parallax hill layers, a lit cabin,
+   fireflies and falling leaves. Fixed behind everything; self-made pixel art (public/chill/*.svg). ---- */
+.chill-scene { display: none; }
+[data-skin="chill"] .chill-scene {
+  display: block; position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
+  background: linear-gradient(180deg, #4c4f9a 0%, #7a70b8 24%, #b690c4 46%, #eba7a8 66%, #ffcfa6 82%, #ffe3b8 100%);
 }
-[data-skin="chill"] body::before { width: 38vmax; height: 38vmax; left: -10vmax; top: 30vh; background: #b9e3e0; animation: chill-float-a 70s ease-in-out infinite alternate; }
-[data-skin="chill"] body::after { width: 34vmax; height: 34vmax; right: -8vmax; top: 6vh; background: #f7cdb8; animation: chill-float-b 90s ease-in-out infinite alternate; }
-@keyframes chill-float-a { to { transform: translate3d(14vmax, -8vmax, 0); } }
-@keyframes chill-float-b { to { transform: translate3d(-12vmax, 10vmax, 0); } }
+.cs-stars { position: absolute; inset: 0 0 55% 0; opacity: 0.8;
+  background:
+    radial-gradient(1.5px 1.5px at 8% 12%, #fff 50%, transparent 55%), radial-gradient(1.5px 1.5px at 21% 26%, #fff 50%, transparent 55%),
+    radial-gradient(2px 2px at 34% 8%, #fff 50%, transparent 55%), radial-gradient(1.5px 1.5px at 47% 20%, #fff 50%, transparent 55%),
+    radial-gradient(1.5px 1.5px at 61% 10%, #fff 50%, transparent 55%), radial-gradient(2px 2px at 73% 24%, #fff 50%, transparent 55%),
+    radial-gradient(1.5px 1.5px at 86% 14%, #fff 50%, transparent 55%), radial-gradient(1.5px 1.5px at 94% 30%, #fff 50%, transparent 55%);
+  animation: cs-twinkle 9s ease-in-out infinite alternate; }
+@keyframes cs-twinkle { from { opacity: 0.45; } to { opacity: 0.9; } }
+.cs-sun { position: absolute; left: 11%; bottom: 36%; width: 92px; height: 92px; background: #fff0c4;
+  box-shadow: 0 0 0 12px #ffe7b255, 0 0 0 28px #ffd7a033, 0 0 140px 70px #ffc99a66; }
+.cs-clouds { position: absolute; left: 0; width: 3200px; height: 200px; max-width: none; opacity: 0.85; animation: cs-drift 280s linear infinite; }
+.cs-clouds.c1 { top: 7%; }
+.cs-clouds.c2 { top: 27%; opacity: 0.55; transform: scale(0.8); transform-origin: left top; animation-duration: 420s; animation-delay: -170s; }
+@keyframes cs-drift { from { translate: 0 0; } to { translate: -1600px 0; } }
+.cs-layer { position: absolute; left: 50%; bottom: 0; width: max(100%, 1280px); max-width: none; height: auto; display: block;
+  --px: 0px; --py: 0px; transform: translate3d(calc(-50% + var(--px)), var(--py), 0); will-change: transform; }
+.cs-layer.far { opacity: 0.95; bottom: 11%; }
+.cs-layer.mid { bottom: 4%; }
+@media (max-width: 900px) {
+  .cs-layer { left: auto; right: -6%; width: 1100px; transform: translate3d(var(--px), var(--py), 0); }
+  .cs-sun { left: 56%; }
+}
+.cs-fireflies span { position: absolute; left: calc((var(--i) * 53 % 100) * 1%); bottom: calc(6% + (var(--i) * 37 % 30) * 1%);
+  width: 5px; height: 5px; background: #fff3a8; box-shadow: 0 0 10px 4px #ffe58a99; opacity: 0;
+  animation: cs-fly calc(16s + var(--i) * 1.3s) ease-in-out infinite, cs-blink calc(4s + var(--i) * 0.4s) ease-in-out infinite;
+  animation-delay: calc(var(--i) * -2.1s); }
+@keyframes cs-fly { 0%, 100% { translate: 0 0; } 25% { translate: 40px -28px; } 50% { translate: -20px -50px; } 75% { translate: 30px -18px; } }
+@keyframes cs-blink { 0%, 100% { opacity: 0; } 35%, 65% { opacity: 0.95; } }
+.cs-leaves span { position: absolute; top: -20px; left: calc((var(--i) * 41 % 100) * 1%); width: 9px; height: 9px;
+  background: #e9a35e; opacity: 0.85; animation: cs-fall calc(26s + var(--i) * 3s) linear infinite; animation-delay: calc(var(--i) * -5.5s); }
+.cs-leaves span:nth-child(3n) { background: #8fc27a; }
+.cs-leaves span:nth-child(3n+1) { background: #f1c36b; width: 7px; height: 7px; }
+@keyframes cs-fall { 0% { transform: translate(0, -20px) rotate(0); } 25% { transform: translate(60px, 28vh) rotate(90deg); }
+  50% { transform: translate(-30px, 56vh) rotate(180deg); } 75% { transform: translate(50px, 84vh) rotate(270deg); } 100% { transform: translate(0, 112vh) rotate(360deg); } }
+
+/* A soft sheet keeps text readable over the scene. */
+[data-skin="chill"] main.wrap {
+  background: rgba(247, 244, 253, 0.74); backdrop-filter: blur(9px); -webkit-backdrop-filter: blur(9px);
+  border-radius: 30px; margin: 1.4rem auto 2.4rem; padding: 1.6rem 1.5rem 2.4rem; box-shadow: 0 20px 60px rgba(40, 36, 90, 0.28);
+  width: min(1040px, calc(100% - 1.4rem));
+}
+[data-skin="chill"] .footer { background: rgba(247, 244, 253, 0.8); border-radius: 24px; width: min(1040px, calc(100% - 1.4rem)); margin: 0 auto 6rem; color: #54597a; }
+
+/* Music toggle, always visible bottom right. */
+.music { display: none; }
+[data-skin="chill"] .music { display: block; position: fixed; right: 1rem; bottom: 1rem; z-index: 30; }
+.music-btn { display: inline-flex; align-items: center; gap: 0.55rem; font: inherit; font-weight: 700; cursor: pointer; border: 0; border-radius: 999px;
+  padding: 0.55rem 1rem; color: #2e2f58; background: rgba(255, 255, 255, 0.94); box-shadow: 0 0 0 1px #d6d0ec, 0 8px 22px rgba(40, 36, 90, 0.28);
+  transition: transform 0.4s ease, box-shadow 0.4s ease; }
+.music-btn:hover { transform: translateY(-2px); }
+.music-btn:focus-visible { outline: 3px solid #e8a07f; outline-offset: 3px; }
+.music-ico { display: inline-flex; align-items: flex-end; gap: 2px; height: 16px; }
+.music-ico i { display: block; width: 3px; background: #2a7c84; border-radius: 2px; height: 5px; }
+.music-btn[data-state="on"] .music-ico i { animation: cs-eq 1.6s ease-in-out infinite; }
+.music-btn[data-state="on"] .music-ico i:nth-child(2) { animation-delay: -0.5s; }
+.music-btn[data-state="on"] .music-ico i:nth-child(3) { animation-delay: -1s; }
+.music-btn[data-state="off"] .music-ico i, .music-btn[data-state="wait"] .music-ico i { background: #8d8aa8; }
+@keyframes cs-eq { 0%, 100% { height: 4px; } 50% { height: 15px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-stars, .cs-clouds, .cs-fireflies span, .cs-leaves span, .music-ico i { animation: none !important; }
+  .cs-fireflies span { opacity: 0.8; }
+  .cs-leaves { display: none; }
+  .music-btn { transition: none; }
+}
 
 [data-skin="chill"] .top {
   background: linear-gradient(115deg, #4d4b86 0%, #6a5f9c 52%, #c98a86 100%);
@@ -109,11 +168,9 @@
 [data-skin="chill"] .dns-warn { background: linear-gradient(90deg, #c0643f, #b8668f); border-bottom: 0; }
 [data-skin="chill"] .banner { border-radius: 0 0 18px 18px; }
 [data-skin="chill"] .footer { background: transparent; color: var(--muted); border-top: 1px solid #ded9f0; }
-[data-skin="chill"] .footer .ambience { background: #ffffffd9; }
-[data-skin="chill"] .top, [data-skin="chill"] main, [data-skin="chill"] .footer, [data-skin="chill"] .dns-warn { position: relative; z-index: 2; }
+[data-skin="chill"] .top, [data-skin="chill"] main, [data-skin="chill"] .footer, [data-skin="chill"] .dns-warn, [data-skin="chill"] .banner { position: relative; z-index: 2; }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-skin="chill"] body::before, [data-skin="chill"] body::after { animation: none; }
   [data-skin="chill"] .btn, [data-skin="chill"] .nav a, [data-skin="chill"] .wk-card, [data-skin="chill"] .wk-mod, [data-skin="chill"] .nav-card { transition: none; }
 }
 [data-skin="chill"] .bigaddr code { font-size: clamp(1.7rem, 4.6vw, 3rem); overflow-wrap: normal; white-space: nowrap; }

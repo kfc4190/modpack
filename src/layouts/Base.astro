@@ -51,6 +51,21 @@ const manual = mods.mods.filter((mod) => mod.manual);
     <title>{pageTitle}</title>
   </head>
   <body data-base={base}>
+    {
+      pack.theme === "chill" && (
+        <div class="chill-scene" aria-hidden="true">
+          <div class="cs-stars"></div>
+          <div class="cs-sun"></div>
+          <img class="cs-clouds c1" src={`${base}chill/clouds.svg`} alt="" />
+          <img class="cs-clouds c2" src={`${base}chill/clouds.svg`} alt="" />
+          <img class="cs-layer far" data-depth="0.02" src={`${base}chill/hills-far.svg`} alt="" />
+          <img class="cs-layer mid" data-depth="0.05" src={`${base}chill/hills-mid.svg`} alt="" />
+          <img class="cs-layer near" data-depth="0.09" src={`${base}chill/hills-near.svg`} alt="" />
+          <div class="cs-fireflies">{Array.from({ length: 16 }, (_, i) => <span style={`--i:${i}`}></span>)}</div>
+          <div class="cs-leaves">{Array.from({ length: 9 }, (_, i) => <span style={`--i:${i}`}></span>)}</div>
+        </div>
+      )
+    }
     <a class="skip" href="#main">Aller au contenu</a>
     {
       status.state === "updating" && (
@@ -122,7 +137,6 @@ const manual = mods.mods.filter((mod) => mod.manual);
     </main>
     <footer class="footer">
       <p>Modpack {pack.version} · mis à jour le {pack.updatedLabel}. Site non officiel, sans lien avec Mojang ou Microsoft.</p>
-      <button class="btn secondary ambience" id="ambience" type="button" aria-pressed="false">Sons calmes</button>
     </footer>
     <dialog id="join-dialog" aria-labelledby="join-title">
       <h2 id="join-title">Comment rejoindre</h2>
@@ -217,6 +231,17 @@ const manual = mods.mods.filter((mod) => mod.manual);
         });
       });
     </script>
-    <script src={`${import.meta.env.BASE_URL}ambience.js`} defer></script>
+    {
+      pack.theme === "chill" && (
+        <div class="music" data-music data-ogg={`${base}chill/chill-loop.ogg`} data-mp3={`${base}chill/chill-loop.mp3`}>
+          <button class="music-btn" type="button" aria-pressed="false" aria-label="Activer la musique">
+            <span class="music-ico" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="music-text">Musique</span>
+          </button>
+        </div>
+      )
+    }
+    {pack.theme === "chill" && <script is:inline src={`${base}chill/music.js`} defer></script>}
+    {pack.theme === "chill" && <script is:inline src={`${base}chill/scene.js`} defer></script>}
   </body>
 </html>
