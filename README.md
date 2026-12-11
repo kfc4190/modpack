@@ -153,3 +153,9 @@ Workflow: `.github/workflows/update.yml`.
 | `pipeline/` | Scan, pack build, wiki, theme, tests |
 | `src/` | Astro pages |
 | `release/Modpack.mrpack` | Current pack file |
+
+## Download all mods (zip and .mrpack)
+
+The "Download Modpack" page (`/pack/#telecharger`) has a direct `.mrpack` button (latest release asset) and a "Télécharger tous les mods (.zip)" button.
+The zip is built in the visitor's browser (fflate, bundled) from the Modrinth CDN files listed in `public/mods-manifest.json` (CORS is open on `cdn.modrinth.com`), with a SHA-512 check on every jar. The site never hosts jars.
+`pipeline/zipmanifest.ts` writes the manifest (and `src/data/zip-manifest.json` for the page text) on every pipeline run, so it follows the 5-minute update cycle. Mods that are not on Modrinth, restricted, or server-only are counted but not listed.

@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import ModLinks from "../components/ModLinks.astro";
 import DownloadButtons from "../components/DownloadButtons.astro";
+import DownloadAll from "../components/DownloadAll.astro";
 import pack from "../data/pack.json";
 import mods from "../data/mods.json";
 
@@ -14,6 +15,7 @@ const included = mods.mods.filter((mod) => mod.inPack);
   <h1 class="page-title">Download Modpack</h1>
   <p class="lede">Mis à jour le {pack.updatedLabel}.</p>
   <p><DownloadButtons big /></p>
+  <DownloadAll />
   <p><button class="btn secondary" type="button" data-open-join>Comment rejoindre</button></p>
   <section>
     <h2>Mods in the pack</h2>

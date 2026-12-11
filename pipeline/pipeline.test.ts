@@ -103,6 +103,20 @@ describe("export pipeline", () => {
       const voice = mods.mods.find((mod) => mod.name === "Simple Voice Chat");
       assert.equal(voice?.inPack, true);
 
+      // "Download all mods" manifest: same CDN files as the .mrpack, served from public/ for the browser zip.
+      const zipManifest = JSON.parse(readFileSync(join(root, "public", "mods-manifest.json"), "utf8")) as {
+        zipName: string; total: number; included: number; files: Array<{ name: string; url: string; sha512: string }>;
+      };
+      assert.equal(zipManifest.zipName, "Modpack-mods-1.0.0.zip");
+      assert.equal(zipManifest.included, 6);
+      assert.equal(zipManifest.total, 8);
+      assert.deepEqual(
+        zipManifest.files.map((file) => `mods/${file.name}`).sort(),
+        names.slice().sort(),
+      );
+      assert.ok(zipManifest.files.every((file) => file.url.startsWith("https://cdn.modrinth.com/") && /^[a-f0-9]{128}$/.test(file.sha512)));
+      assert.deepEqual(JSON.parse(readFileSync(join(root, "data", "zip-manifest.json"), "utf8")), zipManifest);
+
       const theme = JSON.parse(readFileSync(join(root, "data", "theme.json"), "utf8")) as {
         applied: string;
         needsConfirmation: boolean;

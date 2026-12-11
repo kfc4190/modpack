@@ -17,7 +17,19 @@ function label(iso: string) {
   <h1 class="page-title">Changelog</h1>
   <p class="lede">Added, removed, and updated mods for each published pack.</p>
   {
-    changelog.entries.map((entry) => (
+    changelog.entries.map((entry: any) => entry.site ? (
+      <article class="change change-site">
+        <header>
+          <h2>{entry.title}</h2>
+          <p class="muted">
+            <time datetime={entry.date}>{label(entry.date)}</time> · Site
+          </p>
+        </header>
+        <ul>
+          {entry.notes.map((note: string) => <li>{note}</li>)}
+        </ul>
+      </article>
+    ) : (
       <article class="change">
         <header>
           <h2>{entry.version}</h2>

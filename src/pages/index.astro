@@ -90,7 +90,7 @@ const voice = all.find((mod) => /voice ?chat/i.test(mod.name));
       <li><span class="k">Mis à jour</span><span class="v">{pack.updatedLabel}</span></li>
     </ul>
     <p class="small-note" style="flex-basis:100%;margin:0">
-      {all.length} mods sur le serveur.
+      {all.length} mods sur le serveur. <a href={`${base}pack/#telecharger`}>Tout télécharger en un clic (.mrpack ou zip de mods)</a>.
       {voice ? <> Chat vocal ({voice.name}) : UDP {pack.voicePort}, touche <code>V</code>.</> : null}
     </p>
   </section>

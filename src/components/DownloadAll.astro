@@ -1,0 +1,194 @@
+---
+import pack from "../data/pack.json";
+import zip from "../data/zip-manifest.json";
+
+const base = import.meta.env.BASE_URL;
+const links = ((pack as any).packLinks ?? {}) as { curseforge?: string | null; modrinth?: string | null };
+const rest = zip.total - zip.included;
+const mb = Math.round(zip.totalBytes / 1e6);
+const pl = (n: number, one: string, many: string) => (n > 1 ? many : one);
+const reasons = [
+  zip.serverOnly > 0 ? `${zip.serverOnly} ${pl(zip.serverOnly, "serveur uniquement, inutile côté joueur", "serveur uniquement, inutiles côté joueur")}` : "",
+  zip.notOnModrinth > 0 ? `${zip.notOnModrinth} ${pl(zip.notOnModrinth, "absent de Modrinth ou à licence restreinte", "absents de Modrinth ou à licence restreinte")}` : "",
+  zip.excluded > 0 ? `${zip.excluded} ${pl(zip.excluded, "écarté", "écartés")} volontairement` : "",
+].filter(Boolean);
+---
+
+<section class="card dl-all" id="telecharger" aria-labelledby="dl-all-title" data-dl-all data-manifest={`${base}mods-manifest.json`}>
+  <h2 id="dl-all-title">Tout télécharger en un clic</h2>
+  <div class="dl-all-actions">
+    <a class="btn big-join" data-dl="mrpack-direct" href={(pack as any).downloadUrl} rel="noopener">Télécharger le .mrpack</a>
+    <button class="btn" type="button" data-zip-btn disabled={zip.included === 0}>
+      Télécharger tous les mods (.zip)
+    </button>
+  </div>
+  <div class="dl-progress" data-zip-progress hidden>
+    <progress max="100" value="0" aria-label="Progression du téléchargement"></progress>
+    <span data-zip-count>0/{zip.included}</span>
+  </div>
+  <p class="small-note" role="status" aria-live="polite" data-zip-status></p>
+  <ul class="dl-all-notes small-note">
+    <li>
+      <strong>.mrpack</strong> : le pack complet (v{pack.version}), à ouvrir avec Prism Launcher, ATLauncher, Modrinth App ou un autre lanceur compatible. Il installe aussi la configuration.
+    </li>
+    <li>
+      <strong>.zip</strong> : {zip.included} {pl(zip.included, "mod", "mods")} sur {zip.total} ({mb} Mo environ), en fichiers <code>.jar</code> à glisser dans le dossier <code>mods</code> de Minecraft {zip.minecraft} ({pack.loader} {zip.loaderVersion}). Le zip est assemblé dans ton navigateur : chaque fichier vient directement de Modrinth, rien n'est hébergé ici, et l'intégrité de chaque mod est vérifiée.
+    </li>
+    {
+      rest > 0 && (
+        <li>
+          {rest} {pl(rest, "mod n'est pas dans le zip", "mods ne sont pas dans le zip")}
+          {reasons.length ? ` (${reasons.join(" ; ")})` : ""}.
+          {(links.curseforge || links.modrinth) ? (
+            <>
+              {" "}Ils sont fournis avec le pack complet :{" "}
+              {links.curseforge && <a href={links.curseforge} target="_blank" rel="noopener">page CurseForge ↗</a>}
+              {links.curseforge && links.modrinth ? " ou " : ""}
+              {links.modrinth && <a href={links.modrinth} target="_blank" rel="noopener">page Modrinth ↗</a>}
+              .
+            </>
+          ) : (
+            <> Utilise le .mrpack pour les obtenir.</>
+          )}
+        </li>
+      )
+    }
+  </ul>
+</section>
+
+<style>
+  .dl-all-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; margin: 0.6rem 0; }
+  .dl-progress { display: flex; align-items: center; gap: 0.8rem; margin: 0.6rem 0; }
+  .dl-progress[hidden] { display: none; }
+  .dl-progress progress { flex: 1; height: 1rem; accent-color: var(--link); }
+  .dl-all-notes { padding-left: 1.1rem; margin: 0.4rem 0 0; }
+  .dl-all-notes li { margin-bottom: 0.35rem; }
+  [data-zip-btn][disabled] { opacity: 0.6; cursor: wait; }
+  [data-zip-status].err { color: #ff8a8a; }
+</style>
+
+<script>
+  import { Zip, ZipPassThrough } from "fflate";
+
+  type ManifestFile = { name: string; url: string; sha1: string; sha512: string; size: number; modName: string };
+  type Manifest = { zipName: string; included: number; files: ManifestFile[] };
+
+  const root = document.querySelector<HTMLElement>("[data-dl-all]");
+  const button = root?.querySelector<HTMLButtonElement>("[data-zip-btn]");
+  const progress = root?.querySelector<HTMLElement>("[data-zip-progress]");
+  const bar = root?.querySelector<HTMLProgressElement>("progress");
+  const count = root?.querySelector<HTMLElement>("[data-zip-count]");
+  const status = root?.querySelector<HTMLElement>("[data-zip-status]");
+
+  const hex = (buf: ArrayBuffer) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join("");
+
+  async function verify(bytes: Uint8Array, file: ManifestFile): Promise<boolean> {
+    // SubtleCrypto only exists on https and localhost pages; the site is served over https.
+    if (!globalThis.crypto?.subtle) return true;
+    if (file.sha512) return hex(await crypto.subtle.digest("SHA-512", bytes)) === file.sha512.toLowerCase();
+    if (file.sha1) return hex(await crypto.subtle.digest("SHA-1", bytes)) === file.sha1.toLowerCase();
+    return true;
+  }
+
+  async function fetchFile(file: ManifestFile): Promise<Uint8Array> {
+    let last: unknown;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const response = await fetch(file.url, { mode: "cors", credentials: "omit", referrerPolicy: "no-referrer" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const bytes = new Uint8Array(await response.arrayBuffer());
+        if (!(await verify(bytes, file))) throw new Error("empreinte différente");
+        return bytes;
+      } catch (error) {
+        last = error;
+        await new Promise((resolve) => setTimeout(resolve, 600 * (attempt + 1)));
+      }
+    }
+    throw last instanceof Error ? last : new Error(String(last));
+  }
+
+  function setStatus(text: string, error = false) {
+    if (!status) return;
+    status.textContent = text;
+    status.classList.toggle("err", error);
+  }
+
+  async function run() {
+    if (!button || !root) return;
+    button.disabled = true;
+    root.dataset.state = "running";
+    progress?.removeAttribute("hidden");
+    setStatus("Préparation de la liste des mods…");
+    try {
+      const response = await fetch(root.dataset.manifest || "", { cache: "no-store" });
+      if (!response.ok) throw new Error(`liste des mods introuvable (HTTP ${response.status})`);
+      const manifest = (await response.json()) as Manifest;
+      const files = manifest.files;
+      const total = files.length;
+      const chunks: Uint8Array[] = [];
+      let finish!: () => void;
+      let fail!: (error: Error) => void;
+      const finished = new Promise<void>((resolve, reject) => { finish = resolve; fail = reject; });
+      // Jars are already compressed: store them as is, stream the zip so memory stays near the final size.
+      const zip = new Zip((error, chunk, final) => {
+        if (error) return fail(error);
+        chunks.push(chunk);
+        if (final) finish();
+      });
+      const failed: string[] = [];
+      let done = 0;
+      let next = 0;
+      const update = () => {
+        if (count) count.textContent = `${done + failed.length}/${total}`;
+        if (bar) bar.value = total ? Math.round(((done + failed.length) / total) * 100) : 100;
+        setStatus(`Téléchargement depuis Modrinth : ${done + failed.length}/${total} mods…`);
+      };
+      update();
+      const worker = async () => {
+        while (next < total) {
+          const file = files[next++];
+          try {
+            const bytes = await fetchFile(file);
+            const entry = new ZipPassThrough(file.name);
+            zip.add(entry);
+            entry.push(bytes, true);
+            done++;
+          } catch {
+            failed.push(file.modName || file.name);
+          }
+          update();
+        }
+      };
+      await Promise.all(Array.from({ length: Math.min(4, total) }, worker));
+      zip.end();
+      await finished;
+      if (done === 0) throw new Error("aucun mod n'a pu être téléchargé");
+      const blob = new Blob(chunks as BlobPart[], { type: "application/zip" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = manifest.zipName;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60_000);
+      root.dataset.count = String(done);
+      root.dataset.failed = String(failed.length);
+      if (failed.length) {
+        root.dataset.state = "partial";
+        setStatus(`Zip incomplet : ${done}/${total} mods. Non téléchargés : ${failed.join(", ")}. Réessaie, ou utilise le .mrpack.`, true);
+      } else {
+        root.dataset.state = "done";
+        setStatus(`${manifest.zipName} prêt : ${done} mods vérifiés. Glisse les .jar dans le dossier mods de Minecraft.`);
+      }
+    } catch (error) {
+      root.dataset.state = "error";
+      setStatus(`Le zip n'a pas pu être créé (${error instanceof Error ? error.message : "erreur inconnue"}). Utilise le .mrpack ou réessaie.`, true);
+    } finally {
+      button.disabled = false;
+    }
+  }
+
+  button?.addEventListener("click", () => { void run(); });
+  if (root) root.dataset.ready = "1";
+</script>

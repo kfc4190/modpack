@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "site": true,
+      "version": null,
+      "date": "2026-12-11",
+      "title": "Nouveau : tout télécharger en un clic",
+      "notes": [
+        "Page « Download Modpack » : un bouton « Télécharger le .mrpack » donne le pack complet de la dernière version.",
+        "Page « Download Modpack » : un bouton « Télécharger tous les mods (.zip) » assemble dans ton navigateur un zip de tous les mods disponibles sur Modrinth, prêt à glisser dans le dossier mods. Chaque fichier vient directement de Modrinth et son empreinte est vérifiée ; rien n'est hébergé sur ce site.",
+        "Une note sous les boutons indique combien de mods sont dans le zip et renvoie vers les pages CurseForge et Modrinth du pack pour les autres.",
+        "La liste des fichiers du zip est régénérée automatiquement à chaque changement du pack, avec la mise à jour toutes les 5 minutes."
+      ]
+    },
+    {
       "version": "3.2.0",
       "date": "2026-12-11",
       "added": [

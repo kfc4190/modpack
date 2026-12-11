@@ -13,6 +13,7 @@ import { SKINS } from "./types.ts";
 import { resolveTheme } from "./theme.ts";
 import { faviconPng, formatDate, formatEta, genericMobPng, includedPath, sha1, sha256, slugify } from "./util.ts";
 import { bump, classifyBump } from "./version.ts";
+import { buildZipManifest } from "./zipmanifest.ts";
 import { buildJarWiki } from "./wikibuild.ts";
 import { loadSources } from "./extwiki.ts";
 import { loadLang, wikiFromLang, type TextureFile, type WikiEntry } from "./wiki.ts";
@@ -589,6 +590,16 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     });
   }
   writeJson(join(out.dataDir, "mods.json"), { mods: modsOut });
+  // "Télécharger tous les mods": the file list the visitor's browser zips from Modrinth's CDN.
+  const zipManifest = buildZipManifest({
+    version,
+    minecraft: scan.minecraft,
+    loader: scan.loader,
+    loaderVersion: scan.loaderVersion,
+    decisions,
+  });
+  writeJson(join(out.dataDir, "zip-manifest.json"), zipManifest);
+  writeJson(join(out.publicDir, "mods-manifest.json"), zipManifest);
   writeJson(join(out.dataDir, "changelog.json"), changelog);
   writeJson(join(out.dataDir, "wiki.json"), { entries });
   if (wikiStats) writeJson(join(out.dataDir, "wiki-stats.json"), { ...wikiStats, generatedAt: new Date().toISOString() });
