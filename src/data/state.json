@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.2.0",
-  "packFingerprint": "3cf28c105080046bdadf174b9df3844d97292e32cdc6a439d653e76aa3c52d01",
-  "siteFingerprint": "cf4fa5bd545908b548ea5103b98c3cdc84fe806885c30bb19192116ef542658b",
+  "packVersion": "3.3.0",
+  "packFingerprint": "bd3adfdc9575d0ab8c927084d3690ef58f6163d5d0a0bf7cb308b7f275582890",
+  "siteFingerprint": "d4d8a753d065ceebd8c37f6223cc68a051710045a040346b928f000142b3cd25",
   "appliedTheme": "horror",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -72,6 +72,12 @@
       "name": "Carry On",
       "version": "2.2.6",
       "slug": "carry-on"
+    },
+    "cataclysm": {
+      "id": "cataclysm",
+      "name": "L_Ender's Cataclysm",
+      "version": "3.33",
+      "slug": "l-enders-cataclysm"
     },
     "chipped": {
       "id": "chipped",
@@ -319,6 +325,288 @@
       "version": "4.0.3",
       "slug": "handcrafted"
     },
+    "immediatelyfast": {
+      "id": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "version": "1.6.15+1.21.1",
+      "slug": "immediatelyfast"
+    },
+    "inventory_particles": {
+      "id": "inventory_particles",
+      "name": "Inventory Particles",
+      "version": "4.0.0+1.21.1+neoforge",
+      "slug": "inventory-particles"
+    },
+    "inventoryessentials": {
+      "id": "inventoryessentials",
+      "name": "Inventory Essentials",
+      "version": "21.1.20",
+      "slug": "inventory-essentials"
+    },
+    "jade": {
+      "id": "jade",
+      "name": "Jade 🔍",
+      "version": "15.10.6+neoforge",
+      "slug": "jade"
+    },
+    "jei": {
+      "id": "jei",
+      "name": "Just Enough Items (JEI)",
+      "version": "19.76.1.484",
+      "slug": "just-enough-items-jei"
+    },
+    "kotlin-for-forge": {
+      "id": "kotlin-for-forge",
+      "name": "Kotlin for Forge",
+      "version": "5.13.0",
+      "slug": "kotlin-for-forge"
+    },
+    "lionfishapi": {
+      "id": "lionfishapi",
+      "name": "Lionfish-API",
+      "version": "3.1",
+      "slug": "lionfish-api"
+    },
+    "lootr": {
+      "id": "lootr",
+      "name": "Lootr",
+      "version": "1.21.1-1.11.38.127",
+      "slug": "lootr"
+    },
+    "mezzconfig": {
+      "id": "mezzconfig",
+      "name": "MezzConfig",
+      "version": "0.7.3",
+      "slug": "mezzconfig"
+    },
+    "moonlight": {
+      "id": "moonlight",
+      "name": "Moonlight Lib",
+      "version": "1.21.1-3.9.4",
+      "slug": "moonlight-lib"
+    },
+    "mossylib": {
+      "id": "mossylib",
+      "name": "MossyLib",
+      "version": "2.0.0+1.21.1+neoforge",
+      "slug": "mossylib"
+    },
+    "mousetweaks": {
+      "id": "mousetweaks",
+      "name": "Mouse Tweaks",
+      "version": "2.26.1",
+      "slug": "mouse-tweaks"
+    },
+    "mru": {
+      "id": "mru",
+      "name": "MRU",
+      "version": "1.0.41+1.21.1",
+      "slug": "mru"
+    },
+    "naturescompass": {
+      "id": "naturescompass",
+      "name": "Nature's Compass",
+      "version": "1.21.1-3.4.0-neoforge",
+      "slug": "natures-compass"
+    },
+    "platform": {
+      "id": "platform",
+      "name": "Platform",
+      "version": "1.4.2",
+      "slug": "platform"
+    },
+    "polymorph": {
+      "id": "polymorph",
+      "name": "Polymorph",
+      "version": "1.1.0+1.21.1",
+      "slug": "polymorph"
+    },
+    "presencefootsteps": {
+      "id": "presencefootsteps",
+      "name": "Presence Footsteps (NeoForge)",
+      "version": "1.21.1-1.12.0-beta.1",
+      "slug": "presence-footsteps-neoforge"
+    },
+    "prickle": {
+      "id": "prickle",
+      "name": "Prickle",
+      "version": "21.1.11",
+      "slug": "prickle"
+    },
+    "punchy": {
+      "id": "punchy",
+      "name": "Punchy!",
+      "version": "3.2c",
+      "slug": "punchy"
+    },
+    "punchy_moves": {
+      "id": "punchy_moves",
+      "name": "Punchy! Moves",
+      "version": "1.1",
+      "slug": "punchy-moves"
+    },
+    "railways": {
+      "id": "railways",
+      "name": "Steam 'n' Rails Neoforge",
+      "version": "0.2.1+neoforge-mc1.21.1",
+      "slug": "steam-n-rails-neoforge"
+    },
+    "refurbished_furniture": {
+      "id": "refurbished_furniture",
+      "name": "MrCrayfish's Furniture Mod: Refurbished",
+      "version": "1.0.22",
+      "slug": "mrcrayfishs-furniture-mod-refurbished"
+    },
+    "resourcefullib": {
+      "id": "resourcefullib",
+      "name": "Resourceful Lib",
+      "version": "3.0.12",
+      "slug": "resourceful-lib"
+    },
+    "ritchiesprojectilelib": {
+      "id": "ritchiesprojectilelib",
+      "name": "Ritchie's Projectile Library",
+      "version": "2.1.2",
+      "slug": "ritchies-projectile-library"
+    },
+    "sable": {
+      "id": "sable",
+      "name": "Sable",
+      "version": "2.0.6",
+      "slug": "sable"
+    },
+    "sabletrees": {
+      "id": "sabletrees",
+      "name": "Sable Trees",
+      "version": "0.8.2",
+      "slug": "sable-trees"
+    },
+    "simulatedcoasters": {
+      "id": "simulatedcoasters",
+      "name": "Create: Coasters Simulated",
+      "version": "0.1.6",
+      "slug": "create-coasters-simulated"
+    },
+    "sliceanddice": {
+      "id": "sliceanddice",
+      "name": "Create Slice & Dice",
+      "version": "4.3.4",
+      "slug": "create-slice-dice"
+    },
+    "sodium": {
+      "id": "sodium",
+      "name": "Sodium",
+      "version": "0.8.14+mc1.21.1",
+      "slug": "sodium"
+    },
+    "sodium_dynamic_lights": {
+      "id": "sodium_dynamic_lights",
+      "name": "Sodium Dynamic Lights",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-dynamic-lights"
+    },
+    "sodium_extra": {
+      "id": "sodium_extra",
+      "name": "Sodium Extra",
+      "version": "0.9.6+mc1.21.1",
+      "slug": "sodium-extra"
+    },
+    "sodium_extras": {
+      "id": "sodium_extras",
+      "name": "Sodium Extras",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-extras"
+    },
+    "sodium_leaf_culling": {
+      "id": "sodium_leaf_culling",
+      "name": "Sodium Leaf Culling",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-leaf-culling"
+    },
+    "sodium_options_api": {
+      "id": "sodium_options_api",
+      "name": "Sodium Options API",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-options-api"
+    },
+    "sound_physics_remastered": {
+      "id": "sound_physics_remastered",
+      "name": "Sound Physics Remastered",
+      "version": "1.21.1-1.5.5",
+      "slug": "sound-physics-remastered"
+    },
+    "sounds": {
+      "id": "sounds",
+      "name": "Sounds",
+      "version": "2.4.22+lts",
+      "slug": "sounds"
+    },
+    "spark": {
+      "id": "spark",
+      "name": "spark",
+      "version": "1.10.124",
+      "slug": "spark"
+    },
+    "storagedrawers": {
+      "id": "storagedrawers",
+      "name": "Storage Drawers",
+      "version": "13.11.4",
+      "slug": "storage-drawers"
+    },
+    "streamsreflowing": {
+      "id": "streamsreflowing",
+      "name": "Streams Reflowing",
+      "version": "2.17.5",
+      "slug": "streams-reflowing"
+    },
+    "struts": {
+      "id": "struts",
+      "name": "Strut Your Stuff (Struts)",
+      "version": "1.3.1",
+      "slug": "strut-your-stuff-struts"
+    },
+    "supplementaries": {
+      "id": "supplementaries",
+      "name": "Supplementaries",
+      "version": "1.21.1-4.1.6",
+      "slug": "supplementaries"
+    },
+    "t_and_t": {
+      "id": "t_and_t",
+      "name": "Towns and Towers",
+      "version": "1.13.11",
+      "slug": "towns-and-towers"
+    },
+    "terrablender": {
+      "id": "terrablender",
+      "name": "TerraBlender",
+      "version": "${file.jarVersion}",
+      "slug": "terrablender"
+    },
+    "tfmg": {
+      "id": "tfmg",
+      "name": "Create: The Factory Must Grow",
+      "version": "1.2.0",
+      "slug": "create-the-factory-must-grow"
+    },
+    "the_sift": {
+      "id": "the_sift",
+      "name": "Mielon's The Sift 2.0",
+      "version": "2.0.6",
+      "slug": "mielons-the-sift-2-0"
+    },
+    "trading_floor": {
+      "id": "trading_floor",
+      "name": "Create: Trading floor",
+      "version": "3.0.16",
+      "slug": "create-trading-floor"
+    },
+    "txnilib": {
+      "id": "txnilib",
+      "name": "TxniLib",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "txnilib"
+    },
     "vanillabackport": {
       "id": "vanillabackport",
       "name": "Vanilla Backport",
@@ -380,5 +668,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-11T20:14:30.396Z"
+  "packUpdatedAt": "2026-12-11T20:20:23.270Z"
 }

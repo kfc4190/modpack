@@ -3635,6 +3635,951 @@
       ],
       "checkedAt": "2026-12-11T20:14:30.396Z",
       "v": 3
+    },
+    "2b0c5742a8936a14d3a415cbcbbeaafb62f20278": {
+      "modrinth": null,
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "f991166f7c82b493481c876e3c83c9fac4159671": {
+      "modrinth": "https://modrinth.com/mod/immediatelyfast",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Speed up immediate mode rendering in Minecraft",
+      "iconUrl": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "7a3d6c52ae45491581a97bf09053cd0bd14d4a82": {
+      "modrinth": "https://modrinth.com/mod/inventory-essentials",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/inventory-essentials",
+      "wiki": "https://mods.twelveiterations.com/minecraft/inventory-essentials",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "The most essential inventory tweaks. Now with sorting!",
+      "iconUrl": "https://cdn.modrinth.com/data/Boon8xwi/12b8c77a7db7ebe5a41caf3e0a185bfce6397e3a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "97ee095d9dfe7c25a50241032ba5c75d01c764f2": {
+      "modrinth": "https://modrinth.com/mod/inventory-particles",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/inventory-particles",
+      "wiki": "https://github.com/LopyMine/Inventory-Particles/wiki",
+      "wikiFrom": "modrinth description",
+      "summary": "Beautiful particles for your inventory items! Make your inventory more alive and dynamic! \n✨ Now with modded items support! ✨",
+      "iconUrl": "https://cdn.modrinth.com/data/XYnKrsxH/e6973926d0f896e2bf7df8d69a7e53e78502606f_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/XYnKrsxH/images/763a9c0e2cfbcbdee3d876f3e57f13f69fa9cb54.gif",
+          "title": "Banner [GIF]"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "88ee316e68900080b017f60c12162e2731924cf8": {
+      "modrinth": "https://modrinth.com/mod/jade",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jade",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+      "iconUrl": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/images/4b47304960861088536652dfcc9dbf42ef59ce5e.png",
+          "title": "Item storage"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/images/0bf8da81675d890d2bccba0ed0f51a0fabef5267.png",
+          "title": "Redstone support"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/images/25295e11ad9a003df27cea972bffb1c1323d5e52.png",
+          "title": "Horse stats"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/images/80e67bb1f4c38d64a1561a7080a663711507c4f8.png",
+          "title": "Shows item names in inventory"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "fddcd847175d82282d6f406c9efa3ff1a95b71de": {
+      "modrinth": "https://modrinth.com/mod/jei",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jei",
+      "wiki": "https://github.com/mezz/JustEnoughItems/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "View Items and Recipes",
+      "iconUrl": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/u6dRKJwZ/images/f281af132332942e0739d557d6608e9263273fbb.jpeg",
+          "title": "jei-header"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/u6dRKJwZ/images/3eeba45a5139933d338cb1b3d93ba341693f9ed8_350.webp",
+          "title": "Recipe Completion"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/u6dRKJwZ/images/7e845f89fbd1cece7cbec9474c193d500d34e5d9_350.webp",
+          "title": "JEI Recipe GUI"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/u6dRKJwZ/images/631c360143228a749271d1b01e8c3d9963f9b495_350.webp",
+          "title": "Potions"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "b1d5563f4e3db9ec4a4a2b371560aa171d6de237": {
+      "modrinth": "https://modrinth.com/mod/kotlin-for-forge",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge",
+      "wiki": "https://github.com/thedarkcolour/KotlinForForge/blob/3.x/README.md",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Adds a Kotlin language loader and provides some optional utilities.",
+      "iconUrl": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "f0310277167c82fd16a5c2bab220b5c5c262f133": {
+      "modrinth": "https://modrinth.com/mod/l_enders-cataclysm",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Cataclysm is a mod that adds difficult dungeons, challenging boss-fights and powerful items.",
+      "iconUrl": "https://cdn.modrinth.com/data/46KJle7n/4de43b519c4b4ce09c5a3155e908da446dbf455a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/46KJle7n/images/04cc6a87394c250a764687524c40f07013ece1de_350.webp",
+          "title": "Ignis"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/46KJle7n/images/63b87fce129fd28949028341562282d7233a86b2_350.webp",
+          "title": "cataclysm be"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "353ca00ed118eb67cf11085abbbd699884722326": {
+      "modrinth": "https://modrinth.com/mod/lionfish-api",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lionfish-api",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Very Light Animation Api",
+      "iconUrl": "https://cdn.modrinth.com/data/FoVacERa/7b51d905c1cb378b9fa99327107b9d518effe54e.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/FoVacERa/images/7b51d905c1cb378b9fa99327107b9d518effe54e.png",
+          "title": "Lionfish API"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58": {
+      "modrinth": "https://modrinth.com/mod/lootr",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lootr",
+      "wiki": "https://github.com/noobanidus/Lootr/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A mod that makes it so nobody misses out on Loot! All loot chests are instanced per player and visually unique.",
+      "iconUrl": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/EltpO5cN/images/68da93cce6eaae588fe29b6d6db859538825433d_350.webp",
+          "title": "Mineshaft lootr chest!"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/EltpO5cN/images/62f380a342592a8e21e02c1fdeff10c734f59355_350.webp",
+          "title": "An underwater underwater Lootr chest!"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/EltpO5cN/images/00ccf204df721e9d1fb5a5d583513600b23b1034_350.webp",
+          "title": "Underwater lootr chest!"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/EltpO5cN/images/8de7388e166a4728ce60f939ce719a962791218c_350.webp",
+          "title": "Loot Shulker"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "8ea0f578e4554ac5283ad33accfe0eb145a4e910": {
+      "modrinth": "https://modrinth.com/mod/mezzconfig",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Simple configuration library for Minecraft Mods",
+      "iconUrl": "https://cdn.modrinth.com/data/7tEfOcA7/afd8afef2372805ff11f89425284129eebf87a1c_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "1ef8b6b801038b0ee98d45c61773d41fb6b0580f": {
+      "modrinth": "https://modrinth.com/mod/mielons-the-sift",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Explore The Sift: a strange dimension of Ichor, sculk, ancient life and resonant souls.",
+      "iconUrl": "https://cdn.modrinth.com/data/j0IfTxBq/1c915be0e740f0f3bb6c104dc15cee209b038587_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/j0IfTxBq/images/a4b3869118a89f0c39a4dcfead33231253ae488f_350.webp",
+          "title": "Banner"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/j0IfTxBq/images/27ee7aebe86ffe0bdb1e0b29ff37f3f708604dc2_350.webp",
+          "title": "Abandoned Camp in The Sift"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/j0IfTxBq/images/6c291bb44de69f71b1a4d9431723c3d958c4028a_350.webp",
+          "title": "Wide overview of The Sift"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/j0IfTxBq/images/4184d95d1727f1e3567d169f532a180edc8e7327_350.webp",
+          "title": "Ichor Dome"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "8766052578f0159305a8e99b88c2d2c888d2333d": {
+      "modrinth": "https://modrinth.com/mod/moonlight",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "dynamic data pack and registration, villager activities, custom map marker and a lot more",
+      "iconUrl": "https://cdn.modrinth.com/data/twkfQtEc/icon.png",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "3e62bb5979518de7e5effff0f7dd5356e3d5065e": {
+      "modrinth": "https://modrinth.com/mod/mossylib",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mossylib",
+      "wiki": "https://github.com/LopyMine/MossyLib",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Library with basic utilities for Mossy projects.",
+      "iconUrl": "https://cdn.modrinth.com/data/ffLDUGbm/1787470c1ca81b2d0e0b3a9370d6f039d4f13207_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/ffLDUGbm/images/5aa22c58e462a86ad03c3f79ea618a0e5e525381_350.webp",
+          "title": "Banner"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc": {
+      "modrinth": "https://modrinth.com/mod/mouse-tweaks",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Enhances inventory management by adding various functions to the mouse buttons.",
+      "iconUrl": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "c06ebac32fb438a1efc705a9d367c425cc86fa18": {
+      "modrinth": "https://modrinth.com/mod/mru",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mru",
+      "wiki": "https://github.com/IMB11-Mods/JavaEditionMods/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A library mod used by Cassian and IMB11's mods to function.",
+      "iconUrl": "https://cdn.modrinth.com/data/SNVQ2c0g/82339bfc8a0a3a6a3c376f5c29555a378379cfa0_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/SNVQ2c0g/images/4fdb11505132aa9a50cb4ca340aa98848963df0c.gif",
+          "title": "I know what you're thinking..."
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "e19721873bebc4dbc1674bb101af39d0ea406b95": {
+      "modrinth": "https://modrinth.com/mod/natures-compass",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/natures-compass",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Allows you to locate biomes anywhere in the world.",
+      "iconUrl": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/fPetb5Kh/images/5040466f2a4552e12a317ee0030de06619b71c46_350.webp",
+          "title": "Found Biome"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/fPetb5Kh/images/70122d266aaf4bd17bda6326187c962e910d938f_350.webp",
+          "title": "Select Biome"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/fPetb5Kh/images/b02df817817d8414f331cedaeb3f1d5ac2726bf2_350.webp",
+          "title": "Biome Info"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "38947983b65b08bffdcbbc347949a7bc5c6426e1": {
+      "modrinth": "https://modrinth.com/mod/platform",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/platform",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Cross-platform library mod based on Architectury to access both Forge and Fabric APIs",
+      "iconUrl": "https://cdn.modrinth.com/data/i6fiqm5y/845fd627768b2d473416066a024c2c86bb3d9942_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "84f8c539fa326dc723ae62b7a6916d6b01982d07": {
+      "modrinth": "https://modrinth.com/mod/polymorph",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/polymorph",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+      "iconUrl": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/tagwiZkJ/images/d6122b7dd0dc7283795513be933a544aa49c3c8d.gif",
+          "title": "Crafting Select"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "71bd6de2b01441d92be1e109879b76b7750bd787": {
+      "modrinth": "https://modrinth.com/mod/pf-neoforge",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/presence-footsteps-neoforge",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "An Overly complicated Sound Mod,and unofficial port of Presence Footsteps (Forge) from Forge to NeoForge",
+      "iconUrl": "https://cdn.modrinth.com/data/JIEwmDVI/48f0596d42ae2d4f31d3490a8ed5c777dbaf957f_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "5174059ecf97340a0de5ef211b938de26c4eaa36": {
+      "modrinth": "https://modrinth.com/mod/prickle",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/prickle",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Prickle is a JSON based configuration file format brought to Minecraft.",
+      "iconUrl": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/aaRl8GiW/images/7317f7b07a918feff8dbe61df3fa5be576f5941f_350.webp",
+          "title": "Ranged Integer Preview"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "531ec97da41bab8212ba3dbae4525bfea9e908be": {
+      "modrinth": "https://modrinth.com/mod/punchy-fpa",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/punchy",
+      "wiki": "https://www.punchymod.com/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A mod that adds various first person animations and visible hands with held items!",
+      "iconUrl": "https://cdn.modrinth.com/data/8aoMKplv/a9171ec026d659ccad5c3dff6fdfc80259d63e09.gif",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/8aoMKplv/images/3a29acf139bff97b6abe147602ee3b7aea626620.gif",
+          "title": "New better combat combo"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/8aoMKplv/images/c15b27249f75ad0e59e7f0038d6438f2c9a3c847.gif",
+          "title": "Lantern Physics"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/8aoMKplv/images/6f78d32951ab5967e9c12dfc3a6ad314970bc9f3.gif",
+          "title": "Spear Animation"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/8aoMKplv/images/81fcb56d7fc54db831facf5febbdd1e021bb7fcc.gif",
+          "title": "Punchy!"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00": {
+      "modrinth": "https://modrinth.com/mod/punchymoves",
+      "curseforge": null,
+      "wiki": "https://wiki.punchymod.com/",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A mod that adds various third person animations and dynamic third person camera. Brother mod of Punchy!",
+      "iconUrl": "https://cdn.modrinth.com/data/mzgtK8pY/c0e230b5c5060c9bfe0eafb6cb0b258dc3d61e81.gif",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/mzgtK8pY/images/14cb3e3cfc2bfdb9e5550dc63820578564c360a3_350.webp",
+          "title": "Nautilus riding"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/mzgtK8pY/images/a63620a5f70aa5e048b22fec28f0a50a4bc3c2f8.gif",
+          "title": null
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/mzgtK8pY/images/2710e30f0dc2410746ffb31eaec3407f2e9bf55a.gif",
+          "title": null
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/mzgtK8pY/images/1f7f0bce9b9268cf3a5343f285bb2e3195fb67e5.gif",
+          "title": null
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "f2d71927ef504b597a6c992d02118c1e6ee6e369": {
+      "modrinth": "https://modrinth.com/mod/create-steam-n-rails-1.21.1",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/steam-n-rails-neoforge",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "An unofficial port of Create: Steam 'n' Rails to 1.21.1.",
+      "iconUrl": "https://cdn.modrinth.com/data/L3Jv0QZI/179182a054901029eecf4ec5b15d414ed5bfddc6_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "6c209e6b755ff26218efd55aedf2dea49183d29b": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "The next generation of MrCrayfish's Furniture Mod, redesigned from the ground up with new models, sounds, and more!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/934/904/256/256/638411339753659456.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "24389c8e48ff0e8594e4686b750c494c66a5f8df": {
+      "modrinth": "https://modrinth.com/mod/resourceful-lib",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib",
+      "wiki": "https://team-resourceful.gitbook.io/resourceful-lib/highlights",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Resourceful Lib",
+      "iconUrl": "https://cdn.modrinth.com/data/G1hIVOrD/52130f41d05162ce6d7d1832a47d3c238d102632_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "ec2e4996f8bee8714173e603e379fef8a6901765": {
+      "modrinth": "https://modrinth.com/mod/rpl",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A Minecraft modding library for better projectiles.",
+      "iconUrl": "https://cdn.modrinth.com/data/B3pb093D/4ce6318148468d8052271da2257230632e5e6847_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "cf46f7e8c1511f170abcdbee739944f0540549bf": {
+      "modrinth": "https://modrinth.com/mod/sable",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sable",
+      "wiki": "https://github.com/ryanhcode/sable/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A library mod for interactive moving block structures, or \"sub-levels\"",
+      "iconUrl": "https://cdn.modrinth.com/data/T9PomCSv/8c0a8c64c9a5a8d446d0aa23d244cb9b52314a1d.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/T9PomCSv/images/475007b20b449d6df8400e10872cffe3c2ea6d5b_350.webp",
+          "title": "Physics!"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/T9PomCSv/images/dedd2a59cbec4ea82e715787ac6ab4f62de8fe60.gif",
+          "title": "Jenga!"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/T9PomCSv/images/b2a39fd1f260413cb69f88ecb3d0ecacbea2e7f8_350.webp",
+          "title": "A house with sub-level decorations"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/T9PomCSv/images/a969e940ecc7fc936379f2586b78fb8f9468e2d2_350.webp",
+          "title": "Buoyancy"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "9f7646df8dc4eb6327f70cfa017e9b25da24cad2": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sable-trees",
+      "wiki": "https://github.com/Snissac/sable-trees/wiki",
+      "wikiFrom": "curseforge description",
+      "summary": "Chop trees the real way: notch, back-cut and watch them fall with full Sable physics.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/2153/1/256/256/639287032672709644.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "4ba94607289a4238e37e5ddcc3b8b9fe727c67db": {
+      "modrinth": null,
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "6e92311ebe385c8be822e8a9946fb70b9bffef1a": {
+      "modrinth": "https://modrinth.com/mod/create-coasters-simulated",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-coasters-simulated",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Build real rollercoasters with physics, loops, and jumps in this add-on for the Create mod!",
+      "iconUrl": "https://cdn.modrinth.com/data/W1ZUfWdr/6df7487798dd29205aef6a6b4d07b5e3bb0b736a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/W1ZUfWdr/images/83b5e6c4bf6c933f2b90d5419f8cd8dbaee1165a_350.webp",
+          "title": "Pig Coaster"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/W1ZUfWdr/images/d1e0ed779a9e0d2708e403036ed11e5bd5ab8552_350.webp",
+          "title": "Theme Park"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/W1ZUfWdr/images/ae7ae53d7a93e62c7cfb4e2d2aae753f06e104f0_350.webp",
+          "title": "Twisty Tracks"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "bfcb12d13465caf6743f200fbd755b72705011e4": {
+      "modrinth": "https://modrinth.com/mod/slice-and-dice",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/slice-and-dice",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Making automation for Farmers Delight more sensible",
+      "iconUrl": "https://cdn.modrinth.com/data/GmjmRQ0A/d2d4a1a5cfc7f1ececf50dc977021c62654ccdc8_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/GmjmRQ0A/images/45f14b42e1cf36f1e2ffa4c78c4e7c4a1f16d01d.png",
+          "title": "Automatic Cooking"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/GmjmRQ0A/images/ee88d7e4b91a8d4313267b8912211add94c83911_350.webp",
+          "title": "Sprinkler"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "d793984cdb897fca50fe8e63457ab95d32bacb44": {
+      "modrinth": "https://modrinth.com/mod/sodium-dynamic-lights",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Multiloader port of LambDynLights that adds Sodium options integration",
+      "iconUrl": "https://cdn.modrinth.com/data/PxQSWIcD/a5ab5515213391934e18baaf487c87e4b24ebfa3_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/PxQSWIcD/images/bf198f89bf08b1e43a67d8da3038c5b32c8f7ce3_350.webp",
+          "title": null
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "fc4e6789cf46d5e4865c107e02bd0a54a08ef1fb": {
+      "modrinth": "https://modrinth.com/mod/sodium-extras",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "An add-on mod for Sodium that adds new features and customization.",
+      "iconUrl": "https://cdn.modrinth.com/data/vqqx0QiE/3fcad840acf5e9e27fc71fa195f89a769f6ad27a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/vqqx0QiE/images/d677392b4e8d938e0dfc84e6dd0224b9864d216e_350.webp",
+          "title": null
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "d9b919eee2a2546ee01b56636942abd4d70a6897": {
+      "modrinth": "https://modrinth.com/mod/sodiumleafculling",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Smart leaf culling algorithm for Sodium on 1.21+",
+      "iconUrl": "https://cdn.modrinth.com/data/M25bkObt/b624afe158f3f4cd8e82d280b4f6de344d824186_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/M25bkObt/images/63dca13a94ca8e142eb8c6b7be0b52454883607e_350.webp",
+          "title": null
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "d5dd256b2dad4860366a9712a31c9531c3f1ebab": {
+      "modrinth": "https://modrinth.com/mod/sodium-options-api",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-options-api",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Config API for adding Sodium options with a better categories menu",
+      "iconUrl": "https://cdn.modrinth.com/data/Es5v4eyq/7bff17babb498584c0edd74211d97435b651c11f_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/Es5v4eyq/images/3768c862c279cb47278855c2d99aeb568e68573b_350.webp",
+          "title": "Better Options Menu"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "9bbdea6e38ca5a14cd23ee45ea01465fa200659d": {
+      "modrinth": "https://modrinth.com/mod/sodium-extra",
+      "curseforge": null,
+      "wiki": "https://github.com/FlashyReese/sodium-extra-fabric/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A Sodium addon that adds features that shouldn't be in Sodium.",
+      "iconUrl": "https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "5d6abdfe878164349caf0d5686c5e26da61fd22a": {
+      "modrinth": "https://modrinth.com/mod/sodium",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+      "wiki": "https://github.com/CaffeineMC/sodium/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+      "iconUrl": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758_350.webp",
+          "title": "Underwater Lighting Improvements"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502_350.webp",
+          "title": "Biome Blending Improvements"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/b681a9e87daa53a0e85336a894db70427007149b_350.webp",
+          "title": "Fluid Rendering Improvements"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/56c4599efcb529a19aed0e118caad4178d7fd540.webp",
+          "title": "Block Shading Improvements"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/375/56/256/256/637549610342642859.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "a5797277d2a948d8f05bb5848b896fbc266cb7aa": {
+      "modrinth": null,
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "7d09169fe3de7728942d93167595b2f300d1ba89": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Storage mod with multiple tiers and functional upgrades",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/543/206/256/256/637872959580005837.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "e6e44dad18ace04a0fe7579a54af65a983a9b7bb": {
+      "modrinth": "https://modrinth.com/mod/sound-physics-remastered",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
+      "iconUrl": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "cbfa42a31515e1bac4bafcdd974fbba29b7d106a": {
+      "modrinth": "https://modrinth.com/mod/sound",
+      "curseforge": null,
+      "wiki": "https://github.com/IMB11-Mods/JavaEditionMods/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "It's what it says on the tin. A complete upgrade to Minecraft's SFX with over 170 new sound effects for UIs, items, blocks and more.",
+      "iconUrl": "https://cdn.modrinth.com/data/ZouiUX7t/b6ae84ea14654245f58856722473afeddf72360c_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/ZouiUX7t/images/a5b5f083b86a662bda4031e00778933fc1cbc8c1_350.webp",
+          "title": "Example Configuration Screen"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/ZouiUX7t/images/1e6b01c27e463a9ab8c4ec1306a9820eece3cd3b_350.webp",
+          "title": "Configuration Screen"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "9430cc2ab64ff89d698be593769fb9f9ee4efae6": {
+      "modrinth": "https://modrinth.com/mod/spark",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spark",
+      "wiki": "https://spark.lucko.me/docs",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "spark is a performance profiler for Minecraft clients, servers and proxies.",
+      "iconUrl": "https://cdn.modrinth.com/data/l6YH9Als/61a777dd08a8447ac93e8b6372e6d27d48cd1e1a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "5347db4d1150b132841bd124d1608f812bf8076f": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Interactive compartment storage for your workshops.",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/10/842/256/256/635468327818431130.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "2f378b6569ce216126eec41dde35b4eaa8122e52": {
+      "modrinth": "https://modrinth.com/mod/streams-reflowing",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/streams-reflowing",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Adds beautiful flowing streams to your world.",
+      "iconUrl": "https://cdn.modrinth.com/data/oLS8HdJ1/0486c1c7025e0fe7d82a2f2219bb735227f66089.png",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/oLS8HdJ1/images/7c46cedc28467a52f532ff8670b812a0bd6590a3_350.webp",
+          "title": "Streams Reflowing + Tectonic"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/oLS8HdJ1/images/a141d0e28dd8f905bcc3164b30c5ba40dc10cead_350.webp",
+          "title": "Streams Reflowing + Still Life - Map View"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/oLS8HdJ1/images/320d8265296f7db2b5a670005c0b2f85546ccaa6_350.webp",
+          "title": "Waterfall (User Submitted)"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/oLS8HdJ1/images/958fd6945debda4a8c70f7e027b5a9a86e0a39b4_350.webp",
+          "title": "Streams (User Submitted)"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "131663d29e0dd944e03299b35bda18aefacd1932": {
+      "modrinth": "https://modrinth.com/mod/strut-your-stuff",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/strut-your-stuff",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Minecraft mod library for \"strut\" blocks, that span between two positions. Provides polished rendering, collision and interaction systems.",
+      "iconUrl": "https://cdn.modrinth.com/data/sHO3MhQx/9329eb4bb050b568ff494561bd6fac9cb92e4dc2_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "be89c538c4509a03ec82989119dd0109094a0f04": {
+      "modrinth": "https://modrinth.com/mod/supplementaries",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/supplementaries",
+      "wiki": "https://github.com/MehVahdJukaar/Supplementaries/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Vanilla+ additions: Jars, signposts, faucets, weather vanes spring launchers, sconces, planters, lights, decoration and automation",
+      "iconUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/e9f5f66fa3b67e54acb91258a1428d68311c58bc_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/fFEIiSDQ/images/4e4ac09fa26c21994de1bdec0b2951b9800a6f13_350.webp",
+          "title": "logo2"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/fFEIiSDQ/images/26dfc0ec2722f13db149b716dfe8bf02a98c0037_350.webp",
+          "title": "pancakes"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/fFEIiSDQ/images/76561ba47f09eab098dce888f559e3aee64a5d99_350.webp",
+          "title": "Way sign"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/fFEIiSDQ/images/4199a9353a77d91fe813ca2dd53fd3d2f32babdd_350.webp",
+          "title": "Jars"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "8f00e36a11568c0b66bbdf5c0e9ee492e511b303": {
+      "modrinth": "https://modrinth.com/mod/towns-and-towers",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/towns-and-towers",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Spice up your world with new villages, pillager outposts, and even new ships!",
+      "iconUrl": "https://cdn.modrinth.com/data/DjLobEOy/f7f552ec019c9ad8b777c9ab5eecbb95da8707a0_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/DjLobEOy/images/8ce9ac746afca0fd371ea95e39ade1b3e3aeb0a5_350.webp",
+          "title": "Badlands Village"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/DjLobEOy/images/dd380a417f3a3261fea577be6a4967142ce01adc_350.webp",
+          "title": "Mediterranean Village (exclusive)"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/DjLobEOy/images/48a216a3f454dd61c929bd4f73fb2f14355d3ea5_350.webp",
+          "title": "Swedish Village (exclusive)"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/DjLobEOy/images/8a35e28ac355b0a3db3ccba399e36253b6881dd2_350.webp",
+          "title": "Birch Forest Village"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "2016eed89eac0eb0510d2190c3b0b80bf4346191": {
+      "modrinth": null,
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge",
+      "wiki": "https://github.com/Glitchfiend/TerraBlender/wiki/Getting-started",
+      "wikiFrom": "curseforge description",
+      "summary": "A library mod for adding biomes in a simple and compatible manner!",
+      "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/907/934/256/256/638359485944942119.png",
+      "metaSource": "curseforge",
+      "gallery": [],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "b520f3687f60a69eb265ff5b9a16759b9e124103": {
+      "modrinth": "https://modrinth.com/mod/create-tfmg",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Heavy Engineering & Oil For The Create Mod",
+      "iconUrl": "https://cdn.modrinth.com/data/USgVjXsk/a8150331e2257d66e03e09478f17e121fcd3fdea_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/USgVjXsk/images/37e7b2689ddfdd8dcabecd3e117cd18102507abc_350.webp",
+          "title": "small engines"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/USgVjXsk/images/70e291e2b721828a24196d4ac657b042656a677a_350.webp",
+          "title": "oil refinery"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "7be6d8b24f3120fa6a2520c32a2e6c8c4254322c": {
+      "modrinth": "https://modrinth.com/mod/create-trading-floor",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-trading-floor",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Automate trading with villagers using create!",
+      "iconUrl": "https://cdn.modrinth.com/data/WROfLLvn/4573807702d15fb8529af62a393c85fd5b62b486_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/WROfLLvn/images/4635c03eeffbe7da1c221f98494c34db2a3039e6_350.webp",
+          "title": "Trading hall"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
+    },
+    "a9400e712357413effefb0a2437256424dfdb056": {
+      "modrinth": "https://modrinth.com/mod/txnilib",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/txnilib",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Multiversion library mod for Txni projects",
+      "iconUrl": "https://cdn.modrinth.com/data/vBbPDuOs/230624c5d6b08c340e02d2a0f67c737f759bf4e2_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/vBbPDuOs/images/7b44fe8ba6ad90bc61a7a6212da5019e1191ffd7_350.webp",
+          "title": "banner"
+        }
+      ],
+      "checkedAt": "2026-12-11T20:20:23.270Z",
+      "v": 3
     }
   }
 }

@@ -1,23 +1,24 @@
 {
-  "entries": 12418,
-  "items": 971,
-  "blocks": 11430,
-  "mobs": 17,
-  "withIcon": 12152,
-  "placeholders": 266,
-  "recipes": 3865,
-  "entriesWithRecipe": 3366,
-  "withExternalPage": 173,
-  "iconsFixed": 0,
+  "entries": 15775,
+  "items": 2154,
+  "blocks": 13547,
+  "mobs": 74,
+  "withIcon": 15283,
+  "placeholders": 492,
+  "recipes": 5735,
+  "entriesWithRecipe": 4785,
+  "withExternalPage": 176,
+  "iconsFixed": 1,
   "iconsDropped": 0,
-  "iconsKept": 6,
+  "iconsKept": 12142,
   "mobsRender": 0,
   "mobsWikiImage": 0,
-  "mobsEgg": 9,
-  "mobsNoImage": 8,
+  "mobsEgg": 21,
+  "mobsNoImage": 53,
   "externalBySource": {
     "Farmer's Delight Wiki": 107,
+    "MrCrayfish's Furniture Mod Wiki": 3,
     "Biomes O' Plenty Wiki": 66
   },
-  "generatedAt": "2026-12-11T20:15:39.382Z"
+  "generatedAt": "2026-12-11T20:22:04.721Z"
 }
