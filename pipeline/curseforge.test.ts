@@ -118,19 +118,15 @@ test("mrpack: CurseForge files use forgecdn URLs, nothing CurseForge-only is bun
   assert.deepEqual(overrideFiles({ decisions, configs: [] }), [], "no jar is placed in overrides");
 });
 
-test("zip manifest: allowed CurseForge files come from mediafilez with hashes", async () => {
+test("zip manifest: CurseForge files are listed with links, not fetched by the browser", async () => {
   const w = world();
   await resolveCurseForge({ mods: w.mods, client: new FixtureCurseForge(w.files, w.projects), cache: emptyCache(), now });
   const manifest = buildZipManifest({ version: "1.0.0", minecraft: "1.21.1", loader: "neoforge", loaderVersion: "21.1.1", decisions: w.mods.map((m) => decideMod(m, config)), packName: "Custom Modpack" });
-  assert.equal(manifest.included, 2);
-  assert.equal(manifest.fromCurseForge, 1);
-  const cf = manifest.files.find((f) => f.name === "openmod-1.0.jar")!;
-  assert.equal(cf.source, "curseforge");
-  assert.ok(cf.url.startsWith("https://mediafilez.forgecdn.net/files/5123/456/"));
-  assert.equal(cf.sha512, w.mods[1]!.sha512);
-  assert.equal(cf.sha1, w.mods[1]!.sha1);
-  assert.equal(manifest.files.find((f) => f.name === "sodiumish-1.0.jar")!.source, undefined);
-  assert.equal(manifest.notOnModrinth, 2);
+  assert.equal(manifest.included, 1);
+  assert.deepEqual(manifest.files.map((f) => f.name), ["sodiumish-1.0.jar"]);
+  assert.ok(manifest.files.every((f) => f.url.startsWith("https://cdn.modrinth.com/")));
+  assert.deepEqual(manifest.curseforgeFiles, [{ name: "openmod-1.0.jar", modName: "OPENMOD", page: "https://www.curseforge.com/minecraft/mc-mods/openmod", filePage: "https://www.curseforge.com/minecraft/mc-mods/openmod/files/5123456", size: w.mods[1]!.size }]);
+  assert.equal(manifest.notOnModrinth, 3);
 });
 
 test("pack fingerprint: changes once when CurseForge resolves, then stays stable (cache, API errors)", async () => {

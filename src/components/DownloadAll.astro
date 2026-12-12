@@ -5,7 +5,7 @@ import zip from "../data/zip-manifest.json";
 const base = import.meta.env.BASE_URL;
 const links = ((pack as any).packLinks ?? {}) as { curseforge?: string | null; modrinth?: string | null };
 const rest = zip.total - zip.included;
-const fromCf = Number((zip as any).fromCurseForge ?? 0);
+const cfFiles = ((zip as any).curseforgeFiles ?? []) as Array<{ name: string; modName: string; page: string; filePage: string }>;
 const mb = Math.round(zip.totalBytes / 1e6);
 const pl = (n: number, one: string, many: string) => (n > 1 ? many : one);
 const reasons = [
@@ -33,14 +33,24 @@ const reasons = [
       <strong>.mrpack</strong> : {(pack as any).name || "le pack"} complet (v{pack.version}), à ouvrir avec Prism Launcher, ATLauncher, Modrinth App ou un autre lanceur compatible. Il installe aussi la configuration.
     </li>
     <li>
-      <strong>.zip</strong> : {zip.included} {pl(zip.included, "mod", "mods")} sur {zip.total} ({mb} Mo environ), en fichiers <code>.jar</code> à glisser dans le dossier <code>mods</code> de Minecraft {zip.minecraft} ({pack.loader} {zip.loaderVersion}){(zip as any).extras ? `, dont ${(zip as any).extras} ${pl((zip as any).extras, "mod côté client ajouté", "mods côté client ajoutés")} en plus des mods du serveur` : ""}. Le zip est assemblé dans ton navigateur : chaque fichier vient directement de Modrinth{fromCf ? ` (ou de CurseForge pour ${fromCf} ${pl(fromCf, "mod", "mods")}, quand l'auteur l'autorise)` : ""}, rien n'est hébergé ici, et l'intégrité de chaque mod est vérifiée.
+      <strong>.zip</strong> : {zip.included} {pl(zip.included, "mod", "mods")} sur {zip.total} ({mb} Mo environ), en fichiers <code>.jar</code> à glisser dans le dossier <code>mods</code> de Minecraft {zip.minecraft} ({pack.loader} {zip.loaderVersion}){(zip as any).extras ? `, dont ${(zip as any).extras} ${pl((zip as any).extras, "mod côté client ajouté", "mods côté client ajoutés")} en plus des mods du serveur` : ""}. Le zip est assemblé dans ton navigateur : chaque fichier vient directement de Modrinth, rien n'est hébergé ici, et l'intégrité de chaque mod est vérifiée.
     </li>
+    {
+      cfFiles.length > 0 && (
+        <li>
+          {cfFiles.length} {pl(cfFiles.length, "mod vient", "mods viennent")} de CurseForge : {pl(cfFiles.length, "il est inclus", "ils sont inclus")} dans le .mrpack, mais CurseForge ne permet pas de {pl(cfFiles.length, "le", "les")} mettre dans le zip depuis le navigateur. Pour le zip, télécharge {pl(cfFiles.length, "ce fichier", "ces fichiers")} à la main et ajoute-{pl(cfFiles.length, "le", "les")} au dossier <code>mods</code> :{" "}
+          {cfFiles.map((file, index) => (
+            <>{index > 0 ? ", " : ""}<a href={file.filePage} target="_blank" rel="noopener" title={file.name}>{file.modName} ↗</a></>
+          ))}.
+        </li>
+      )
+    }
     {
       rest > 0 && (
         <li>
           {rest} {pl(rest, "mod n'est pas dans le zip", "mods ne sont pas dans le zip")}
           {reasons.length ? ` (${reasons.join(" ; ")})` : ""}.
-          {zip.serverOnly > 0 ? " Les mods serveur uniquement restent sur le serveur, rien à installer." : ""}{" "}Les mods absents de Modrinth{fromCf ? " et de CurseForge" : ""} viennent avec le serveur et sont inclus dans le .mrpack quand leur licence le permet{(pack as any).manualCount ? " ; ceux à licence restreinte sont listés dans « Comment rejoindre »" : ""}.
+          {zip.serverOnly > 0 ? " Les mods serveur uniquement restent sur le serveur, rien à installer." : ""}{" "}Les mods absents de Modrinth viennent avec le serveur et sont inclus dans le .mrpack quand leur licence le permet{(pack as any).manualCount ? " ; ceux à licence restreinte sont listés dans « Comment rejoindre »" : ""}.
           {(links.curseforge || links.modrinth) && (
             <>
               {" "}Pages du pack :{" "}
@@ -141,7 +151,7 @@ const reasons = [
       const update = () => {
         if (count) count.textContent = `${done + failed.length}/${total}`;
         if (bar) bar.value = total ? Math.round(((done + failed.length) / total) * 100) : 100;
-        setStatus(`Téléchargement depuis Modrinth et CurseForge : ${done + failed.length}/${total} mods…`);
+        setStatus(`Téléchargement depuis Modrinth : ${done + failed.length}/${total} mods…`);
       };
       update();
       const worker = async () => {
