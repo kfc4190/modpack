@@ -4592,6 +4592,88 @@
       "gallery": [],
       "checkedAt": "2026-12-11T20:36:36.156Z",
       "v": 3
+    },
+    "1757289be21ed18db5b0d90703fa3db1b2de5693": {
+      "modrinth": "https://modrinth.com/mod/sodium",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+      "wiki": "https://github.com/CaffeineMC/sodium/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+      "iconUrl": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758_350.webp",
+          "title": "Underwater Lighting Improvements"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502_350.webp",
+          "title": "Biome Blending Improvements"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/b681a9e87daa53a0e85336a894db70427007149b_350.webp",
+          "title": "Fluid Rendering Improvements"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/AANobbMI/images/56c4599efcb529a19aed0e118caad4178d7fd540.webp",
+          "title": "Block Shading Improvements"
+        }
+      ],
+      "checkedAt": "2026-12-12T12:39:30.186Z",
+      "v": 3
+    },
+    "6ca433df0ad08ce8413582e75dcae7619414a068": {
+      "modrinth": "https://modrinth.com/mod/sodium-extra",
+      "curseforge": null,
+      "wiki": "https://github.com/FlashyReese/sodium-extra-fabric/wiki",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "A Sodium addon that adds features that shouldn't be in Sodium.",
+      "iconUrl": "https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-12T12:39:30.186Z",
+      "v": 3
+    },
+    "2f41f15cb7b6c46aeeae95c29c1f3a9c1d53f327": {
+      "modrinth": "https://modrinth.com/mod/cool-rain-reforged",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cool-rain-reforged",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Creates ambient sounds for certain blocks during rain",
+      "iconUrl": "https://cdn.modrinth.com/data/IgftU6Mn/e6362a84e41d1db70cbd88e61c40ae62af085a31_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-12T12:39:30.186Z",
+      "v": 3
+    },
+    "1bd129cf7bce65d6b1c0543045f0620c98a0f885": {
+      "modrinth": "https://modrinth.com/mod/iris",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+      "iconUrl": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/images/f47cea26f135d74c2d69df0a1806751818d705d3_350.webp",
+          "title": "Grand Teton National Park"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/images/17f09a3d424d6e2005fcecc81838780a6847f8ce_350.webp",
+          "title": "A nice sunset"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/images/44245979cecbf237a3b26f375a0dc4f3a21dcf3d_350.webp",
+          "title": "Wide Mountain"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/images/d69f13ea9889652c02f8cf91a3e55c8ef7cd6316_350.webp",
+          "title": "Crying Obsidian Sky"
+        }
+      ],
+      "checkedAt": "2026-12-12T12:39:30.186Z",
+      "v": 3
     }
   }
 }

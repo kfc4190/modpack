@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.5.0",
+  "packVersion": "3.6.0",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.5.0.zip",
-  "extras": 0,
+  "zipName": "Custom-Modpack-mods-3.6.0.zip",
+  "extras": 13,
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "total": 103,
-  "included": 87,
+  "total": 116,
+  "included": 100,
   "curseforgeFiles": [
     {
       "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
@@ -112,7 +112,7 @@
   "serverOnly": 0,
   "notOnModrinth": 16,
   "excluded": 0,
-  "totalBytes": 460565592,
+  "totalBytes": 487267448,
   "files": [
     {
       "name": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -225,6 +225,15 @@
       "sha1": "21d6bee3821d62fe3356c51fb1d697871a3087ff",
       "sha512": "e9de2952545e9e773a6e78fc501e8cd231ea19750c30404355b71df9928eb5bd0921a4429aeca9d0fa10e67717f77fcf7a2aae117ac953b8f7de246b0ad685e4",
       "size": 422658
+    },
+    {
+      "name": "coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "modName": "Cool Rain Reforged",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/IgftU6Mn/versions/SwSSfJQQ/coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "sha1": "2f41f15cb7b6c46aeeae95c29c1f3a9c1d53f327",
+      "sha512": "bd463f60ac2ab9f22bc7b7c35656e3e174b2db5bde95f3c7d404b07f085bdbd550774e9bf7ff81310a0f4eea5348398d2a8f617a1d1644db6e38c8eb83245328",
+      "size": 4151295
     },
     {
       "name": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
@@ -435,6 +444,15 @@
       "size": 512624
     },
     {
+      "name": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+      "modName": "Euphoria Patches",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+      "sha1": "3fba01a41d084248dd77c7f38a01804000b389b1",
+      "sha512": "1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208",
+      "size": 4077885
+    },
+    {
       "name": "FarmersDelight-1.21.1-1.3.4.jar",
       "modName": "Farmer's Delight",
       "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
@@ -475,6 +493,15 @@
       "size": 639024
     },
     {
+      "name": "guitween-3.4.5-1.21.1+neoforge.jar",
+      "modName": "GUI Tween",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/6aRXFBGk/versions/odzGb2aK/guitween-3.4.5-1.21.1%2Bneoforge.jar",
+      "sha1": "8a025120458b7b5aad9926c8a93f45f952031feb",
+      "sha512": "dd1a373962dcb55ac8148951d9e156e25f0ef7451dc4b9c3ccb7eae6076b12319cf85615de4da66b628e891873d3e94b0d1257278e5c399474617e60c408cbbe",
+      "size": 173384
+    },
+    {
       "name": "handcrafted-neoforge-1.21.1-4.0.3.jar",
       "modName": "Handcrafted",
       "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar",
@@ -505,6 +532,15 @@
       "sha1": "97ee095d9dfe7c25a50241032ba5c75d01c764f2",
       "sha512": "b4a0ee7032533109ad2dd33811bf8c803254a4f177b1924e085d5940b04d2f52dfd630c58565204be1493867a889adf6a01c8f21309f1162d77f2cc74e90e63c",
       "size": 2051369
+    },
+    {
+      "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "modName": "Iris Shaders",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
+      "size": 2540723
     },
     {
       "name": "Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -627,12 +663,39 @@
       "size": 174972
     },
     {
+      "name": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "modName": "Presence Footsteps (NeoForge)",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "sha1": "71bd6de2b01441d92be1e109879b76b7750bd787",
+      "sha512": "a3726621e16dc4724ac62e60c329490025df54c5f545ae26fb867b5ac5daa19cba7620d06fcbb451528b1d9368481f8e410545cd4730f73b7a2f6f21b1b589bf",
+      "size": 7096988
+    },
+    {
       "name": "prickle-neoforge-1.21.1-21.1.11.jar",
       "modName": "Prickle",
       "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
       "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
       "sha512": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5",
       "size": 84812
+    },
+    {
+      "name": "punchy-3.2c-neoforge-1.21.1.jar",
+      "modName": "Punchy!",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar",
+      "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+      "sha512": "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e",
+      "size": 4196618
+    },
+    {
+      "name": "punchy-moves-1.1-neoforge-1.21.1.jar",
+      "modName": "Punchy! Moves",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar",
+      "sha1": "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00",
+      "sha512": "07b9a5856b5b02ef6b6516125d4add6c95ef13e715939ce155c500761d40569abf0b83062ec191a8481dd7bd9e77fbed4d76fe30e6692a5762c603a63ae2140a",
+      "size": 1283500
     },
     {
       "name": "railways-0.2.1+neoforge-mc1.21.1.jar",
@@ -681,6 +744,60 @@
       "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
       "sha512": "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3",
       "size": 1356389
+    },
+    {
+      "name": "sodium_dynamic_lights-2.0.0+1.21.1-neoforge.jar",
+      "modName": "Sodium Dynamic Lights",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/k3rOTzbL/sodium_dynamic_lights-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "d793984cdb897fca50fe8e63457ab95d32bacb44",
+      "sha512": "d4930c57927d3ee4361cf2004cfd986900829dc822667d37e4b22238301b2a7fe351498b8ea53dbd205e49c7314ba97ab8d677d729b37a5d70b9d566f2d23f40",
+      "size": 510293
+    },
+    {
+      "name": "sodium_extras-2.0.0+1.21.1-neoforge.jar",
+      "modName": "Sodium Extras",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/RQGEM3tb/sodium_extras-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "fc4e6789cf46d5e4865c107e02bd0a54a08ef1fb",
+      "sha512": "950bfef4a37a64372fb2e732ea152b15bb72bba51e8b63e780b1f684df6336613ab7f59d86d4db249390d0ff1a0cc4fb1d42be70ebeea97ab5e48e4fe4536d98",
+      "size": 259674
+    },
+    {
+      "name": "sodium_leaf_culling-2.0.0+1.21.1-neoforge.jar",
+      "modName": "Sodium Leaf Culling",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/M25bkObt/versions/R0HN4YsJ/sodium_leaf_culling-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "d9b919eee2a2546ee01b56636942abd4d70a6897",
+      "sha512": "125f632af4590ba924ec5759168c781384b1689d46e22cffcbb57494ffa84711df2785c9b51c38840ae39593d956220b734404bb376afd24be261ae0da301f42",
+      "size": 230343
+    },
+    {
+      "name": "sodium_options_api-2.0.0+1.21.1-neoforge.jar",
+      "modName": "Sodium Options API",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/EAPDyOJZ/sodium_options_api-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "d5dd256b2dad4860366a9712a31c9531c3f1ebab",
+      "sha512": "0000f7b7bd5d27cfa8ea36929fc60aeb570e80c271a2d485f1bcfd5624197f42b65a25962fda52e59d30d0dd0273caecbd053b9ee3fc63193bc70279743d7fe9",
+      "size": 404846
+    },
+    {
+      "name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "modName": "Sodium Extra",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar",
+      "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+      "sha512": "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076",
+      "size": 483373
+    },
+    {
+      "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "modName": "Sodium",
+      "extra": true,
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+      "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+      "size": 1292934
     },
     {
       "name": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",

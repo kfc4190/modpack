@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.5.0",
-  "packFingerprint": "2611c0bc2234520aac03037f794d0d75f226e0ccb56008903089d2cb4b00973b",
-  "siteFingerprint": "f65f0e46e55556b16b057e24aae8759935abfd4a18ab50129182d000a161c9da",
+  "packVersion": "3.6.0",
+  "packFingerprint": "742db7efb292ae964be30fff1d7fe93b39af13dc5e0332f3104c8fab08e791ab",
+  "siteFingerprint": "5b51d0ba356fab05558cbb60900fcfa810283d7dabb6b5d50cae967ae96cb8be",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -108,6 +108,12 @@
       "name": "Comforts",
       "version": "9.0.5+1.21.1",
       "slug": "comforts"
+    },
+    "cool-rain-reforged": {
+      "id": "cool-rain-reforged",
+      "name": "Cool Rain Reforged",
+      "version": "1.0.2",
+      "slug": "cool-rain-reforged"
     },
     "copycats": {
       "id": "copycats",
@@ -259,6 +265,12 @@
       "version": "1.3.2",
       "slug": "create-escalated"
     },
+    "euphoria-patches": {
+      "id": "euphoria-patches",
+      "name": "Euphoria Patches",
+      "version": "1.11.7-r5.10.1-neoforge",
+      "slug": "euphoria-patches"
+    },
     "fabric_api": {
       "id": "fabric_api",
       "name": "Forgified Fabric API",
@@ -313,6 +325,12 @@
       "version": "2.1.0.2",
       "slug": "glitchcore"
     },
+    "gui-tween": {
+      "id": "gui-tween",
+      "name": "GUI Tween",
+      "version": "3.4.5",
+      "slug": "gui-tween"
+    },
     "handcrafted": {
       "id": "handcrafted",
       "name": "Handcrafted",
@@ -342,6 +360,12 @@
       "name": "Inventory Essentials",
       "version": "21.1.20",
       "slug": "inventory-essentials"
+    },
+    "iris": {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "version": "1.8.14-beta.1+1.21.1-neoforge",
+      "slug": "iris-shaders"
     },
     "jade": {
       "id": "jade",
@@ -409,6 +433,12 @@
       "version": "1.21.1-3.4.0-neoforge",
       "slug": "natures-compass"
     },
+    "pf-neoforge": {
+      "id": "pf-neoforge",
+      "name": "Presence Footsteps (NeoForge)",
+      "version": "1.21.1-1.12.0-beta.1",
+      "slug": "presence-footsteps-neoforge"
+    },
     "platform": {
       "id": "platform",
       "name": "Platform",
@@ -426,6 +456,18 @@
       "name": "Prickle",
       "version": "21.1.11",
       "slug": "prickle"
+    },
+    "punchy-fpa": {
+      "id": "punchy-fpa",
+      "name": "Punchy!",
+      "version": "3.2c",
+      "slug": "punchy"
+    },
+    "punchymoves": {
+      "id": "punchymoves",
+      "name": "Punchy! Moves",
+      "version": "1.1",
+      "slug": "punchy-moves"
     },
     "railways": {
       "id": "railways",
@@ -474,6 +516,42 @@
       "name": "Create Slice & Dice",
       "version": "4.3.4",
       "slug": "create-slice-dice"
+    },
+    "sodium": {
+      "id": "sodium",
+      "name": "Sodium",
+      "version": "mc1.21.1-0.8.13-neoforge",
+      "slug": "sodium"
+    },
+    "sodium-dynamic-lights": {
+      "id": "sodium-dynamic-lights",
+      "name": "Sodium Dynamic Lights",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-dynamic-lights"
+    },
+    "sodium-extra": {
+      "id": "sodium-extra",
+      "name": "Sodium Extra",
+      "version": "mc1.21.1-0.9.5+neoforge",
+      "slug": "sodium-extra"
+    },
+    "sodium-extras": {
+      "id": "sodium-extras",
+      "name": "Sodium Extras",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-extras"
+    },
+    "sodium-options-api": {
+      "id": "sodium-options-api",
+      "name": "Sodium Options API",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-options-api"
+    },
+    "sodiumleafculling": {
+      "id": "sodiumleafculling",
+      "name": "Sodium Leaf Culling",
+      "version": "2.0.0+1.21.1-neoforge",
+      "slug": "sodium-leaf-culling"
     },
     "sophisticatedbackpacks": {
       "id": "sophisticatedbackpacks",
@@ -614,5 +692,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-12T12:03:09.916Z"
+  "packUpdatedAt": "2026-12-12T12:39:30.186Z"
 }

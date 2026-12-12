@@ -564,6 +564,35 @@
       "extra": false
     },
     {
+      "id": "cool-rain-reforged",
+      "slug": "cool-rain-reforged",
+      "name": "Cool Rain Reforged",
+      "version": "1.0.2",
+      "description": "Creates ambient sounds for certain blocks during rain",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/cool-rain-reforged.webp",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/cool-rain-reforged",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cool-rain-reforged"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/cool-rain-reforged",
+      "fileName": "coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "extra": true
+    },
+    {
       "id": "corpse",
       "slug": "corpse",
       "name": "Corpse",
@@ -1897,6 +1926,55 @@
       "extra": false
     },
     {
+      "id": "euphoria-patches",
+      "slug": "euphoria-patches",
+      "name": "Euphoria Patches",
+      "version": "1.11.7-r5.10.1-neoforge",
+      "description": "Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://euphoriapatches.com",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/euphoria-patches.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/euphoria-patches-1.webp",
+          "title": "End Portal Room"
+        },
+        {
+          "src": "wiki-gallery/euphoria-patches-2.webp",
+          "title": "Crystals and Beams"
+        },
+        {
+          "src": "wiki-gallery/euphoria-patches-3.webp",
+          "title": "Moss Giant"
+        },
+        {
+          "src": "wiki-gallery/euphoria-patches-4.webp",
+          "title": "Colored Lighting Glass"
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/euphoria-patches",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/euphoria-patches",
+      "fileName": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+      "extra": true
+    },
+    {
       "id": "farmersdelight",
       "slug": "farmers-delight",
       "name": "Farmer's Delight",
@@ -2241,6 +2319,52 @@
       "extra": false
     },
     {
+      "id": "gui-tween",
+      "slug": "gui-tween",
+      "name": "GUI Tween",
+      "version": "3.4.5",
+      "description": "Added some GUI animation effects.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/gui-tween.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/gui-tween-1.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/gui-tween-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/gui-tween-3.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/gui-tween-4.webp",
+          "title": null
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/gui-tween",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/gui-tween"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/gui-tween",
+      "fileName": "guitween-3.4.5-1.21.1+neoforge.jar",
+      "extra": true
+    },
+    {
       "id": "handcrafted",
       "slug": "handcrafted",
       "name": "Handcrafted",
@@ -2395,6 +2519,52 @@
       "projectUrl": "https://modrinth.com/mod/inventory-particles",
       "fileName": "InventoryParticles-4.0.0-1.21.1-neoforge.jar",
       "extra": false
+    },
+    {
+      "id": "iris",
+      "slug": "iris-shaders",
+      "name": "Iris Shaders",
+      "version": "1.8.14-beta.1+1.21.1-neoforge",
+      "description": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/iris-shaders.webp",
+      "gallery": [
+        {
+          "src": "wiki-gallery/iris-shaders-1.webp",
+          "title": "Grand Teton National Park"
+        },
+        {
+          "src": "wiki-gallery/iris-shaders-2.webp",
+          "title": "A nice sunset"
+        },
+        {
+          "src": "wiki-gallery/iris-shaders-3.webp",
+          "title": "Wide Mountain"
+        },
+        {
+          "src": "wiki-gallery/iris-shaders-4.webp",
+          "title": "Crying Obsidian Sky"
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/iris",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/iris",
+      "fileName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "extra": true
     },
     {
       "id": "jade",
@@ -3055,6 +3225,35 @@
       "extra": false
     },
     {
+      "id": "pf-neoforge",
+      "slug": "presence-footsteps-neoforge",
+      "name": "Presence Footsteps (NeoForge)",
+      "version": "1.21.1-1.12.0-beta.1",
+      "description": "An Overly complicated Sound Mod,and unofficial port of Presence Footsteps (Forge) from Forge to NeoForge",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/presence-footsteps-neoforge.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/pf-neoforge",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/presence-footsteps-neoforge"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/pf-neoforge",
+      "fileName": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "extra": true
+    },
+    {
       "id": "prickle",
       "slug": "prickle",
       "name": "Prickle",
@@ -3089,6 +3288,104 @@
       "projectUrl": "https://modrinth.com/mod/prickle",
       "fileName": "prickle-neoforge-1.21.1-21.1.11.jar",
       "extra": false
+    },
+    {
+      "id": "punchy-fpa",
+      "slug": "punchy",
+      "name": "Punchy!",
+      "version": "3.2c",
+      "description": "A mod that adds various first person animations and visible hands with held items!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://www.punchymod.com/",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/punchy.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/punchy-1.webp",
+          "title": "New better combat combo"
+        },
+        {
+          "src": "wiki-gallery/punchy-2.webp",
+          "title": "Lantern Physics"
+        },
+        {
+          "src": "wiki-gallery/punchy-3.webp",
+          "title": "Spear Animation"
+        },
+        {
+          "src": "wiki-gallery/punchy-4.webp",
+          "title": "Punchy!"
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/punchy-fpa",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/punchy"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/punchy-fpa",
+      "fileName": "punchy-3.2c-neoforge-1.21.1.jar",
+      "extra": true
+    },
+    {
+      "id": "punchymoves",
+      "slug": "punchy-moves",
+      "name": "Punchy! Moves",
+      "version": "1.1",
+      "description": "A mod that adds various third person animations and dynamic third person camera. Brother mod of Punchy!",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://wiki.punchymod.com/",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/punchy-moves.gif",
+      "gallery": [
+        {
+          "src": "wiki-gallery/punchy-moves-1.webp",
+          "title": "Nautilus riding"
+        },
+        {
+          "src": "wiki-gallery/punchy-moves-2.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/punchy-moves-3.webp",
+          "title": null
+        },
+        {
+          "src": "wiki-gallery/punchy-moves-4.webp",
+          "title": null
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/punchymoves",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/punchymoves",
+      "fileName": "punchy-moves-1.1-neoforge-1.21.1.jar",
+      "extra": true
     },
     {
       "id": "resourcefullib",
@@ -3290,6 +3587,223 @@
       "projectUrl": "https://modrinth.com/mod/simple-voice-chat",
       "fileName": "voicechat-neoforge-1.21.1-2.6.22.jar",
       "extra": false
+    },
+    {
+      "id": "sodium",
+      "slug": "sodium",
+      "name": "Sodium",
+      "version": "mc1.21.1-0.8.13-neoforge",
+      "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/CaffeineMC/sodium/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/sodium.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/sodium-1.webp",
+          "title": "Underwater Lighting Improvements"
+        },
+        {
+          "src": "wiki-gallery/sodium-2.webp",
+          "title": "Biome Blending Improvements"
+        },
+        {
+          "src": "wiki-gallery/sodium-3.webp",
+          "title": "Fluid Rendering Improvements"
+        },
+        {
+          "src": "wiki-gallery/sodium-4.webp",
+          "title": "Block Shading Improvements"
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/sodium",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/sodium",
+      "fileName": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "extra": true
+    },
+    {
+      "id": "sodium-dynamic-lights",
+      "slug": "sodium-dynamic-lights",
+      "name": "Sodium Dynamic Lights",
+      "version": "2.0.0+1.21.1-neoforge",
+      "description": "Multiloader port of LambDynLights that adds Sodium options integration",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/sodium-dynamic-lights.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/sodium-dynamic-lights-1.webp",
+          "title": null
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/sodium-dynamic-lights",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/sodium-dynamic-lights",
+      "fileName": "sodium_dynamic_lights-2.0.0+1.21.1-neoforge.jar",
+      "extra": true
+    },
+    {
+      "id": "sodium-extra",
+      "slug": "sodium-extra",
+      "name": "Sodium Extra",
+      "version": "mc1.21.1-0.9.5+neoforge",
+      "description": "A Sodium addon that adds features that shouldn't be in Sodium.",
+      "descriptionSource": "modrinth",
+      "wiki": {
+        "url": "https://github.com/FlashyReese/sodium-extra-fabric/wiki",
+        "from": "modrinth wiki_url"
+      },
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/sodium-extra.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/sodium-extra",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/sodium-extra",
+      "fileName": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "extra": true
+    },
+    {
+      "id": "sodium-extras",
+      "slug": "sodium-extras",
+      "name": "Sodium Extras",
+      "version": "2.0.0+1.21.1-neoforge",
+      "description": "An add-on mod for Sodium that adds new features and customization.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/sodium-extras.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/sodium-extras-1.webp",
+          "title": null
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/sodium-extras",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/sodium-extras",
+      "fileName": "sodium_extras-2.0.0+1.21.1-neoforge.jar",
+      "extra": true
+    },
+    {
+      "id": "sodiumleafculling",
+      "slug": "sodium-leaf-culling",
+      "name": "Sodium Leaf Culling",
+      "version": "2.0.0+1.21.1-neoforge",
+      "description": "Smart leaf culling algorithm for Sodium on 1.21+",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/sodium-leaf-culling.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/sodium-leaf-culling-1.webp",
+          "title": null
+        }
+      ],
+      "categories": [],
+      "clientSide": "required",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/sodiumleafculling",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/sodiumleafculling",
+      "fileName": "sodium_leaf_culling-2.0.0+1.21.1-neoforge.jar",
+      "extra": true
+    },
+    {
+      "id": "sodium-options-api",
+      "slug": "sodium-options-api",
+      "name": "Sodium Options API",
+      "version": "2.0.0+1.21.1-neoforge",
+      "description": "Config API for adding Sodium options with a better categories menu",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": null,
+      "icon": "mod-icons/sodium-options-api.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/sodium-options-api-1.webp",
+          "title": "Better Options Menu"
+        }
+      ],
+      "categories": [],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/sodium-options-api",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-options-api"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/sodium-options-api",
+      "fileName": "sodium_options_api-2.0.0+1.21.1-neoforge.jar",
+      "extra": true
     },
     {
       "id": "sophisticatedbackpacks",

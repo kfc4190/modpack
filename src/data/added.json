@@ -1,6 +1,20 @@
 {
-  "version": "3.5.0",
-  "previousVersion": "3.4.55",
-  "comparedAt": "2026-12-12T12:03:09.916Z",
-  "added": []
+  "version": "3.6.0",
+  "previousVersion": "3.5.0",
+  "comparedAt": "2026-12-12T12:39:30.186Z",
+  "added": [
+    "cool-rain-reforged",
+    "euphoria-patches",
+    "gui-tween",
+    "iris-shaders",
+    "presence-footsteps-neoforge",
+    "punchy",
+    "punchy-moves",
+    "sodium",
+    "sodium-dynamic-lights",
+    "sodium-extra",
+    "sodium-extras",
+    "sodium-leaf-culling",
+    "sodium-options-api"
+  ]
 }

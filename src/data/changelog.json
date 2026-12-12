@@ -1,6 +1,106 @@
 {
   "entries": [
     {
+      "version": "3.6.0",
+      "date": "2026-12-12",
+      "added": [
+        {
+          "id": "cool-rain-reforged",
+          "name": "Cool Rain Reforged",
+          "version": "1.0.2",
+          "slug": "cool-rain-reforged"
+        },
+        {
+          "id": "euphoria-patches",
+          "name": "Euphoria Patches",
+          "version": "1.11.7-r5.10.1-neoforge",
+          "slug": "euphoria-patches"
+        },
+        {
+          "id": "gui-tween",
+          "name": "GUI Tween",
+          "version": "3.4.5",
+          "slug": "gui-tween"
+        },
+        {
+          "id": "iris",
+          "name": "Iris Shaders",
+          "version": "1.8.14-beta.1+1.21.1-neoforge",
+          "slug": "iris-shaders"
+        },
+        {
+          "id": "pf-neoforge",
+          "name": "Presence Footsteps (NeoForge)",
+          "version": "1.21.1-1.12.0-beta.1",
+          "slug": "presence-footsteps-neoforge"
+        },
+        {
+          "id": "punchy-fpa",
+          "name": "Punchy!",
+          "version": "3.2c",
+          "slug": "punchy"
+        },
+        {
+          "id": "punchymoves",
+          "name": "Punchy! Moves",
+          "version": "1.1",
+          "slug": "punchy-moves"
+        },
+        {
+          "id": "sodium",
+          "name": "Sodium",
+          "version": "mc1.21.1-0.8.13-neoforge",
+          "slug": "sodium"
+        },
+        {
+          "id": "sodium-dynamic-lights",
+          "name": "Sodium Dynamic Lights",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-dynamic-lights"
+        },
+        {
+          "id": "sodium-extra",
+          "name": "Sodium Extra",
+          "version": "mc1.21.1-0.9.5+neoforge",
+          "slug": "sodium-extra"
+        },
+        {
+          "id": "sodium-extras",
+          "name": "Sodium Extras",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-extras"
+        },
+        {
+          "id": "sodiumleafculling",
+          "name": "Sodium Leaf Culling",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-leaf-culling"
+        },
+        {
+          "id": "sodium-options-api",
+          "name": "Sodium Options API",
+          "version": "2.0.0+1.21.1-neoforge",
+          "slug": "sodium-options-api"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        },
+        {
+          "name": "Sift's Delight",
+          "version": "0.0.2.2",
+          "authors": [],
+          "slug": "sifts-delight"
+        }
+      ]
+    },
+    {
       "version": "3.5.0",
       "date": "2026-12-12",
       "added": [
