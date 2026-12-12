@@ -1,7 +1,7 @@
 {
-  "state": "idle",
-  "message": "",
-  "startedAt": null,
-  "etaSeconds": null,
-  "etaLabel": null
+  "state": "updating",
+  "message": "The new modpack is being prepared",
+  "startedAt": "2026-12-12T05:18:36.140Z",
+  "etaSeconds": 169,
+  "etaLabel": "about 3 minutes"
 }
