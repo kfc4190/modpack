@@ -1,4 +1,4 @@
-## Modpack 3.4.48
+## Modpack 3.4.49
 
 Minecraft 1.21.1 · NeoForge 21.1.268
 
