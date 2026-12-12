@@ -291,16 +291,25 @@ async function scanRemoteOnce(
       bytes: jar.bytes,
     };
   });
-  let configs: ConfigFile[] = [];
+  const configs: ConfigFile[] = [];
+  let configList: ListedFile[] = [];
   try {
-    const configList = await files.list("config", 6);
-    for (const file of configList) {
-      if (file.isDir) continue;
-      const bytes = await files.download(file.path);
-      configs.push({ path: file.path, bytes, size: bytes.length, sha1: sha1(bytes), sha512: sha512(bytes) });
-    }
+    configList = await files.list("config", 6);
   } catch {
-    configs = [];
+    configList = []; // no readable config folder
+  }
+  for (const file of configList) {
+    if (file.isDir) continue;
+    let bytes: Buffer;
+    try {
+      bytes = await files.download(file.path);
+    } catch (error) {
+      // The running server creates and deletes temp files under config/ (spark profiles, logs).
+      // One vanished file must not drop every config; any other failure fails the scan loudly.
+      if (isVanishedFile(error)) continue;
+      throw error;
+    }
+    configs.push({ path: file.path, bytes, size: bytes.length, sha1: sha1(bytes), sha512: sha512(bytes) });
   }
   const evidence: Array<{ path: string; text?: string }> = [];
   if (options.includeEvidence !== false) {

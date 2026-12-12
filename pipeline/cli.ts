@@ -13,7 +13,7 @@ import { fetchIcons, readLinkCache, resolveLinks, writeLinkCache, type ModLinks 
 import { jarAssets as jarAssetsForIcons } from "./jarassets.ts";
 import { slugify } from "./util.ts";
 import { redact, secretsFromEnv } from "./redact.ts";
-import { runPipeline, type Phase } from "./run.ts";
+import { runPipeline, type Phase, type RunResult } from "./run.ts";
 import { loadExport, scanLocal, scanRemote } from "./scan.ts";
 import { connectSsh, scanSsh } from "./ssh.ts";
 import type { SiteConfig } from "./types.ts";
@@ -54,7 +54,7 @@ function recordError(dataDir: string, message: string, now: Date): void {
   );
 }
 
-async function main(): Promise<void> {
+async function evaluate(dryRun: boolean): Promise<RunResult> {
   const root = resolve(arg("root") ?? process.cwd());
   const config = JSON.parse(readFileSync(join(root, "site.config.json"), "utf8")) as SiteConfig;
   const phase = (arg("phase") ?? "all") as Phase;
@@ -196,15 +196,42 @@ async function main(): Promise<void> {
     },
     now,
     phase,
+    dryRun,
     sourceKind: mode,
     secrets,
   });
+  return result;
+}
+
+/**
+ * The detect phase decides whether anything is released and whether the updating banner is
+ * committed. A change is only reported after a second, independent scan (a pause apart) agrees,
+ * so one flaky listing can never publish a banner or a release. The banner state file is only
+ * written by the confirming scan.
+ */
+async function main(): Promise<void> {
+  const phase = (arg("phase") ?? "all") as Phase;
+  let result: RunResult;
+  if (phase === "detect") {
+    result = await evaluate(true);
+    if (result.changed && process.env.FORCE_SITE !== "true") {
+      const pause = Number(process.env.CONFIRM_PAUSE_MS ?? 20000);
+      console.error("A change was seen. Scanning again in " + Math.round(pause / 1000) + "s to confirm before anything is published.");
+      await new Promise((resolve) => setTimeout(resolve, pause));
+      result = await evaluate(false);
+      if (!result.changed) console.error("The second scan found no change: the first result was transient.");
+    } else if (result.changed) {
+      result = await evaluate(false);
+    }
+  } else {
+    result = await evaluate(false);
+  }
   output("changed", result.changed ? "true" : "false");
   output("pack_changed", result.packChanged ? "true" : "false");
   output("version", result.version ?? "");
   output("action", result.action);
   if (!result.changed) console.error("No changes detected.");
-  else console.error(`Action ${result.action}, pack ${result.version ?? ""}.`);
+  else console.error("Action " + result.action + ", pack " + (result.version ?? "") + ".");
 }
 
 const now = new Date();

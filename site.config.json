@@ -36,7 +36,9 @@
     "**/ops.json",
     "**/banned-*",
     "**/*server*.properties",
-    "**/*server*.yml"
+    "**/*server*.yml",
+    "**/spark/**",
+    "**/*.tmp"
   ],
   "curseforgeProjectIds": {
     "cloth-config": 348521,

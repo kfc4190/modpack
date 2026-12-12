@@ -44,7 +44,11 @@ jobs:
     outputs:
       changed: ${{ steps.detect.outputs.changed }}
     steps:
+      # Always the newest main. A run that waited in the concurrency queue would otherwise check out
+      # the commit it was triggered on, miss the previous run's state.json and release a version twice.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -111,10 +115,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Use the banner commit
-        run: git pull --ff-only origin "${{ github.ref_name }}"
+        run: git pull --ff-only origin main
 
       - uses: actions/setup-node@v4
         with:

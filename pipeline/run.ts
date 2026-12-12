@@ -28,6 +28,8 @@ export type RunOptions = {
   out: { dataDir: string; publicDir: string; releaseDir: string };
   now: Date;
   phase: Phase;
+  /** Detect only: report whether something changed without writing the updating banner state. */
+  dryRun?: boolean;
   sourceKind: string;
   secrets?: SecretBag;
   onStatus?: (status: StatusFile) => void;
@@ -91,25 +93,45 @@ function snaps(decisions: Decision[], actions: Array<Decision["action"]>): ModSn
     .sort((a, b) => a.id.localeCompare(b.id));
 }
 
-function fingerprints(input: {
+/**
+ * The pack fingerprint depends only on what a player installs: Minecraft version, loader and
+ * loader version, and the sorted mod set (id, file name, version, content hash, how it is
+ * delivered). Config files are left out on purpose: the running server rewrites them, and a
+ * transient file under config/ (a spark profiler temp file, a log) must never start a release.
+ * Timestamps, download URLs and display names are left out for the same reason.
+ */
+export function packFingerprintInput(input: { scan: ScanResult; decisions: Decision[] }) {
+  const byKey = (a: { id: string; file: string }, b: { id: string; file: string }) =>
+    a.id < b.id ? -1 : a.id > b.id ? 1 : a.file < b.file ? -1 : a.file > b.file ? 1 : 0;
+  const row = (decision: Decision) => ({
+    id: decision.mod.modId,
+    file: decision.mod.fileName,
+    version: decision.mod.version,
+    sha512: decision.mod.sha512,
+  });
+  return {
+    mc: input.scan.minecraft,
+    loader: input.scan.loader,
+    loaderVersion: input.scan.loaderVersion,
+    mods: input.decisions
+      .filter((decision) => decision.action === "cdn" || decision.action === "override")
+      .map((decision) => ({ ...row(decision), action: decision.action }))
+      .sort(byKey),
+    manual: input.decisions
+      .filter((decision) => decision.action === "manual")
+      .map(row)
+      .sort(byKey),
+  };
+}
+
+export function fingerprints(input: {
   scan: ScanResult;
   decisions: Decision[];
-  configs: ConfigFile[];
   config: SiteConfig;
   wikiHash: string;
   extra?: unknown;
 }): { pack: string; site: string } {
-  const pack = {
-    mc: input.scan.minecraft,
-    loader: input.scan.loader,
-    loaderVersion: input.scan.loaderVersion,
-    mods: snaps(input.decisions, ["cdn", "override"]).map((mod) => {
-      const decision = input.decisions.find((item) => item.mod.modId === mod.id);
-      return { ...mod, sha512: decision?.mod.sha512, action: decision?.action };
-    }),
-    configs: input.configs.map((config) => `${config.path}:${config.sha512}`).sort(),
-    manual: snaps(input.decisions, ["manual"]).map((mod) => mod.id),
-  };
+  const pack = packFingerprintInput(input);
   const site = {
     pack,
     theme: input.config.theme,
@@ -288,7 +310,6 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   const prints = fingerprints({
     scan,
     decisions,
-    configs: keptConfigs,
     config,
     wikiHash,
     extra: { showDnsWarning, identity: options.identity ? [options.identity.name, options.identity.description, options.identity.pageUrl] : null, dominant: scan.detection?.dominant, ambiguous: scan.detection?.ambiguous },
@@ -333,7 +354,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   };
   options.onStatus?.(updating);
   if (options.phase === "detect") {
-    writeJson(statusPath, updating);
+    if (!options.dryRun) writeJson(statusPath, updating);
     return { changed: true, packChanged: prints.pack !== previous?.packFingerprint, version: previous?.packVersion ?? null, action: "updated" };
   }
 
