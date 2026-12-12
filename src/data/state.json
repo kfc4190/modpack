@@ -1,7 +1,7 @@
 {
   "packVersion": "3.4.54",
-  "packFingerprint": "71867da9c9e8ad7e0ce21cebac5db5df49273566bdc13cd4f7ee4c40d12aab62",
-  "siteFingerprint": "0c6ca0ddb8c7bcab5ebd4cd21c020b43a00773b839576e43241be497720b9469",
+  "packFingerprint": "46b7a19885844694f0cfdc389b46f5d0b0bc43eb5a492b0141bdf4e1b3aecc43",
+  "siteFingerprint": "7ddf9eea4cf121c02bdd44eed87a3466aab4af55c95c035d59c7f48de005281f",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -333,7 +333,7 @@
     },
     "jade": {
       "id": "jade",
-      "name": "Jade 🔍",
+      "name": "Jade \ud83d\udd0d",
       "version": "15.10.6+neoforge",
       "slug": "jade"
     },
