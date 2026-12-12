@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.6.0",
-  "packFingerprint": "742db7efb292ae964be30fff1d7fe93b39af13dc5e0332f3104c8fab08e791ab",
-  "siteFingerprint": "5b51d0ba356fab05558cbb60900fcfa810283d7dabb6b5d50cae967ae96cb8be",
+  "packVersion": "3.6.1",
+  "packFingerprint": "694e49f26397dfe7d630398eb35cd023bdc3a223a89215ff915d37d5a3b3766b",
+  "siteFingerprint": "8ffb9fd054d3754bbca1f0f51c2593bb4bb2f003e35807ba1cdea06f8d37a74d",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -692,5 +692,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-12T12:39:30.186Z"
+  "packUpdatedAt": "2026-12-12T14:55:54.441Z"
 }

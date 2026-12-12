@@ -1,16 +1,16 @@
 {
-  "entries": 16592,
-  "items": 2403,
-  "blocks": 14057,
+  "entries": 16561,
+  "items": 2374,
+  "blocks": 14055,
   "mobs": 132,
-  "withIcon": 15887,
+  "withIcon": 15856,
   "placeholders": 705,
-  "recipes": 6064,
-  "entriesWithRecipe": 5095,
+  "recipes": 6047,
+  "entriesWithRecipe": 5078,
   "withExternalPage": 176,
   "iconsFixed": 0,
   "iconsDropped": 0,
-  "iconsKept": 15866,
+  "iconsKept": 15835,
   "mobsRender": 0,
   "mobsWikiImage": 0,
   "mobsEgg": 21,
@@ -20,5 +20,5 @@
     "MrCrayfish's Furniture Mod Wiki": 3,
     "Biomes O' Plenty Wiki": 66
   },
-  "generatedAt": "2026-12-12T12:41:33.309Z"
+  "generatedAt": "2026-12-12T14:57:58.966Z"
 }

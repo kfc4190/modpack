@@ -780,16 +780,6 @@
     "x": 0
   },
   {
-    "t": "Sift's Delight",
-    "k": "mod",
-    "m": "Sift's Delight",
-    "h": "wiki/mod/sifts-delight/",
-    "d": "Farmer's Delight addon for Mielon's The Sift.",
-    "i": "mod-icons/sifts-delight.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Create: Coasters Simulated",
     "k": "mod",
     "m": "Create: Coasters Simulated",
@@ -2360,16 +2350,6 @@
     "x": 0
   },
   {
-    "t": "Banana Chocolate Crepe",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/banana-chocolate-crepe/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__banana_chocolate_crepe.png",
-    "r": 1,
-    "x": 0
-  },
-  {
     "t": "Banner Pattern",
     "k": "item",
     "m": "Supplementaries",
@@ -2586,16 +2566,6 @@
     "h": "wiki/item/basic-to-netherite-tier-upgrade/",
     "d": "",
     "i": "wiki-icons/sophisticatedstorage__item__basic_to_netherite_tier_upgrade.png",
-    "r": 1,
-    "x": 0
-  },
-  {
-    "t": "Battenberg Cake",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/battenberg-cake/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__battenberg_cake.png",
     "r": 1,
     "x": 0
   },
@@ -3157,16 +3127,6 @@
     "d": "",
     "i": "wiki-icons/supplementaries__item__bomb_blue_projectile.png",
     "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Blue Bubble Gum",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/blue-bubble-gum/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__blue_bubble_gum.png",
-    "r": 1,
     "x": 0
   },
   {
@@ -8550,16 +8510,6 @@
     "x": 0
   },
   {
-    "t": "Fish Ball Skewer",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/fish-ball-skewer/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__fish_ball_skewer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Fish Stew",
     "k": "item",
     "m": "Farmer's Delight",
@@ -8587,16 +8537,6 @@
     "d": "",
     "i": "wiki-icons/artifacts__item__flame_pendant.png",
     "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Flame-Radiant Flour",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/flame-radiant-flour/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__flame_radiant_flour.png",
-    "r": 1,
     "x": 0
   },
   {
@@ -9180,26 +9120,6 @@
     "x": 0
   },
   {
-    "t": "Golden Bread",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/golden-bread/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__golden_bread.png",
-    "r": 1,
-    "x": 0
-  },
-  {
-    "t": "Golden Crepe",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/golden-crepe/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__golden_crepe.png",
-    "r": 1,
-    "x": 0
-  },
-  {
     "t": "Golden Hook",
     "k": "item",
     "m": "Artifacts",
@@ -9237,16 +9157,6 @@
     "d": "",
     "i": "wiki-icons/minecraft__item__golden_nautilus_armor.png",
     "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Golden Sachima",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/golden-shaqima/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__golden_shaqima.png",
-    "r": 1,
     "x": 0
   },
   {
@@ -9397,16 +9307,6 @@
     "d": "",
     "i": "wiki-icons/twilightforest__block__blank.png",
     "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Green Bubble Gum",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/green-bubble-gum/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__green_bubble_gum.png",
-    "r": 1,
     "x": 0
   },
   {
@@ -10057,16 +9957,6 @@
     "d": "",
     "i": "wiki-icons/the_sift__item__ichor_bucket.png",
     "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Ichor Popsicle",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/ichor-popsicle/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__ichor_popsicle.png",
-    "r": 1,
     "x": 0
   },
   {
@@ -14700,16 +14590,6 @@
     "x": 0
   },
   {
-    "t": "Kelp Knot Skewer",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/kelp-knot-skewer/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__kelp_knot_skewer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Kelp Roll",
     "k": "item",
     "m": "Farmer's Delight",
@@ -16970,16 +16850,6 @@
     "x": 0
   },
   {
-    "t": "Musical Note Candy",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/music-note-candy/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__music_note_candy.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Mutton Jerky",
     "k": "item",
     "m": "The Twilight Forest",
@@ -18860,16 +18730,6 @@
     "x": 0
   },
   {
-    "t": "Pickled Pitcher Plant Radish",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/pickled-pitcher-plant-radish/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__pickled_pitcher_plant_radish.png",
-    "r": 1,
-    "x": 0
-  },
-  {
     "t": "Pickup Upgrade",
     "k": "item",
     "m": "Sophisticated Backpacks",
@@ -19050,26 +18910,6 @@
     "x": 0
   },
   {
-    "t": "Pitcher Plant Radish",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/pitcher-plant-radish/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__pitcher_plant_radish.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Pitcher Plant Radish Skewer",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/pitcher-plant-radish-skewer/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__pitcher_plant_radish_skewer.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Plant Oil Bucket",
     "k": "item",
     "m": "Create: Diesel Generators",
@@ -19206,16 +19046,6 @@
     "h": "wiki/item/pork-jerky/",
     "d": "",
     "i": "wiki-icons/twilightforest__item__pork_jerky.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Pork Ribs Stewed with Radish",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/radish-stewed-pork-ribs/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__radish_stewed_pork_ribs.png",
     "r": 0,
     "x": 0
   },
@@ -19670,36 +19500,6 @@
     "x": 0
   },
   {
-    "t": "Radiant Sunflower Dew",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/radiant-sun-flower-dew/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__radiant_sun_flower_dew.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Radish and Beef Brisket Casserole",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/radish-beef-brisket-casserole/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__radish_beef_brisket_casserole.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Radish and Mutton Soup",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/radish-mutton-soup/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__radish_mutton_soup.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Ram Rod",
     "k": "item",
     "m": "Create Big Cannons",
@@ -20026,16 +19826,6 @@
     "h": "wiki/item/red-balloon/",
     "d": "",
     "i": "wiki-icons/simulatedcoasters__item__red_balloon.png",
-    "r": 1,
-    "x": 0
-  },
-  {
-    "t": "Red Bubble Gum",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/red-bubble-gum/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__red_bubble_gum.png",
     "r": 1,
     "x": 0
   },
@@ -20770,16 +20560,6 @@
     "x": 0
   },
   {
-    "t": "Sea Salt Sparkling Pudding",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/sea-salt-sparkling-pudding/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__sea_salt_sparkling_pudding.png",
-    "r": 1,
-    "x": 0
-  },
-  {
     "t": "Seaglide",
     "k": "item",
     "m": "Create Deep Seas [BETA]",
@@ -20870,16 +20650,6 @@
     "x": 0
   },
   {
-    "t": "Shredded Radish Spring Roll",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/pitcher-plant-radish-shred-spring-roll/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__pitcher_plant_radish_shred_spring_roll.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Shulker Box",
     "k": "item",
     "m": "Sophisticated Storage",
@@ -20887,16 +20657,6 @@
     "d": "",
     "i": null,
     "r": 1,
-    "x": 0
-  },
-  {
-    "t": "Sift Oden",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/sift-oden/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__sift_oden.png",
-    "r": 0,
     "x": 0
   },
   {
@@ -20936,26 +20696,6 @@
     "h": "wiki/item/sifter-hide/",
     "d": "",
     "i": "wiki-icons/the_sift__item__sifter_hide.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Sifter Meat Burger",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/sitfer-meat-burger/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__sitfer_meat_burger.png",
-    "r": 1,
-    "x": 0
-  },
-  {
-    "t": "Sifter Meatball Skewer",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/sitfer-meatball-skewer/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__sitfer_meatball_skewer.png",
     "r": 0,
     "x": 0
   },
@@ -21016,16 +20756,6 @@
     "h": "wiki/item/siftite-ingot/",
     "d": "",
     "i": "wiki-icons/the_sift__item__siftite_ingot.png",
-    "r": 1,
-    "x": 0
-  },
-  {
-    "t": "Siftite Knife",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/siftite-knife/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__siftite_knife.png",
     "r": 1,
     "x": 0
   },
@@ -21656,16 +21386,6 @@
     "h": "wiki/item/spark-plug/",
     "d": "",
     "i": "wiki-icons/tfmg__item__spark_plug.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Sparkling Ichor Drink",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/ichor-sparkling-drink/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__ichor_sparkling_drink.png",
     "r": 0,
     "x": 0
   },
@@ -22818,16 +22538,6 @@
     "i": "wiki-icons/farmersdelight__item__straw.png",
     "r": 1,
     "x": 1
-  },
-  {
-    "t": "Strawberry Cream Crepe",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/strawberry-cream-crepe/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__strawberry_cream_crepe.png",
-    "r": 1,
-    "x": 0
   },
   {
     "t": "Strawberry Milkshake",
@@ -24767,16 +24477,6 @@
     "d": "",
     "i": "wiki-icons/twilightforest__item__wrought_iron_bar.png",
     "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Yellow Bubble Gum",
-    "k": "item",
-    "m": "Sift's Delight",
-    "h": "wiki/item/yellow-bubble-gum/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__yellow_bubble_gum.png",
-    "r": 1,
     "x": 0
   },
   {
@@ -125800,16 +125500,6 @@
     "x": 1
   },
   {
-    "t": "Sea Salt Sparkling Pudding",
-    "k": "block",
-    "m": "Sift's Delight",
-    "h": "wiki/block/sea-salt-sparkling-pudding/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__sea_salt_sparkling_pudding.png",
-    "r": 1,
-    "x": 0
-  },
-  {
     "t": "Seared Nether Wart Block",
     "k": "block",
     "m": "Chipped",
@@ -127856,16 +127546,6 @@
     "h": "wiki/block/sided-mangrove-planks/",
     "d": "",
     "i": "wiki-icons/chipped__block__mangrove_planks__sided_mangrove_planks.png",
-    "r": 0,
-    "x": 0
-  },
-  {
-    "t": "Sift Oden",
-    "k": "block",
-    "m": "Sift's Delight",
-    "h": "wiki/block/sift-oden/",
-    "d": "",
-    "i": "wiki-icons/siftsdelight__item__sift_oden.png",
     "r": 0,
     "x": 0
   },

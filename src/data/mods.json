@@ -4593,35 +4593,6 @@
       "projectUrl": null,
       "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
       "extra": false
-    },
-    {
-      "id": "siftsdelight",
-      "slug": "sifts-delight",
-      "name": "Sift's Delight",
-      "version": "0.0.2.2",
-      "description": "Sift addon for Farmer's Delight",
-      "descriptionSource": "jar",
-      "wiki": null,
-      "authors": [],
-      "license": "All Rights Reserved",
-      "icon": "mod-icons/sifts-delight.png",
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": false,
-      "packAction": "manual",
-      "manual": true,
-      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/sifts-delight",
-      "links": {
-        "modrinth": null,
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sifts-delight"
-      },
-      "source": "curseforge",
-      "reason": "On CurseForge, but the author does not allow third-party downloads. Install it from the CurseForge page.",
-      "projectUrl": null,
-      "fileName": "siftsdelight-0.0.2.2-mc1.21.1-neoforge.jar",
-      "extra": false
     }
   ]
 }

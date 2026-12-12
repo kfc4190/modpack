@@ -946,18 +946,6 @@
     },
     {
       "kind": "mod",
-      "slug": "sifts-delight",
-      "title": "Sift's Delight",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "Farmer's Delight addon for Mielon's The Sift.",
-      "icon": "mod-icons/sifts-delight.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
       "slug": "create-coasters-simulated",
       "title": "Create: Coasters Simulated",
       "modId": "simulatedcoasters",
@@ -7587,51 +7575,6 @@
     },
     {
       "kind": "item",
-      "slug": "banana-chocolate-crepe",
-      "title": "Banana Chocolate Crepe",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__banana_chocolate_crepe.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:banana_chocolate_crepe",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            null,
-            null,
-            null,
-            null,
-            {
-              "id": "minecraft:cocoa_beans",
-              "title": "Cocoa Beans",
-              "icon": null
-            },
-            null,
-            null,
-            {
-              "id": "siftsdelight:golden_crepe",
-              "title": "Golden Crepe",
-              "icon": "wiki-icons/siftsdelight__item__golden_crepe.png"
-            },
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "dragon-banner-pattern",
       "title": "Banner Pattern",
       "modId": "supplementaries",
@@ -8810,83 +8753,6 @@
           ],
           "inputs": [],
           "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "battenberg-cake",
-      "title": "Battenberg Cake",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__battenberg_cake.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:battenberg_cake",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "the_sift:ichor_bottle",
-              "title": "Ichor Bottle",
-              "icon": "wiki-icons/the_sift__item__ichor_bottle.png"
-            },
-            {
-              "id": "minecraft:wheat",
-              "title": "Wheat",
-              "icon": null
-            },
-            {
-              "id": "minecraft:wheat",
-              "title": "Wheat",
-              "icon": null
-            },
-            {
-              "id": "minecraft:pink_dye",
-              "title": "Pink Dye",
-              "icon": null
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            {
-              "id": "minecraft:wheat",
-              "title": "Wheat",
-              "icon": null
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            {
-              "id": "minecraft:pink_dye",
-              "title": "Pink Dye",
-              "icon": null
-            },
-            {
-              "id": "the_sift:ichor_bottle",
-              "title": "Ichor Bottle",
-              "icon": "wiki-icons/the_sift__item__ichor_bottle.png"
-            }
-          ],
-          "inputs": [],
-          "count": 3,
           "note": null
         }
       ],
@@ -11609,55 +11475,6 @@
       "extra": [],
       "id": "supplementaries:bomb_blue_projectile",
       "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "blue-bubble-gum",
-      "title": "Blue Bubble Gum",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__blue_bubble_gum.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:blue_bubble_gum",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "minecraft:blue_dye",
-              "title": "Blue Dye",
-              "icon": null
-            },
-            {
-              "id": "minecraft:slime_ball",
-              "title": "Slime Ball",
-              "icon": null
-            },
-            {
-              "id": "the_sift:ichor_bottle",
-              "title": "Ichor Bottle",
-              "icon": "wiki-icons/the_sift__item__ichor_bottle.png"
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 2,
-          "note": null
-        }
-      ],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -31429,24 +31246,6 @@
     },
     {
       "kind": "item",
-      "slug": "fish-ball-skewer",
-      "title": "Fish Ball Skewer",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__fish_ball_skewer.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:fish_ball_skewer",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "fish-stew",
       "title": "Fish Stew",
       "modId": "farmersdelight",
@@ -31539,59 +31338,6 @@
       "extra": [],
       "id": "artifacts:flame_pendant",
       "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "flame-radiant-flour",
-      "title": "Flame-Radiant Flour",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:flame_radiant_flour",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "minecraft:wheat",
-              "title": "Wheat",
-              "icon": null
-            },
-            {
-              "id": "minecraft:wheat",
-              "title": "Wheat",
-              "icon": null
-            },
-            {
-              "id": "minecraft:torchflower_seeds",
-              "title": "Torchflower Seeds",
-              "icon": null
-            },
-            {
-              "id": "the_sift:sunburst_plant",
-              "title": "Sunburst Plant",
-              "icon": "wiki-icons/the_sift__block__sunburst_plant_1.png"
-            },
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 4,
-          "note": null
-        }
-      ],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -33582,131 +33328,6 @@
     },
     {
       "kind": "item",
-      "slug": "golden-bread",
-      "title": "Golden Bread",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__golden_bread.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:golden_bread",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "golden-crepe",
-      "title": "Golden Crepe",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__golden_crepe.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:golden_crepe",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "minecraft:milk_bucket",
-              "title": "Milk Bucket",
-              "icon": null,
-              "tag": "c:drinks/milk"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            }
-          ],
-          "inputs": [],
-          "count": 3,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "golden-hook",
       "title": "Golden Hook",
       "modId": "artifacts",
@@ -33799,70 +33420,6 @@
       "extra": [],
       "id": "minecraft:golden_nautilus_armor",
       "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "golden-shaqima",
-      "title": "Golden Sachima",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__golden_shaqima.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:golden_shaqima",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            {
-              "id": "minecraft:milk_bucket",
-              "title": "Milk Bucket",
-              "icon": null,
-              "tag": "c:drinks/milk"
-            },
-            {
-              "id": "siftsdelight:flame_radiant_flour",
-              "title": "Flame-Radiant Flour",
-              "icon": "wiki-icons/siftsdelight__item__flame_radiant_flour.png"
-            },
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 3,
-          "note": null
-        }
-      ],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -34514,55 +34071,6 @@
       "extra": [],
       "id": "twilightforest:greater_potion_flask",
       "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "green-bubble-gum",
-      "title": "Green Bubble Gum",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__green_bubble_gum.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:green_bubble_gum",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "minecraft:lime_dye",
-              "title": "Lime Dye",
-              "icon": null
-            },
-            {
-              "id": "minecraft:slime_ball",
-              "title": "Slime Ball",
-              "icon": null
-            },
-            {
-              "id": "the_sift:ichor_bottle",
-              "title": "Ichor Bottle",
-              "icon": "wiki-icons/the_sift__item__ichor_bottle.png"
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 2,
-          "note": null
-        }
-      ],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -37001,71 +36509,6 @@
       "extra": [],
       "id": "the_sift:ichor_bucket",
       "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "ichor-popsicle",
-      "title": "Ichor Popsicle",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__ichor_popsicle.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:ichor_popsicle",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            null,
-            {
-              "id": "the_sift:ichor_snowball",
-              "title": "Ichor Snowball",
-              "icon": "wiki-icons/the_sift__item__ichor_snowball.png"
-            },
-            {
-              "id": "the_sift:ichor_snowball",
-              "title": "Ichor Snowball",
-              "icon": "wiki-icons/the_sift__item__ichor_snowball.png"
-            },
-            {
-              "id": "minecraft:ice",
-              "title": "Ice",
-              "icon": null
-            },
-            {
-              "id": "the_sift:ichor_snowball",
-              "title": "Ichor Snowball",
-              "icon": "wiki-icons/the_sift__item__ichor_snowball.png"
-            },
-            {
-              "id": "the_sift:ichor_snowball",
-              "title": "Ichor Snowball",
-              "icon": "wiki-icons/the_sift__item__ichor_snowball.png"
-            },
-            {
-              "id": "minecraft:stick",
-              "title": "Stick",
-              "icon": null
-            },
-            {
-              "id": "minecraft:ice",
-              "title": "Ice",
-              "icon": null
-            },
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -47341,24 +46784,6 @@
     },
     {
       "kind": "item",
-      "slug": "kelp-knot-skewer",
-      "title": "Kelp Knot Skewer",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__kelp_knot_skewer.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:kelp_knot_skewer",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "kelp-roll",
       "title": "Kelp Roll",
       "modId": "farmersdelight",
@@ -56403,24 +55828,6 @@
     },
     {
       "kind": "item",
-      "slug": "music-note-candy",
-      "title": "Musical Note Candy",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__music_note_candy.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:music_note_candy",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "mutton-jerky",
       "title": "Mutton Jerky",
       "modId": "twilightforest",
@@ -63832,55 +63239,6 @@
     },
     {
       "kind": "item",
-      "slug": "pickled-pitcher-plant-radish",
-      "title": "Pickled Pitcher Plant Radish",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__pickled_pitcher_plant_radish.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:pickled_pitcher_plant_radish",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "siftsdelight:pitcher_plant_radish",
-              "title": "Pitcher Plant Radish",
-              "icon": "wiki-icons/siftsdelight__item__pitcher_plant_radish.png"
-            },
-            {
-              "id": "minecraft:blaze_powder",
-              "title": "Blaze Powder",
-              "icon": null
-            },
-            {
-              "id": "minecraft:blaze_powder",
-              "title": "Blaze Powder",
-              "icon": null
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 3,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "pickup-upgrade",
       "title": "Pickup Upgrade",
       "modId": "sophisticatedbackpacks",
@@ -64957,42 +64315,6 @@
     },
     {
       "kind": "item",
-      "slug": "pitcher-plant-radish",
-      "title": "Pitcher Plant Radish",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__pitcher_plant_radish.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:pitcher_plant_radish",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "pitcher-plant-radish-skewer",
-      "title": "Pitcher Plant Radish Skewer",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__pitcher_plant_radish_skewer.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:pitcher_plant_radish_skewer",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "plant-oil-bucket",
       "title": "Plant Oil Bucket",
       "modId": "createdieselgenerators",
@@ -65326,24 +64648,6 @@
       "sheet": false,
       "extra": [],
       "id": "twilightforest:pork_jerky",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "radish-stewed-pork-ribs",
-      "title": "Pork Ribs Stewed with Radish",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__radish_stewed_pork_ribs.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:radish_stewed_pork_ribs",
       "recipes": [],
       "facts": [],
       "image": null,
@@ -66990,60 +66294,6 @@
     },
     {
       "kind": "item",
-      "slug": "radiant-sun-flower-dew",
-      "title": "Radiant Sunflower Dew",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__radiant_sun_flower_dew.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:radiant_sun_flower_dew",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "radish-beef-brisket-casserole",
-      "title": "Radish and Beef Brisket Casserole",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__radish_beef_brisket_casserole.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:radish_beef_brisket_casserole",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "radish-mutton-soup",
-      "title": "Radish and Mutton Soup",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__radish_mutton_soup.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:radish_mutton_soup",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "ram-rod",
       "title": "Ram Rod",
       "modId": "createbigcannons",
@@ -68036,55 +67286,6 @@
           ],
           "inputs": [],
           "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "red-bubble-gum",
-      "title": "Red Bubble Gum",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__red_bubble_gum.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:red_bubble_gum",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "minecraft:red_dye",
-              "title": "Red Dye",
-              "icon": null
-            },
-            {
-              "id": "minecraft:slime_ball",
-              "title": "Slime Ball",
-              "icon": null
-            },
-            {
-              "id": "the_sift:ichor_bottle",
-              "title": "Ichor Bottle",
-              "icon": "wiki-icons/the_sift__item__ichor_bottle.png"
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 2,
           "note": null
         }
       ],
@@ -70913,72 +70114,6 @@
     },
     {
       "kind": "item",
-      "slug": "sea-salt-sparkling-pudding",
-      "title": "Sea Salt Sparkling Pudding",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__sea_salt_sparkling_pudding.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:sea_salt_sparkling_pudding",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "siftsdelight:music_note_candy",
-              "title": "Musical Note Candy",
-              "icon": "wiki-icons/siftsdelight__item__music_note_candy.png"
-            },
-            {
-              "id": "siftsdelight:music_note_candy",
-              "title": "Musical Note Candy",
-              "icon": "wiki-icons/siftsdelight__item__music_note_candy.png"
-            },
-            {
-              "id": "siftsdelight:music_note_candy",
-              "title": "Musical Note Candy",
-              "icon": "wiki-icons/siftsdelight__item__music_note_candy.png"
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            {
-              "id": "minecraft:milk_bucket",
-              "title": "Milk Bucket",
-              "icon": null,
-              "tag": "c:drinks/milk"
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "seaglide",
       "title": "Seaglide",
       "modId": "create_submarine",
@@ -71260,24 +70395,6 @@
     },
     {
       "kind": "item",
-      "slug": "pitcher-plant-radish-shred-spring-roll",
-      "title": "Shredded Radish Spring Roll",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__pitcher_plant_radish_shred_spring_roll.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:pitcher_plant_radish_shred_spring_roll",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "shulker-box",
       "title": "Shulker Box",
       "modId": "sophisticatedstorage",
@@ -71320,24 +70437,6 @@
           "note": null
         }
       ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "sift-oden",
-      "title": "Sift Oden",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__sift_oden.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:sift_oden",
-      "recipes": [],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -71448,83 +70547,6 @@
       "sheet": false,
       "extra": [],
       "id": "the_sift:sifter_hide",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "sitfer-meat-burger",
-      "title": "Sifter Meat Burger",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__sitfer_meat_burger.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:sitfer_meat_burger",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "siftsdelight:golden_bread",
-              "title": "Golden Bread",
-              "icon": "wiki-icons/siftsdelight__item__golden_bread.png"
-            },
-            {
-              "id": "the_sift:cooked_sifter_meat",
-              "title": "Cooked Sifter Meat",
-              "icon": "wiki-icons/the_sift__item__cooked_sifter_meat.png"
-            },
-            {
-              "id": "the_sift:sunburst_plant",
-              "title": "Sunburst Plant",
-              "icon": "wiki-icons/the_sift__block__sunburst_plant_1.png"
-            },
-            {
-              "id": "farmersdelight:tomato",
-              "title": "Tomato",
-              "icon": "wiki-icons/farmersdelight__item__tomato.png",
-              "tag": "c:foods/tomato"
-            },
-            {
-              "id": "farmersdelight:onion",
-              "title": "Onion",
-              "icon": "wiki-icons/farmersdelight__item__onion.png",
-              "tag": "c:foods/onion"
-            },
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "sitfer-meatball-skewer",
-      "title": "Sifter Meatball Skewer",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__sitfer_meatball_skewer.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:sitfer_meatball_skewer",
       "recipes": [],
       "facts": [],
       "image": null,
@@ -71833,49 +70855,6 @@
           ],
           "inputs": [],
           "count": 9,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "siftite-knife",
-      "title": "Siftite Knife",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__siftite_knife.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:siftite_knife",
-      "recipes": [
-        {
-          "type": "smithing",
-          "label": "Table de forge",
-          "grid": null,
-          "inputs": [
-            {
-              "id": "the_sift:siftite_upgrade_smithing_template",
-              "title": "Smithing Template",
-              "icon": "wiki-icons/the_sift__item__siftite_upgrade_smithing_template.png"
-            },
-            {
-              "id": "farmersdelight:netherite_knife",
-              "title": "Netherite Knife",
-              "icon": "wiki-icons/farmersdelight__item__netherite_knife.png"
-            },
-            {
-              "id": "the_sift:siftite_ingot",
-              "title": "Siftite Ingot",
-              "icon": "wiki-icons/the_sift__item__siftite_ingot.png"
-            }
-          ],
-          "count": 1,
           "note": null
         }
       ],
@@ -74620,24 +73599,6 @@
       "sheet": false,
       "extra": [],
       "id": "tfmg:spark_plug",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "ichor-sparkling-drink",
-      "title": "Sparkling Ichor Drink",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__ichor_sparkling_drink.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:ichor_sparkling_drink",
       "recipes": [],
       "facts": [],
       "image": null,
@@ -82739,52 +81700,6 @@
     },
     {
       "kind": "item",
-      "slug": "strawberry-cream-crepe",
-      "title": "Strawberry Cream Crepe",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__strawberry_cream_crepe.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:strawberry_cream_crepe",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            null,
-            null,
-            null,
-            null,
-            {
-              "id": "minecraft:milk_bucket",
-              "title": "Milk Bucket",
-              "icon": null,
-              "tag": "c:drinks/milk"
-            },
-            null,
-            null,
-            {
-              "id": "siftsdelight:golden_crepe",
-              "title": "Golden Crepe",
-              "icon": "wiki-icons/siftsdelight__item__golden_crepe.png"
-            },
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
       "slug": "strawberry-milkshake",
       "title": "Strawberry Milkshake",
       "modId": "dndesires",
@@ -90067,55 +88982,6 @@
       "extra": [],
       "id": "twilightforest:wrought_iron_bar",
       "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "item",
-      "slug": "yellow-bubble-gum",
-      "title": "Yellow Bubble Gum",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__yellow_bubble_gum.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:yellow_bubble_gum",
-      "recipes": [
-        {
-          "type": "shapeless",
-          "label": "Établi (sans forme)",
-          "grid": [
-            {
-              "id": "minecraft:yellow_dye",
-              "title": "Yellow Dye",
-              "icon": null
-            },
-            {
-              "id": "minecraft:slime_ball",
-              "title": "Slime Ball",
-              "icon": null
-            },
-            {
-              "id": "the_sift:ichor_bottle",
-              "title": "Ichor Bottle",
-              "icon": "wiki-icons/the_sift__item__ichor_bottle.png"
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 2,
-          "note": null
-        }
-      ],
       "facts": [],
       "image": null,
       "sheetImage": null,
@@ -434380,72 +433246,6 @@
     },
     {
       "kind": "block",
-      "slug": "sea-salt-sparkling-pudding",
-      "title": "Sea Salt Sparkling Pudding",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__sea_salt_sparkling_pudding.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:sea_salt_sparkling_pudding",
-      "recipes": [
-        {
-          "type": "shaped",
-          "label": "Établi",
-          "grid": [
-            {
-              "id": "siftsdelight:music_note_candy",
-              "title": "Musical Note Candy",
-              "icon": "wiki-icons/siftsdelight__item__music_note_candy.png"
-            },
-            {
-              "id": "siftsdelight:music_note_candy",
-              "title": "Musical Note Candy",
-              "icon": "wiki-icons/siftsdelight__item__music_note_candy.png"
-            },
-            {
-              "id": "siftsdelight:music_note_candy",
-              "title": "Musical Note Candy",
-              "icon": "wiki-icons/siftsdelight__item__music_note_candy.png"
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            {
-              "id": "minecraft:milk_bucket",
-              "title": "Milk Bucket",
-              "icon": null,
-              "tag": "c:drinks/milk"
-            },
-            {
-              "id": "minecraft:blue_egg",
-              "title": "Blue Egg",
-              "icon": "wiki-icons/minecraft__item__blue_egg.png",
-              "tag": "c:eggs",
-              "alts": 3
-            },
-            null,
-            null,
-            null
-          ],
-          "inputs": [],
-          "count": 1,
-          "note": null
-        }
-      ],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "block",
       "slug": "seared-nether-wart-block",
       "title": "Seared Nether Wart Block",
       "modId": "chipped",
@@ -440119,24 +438919,6 @@
       "sheet": false,
       "extra": [],
       "id": "chipped:sided_mangrove_planks",
-      "recipes": [],
-      "facts": [],
-      "image": null,
-      "sheetImage": null,
-      "wiki": null
-    },
-    {
-      "kind": "block",
-      "slug": "sift-oden",
-      "title": "Sift Oden",
-      "modId": "siftsdelight",
-      "modName": "Sift's Delight",
-      "modSlug": "sifts-delight",
-      "description": "",
-      "icon": "wiki-icons/siftsdelight__item__sift_oden.png",
-      "sheet": false,
-      "extra": [],
-      "id": "siftsdelight:sift_oden",
       "recipes": [],
       "facts": [],
       "image": null,

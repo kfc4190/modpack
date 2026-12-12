@@ -1,13 +1,13 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.6.0",
+  "packVersion": "3.6.1",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.6.0.zip",
+  "zipName": "Custom-Modpack-mods-3.6.1.zip",
   "extras": 13,
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "total": 116,
+  "total": 115,
   "included": 100,
   "curseforgeFiles": [
     {
@@ -110,7 +110,7 @@
     }
   ],
   "serverOnly": 0,
-  "notOnModrinth": 16,
+  "notOnModrinth": 15,
   "excluded": 0,
   "totalBytes": 487267448,
   "files": [
