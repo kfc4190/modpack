@@ -238,6 +238,10 @@ const manual = mods.mods.filter((mod) => mod.manual);
             <span class="music-ico" aria-hidden="true"><i></i><i></i><i></i></span>
             <span class="music-text">Musique</span>
           </button>
+          <label class="music-vol">
+            <span class="music-vol-label">Volume de la musique</span>
+            <input class="music-vol-range" type="range" min="0" max="100" step="1" value="20" data-music-volume aria-label="Volume de la musique" />
+          </label>
         </div>
       )
     }

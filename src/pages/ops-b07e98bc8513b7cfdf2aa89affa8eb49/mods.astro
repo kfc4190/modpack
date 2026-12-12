@@ -78,9 +78,28 @@ const settings = {
         Lien ou slug Modrinth
         <input id="adm-add" type="text" placeholder="https://modrinth.com/mod/xaeros-minimap" spellcheck="false" />
       </label>
-      <button class="btn" type="submit">Ajouter</button>
+      <button class="btn" type="submit">Chercher les versions</button>
     </form>
     <p class="small-note" id="adm-add-status" role="status" aria-live="polite"></p>
+    <div class="adm-picker" id="adm-picker" hidden>
+      <h3 id="adm-picker-title">Choisir la version</h3>
+      <div class="adm-row">
+        <label class="adm-grow">
+          Version ({settings.loaderLabel})
+          <select id="adm-picker-select"></select>
+        </label>
+        <label class="adm-check">
+          <input type="checkbox" id="adm-picker-all" />
+          Afficher toutes les versions {settings.loaderLabel} (autres versions de Minecraft)
+        </label>
+      </div>
+      <p class="small-note" id="adm-picker-detail"></p>
+      <p class="small-note adm-warn" id="adm-picker-warn" role="status" aria-live="polite" hidden></p>
+      <div class="adm-row">
+        <button class="btn" type="button" id="adm-picker-ok">Ajouter cette version</button>
+        <button class="btn secondary" type="button" id="adm-picker-cancel">Annuler</button>
+      </div>
+    </div>
     <div class="adm-table-wrap">
       <table class="adm-table">
         <thead>
@@ -109,6 +128,11 @@ const settings = {
     .adm-table td small { display: block; opacity: 0.75; word-break: break-all; }
     .adm-table select { padding: 0.15rem 0.3rem; }
     .adm-actions { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .adm-picker { margin: 0.6rem 0 1rem; padding: 0.6rem 0.9rem; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); border-radius: 0.6rem; }
+    .adm-picker h3 { margin: 0.2rem 0; font-size: 1.05rem; }
+    .adm-picker select { max-width: 100%; padding: 0.25rem 0.3rem; }
+    .adm-check { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .adm-warn { color: #f2c46d; font-weight: 600; }
     #adm-auth-status.ok, #adm-save-status.ok { color: #7fdc9a; }
     #adm-auth-status.err, #adm-save-status.err, #adm-add-status.err { color: #ff8a8a; }
     [hidden] { display: none !important; }
@@ -255,6 +279,33 @@ const settings = {
       return { project, version, file };
     }
 
+    type Found = { project: any; version: any; file: any };
+
+    /** Checks the downloadable file of one Modrinth version (same checks as the automatic pick). */
+    function fileOf(version: any): any {
+      const file = version.files.find((f: any) => f.primary) ?? version.files[0];
+      if (!file || !/\.jar$/i.test(file.filename) || !String(file.url).startsWith("https://cdn.modrinth.com/")) throw new Error("pas de fichier .jar sur cdn.modrinth.com pour cette version");
+      if (!file.hashes?.sha512 || !file.hashes?.sha1) throw new Error("empreintes manquantes sur Modrinth");
+      return file;
+    }
+
+    /** The project and all its versions for the pack's loader, newest first (Modrinth order). */
+    async function loaderVersions(slugOrId: string): Promise<{ project: any; versions: any[] }> {
+      const project = await mr("/project/" + encodeURIComponent(slugOrId));
+      if (!project) throw new Error("projet « " + slugOrId + " » introuvable sur Modrinth");
+      if (project.project_type !== "mod") throw new Error("« " + project.title + " » n'est pas un mod (" + project.project_type + ")");
+      const q = "?loaders=" + encodeURIComponent(JSON.stringify([settings.loader]));
+      const versions = (((await mr("/project/" + project.id + "/version" + q)) ?? []) as any[]).filter((v) => Array.isArray(v.loaders) && v.loaders.includes(settings.loader));
+      return { project, versions };
+    }
+
+    const matchesPack = (v: any) => Array.isArray(v.game_versions) && v.game_versions.includes(settings.minecraft);
+    /** Same rule as before: newest release for the pack's Minecraft version and loader, else the newest match. */
+    function bestMatch(versions: any[]): any | undefined {
+      const matching = versions.filter(matchesPack);
+      return matching.find((v) => v.version_type === "release") ?? matching[0];
+    }
+
     function fromModrinth(found: { project: any; version: any; file: any }, previous?: Extra): Extra {
       const { project, version, file } = found;
       return {
@@ -276,6 +327,154 @@ const settings = {
 
     function onServer(extra: { slug: string; projectId?: string }) {
       return settings.serverMods.find((mod) => mod.slug === extra.slug.toLowerCase() || mod.id.toLowerCase() === extra.slug.toLowerCase());
+    }
+
+    // ---- Version picker (add a mod with a chosen version, or change the version of an existing extra) ----
+    const picker = $("adm-picker");
+    const pickerTitle = $("adm-picker-title");
+    const pickerSelect = $<HTMLSelectElement>("adm-picker-select");
+    const pickerAll = $<HTMLInputElement>("adm-picker-all");
+    const pickerDetail = $("adm-picker-detail");
+    const pickerWarn = $("adm-picker-warn");
+    const pickerOk = $<HTMLButtonElement>("adm-picker-ok");
+    let pick: { project: any; versions: any[]; mode: "add" | "change"; index: number; currentId?: string } | null = null;
+
+    const TYPE_LABEL: Record<string, string> = { release: "release", beta: "bêta", alpha: "alpha" };
+    function mcSummary(list: string[]): string {
+      const stable = (list || []).filter((g) => /^\d+(\.\d+)*$/.test(g));
+      const key = (g: string) => g.split(".").map(Number);
+      const shown = (stable.length ? stable : list || []).slice().sort((a, b) => {
+        const x = key(a), y = key(b);
+        for (let i = 0; i < Math.max(x.length, y.length); i++) { const d = (x[i] ?? 0) - (y[i] ?? 0); if (d && !isNaN(d)) return d; }
+        return 0;
+      });
+      if (shown.length <= 4) return shown.join(", ");
+      return shown[0] + " … " + shown[shown.length - 1] + " (" + shown.length + ")";
+    }
+    function dateLabel(iso: string): string {
+      const d = new Date(iso);
+      return isNaN(d.getTime()) ? "" : d.toLocaleDateString("fr-BE", { year: "numeric", month: "short", day: "numeric" });
+    }
+    function optionLabel(v: any, best: any): string {
+      return [
+        v.version_number,
+        "MC " + mcSummary(v.game_versions),
+        TYPE_LABEL[v.version_type] ?? v.version_type,
+        dateLabel(v.date_published),
+        best && v.id === best.id ? "★ choix automatique" : "",
+        pick?.currentId && v.id === pick.currentId ? "(actuelle)" : "",
+      ].filter(Boolean).join(" · ");
+    }
+
+    function renderPicker(keepId?: string) {
+      if (!pick) return;
+      const best = bestMatch(pick.versions);
+      const matching = pick.versions.filter(matchesPack);
+      const shown = pickerAll.checked ? pick.versions : matching;
+      pickerSelect.replaceChildren();
+      const group = (label: string, items: any[]) => {
+        if (!items.length) return;
+        const g = document.createElement("optgroup");
+        g.label = label;
+        for (const v of items) {
+          const o = document.createElement("option");
+          o.value = v.id;
+          o.textContent = optionLabel(v, best);
+          g.append(o);
+        }
+        pickerSelect.append(g);
+      };
+      if (pickerAll.checked) {
+        group(settings.loaderLabel + " " + settings.minecraft, matching);
+        group("Autres versions de Minecraft", pick.versions.filter((v) => !matchesPack(v)));
+      } else {
+        group(settings.loaderLabel + " " + settings.minecraft, matching);
+      }
+      if (!shown.length) {
+        const o = document.createElement("option");
+        o.value = "";
+        o.textContent = "Aucune version " + settings.loaderLabel + " pour " + settings.minecraft + " : coche « toutes les versions »";
+        pickerSelect.append(o);
+      }
+      const wanted = keepId && shown.some((v) => v.id === keepId) ? keepId
+        : pick.currentId && shown.some((v) => v.id === pick.currentId) ? pick.currentId
+        : best && shown.some((v) => v.id === best.id) ? best.id
+        : shown[0]?.id ?? "";
+      pickerSelect.value = wanted;
+      pickerOk.disabled = !wanted;
+      updatePickerDetail();
+    }
+
+    function selectedVersion(): any | undefined {
+      return pick?.versions.find((v) => v.id === pickerSelect.value);
+    }
+
+    function updatePickerDetail() {
+      const v = selectedVersion();
+      if (!v) { pickerDetail.textContent = ""; pickerWarn.hidden = true; return; }
+      const file = (v.files || []).find((f: any) => f.primary) ?? (v.files || [])[0];
+      pickerDetail.textContent = "Version " + v.version_number + " · Minecraft : " + mcSummary(v.game_versions || []) + (matchesPack(v) ? " (dont " + settings.minecraft + ")" : "")
+        + " · " + (TYPE_LABEL[v.version_type] ?? v.version_type) + " · publiée le " + dateLabel(v.date_published)
+        + (file ? " · " + file.filename : "");
+      const ok = matchesPack(v);
+      pickerWarn.hidden = ok;
+      pickerWarn.textContent = ok ? "" : "Attention : cette version ne liste pas Minecraft " + settings.minecraft + ". Elle risque de ne pas fonctionner avec le pack.";
+    }
+
+    function closePicker() {
+      pick = null;
+      picker.hidden = true;
+    }
+
+    async function openPicker(slugOrId: string, mode: "add" | "change", index = -1) {
+      const { project, versions } = await loaderVersions(slugOrId);
+      if (mode === "add") {
+        if (extras.some((m) => m.slug === project.slug || m.projectId === project.id)) throw new Error(project.title + " est déjà dans la liste");
+        if (project.client_side === "unsupported") throw new Error(project.title + " ne s'installe pas côté client");
+      }
+      if (!versions.length) throw new Error("« " + project.title + " » n'a aucune version " + settings.loaderLabel + " sur Modrinth");
+      const current = mode === "change" ? extras[index] : undefined;
+      pick = { project, versions, mode, index, currentId: current?.versionId };
+      pickerAll.checked = Boolean(current && !versions.some((v) => v.id === current.versionId && matchesPack(v)));
+      pickerTitle.textContent = (mode === "add" ? "Choisir la version de " : "Changer la version de ") + project.title
+        + (mode === "change" ? " (la version choisie sera épinglée)" : "");
+      pickerOk.textContent = mode === "add" ? "Ajouter cette version" : "Utiliser cette version";
+      renderPicker();
+      picker.hidden = false;
+      pickerSelect.focus();
+    }
+
+    function confirmPicker() {
+      if (!pick) return;
+      const version = selectedVersion();
+      if (!version) return;
+      try {
+        const file = fileOf(version);
+        const found: Found = { project: pick.project, version, file };
+        const best = bestMatch(pick.versions);
+        if (pick.mode === "add") {
+          const extra = fromModrinth(found);
+          // A version other than the automatic choice is pinned, so "Chercher des mises à jour" keeps it.
+          if (!best || best.id !== version.id) extra.pinned = true;
+          extras.push(extra);
+          addInput.value = "";
+          const server = onServer(extra);
+          status(addStatus, found.project.title + " " + version.version_number + " ajouté" + (extra.pinned ? " (épinglé)" : "")
+            + (matchesPack(version) ? "" : " — attention, ne liste pas Minecraft " + settings.minecraft)
+            + (server ? " (déjà sur le serveur : la version du serveur restera dans le pack)" : "") + ". Pense à enregistrer.", server ? "err" : "");
+        } else {
+          const previous = extras[pick.index];
+          if (!previous) { closePicker(); return; }
+          const next = fromModrinth(found, previous);
+          next.pinned = true;
+          extras[pick.index] = next;
+          status(addStatus, previous.name + " : version " + (version.version_number) + " choisie et épinglée (pas encore enregistré).");
+        }
+        closePicker();
+        render();
+      } catch (error) {
+        status(addStatus, String(error instanceof Error ? error.message : error) + ".", "err");
+      }
     }
 
     function dirty(): boolean {
@@ -338,12 +537,27 @@ const settings = {
           }
           render();
         });
+        const change = document.createElement("button");
+        change.type = "button";
+        change.className = "btn small secondary";
+        change.textContent = "Changer la version";
+        change.addEventListener("click", async () => {
+          change.disabled = true;
+          status(addStatus, "Recherche des versions sur Modrinth…");
+          try {
+            await openPicker(extra.projectId || extra.slug, "change", index);
+            status(addStatus, "");
+          } catch (error) {
+            status(addStatus, String(error instanceof Error ? error.message : error) + ".", "err");
+          }
+          change.disabled = false;
+        });
         const remove = document.createElement("button");
         remove.type = "button";
         remove.className = "btn small secondary";
         remove.textContent = "Retirer";
-        remove.addEventListener("click", () => { extras.splice(index, 1); render(); });
-        actions.append(refresh, remove);
+        remove.addEventListener("click", () => { if (pick?.mode === "change") closePicker(); extras.splice(index, 1); render(); });
+        actions.append(change, refresh, remove);
         cell(actions);
         list.append(row);
       });
@@ -416,28 +630,23 @@ const settings = {
       event.preventDefault();
       const raw = addInput.value;
       const slug = slugFrom(raw);
+      closePicker();
       if (!slug) {
         status(addStatus, /curseforge/i.test(raw) ? "CurseForge n'est pas pris en charge : cherche le même mod sur Modrinth." : "Colle un lien modrinth.com/mod/… ou un slug.", "err");
         return;
       }
       status(addStatus, "Recherche sur Modrinth…");
       try {
-        const found = await latestFor(slug);
-        if (extras.some((m) => m.slug === found.project.slug || m.projectId === found.project.id)) {
-          status(addStatus, found.project.title + " est déjà dans la liste.", "err");
-          return;
-        }
-        const extra = fromModrinth(found);
-        if (found.project.client_side === "unsupported") throw new Error(found.project.title + " ne s'installe pas côté client");
-        extras.push(extra);
-        addInput.value = "";
-        const server = onServer(extra);
-        status(addStatus, found.project.title + " " + found.version.version_number + " ajouté" + (server ? " (déjà sur le serveur : la version du serveur restera dans le pack)" : "") + ". Pense à enregistrer.", server ? "err" : "");
-        render();
+        await openPicker(slug, "add");
+        status(addStatus, "Choisis la version, puis clique sur « Ajouter cette version ». Le choix automatique (★) est présélectionné.");
       } catch (error) {
         status(addStatus, String(error instanceof Error ? error.message : error) + ".", "err");
       }
     });
+    pickerSelect.addEventListener("change", updatePickerDetail);
+    pickerAll.addEventListener("change", () => renderPicker(pickerSelect.value));
+    pickerOk.addEventListener("click", confirmPicker);
+    $("adm-picker-cancel").addEventListener("click", () => { closePicker(); status(addStatus, ""); });
     $("adm-refresh-all").addEventListener("click", async () => {
       let updated = 0;
       for (let i = 0; i < extras.length; i++) {
