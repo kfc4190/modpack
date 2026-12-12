@@ -7,7 +7,7 @@
   "showDnsWarning": false,
   "contentName": null,
   "contentSource": null,
-  "version": "3.4.55",
+  "version": "3.5.0",
   "minecraft": "1.21.1",
   "loader": "NeoForge",
   "loaderId": "neoforge",
@@ -16,16 +16,16 @@
   "serverAddress": "baka.dat.gg:17094",
   "voicePort": 17096,
   "voiceMod": "Simple Voice Chat",
-  "updatedAt": "2026-12-12T11:00:11.490Z",
+  "updatedAt": "2026-12-12T12:03:09.916Z",
   "updatedLabel": "12 December 2026",
   "downloadUrl": "https://github.com/KFC4190/modpack/releases/latest/download/Modpack.mrpack",
   "packLinks": {
     "curseforge": null,
     "modrinth": null
   },
-  "mrpackSha1": "c978de19c0def05dade95f722191d8068549b5b0",
-  "modCountInPack": 96,
+  "mrpackSha1": "049a5e7cec9bceb3ee4417c04f8e0403779ceef2",
+  "modCountInPack": 101,
   "extraCount": 0,
-  "manualCount": 7,
+  "manualCount": 2,
   "theme": "chill"
 }

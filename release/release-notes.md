@@ -1,15 +1,21 @@
-## Custom Modpack 3.4.55
+## Custom Modpack 3.5.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268
 
-**Install by hand** (not redistributable)
-- Biomes O' Plenty 21.1.0.14 · https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty
+**Added**
+- Biomes O' Plenty 21.1.0.14
 - GlitchCore 2.1.0.2
 - Migzu's HandyPhone 1.7.0+1.21.1
-- Sift's Delight 0.0.2.2
-- Sophisticated Backpacks 3.26.27 · https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
+- Sophisticated Backpacks 3.26.27
 - Sophisticated Core 1.5.49
-- Sophisticated Storage 1.6.28 · https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
+- Sophisticated Storage 1.6.28
+
+**Removed**
+- Create: Structures Arise 176.49.50
+
+**Install by hand** (not redistributable)
+- Create: Structures Arise 176.49.50 · https://www.curseforge.com/minecraft/mc-mods/create-structures-arise
+- Sift's Delight 0.0.2.2 · https://www.curseforge.com/minecraft/mc-mods/sifts-delight
 
 **Site theme:** chill (config, scores ambiguous; top score: chill)
 

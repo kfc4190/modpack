@@ -1,14 +1,114 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.4.55",
+  "packVersion": "3.5.0",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.4.55.zip",
+  "zipName": "Custom-Modpack-mods-3.5.0.zip",
   "extras": 0,
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
   "total": 103,
   "included": 87,
+  "curseforgeFiles": [
+    {
+      "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+      "modName": "Biomes O' Plenty",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty/files/8288121",
+      "size": 22338157
+    },
+    {
+      "name": "FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+      "modName": "FarmersStructures",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures/files/8130121",
+      "size": 558909
+    },
+    {
+      "name": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "modName": "Forgified Fabric API",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/9195559",
+      "size": 5613208
+    },
+    {
+      "name": "framework-neoforge-1.21.1-0.13.11.jar",
+      "modName": "Framework",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/framework",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/framework/files/7530361",
+      "size": 387334
+    },
+    {
+      "name": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "modName": "GlitchCore",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/glitchcore/files/8109792",
+      "size": 90717
+    },
+    {
+      "name": "handyphone-1.7.0-neoforge-1.21.1.jar",
+      "modName": "Migzu's HandyPhone",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/handyphone",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/handyphone/files/10207563",
+      "size": 2920481
+    },
+    {
+      "name": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "modName": "MrCrayfish's Furniture Mod: Refurbished",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture/files/7473565",
+      "size": 7133477
+    },
+    {
+      "name": "sabletrees-neoforge-1.21.1-0.8.2.jar",
+      "modName": "Sable Trees",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sable-trees",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/sable-trees/files/10115057",
+      "size": 864785
+    },
+    {
+      "name": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "modName": "Sophisticated Backpacks",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/10219337",
+      "size": 1377347
+    },
+    {
+      "name": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "modName": "Sophisticated Core",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/10157968",
+      "size": 1882482
+    },
+    {
+      "name": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+      "modName": "Sophisticated Storage",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/10220528",
+      "size": 2118902
+    },
+    {
+      "name": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+      "modName": "Storage Drawers",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers/files/6995432",
+      "size": 1131419
+    },
+    {
+      "name": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "modName": "TerraBlender",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge/files/6054947",
+      "size": 120364
+    },
+    {
+      "name": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "modName": "The Twilight Forest",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/7797302",
+      "size": 27154121
+    }
+  ],
   "serverOnly": 0,
   "notOnModrinth": 16,
   "excluded": 0,

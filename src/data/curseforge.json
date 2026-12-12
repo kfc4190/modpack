@@ -1,0 +1,351 @@
+{
+  "v": 1,
+  "bySha1": {
+    "2016eed89eac0eb0510d2190c3b0b80bf4346191": {
+      "file": {
+        "projectId": 940057,
+        "fileId": 6054947,
+        "name": "TerraBlender (NeoForge)",
+        "slug": "terrablender-neoforge",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge",
+        "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "size": 120364,
+        "sha1": "2016eed89eac0eb0510d2190c3b0b80bf4346191",
+        "md5": "9510cef4ca24d7f6bc3144dbf6693f7d",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/6054/947/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+          "https://edge.forgecdn.net/files/6054/947/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+        ],
+        "summary": "A library mod for adding biomes in a simple and compatible manner!",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/907/934/256/256/638359485944942119.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "2b0c5742a8936a14d3a415cbcbbeaafb62f20278": {
+      "file": {
+        "projectId": 1829039,
+        "fileId": 10207563,
+        "name": "Migzu's HandyPhone",
+        "slug": "handyphone",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/handyphone",
+        "fileName": "handyphone-1.7.0-neoforge-1.21.1.jar",
+        "size": 2920481,
+        "sha1": "2b0c5742a8936a14d3a415cbcbbeaafb62f20278",
+        "md5": "27c6aa4a61bb26a5cb2c9e1b05b7830a",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/10207/563/handyphone-1.7.0-neoforge-1.21.1.jar",
+          "https://edge.forgecdn.net/files/10207/563/handyphone-1.7.0-neoforge-1.21.1.jar"
+        ],
+        "summary": "A real phone in your hand: chat, photos, maps and voice calls for servers.",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/2238/817/256/256/639311483916655263.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "4ba94607289a4238e37e5ddcc3b8b9fe727c67db": {
+      "file": {
+        "projectId": 1746250,
+        "fileId": 9539595,
+        "name": "Sift's Delight",
+        "slug": "sifts-delight",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sifts-delight",
+        "fileName": "siftsdelight-0.0.2.2-mc1.21.1-neoforge.jar",
+        "size": 151767,
+        "sha1": "4ba94607289a4238e37e5ddcc3b8b9fe727c67db",
+        "md5": "eecfc8a84f334439a53ee17e1b06fdcb",
+        "allowDistribution": false,
+        "available": true,
+        "downloads": [],
+        "summary": "Sift addon for Farmer's Delight",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/2120/496/256/256/639276592545021637.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "5347db4d1150b132841bd124d1608f812bf8076f": {
+      "file": {
+        "projectId": 223852,
+        "fileId": 6995432,
+        "name": "Storage Drawers",
+        "slug": "storage-drawers",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers",
+        "fileName": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+        "size": 1131419,
+        "sha1": "5347db4d1150b132841bd124d1608f812bf8076f",
+        "md5": "dabc8395767c993960db28b301bfbcf1",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/6995/432/StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+          "https://edge.forgecdn.net/files/6995/432/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
+        ],
+        "summary": "Interactive compartment storage for your workshops.",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/10/842/256/256/635468327818431130.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "6a12e1a249d074fb18f07d1f141b80ca2885e2be": {
+      "file": {
+        "projectId": 220318,
+        "fileId": 8288121,
+        "name": "Biomes O' Plenty",
+        "slug": "biomes-o-plenty",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+        "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+        "size": 22338157,
+        "sha1": "6a12e1a249d074fb18f07d1f141b80ca2885e2be",
+        "md5": "abb725a66aaac6c9ed4b93db25380aa8",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/8288/121/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+          "https://edge.forgecdn.net/files/8288/121/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
+        ],
+        "summary": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/477/194/256/256/637771671789296797.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "6c209e6b755ff26218efd55aedf2dea49183d29b": {
+      "file": {
+        "projectId": 897116,
+        "fileId": 7473565,
+        "name": "MrCrayfish's Furniture Mod: Refurbished",
+        "slug": "refurbished-furniture",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+        "fileName": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+        "size": 7133477,
+        "sha1": "6c209e6b755ff26218efd55aedf2dea49183d29b",
+        "md5": "7379bc72b92f838949c073961dc72351",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+          "https://edge.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+        ],
+        "summary": "The next generation of MrCrayfish's Furniture Mod, redesigned from the ground up with new models, sounds, and more!",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/934/904/256/256/638411339753659456.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "7d09169fe3de7728942d93167595b2f300d1ba89": {
+      "file": {
+        "projectId": 619320,
+        "fileId": 10220528,
+        "name": "Sophisticated Storage",
+        "slug": "sophisticated-storage",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
+        "fileName": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+        "size": 2118902,
+        "sha1": "7d09169fe3de7728942d93167595b2f300d1ba89",
+        "md5": "b58faa8a71979b7b01ec197cf945547b",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/10220/528/sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+          "https://edge.forgecdn.net/files/10220/528/sophisticatedstorage-1.21.1-1.6.28.2278.jar"
+        ],
+        "summary": "Storage mod with multiple tiers and functional upgrades",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/543/206/256/256/637872959580005837.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "94262398153d7ca5dc9ffb93e49acdbad85af223": {
+      "file": {
+        "projectId": 1088877,
+        "fileId": 8130121,
+        "name": "Farmers Structures",
+        "slug": "farmers-structures",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures",
+        "fileName": "FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+        "size": 558909,
+        "sha1": "94262398153d7ca5dc9ffb93e49acdbad85af223",
+        "md5": "6377d658fde69a819ae0400b96bcaa72",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/8130/121/FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+          "https://edge.forgecdn.net/files/8130/121/FarmersStructures-1.0.6-1.21.1_neoforge.jar"
+        ],
+        "summary": "New structures for Farmers Delight that teach the player how to use the mechanics of this mod and are just beautiful!",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1838/260/256/256/639158703010984386.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "9cfd4154928433e2f1f6cfc3deb48c284debb580": {
+      "file": {
+        "projectId": 227639,
+        "fileId": 7797302,
+        "name": "The Twilight Forest",
+        "slug": "the-twilight-forest",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
+        "fileName": "twilightforest-1.21.1-4.8.3345-universal.jar",
+        "size": 27154121,
+        "sha1": "9cfd4154928433e2f1f6cfc3deb48c284debb580",
+        "md5": "c1e465c8b2855902368ff4679e1fc2e7",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar",
+          "https://edge.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar"
+        ],
+        "summary": "A realm basked in mystery and eerie twilight, you will overpower terrifying creatures and secure the adventure of a lifetime; in the Twilight Forest.",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/14/212/256/256/635589178760357568.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "9f7646df8dc4eb6327f70cfa017e9b25da24cad2": {
+      "file": {
+        "projectId": 1744089,
+        "fileId": 10115057,
+        "name": "Sable Trees: Physics Tree Felling ",
+        "slug": "sable-trees",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sable-trees",
+        "fileName": "sabletrees-neoforge-1.21.1-0.8.2.jar",
+        "size": 864785,
+        "sha1": "9f7646df8dc4eb6327f70cfa017e9b25da24cad2",
+        "md5": "c28532ebf71298ad01832e422aff12e9",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/10115/57/sabletrees-neoforge-1.21.1-0.8.2.jar",
+          "https://edge.forgecdn.net/files/10115/57/sabletrees-neoforge-1.21.1-0.8.2.jar"
+        ],
+        "summary": "Chop trees the real way: notch, back-cut and watch them fall with full Sable physics.",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/2153/1/256/256/639287032672709644.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "a31c3f36330f19aa538add3d727782a62c9c30ad": {
+      "file": {
+        "projectId": 955399,
+        "fileId": 8109792,
+        "name": "GlitchCore",
+        "slug": "glitchcore",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
+        "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+        "size": 90717,
+        "sha1": "a31c3f36330f19aa538add3d727782a62c9c30ad",
+        "md5": "3bdf763d2461aa2731ed3515e0761d2f",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/8109/792/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+          "https://edge.forgecdn.net/files/8109/792/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
+        ],
+        "summary": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/925/423/256/256/638393995566142829.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "a5797277d2a948d8f05bb5848b896fbc266cb7aa": {
+      "file": {
+        "projectId": 618298,
+        "fileId": 10157968,
+        "name": "Sophisticated Core",
+        "slug": "sophisticated-core",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core",
+        "fileName": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+        "size": 1882482,
+        "sha1": "a5797277d2a948d8f05bb5848b896fbc266cb7aa",
+        "md5": "cd0e6fd6b59debf7b9509cf39f45ccfa",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/10157/968/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+          "https://edge.forgecdn.net/files/10157/968/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+        ],
+        "summary": "Library mod for Sophisticated mods",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/540/438/256/256/637866039314801108.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "a6f0e7b7c277fab7174bca4943fba7bdf3f74ed7": {
+      "file": {
+        "projectId": 889079,
+        "fileId": 9195559,
+        "name": "Forgified Fabric API",
+        "slug": "forgified-fabric-api",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api",
+        "fileName": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+        "size": 5613208,
+        "sha1": "a6f0e7b7c277fab7174bca4943fba7bdf3f74ed7",
+        "md5": "e99b176312cac1e4149f396f6a07e553",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/9195/559/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+          "https://edge.forgecdn.net/files/9195/559/forgified-fabric-api-0.116.15%2b2.3.6%2b1.21.1.jar"
+        ],
+        "summary": "Fabric API implemented on top of NeoForge",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1053/924/256/256/638584678951964920.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff": {
+      "file": {
+        "projectId": 422301,
+        "fileId": 10219337,
+        "name": "Sophisticated Backpacks",
+        "slug": "sophisticated-backpacks",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+        "fileName": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+        "size": 1377347,
+        "sha1": "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff",
+        "md5": "ad8165ca5a7e33dc950e2b938fcd9266",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/10219/337/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+          "https://edge.forgecdn.net/files/10219/337/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+        ],
+        "summary": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/375/56/256/256/637549610342642859.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "e46eb138fbb13a12f37154fb4ec407d64b326475": {
+      "file": {
+        "projectId": 549225,
+        "fileId": 7530361,
+        "name": "Framework",
+        "slug": "framework",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/framework",
+        "fileName": "framework-neoforge-1.21.1-0.13.11.jar",
+        "size": 387334,
+        "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
+        "md5": "06f94f31d9e0b59c8b42a5b0df7013d6",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar",
+          "https://edge.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar"
+        ],
+        "summary": "A common library powering all of MrCrayfish's Mods",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/871/312/256/256/638288810018379517.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    },
+    "fdfe305b58df9a4dd2aa4294800d91c3836b7acc": {
+      "file": {
+        "projectId": 1010066,
+        "fileId": 9232207,
+        "name": "Create: Structures Arise",
+        "slug": "create-structures-arise",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/create-structures-arise",
+        "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
+        "size": 1864501,
+        "sha1": "fdfe305b58df9a4dd2aa4294800d91c3836b7acc",
+        "md5": "43441c9d9c545977fa3d34ce30dd4ea4",
+        "allowDistribution": false,
+        "available": true,
+        "downloads": [],
+        "summary": "This Mod Adds 28 New Create Structures To Your World!  Requires The  Create mod",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1067/516/256/256/638601854484952136.png"
+      },
+      "checkedAt": "2026-12-12T12:03:09.916Z"
+    }
+  }
+}

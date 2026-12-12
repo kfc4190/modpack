@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "version": "3.5.0",
+      "date": "2026-12-12",
+      "added": [
+        {
+          "id": "biomesoplenty",
+          "name": "Biomes O' Plenty",
+          "version": "21.1.0.14",
+          "slug": "biomes-o-plenty"
+        },
+        {
+          "id": "glitchcore",
+          "name": "GlitchCore",
+          "version": "2.1.0.2",
+          "slug": "glitchcore"
+        },
+        {
+          "id": "handyphone",
+          "name": "Migzu's HandyPhone",
+          "version": "1.7.0+1.21.1",
+          "slug": "migzus-handyphone"
+        },
+        {
+          "id": "sophisticatedbackpacks",
+          "name": "Sophisticated Backpacks",
+          "version": "3.26.27",
+          "slug": "sophisticated-backpacks"
+        },
+        {
+          "id": "sophisticatedcore",
+          "name": "Sophisticated Core",
+          "version": "1.5.49",
+          "slug": "sophisticated-core"
+        },
+        {
+          "id": "sophisticatedstorage",
+          "name": "Sophisticated Storage",
+          "version": "1.6.28",
+          "slug": "sophisticated-storage"
+        }
+      ],
+      "removed": [
+        {
+          "id": "create_structures_arise",
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "slug": "create-structures-arise"
+        }
+      ],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        },
+        {
+          "name": "Sift's Delight",
+          "version": "0.0.2.2",
+          "authors": [],
+          "slug": "sifts-delight"
+        }
+      ]
+    },
+    {
       "version": "3.4.55",
       "date": "2026-12-12",
       "added": [],

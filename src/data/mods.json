@@ -39,6 +39,7 @@
         "modrinth": "https://modrinth.com/mod/advanced-netherite",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/advanced-netherite"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/advanced-netherite",
       "fileName": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -73,6 +74,7 @@
         "modrinth": "https://modrinth.com/mod/appleskin",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/appleskin"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/appleskin",
       "fileName": "appleskin-neoforge-mc1.21-3.0.9.jar",
@@ -103,6 +105,7 @@
         "modrinth": "https://modrinth.com/mod/architectury-api",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/architectury-api",
       "fileName": "architectury-13.0.12-neoforge.jar",
@@ -154,6 +157,7 @@
         "modrinth": "https://modrinth.com/mod/artifacts",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/artifacts"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/artifacts",
       "fileName": "artifacts-neoforge-13.2.5.jar",
@@ -201,6 +205,7 @@
         "modrinth": "https://modrinth.com/mod/athena-ctm",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/athena"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/athena-ctm",
       "fileName": "athena-neoforge-1.21.1-4.0.6.jar",
@@ -229,6 +234,7 @@
         "modrinth": "https://modrinth.com/mod/azimuth-api",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/azimuth-api"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/azimuth-api",
       "fileName": "azimuth-1.4.10.jar",
@@ -262,9 +268,39 @@
         "modrinth": "https://modrinth.com/mod/balm",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/balm",
       "fileName": "balm-neoforge-1.21.1-21.0.68.jar",
+      "extra": false
+    },
+    {
+      "id": "biomesoplenty",
+      "slug": "biomes-o-plenty",
+      "name": "Biomes O' Plenty",
+      "version": "21.1.0.14",
+      "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/biomes-o-plenty.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
       "extra": false
     },
     {
@@ -301,6 +337,7 @@
         "modrinth": "https://modrinth.com/mod/bookshelf-lib",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bookshelf"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/bookshelf-lib",
       "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
@@ -349,6 +386,7 @@
         "modrinth": "https://modrinth.com/mod/carry-on",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carry-on"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/carry-on",
       "fileName": "carryon-neoforge-1.21.1-2.2.6.13.jar",
@@ -396,6 +434,7 @@
         "modrinth": "https://modrinth.com/mod/chipped",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/chipped",
       "fileName": "chipped-neoforge-1.21.1-4.0.2.jar",
@@ -434,6 +473,7 @@
         "modrinth": "https://modrinth.com/mod/cloth-config",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cloth-config"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/cloth-config",
       "fileName": "cloth-config-15.0.140-neoforge.jar",
@@ -465,6 +505,7 @@
         "modrinth": "https://modrinth.com/mod/clumps",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/clumps"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/clumps",
       "fileName": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -516,6 +557,7 @@
         "modrinth": "https://modrinth.com/mod/comforts",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/comforts"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/comforts",
       "fileName": "comforts-neoforge-9.0.5+1.21.1.jar",
@@ -548,6 +590,7 @@
         "modrinth": "https://modrinth.com/mod/corpse",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/corpse"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/corpse",
       "fileName": "corpse-neoforge-1.21.1-1.1.22.jar",
@@ -583,6 +626,7 @@
         "modrinth": "https://modrinth.com/mod/create",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create",
       "fileName": "create-1.21.1-6.0.10.jar",
@@ -632,6 +676,7 @@
         "modrinth": "https://modrinth.com/mod/create-aeronautics",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-aeronautics",
       "fileName": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
@@ -681,6 +726,7 @@
         "modrinth": "https://modrinth.com/mod/create-big-cannons",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-big-cannons"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-big-cannons",
       "fileName": "createbigcannons-5.11.7+mc.1.21.1.jar",
@@ -718,6 +764,7 @@
         "modrinth": "https://modrinth.com/mod/createaddition",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/createaddition",
       "fileName": "createaddition-1.7.2.jar",
@@ -765,6 +812,7 @@
         "modrinth": "https://modrinth.com/mod/create-deco",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-deco"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-deco",
       "fileName": "createdeco-2.1.3.jar",
@@ -817,6 +865,7 @@
         "modrinth": "https://modrinth.com/mod/create-deep-seas",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-deep-seas"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-deep-seas",
       "fileName": "create_submarine-3.4.8.jar",
@@ -867,6 +916,7 @@
         "modrinth": "https://modrinth.com/mod/create-encased",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-encased"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-encased",
       "fileName": "Create-Encased-1.21.1-1.10.1-fix1.jar",
@@ -902,6 +952,7 @@
         "modrinth": "https://modrinth.com/mod/create-goggles",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-goggles"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-goggles",
       "fileName": "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar",
@@ -942,6 +993,7 @@
         "modrinth": "https://modrinth.com/mod/slice-and-dice",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/slice-and-dice"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/slice-and-dice",
       "fileName": "sliceanddice-4.3.4-neoforge.jar",
@@ -990,6 +1042,7 @@
         "modrinth": "https://modrinth.com/mod/bellsandwhistles",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/bellsandwhistles",
       "fileName": "bellsandwhistles-0.4.7-1.21.1.jar",
@@ -1035,6 +1088,7 @@
         "modrinth": "https://modrinth.com/mod/create-coasters-simulated",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-coasters-simulated"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-coasters-simulated",
       "fileName": "simulatedcoasters-0.1.6.jar",
@@ -1086,6 +1140,7 @@
         "modrinth": "https://modrinth.com/mod/copycats",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/copycats"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/copycats",
       "fileName": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
@@ -1135,6 +1190,7 @@
         "modrinth": "https://modrinth.com/mod/create-design-n-decor",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-design-n-decor"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-design-n-decor",
       "fileName": "Design-n-Decor-1.21.1-2.2b.jar",
@@ -1185,6 +1241,7 @@
         "modrinth": "https://modrinth.com/mod/create-diesel-generators",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-diesel-generators",
       "fileName": "createdieselgenerators-1.21.1-1.3.16.jar",
@@ -1216,6 +1273,7 @@
         "modrinth": "https://modrinth.com/mod/create-dragons-plus",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-dragons-plus"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-dragons-plus",
       "fileName": "CreateDragonsPlus-1.11.9.jar",
@@ -1265,6 +1323,7 @@
         "modrinth": "https://modrinth.com/mod/create-dreams-and-desires",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-dreams-and-desires",
       "fileName": "DnDesires-1.21.1-2.3a-BETA.jar",
@@ -1296,6 +1355,7 @@
         "modrinth": "https://modrinth.com/mod/create-enchantment-industry",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-enchantment-industry",
       "fileName": "create-enchantment-industry-2.4.2.jar",
@@ -1340,6 +1400,7 @@
         "modrinth": "https://modrinth.com/mod/escalated",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-escalated"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/escalated",
       "fileName": "escalated-1.3.2-mc.1.21.1.jar",
@@ -1377,37 +1438,10 @@
         "modrinth": "https://modrinth.com/mod/create-misc-and-things",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-misc-and-things"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-misc-and-things",
       "fileName": "create_things_and_misc-4.1.1-neoforge-1.21.1.jar",
-      "extra": false
-    },
-    {
-      "id": "create_structures_arise",
-      "slug": "create-structures-arise",
-      "name": "Create: Structures Arise",
-      "version": "176.49.50",
-      "description": "This Mod Adds 28 New Create Structures To Your World!  Requires The  Create mod",
-      "descriptionSource": "curseforge",
-      "wiki": null,
-      "authors": [],
-      "license": "MIT License",
-      "icon": "mod-icons/create-structures-arise.png",
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": true,
-      "packAction": "override",
-      "manual": false,
-      "manualLink": "",
-      "links": {
-        "modrinth": null,
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-structures-arise"
-      },
-      "reason": "License MIT License allows bundling the jar in overrides.",
-      "projectUrl": null,
-      "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
       "extra": false
     },
     {
@@ -1444,6 +1478,7 @@
         "modrinth": "https://modrinth.com/mod/create-tfmg",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-tfmg",
       "fileName": "tfmg-1.2.0.jar",
@@ -1481,6 +1516,7 @@
         "modrinth": "https://modrinth.com/mod/create-trading-floor",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-trading-floor"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-trading-floor",
       "fileName": "trading_floor-3.0.16.jar",
@@ -1530,6 +1566,7 @@
         "modrinth": "https://modrinth.com/mod/create-ultimate-factory",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-ultimate-factory"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-ultimate-factory",
       "fileName": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
@@ -1578,6 +1615,7 @@
         "modrinth": "https://modrinth.com/mod/create-waterparked",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-waterparked"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-waterparked",
       "fileName": "create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar",
@@ -1608,6 +1646,7 @@
         "modrinth": "https://modrinth.com/mod/createbetterfps",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/createbetterfps",
       "fileName": "createbetterfps-1.21.1-1.1.6.jar",
@@ -1651,6 +1690,7 @@
         "modrinth": "https://modrinth.com/mod/creating-space",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/creating-space",
       "fileName": "creatingspace-1.21.1-1.7.23.jar",
@@ -1681,6 +1721,7 @@
         "modrinth": "https://modrinth.com/mod/creativecore",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creativecore"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/creativecore",
       "fileName": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
@@ -1728,6 +1769,7 @@
         "modrinth": "https://modrinth.com/mod/cristel-lib",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/cristel-lib",
       "fileName": "cristellib-neoforge-1.21.1-3.1.7.jar",
@@ -1763,6 +1805,7 @@
         "modrinth": "https://modrinth.com/mod/curios",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/curios"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/curios",
       "fileName": "curios-neoforge-9.6.1-1.21.1.jar",
@@ -1811,6 +1854,7 @@
         "modrinth": "https://modrinth.com/mod/enchantment-descriptions",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/enchantment-descriptions",
       "fileName": "enchdesc-neoforge-1.21.1-21.1.11.jar",
@@ -1846,6 +1890,7 @@
         "modrinth": "https://modrinth.com/mod/entityculling",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/entityculling",
       "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
@@ -1898,6 +1943,7 @@
         "modrinth": "https://modrinth.com/mod/farmers-delight",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/farmers-delight",
       "fileName": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -1919,14 +1965,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures"
       },
-      "reason": "License All Right Reserved allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "FarmersStructures-1.0.6-1.21.1_neoforge.jar",
       "extra": false
@@ -1957,6 +2004,7 @@
         "modrinth": "https://modrinth.com/mod/ferrite-core",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/ferrite-core",
       "fileName": "ferritecore-7.0.3-neoforge.jar",
@@ -2006,6 +2054,7 @@
         "modrinth": "https://modrinth.com/mod/footsteps-trail",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/footsteps-trail",
       "fileName": "footsteps-trail-1.5.6-1.21.1-neoforge.jar",
@@ -2027,14 +2076,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api"
       },
-      "reason": "License Apache-2.0 allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
       "extra": false
@@ -2055,14 +2105,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/framework"
       },
-      "reason": "License LGPLv2.1 allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "framework-neoforge-1.21.1-0.13.11.jar",
       "extra": false
@@ -2113,6 +2164,7 @@
         "modrinth": "https://modrinth.com/mod/fzzy-config",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fzzy-config"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/fzzy-config",
       "fileName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
@@ -2153,9 +2205,39 @@
         "modrinth": "https://modrinth.com/mod/geckolib",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/geckolib"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/geckolib",
       "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "extra": false
+    },
+    {
+      "id": "glitchcore",
+      "slug": "glitchcore",
+      "name": "GlitchCore",
+      "version": "2.1.0.2",
+      "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+      "descriptionSource": "jar",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/glitchcore.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/glitchcore"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
       "extra": false
     },
     {
@@ -2201,6 +2283,7 @@
         "modrinth": "https://modrinth.com/mod/handcrafted",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/handcrafted"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/handcrafted",
       "fileName": "handcrafted-neoforge-1.21.1-4.0.3.jar",
@@ -2231,6 +2314,7 @@
         "modrinth": "https://modrinth.com/mod/immediatelyfast",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/immediatelyfast",
       "fileName": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -2265,6 +2349,7 @@
         "modrinth": "https://modrinth.com/mod/inventory-essentials",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/inventory-essentials"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/inventory-essentials",
       "fileName": "inventoryessentials-neoforge-1.21.1-21.1.20.jar",
@@ -2305,6 +2390,7 @@
         "modrinth": "https://modrinth.com/mod/inventory-particles",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/inventory-particles"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/inventory-particles",
       "fileName": "InventoryParticles-4.0.0-1.21.1-neoforge.jar",
@@ -2352,6 +2438,7 @@
         "modrinth": "https://modrinth.com/mod/jade",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jade"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/jade",
       "fileName": "Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -2403,6 +2490,7 @@
         "modrinth": "https://modrinth.com/mod/jei",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/jei"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/jei",
       "fileName": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -2436,6 +2524,7 @@
         "modrinth": "https://modrinth.com/mod/kotlin-for-forge",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/kotlin-for-forge",
       "fileName": "kotlinforforge-5.13.0-all.jar",
@@ -2477,6 +2566,7 @@
         "modrinth": "https://modrinth.com/mod/l_enders-cataclysm",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/l_enders-cataclysm",
       "fileName": "L_Ender's Cataclysm 1.21.1-3.33.jar",
@@ -2513,6 +2603,7 @@
         "modrinth": "https://modrinth.com/mod/lionfish-api",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lionfish-api"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/lionfish-api",
       "fileName": "lionfishapi-3.1.jar",
@@ -2563,6 +2654,7 @@
         "modrinth": "https://modrinth.com/mod/lootr",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lootr"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/lootr",
       "fileName": "lootr-neoforge-1.21.1-1.11.38.127.jar",
@@ -2593,6 +2685,7 @@
         "modrinth": "https://modrinth.com/mod/mezzconfig",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mezzconfig",
       "fileName": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
@@ -2642,9 +2735,39 @@
         "modrinth": "https://modrinth.com/mod/mielons-the-sift",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mielons-the-sift",
       "fileName": "mielon-s-the-sift-2.0.6-mc1.21.1-neo.jar",
+      "extra": false
+    },
+    {
+      "id": "handyphone",
+      "slug": "migzus-handyphone",
+      "name": "Migzu's HandyPhone",
+      "version": "1.7.0+1.21.1",
+      "description": "A real phone in your hand: chat, photos, maps and voice calls for servers.",
+      "descriptionSource": "jar",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/migzus-handyphone.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/handyphone"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "handyphone-1.7.0-neoforge-1.21.1.jar",
       "extra": false
     },
     {
@@ -2672,6 +2795,7 @@
         "modrinth": "https://modrinth.com/mod/moonlight",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/moonlight",
       "fileName": "moonlight-1.21.1-3.9.4-neoforge.jar",
@@ -2710,6 +2834,7 @@
         "modrinth": "https://modrinth.com/mod/mossylib",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mossylib"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mossylib",
       "fileName": "MossyLib-2.0.0-1.21.1-neoforge.jar",
@@ -2741,6 +2866,7 @@
         "modrinth": "https://modrinth.com/mod/mouse-tweaks",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mouse-tweaks",
       "fileName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -2762,14 +2888,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture"
       },
-      "reason": "License MIT allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
       "extra": false
@@ -2807,6 +2934,7 @@
         "modrinth": "https://modrinth.com/mod/mru",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mru"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mru",
       "fileName": "mru-1.0.41+1.21.1-neoforge.jar",
@@ -2852,6 +2980,7 @@
         "modrinth": "https://modrinth.com/mod/natures-compass",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/natures-compass"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/natures-compass",
       "fileName": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
@@ -2883,6 +3012,7 @@
         "modrinth": "https://modrinth.com/mod/platform",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/platform"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/platform",
       "fileName": "Platform-neoforge-1.21.1-1.4.2.jar",
@@ -2918,6 +3048,7 @@
         "modrinth": "https://modrinth.com/mod/polymorph",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/polymorph"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/polymorph",
       "fileName": "polymorph-neoforge-1.1.0+1.21.1.jar",
@@ -2953,6 +3084,7 @@
         "modrinth": "https://modrinth.com/mod/prickle",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/prickle"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/prickle",
       "fileName": "prickle-neoforge-1.21.1-21.1.11.jar",
@@ -2986,6 +3118,7 @@
         "modrinth": "https://modrinth.com/mod/resourceful-lib",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/resourceful-lib",
       "fileName": "resourcefullib-neoforge-1.21-3.0.12.jar",
@@ -3016,6 +3149,7 @@
         "modrinth": "https://modrinth.com/mod/rpl",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/rpl",
       "fileName": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
@@ -3066,6 +3200,7 @@
         "modrinth": "https://modrinth.com/mod/sable",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sable"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/sable",
       "fileName": "sable-neoforge-1.21.1-2.0.6.jar",
@@ -3090,14 +3225,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sable-trees"
       },
-      "reason": "License MIT allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "sabletrees-neoforge-1.21.1-0.8.2.jar",
       "extra": false
@@ -3149,9 +3285,97 @@
         "modrinth": "https://modrinth.com/mod/simple-voice-chat",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/simple-voice-chat",
       "fileName": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "extra": false
+    },
+    {
+      "id": "sophisticatedbackpacks",
+      "slug": "sophisticated-backpacks",
+      "name": "Sophisticated Backpacks",
+      "version": "3.26.27",
+      "description": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/sophisticated-backpacks.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "extra": false
+    },
+    {
+      "id": "sophisticatedcore",
+      "slug": "sophisticated-core",
+      "name": "Sophisticated Core",
+      "version": "1.5.49",
+      "description": "Library mod for Sophisticated mods",
+      "descriptionSource": "jar",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": null,
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "extra": false
+    },
+    {
+      "id": "sophisticatedstorage",
+      "slug": "sophisticated-storage",
+      "name": "Sophisticated Storage",
+      "version": "1.6.28",
+      "description": "Storage mod with multiple tiers and functional upgrades",
+      "descriptionSource": "curseforge",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": "mod-icons/sophisticated-storage.png",
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
       "extra": false
     },
     {
@@ -3180,6 +3404,7 @@
         "modrinth": "https://modrinth.com/mod/sound-physics-remastered",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/sound-physics-remastered",
       "fileName": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
@@ -3223,6 +3448,7 @@
         "modrinth": "https://modrinth.com/mod/sound",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/sound",
       "fileName": "sounds-2.4.22+lts+1.21.1-neoforge.jar",
@@ -3256,6 +3482,7 @@
         "modrinth": "https://modrinth.com/mod/spark",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/spark"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/spark",
       "fileName": "spark-1.10.124-neoforge.jar",
@@ -3288,6 +3515,7 @@
         "modrinth": "https://modrinth.com/mod/create-steam-n-rails-1.21.1",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/steam-n-rails-neoforge"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-steam-n-rails-1.21.1",
       "fileName": "railways-0.2.1+neoforge-mc1.21.1.jar",
@@ -3309,14 +3537,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers"
       },
-      "reason": "License MIT allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
       "extra": false
@@ -3364,6 +3593,7 @@
         "modrinth": "https://modrinth.com/mod/streams-reflowing",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/streams-reflowing"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/streams-reflowing",
       "fileName": "StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
@@ -3395,6 +3625,7 @@
         "modrinth": "https://modrinth.com/mod/strut-your-stuff",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/strut-your-stuff"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/strut-your-stuff",
       "fileName": "struts-1.3.1.jar",
@@ -3447,6 +3678,7 @@
         "modrinth": "https://modrinth.com/mod/supplementaries",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/supplementaries"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/supplementaries",
       "fileName": "supplementaries-1.21.1-4.1.6-neoforge.jar",
@@ -3471,14 +3703,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge"
       },
-      "reason": "License LGPLv3 allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
       "extra": false
@@ -3499,14 +3732,15 @@
       "clientSide": "unknown",
       "serverSide": "unknown",
       "inPack": true,
-      "packAction": "override",
+      "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
         "modrinth": null,
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest"
       },
-      "reason": "License GNU LESSER GENERAL PUBLIC LICENSE Version 2.1 allows bundling the jar in overrides.",
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
       "projectUrl": null,
       "fileName": "twilightforest-1.21.1-4.8.3345-universal.jar",
       "extra": false
@@ -3558,6 +3792,7 @@
         "modrinth": "https://modrinth.com/mod/towns-and-towers",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/towns-and-towers"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/towns-and-towers",
       "fileName": "t_and_t-fabric-neoforge-1.13.11.jar",
@@ -3593,6 +3828,7 @@
         "modrinth": "https://modrinth.com/mod/txnilib",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/txnilib"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/txnilib",
       "fileName": "txnilib-2.0.0-1.21.1-neoforge.jar",
@@ -3645,6 +3881,7 @@
         "modrinth": "https://modrinth.com/mod/vanillabackport",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/vanillabackport"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/vanillabackport",
       "fileName": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
@@ -3685,6 +3922,7 @@
         "modrinth": "https://modrinth.com/mod/veil",
         "curseforge": null
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/veil",
       "fileName": "veil-neoforge-1.21.1-4.5.2.jar",
@@ -3733,6 +3971,7 @@
         "modrinth": "https://modrinth.com/mod/waystones",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waystones"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/waystones",
       "fileName": "waystones-neoforge-1.21.1-21.1.48.jar",
@@ -3765,6 +4004,7 @@
         "modrinth": "https://modrinth.com/mod/xaeros-minimap",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/xaeros-minimap",
       "fileName": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -3805,22 +4045,23 @@
         "modrinth": "https://modrinth.com/mod/yacl",
         "curseforge": "https://www.curseforge.com/minecraft/mc-mods/yacl"
       },
+      "source": "modrinth",
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/yacl",
       "fileName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
       "extra": false
     },
     {
-      "id": "biomesoplenty",
-      "slug": "biomes-o-plenty",
-      "name": "Biomes O' Plenty",
-      "version": "21.1.0.14",
-      "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+      "id": "create_structures_arise",
+      "slug": "create-structures-arise",
+      "name": "Create: Structures Arise",
+      "version": "176.49.50",
+      "description": "This Mod Adds 28 New Create Structures To Your World!  Requires The  Create mod",
       "descriptionSource": "curseforge",
       "wiki": null,
       "authors": [],
-      "license": "All Rights Reserved",
-      "icon": "mod-icons/biomes-o-plenty.png",
+      "license": "MIT License",
+      "icon": "mod-icons/create-structures-arise.png",
       "gallery": [],
       "categories": [],
       "clientSide": "unknown",
@@ -3828,70 +4069,15 @@
       "inPack": false,
       "packAction": "manual",
       "manual": true,
-      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/create-structures-arise",
       "links": {
         "modrinth": null,
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty"
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-structures-arise"
       },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
+      "source": "curseforge",
+      "reason": "On CurseForge, but the author does not allow third-party downloads. Install it from the CurseForge page.",
       "projectUrl": null,
-      "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
-      "extra": false
-    },
-    {
-      "id": "glitchcore",
-      "slug": "glitchcore",
-      "name": "GlitchCore",
-      "version": "2.1.0.2",
-      "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
-      "descriptionSource": "jar",
-      "wiki": null,
-      "authors": [],
-      "license": "All Rights Reserved",
-      "icon": "mod-icons/glitchcore.png",
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": false,
-      "packAction": "manual",
-      "manual": true,
-      "manualLink": "",
-      "links": {
-        "modrinth": null,
-        "curseforge": null
-      },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
-      "projectUrl": null,
-      "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
-      "extra": false
-    },
-    {
-      "id": "handyphone",
-      "slug": "migzus-handyphone",
-      "name": "Migzu's HandyPhone",
-      "version": "1.7.0+1.21.1",
-      "description": "A real phone in Minecraft: messages, photos, location, calls and more.",
-      "descriptionSource": "jar",
-      "wiki": null,
-      "authors": [],
-      "license": "All Rights Reserved",
-      "icon": "mod-icons/migzus-handyphone.png",
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": false,
-      "packAction": "manual",
-      "manual": true,
-      "manualLink": "",
-      "links": {
-        "modrinth": null,
-        "curseforge": null
-      },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
-      "projectUrl": null,
-      "fileName": "handyphone-1.7.0-neoforge-1.21.1.jar",
+      "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
       "extra": false
     },
     {
@@ -3899,7 +4085,7 @@
       "slug": "sifts-delight",
       "name": "Sift's Delight",
       "version": "0.0.2.2",
-      "description": "Farmer's Delight addon for Mielon's The Sift.",
+      "description": "Sift addon for Farmer's Delight",
       "descriptionSource": "jar",
       "wiki": null,
       "authors": [],
@@ -3912,98 +4098,15 @@
       "inPack": false,
       "packAction": "manual",
       "manual": true,
-      "manualLink": "",
+      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/sifts-delight",
       "links": {
         "modrinth": null,
-        "curseforge": null
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sifts-delight"
       },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
+      "source": "curseforge",
+      "reason": "On CurseForge, but the author does not allow third-party downloads. Install it from the CurseForge page.",
       "projectUrl": null,
       "fileName": "siftsdelight-0.0.2.2-mc1.21.1-neoforge.jar",
-      "extra": false
-    },
-    {
-      "id": "sophisticatedbackpacks",
-      "slug": "sophisticated-backpacks",
-      "name": "Sophisticated Backpacks",
-      "version": "3.26.27",
-      "description": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
-      "descriptionSource": "curseforge",
-      "wiki": null,
-      "authors": [],
-      "license": "All Rights Reserved",
-      "icon": "mod-icons/sophisticated-backpacks.png",
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": false,
-      "packAction": "manual",
-      "manual": true,
-      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
-      "links": {
-        "modrinth": null,
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
-      },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
-      "projectUrl": null,
-      "fileName": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
-      "extra": false
-    },
-    {
-      "id": "sophisticatedcore",
-      "slug": "sophisticated-core",
-      "name": "Sophisticated Core",
-      "version": "1.5.49",
-      "description": "A library / shared functionality mod for Sophisticated Storage and Backpacks",
-      "descriptionSource": "jar",
-      "wiki": null,
-      "authors": [],
-      "license": "All Rights Reserved",
-      "icon": null,
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": false,
-      "packAction": "manual",
-      "manual": true,
-      "manualLink": "",
-      "links": {
-        "modrinth": null,
-        "curseforge": null
-      },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
-      "projectUrl": null,
-      "fileName": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
-      "extra": false
-    },
-    {
-      "id": "sophisticatedstorage",
-      "slug": "sophisticated-storage",
-      "name": "Sophisticated Storage",
-      "version": "1.6.28",
-      "description": "Storage mod with multiple tiers and functional upgrades",
-      "descriptionSource": "curseforge",
-      "wiki": null,
-      "authors": [],
-      "license": "All Rights Reserved",
-      "icon": "mod-icons/sophisticated-storage.png",
-      "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
-      "inPack": false,
-      "packAction": "manual",
-      "manual": true,
-      "manualLink": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
-      "links": {
-        "modrinth": null,
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage"
-      },
-      "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
-      "projectUrl": null,
-      "fileName": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
       "extra": false
     }
   ]

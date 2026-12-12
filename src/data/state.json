@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.4.55",
-  "packFingerprint": "f569c623ebee64433bb247b1633fa81f3774399d092a2dd09056884516dbf27f",
-  "siteFingerprint": "789d77af995268b75032928fe1d91347dfcf243617f4e775662600899407febd",
+  "packVersion": "3.5.0",
+  "packFingerprint": "2611c0bc2234520aac03037f794d0d75f226e0ccb56008903089d2cb4b00973b",
+  "siteFingerprint": "f65f0e46e55556b16b057e24aae8759935abfd4a18ab50129182d000a161c9da",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -60,6 +60,12 @@
       "name": "Create: Bells & Whistles",
       "version": "0.4.7-1.21.1",
       "slug": "create-bells-whistles"
+    },
+    "biomesoplenty": {
+      "id": "biomesoplenty",
+      "name": "Biomes O' Plenty",
+      "version": "21.1.0.14",
+      "slug": "biomes-o-plenty"
     },
     "bookshelf": {
       "id": "bookshelf",
@@ -132,12 +138,6 @@
       "name": "Create: Enchantment Industry",
       "version": "2.4.2",
       "slug": "create-enchantment-industry"
-    },
-    "create_structures_arise": {
-      "id": "create_structures_arise",
-      "name": "Create: Structures Arise",
-      "version": "176.49.50",
-      "slug": "create-structures-arise"
     },
     "create_submarine": {
       "id": "create_submarine",
@@ -307,11 +307,23 @@
       "version": "4.9.6",
       "slug": "geckolib"
     },
+    "glitchcore": {
+      "id": "glitchcore",
+      "name": "GlitchCore",
+      "version": "2.1.0.2",
+      "slug": "glitchcore"
+    },
     "handcrafted": {
       "id": "handcrafted",
       "name": "Handcrafted",
       "version": "4.0.3",
       "slug": "handcrafted"
+    },
+    "handyphone": {
+      "id": "handyphone",
+      "name": "Migzu's HandyPhone",
+      "version": "1.7.0+1.21.1",
+      "slug": "migzus-handyphone"
     },
     "immediatelyfast": {
       "id": "immediatelyfast",
@@ -463,6 +475,24 @@
       "version": "4.3.4",
       "slug": "create-slice-dice"
     },
+    "sophisticatedbackpacks": {
+      "id": "sophisticatedbackpacks",
+      "name": "Sophisticated Backpacks",
+      "version": "3.26.27",
+      "slug": "sophisticated-backpacks"
+    },
+    "sophisticatedcore": {
+      "id": "sophisticatedcore",
+      "name": "Sophisticated Core",
+      "version": "1.5.49",
+      "slug": "sophisticated-core"
+    },
+    "sophisticatedstorage": {
+      "id": "sophisticatedstorage",
+      "name": "Sophisticated Storage",
+      "version": "1.6.28",
+      "slug": "sophisticated-storage"
+    },
     "sound_physics_remastered": {
       "id": "sound_physics_remastered",
       "name": "Sound Physics Remastered",
@@ -584,5 +614,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-12T11:00:11.490Z"
+  "packUpdatedAt": "2026-12-12T12:03:09.916Z"
 }
