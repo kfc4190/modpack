@@ -1,6 +1,57 @@
 {
   "entries": [
     {
+      "version": "3.4.47",
+      "date": "2026-12-12",
+      "added": [],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Biomes O' Plenty",
+          "version": "21.1.0.14",
+          "authors": [],
+          "slug": "biomes-o-plenty"
+        },
+        {
+          "name": "GlitchCore",
+          "version": "2.1.0.2",
+          "authors": [],
+          "slug": "glitchcore"
+        },
+        {
+          "name": "Migzu's HandyPhone",
+          "version": "1.7.0+1.21.1",
+          "authors": [],
+          "slug": "migzus-handyphone"
+        },
+        {
+          "name": "Sift's Delight",
+          "version": "0.0.2.2",
+          "authors": [],
+          "slug": "sifts-delight"
+        },
+        {
+          "name": "Sophisticated Backpacks",
+          "version": "3.26.27",
+          "authors": [],
+          "slug": "sophisticated-backpacks"
+        },
+        {
+          "name": "Sophisticated Core",
+          "version": "1.5.49",
+          "authors": [],
+          "slug": "sophisticated-core"
+        },
+        {
+          "name": "Sophisticated Storage",
+          "version": "1.6.28",
+          "authors": [],
+          "slug": "sophisticated-storage"
+        }
+      ]
+    },
+    {
       "version": "3.4.46",
       "date": "2026-12-12",
       "added": [],
