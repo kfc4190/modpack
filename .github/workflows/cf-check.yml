@@ -1,0 +1,23 @@
+name: CurseForge key check
+
+# Manual only. Prints the HTTP status of the CurseForge Core API with the CURSEFORGE_API_KEY secret (never the key).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: GET /v1/games/432
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+        run: |
+          if [ -z "$CURSEFORGE_API_KEY" ]; then echo "CURSEFORGE_API_KEY secret is empty"; exit 1; fi
+          code=$(curl -s -o body.json -w '%{http_code}' -H "x-api-key: $CURSEFORGE_API_KEY" -H "accept: application/json" https://api.curseforge.com/v1/games/432)
+          echo "with key: HTTP $code"
+          head -c 200 body.json | tr -d '\n'; echo
+          nokey=$(curl -s -o /dev/null -w '%{http_code}' https://api.curseforge.com/v1/games/432)
+          echo "without key: HTTP $nokey"
