@@ -41,7 +41,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/advanced-netherite",
-      "fileName": "advancednetherite-neoforge-2.3.1-1.21.1.jar"
+      "fileName": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
+      "extra": false
     },
     {
       "id": "appleskin",
@@ -74,7 +75,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/appleskin",
-      "fileName": "appleskin-neoforge-mc1.21-3.0.9.jar"
+      "fileName": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "extra": false
     },
     {
       "id": "architectury",
@@ -103,7 +105,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/architectury-api",
-      "fileName": "architectury-13.0.12-neoforge.jar"
+      "fileName": "architectury-13.0.12-neoforge.jar",
+      "extra": false
     },
     {
       "id": "artifacts",
@@ -153,7 +156,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/artifacts",
-      "fileName": "artifacts-neoforge-13.2.5.jar"
+      "fileName": "artifacts-neoforge-13.2.5.jar",
+      "extra": false
     },
     {
       "id": "athena",
@@ -199,7 +203,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/athena-ctm",
-      "fileName": "athena-neoforge-1.21.1-4.0.6.jar"
+      "fileName": "athena-neoforge-1.21.1-4.0.6.jar",
+      "extra": false
     },
     {
       "id": "azimuth",
@@ -226,7 +231,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/azimuth-api",
-      "fileName": "azimuth-1.4.10.jar"
+      "fileName": "azimuth-1.4.10.jar",
+      "extra": false
     },
     {
       "id": "balm",
@@ -258,7 +264,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/balm",
-      "fileName": "balm-neoforge-1.21.1-21.0.68.jar"
+      "fileName": "balm-neoforge-1.21.1-21.0.68.jar",
+      "extra": false
     },
     {
       "id": "bookshelf",
@@ -296,7 +303,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/bookshelf-lib",
-      "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar"
+      "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "extra": false
     },
     {
       "id": "carryon",
@@ -343,7 +351,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/carry-on",
-      "fileName": "carryon-neoforge-1.21.1-2.2.6.13.jar"
+      "fileName": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "extra": false
     },
     {
       "id": "chipped",
@@ -389,7 +398,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/chipped",
-      "fileName": "chipped-neoforge-1.21.1-4.0.2.jar"
+      "fileName": "chipped-neoforge-1.21.1-4.0.2.jar",
+      "extra": false
     },
     {
       "id": "cloth_config",
@@ -426,7 +436,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/cloth-config",
-      "fileName": "cloth-config-15.0.140-neoforge.jar"
+      "fileName": "cloth-config-15.0.140-neoforge.jar",
+      "extra": false
     },
     {
       "id": "clumps",
@@ -456,7 +467,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/clumps",
-      "fileName": "Clumps-neoforge-1.21.1-19.0.0.1.jar"
+      "fileName": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "extra": false
     },
     {
       "id": "comforts",
@@ -506,7 +518,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/comforts",
-      "fileName": "comforts-neoforge-9.0.5+1.21.1.jar"
+      "fileName": "comforts-neoforge-9.0.5+1.21.1.jar",
+      "extra": false
     },
     {
       "id": "corpse",
@@ -537,7 +550,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/corpse",
-      "fileName": "corpse-neoforge-1.21.1-1.1.22.jar"
+      "fileName": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "extra": false
     },
     {
       "id": "create",
@@ -571,7 +585,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create",
-      "fileName": "create-1.21.1-6.0.10.jar"
+      "fileName": "create-1.21.1-6.0.10.jar",
+      "extra": false
     },
     {
       "id": "aeronautics_bundled",
@@ -619,7 +634,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-aeronautics",
-      "fileName": "create-aeronautics-bundled-1.21.1-1.3.3.jar"
+      "fileName": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "extra": false
     },
     {
       "id": "createbigcannons",
@@ -667,7 +683,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-big-cannons",
-      "fileName": "createbigcannons-5.11.7+mc.1.21.1.jar"
+      "fileName": "createbigcannons-5.11.7+mc.1.21.1.jar",
+      "extra": false
     },
     {
       "id": "createaddition",
@@ -703,7 +720,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/createaddition",
-      "fileName": "createaddition-1.7.2.jar"
+      "fileName": "createaddition-1.7.2.jar",
+      "extra": false
     },
     {
       "id": "createdeco",
@@ -749,7 +767,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-deco",
-      "fileName": "createdeco-2.1.3.jar"
+      "fileName": "createdeco-2.1.3.jar",
+      "extra": false
     },
     {
       "id": "create_submarine",
@@ -800,7 +819,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-deep-seas",
-      "fileName": "create_submarine-3.4.8.jar"
+      "fileName": "create_submarine-3.4.8.jar",
+      "extra": false
     },
     {
       "id": "createcasing",
@@ -849,7 +869,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-encased",
-      "fileName": "Create-Encased-1.21.1-1.10.1-fix1.jar"
+      "fileName": "Create-Encased-1.21.1-1.10.1-fix1.jar",
+      "extra": false
     },
     {
       "id": "creategoggles",
@@ -883,7 +904,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-goggles",
-      "fileName": "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar"
+      "fileName": "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar",
+      "extra": false
     },
     {
       "id": "sliceanddice",
@@ -922,7 +944,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/slice-and-dice",
-      "fileName": "sliceanddice-4.3.4-neoforge.jar"
+      "fileName": "sliceanddice-4.3.4-neoforge.jar",
+      "extra": false
     },
     {
       "id": "bellsandwhistles",
@@ -969,7 +992,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/bellsandwhistles",
-      "fileName": "bellsandwhistles-0.4.7-1.21.1.jar"
+      "fileName": "bellsandwhistles-0.4.7-1.21.1.jar",
+      "extra": false
     },
     {
       "id": "simulatedcoasters",
@@ -1013,7 +1037,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-coasters-simulated",
-      "fileName": "simulatedcoasters-0.1.6.jar"
+      "fileName": "simulatedcoasters-0.1.6.jar",
+      "extra": false
     },
     {
       "id": "copycats",
@@ -1063,7 +1088,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/copycats",
-      "fileName": "copycats-3.0.11-mc.1.21.1-neoforge.jar"
+      "fileName": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "dndecor",
@@ -1111,7 +1137,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-design-n-decor",
-      "fileName": "Design-n-Decor-1.21.1-2.2b.jar"
+      "fileName": "Design-n-Decor-1.21.1-2.2b.jar",
+      "extra": false
     },
     {
       "id": "createdieselgenerators",
@@ -1160,7 +1187,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-diesel-generators",
-      "fileName": "createdieselgenerators-1.21.1-1.3.16.jar"
+      "fileName": "createdieselgenerators-1.21.1-1.3.16.jar",
+      "extra": false
     },
     {
       "id": "create_dragons_plus",
@@ -1190,7 +1218,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-dragons-plus",
-      "fileName": "CreateDragonsPlus-1.11.9.jar"
+      "fileName": "CreateDragonsPlus-1.11.9.jar",
+      "extra": false
     },
     {
       "id": "dndesires",
@@ -1238,7 +1267,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-dreams-and-desires",
-      "fileName": "DnDesires-1.21.1-2.3a-BETA.jar"
+      "fileName": "DnDesires-1.21.1-2.3a-BETA.jar",
+      "extra": false
     },
     {
       "id": "create_enchantment_industry",
@@ -1268,7 +1298,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-enchantment-industry",
-      "fileName": "create-enchantment-industry-2.4.2.jar"
+      "fileName": "create-enchantment-industry-2.4.2.jar",
+      "extra": false
     },
     {
       "id": "escalated",
@@ -1311,7 +1342,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/escalated",
-      "fileName": "escalated-1.3.2-mc.1.21.1.jar"
+      "fileName": "escalated-1.3.2-mc.1.21.1.jar",
+      "extra": false
     },
     {
       "id": "create_things_and_misc",
@@ -1347,7 +1379,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-misc-and-things",
-      "fileName": "create_things_and_misc-4.1.1-neoforge-1.21.1.jar"
+      "fileName": "create_things_and_misc-4.1.1-neoforge-1.21.1.jar",
+      "extra": false
     },
     {
       "id": "create_structures_arise",
@@ -1374,7 +1407,8 @@
       },
       "reason": "License MIT License allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar"
+      "fileName": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
+      "extra": false
     },
     {
       "id": "tfmg",
@@ -1412,7 +1446,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-tfmg",
-      "fileName": "tfmg-1.2.0.jar"
+      "fileName": "tfmg-1.2.0.jar",
+      "extra": false
     },
     {
       "id": "trading_floor",
@@ -1448,7 +1483,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-trading-floor",
-      "fileName": "trading_floor-3.0.16.jar"
+      "fileName": "trading_floor-3.0.16.jar",
+      "extra": false
     },
     {
       "id": "create_ultimate_factory",
@@ -1496,7 +1532,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-ultimate-factory",
-      "fileName": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+      "fileName": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+      "extra": false
     },
     {
       "id": "create_waterparked",
@@ -1543,7 +1580,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-waterparked",
-      "fileName": "create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar"
+      "fileName": "create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar",
+      "extra": false
     },
     {
       "id": "createbetterfps",
@@ -1572,7 +1610,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/createbetterfps",
-      "fileName": "createbetterfps-1.21.1-1.1.6.jar"
+      "fileName": "createbetterfps-1.21.1-1.1.6.jar",
+      "extra": false
     },
     {
       "id": "creatingspace",
@@ -1614,7 +1653,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/creating-space",
-      "fileName": "creatingspace-1.21.1-1.7.23.jar"
+      "fileName": "creatingspace-1.21.1-1.7.23.jar",
+      "extra": false
     },
     {
       "id": "creativecore",
@@ -1643,7 +1683,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/creativecore",
-      "fileName": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar"
+      "fileName": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+      "extra": false
     },
     {
       "id": "cristellib",
@@ -1689,7 +1730,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/cristel-lib",
-      "fileName": "cristellib-neoforge-1.21.1-3.1.7.jar"
+      "fileName": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "extra": false
     },
     {
       "id": "curios",
@@ -1723,7 +1765,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/curios",
-      "fileName": "curios-neoforge-9.6.1-1.21.1.jar"
+      "fileName": "curios-neoforge-9.6.1-1.21.1.jar",
+      "extra": false
     },
     {
       "id": "enchdesc",
@@ -1770,7 +1813,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/enchantment-descriptions",
-      "fileName": "enchdesc-neoforge-1.21.1-21.1.11.jar"
+      "fileName": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+      "extra": false
     },
     {
       "id": "entityculling",
@@ -1804,7 +1848,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/entityculling",
-      "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar"
+      "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "extra": false
     },
     {
       "id": "farmersdelight",
@@ -1855,7 +1900,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/farmers-delight",
-      "fileName": "FarmersDelight-1.21.1-1.3.4.jar"
+      "fileName": "FarmersDelight-1.21.1-1.3.4.jar",
+      "extra": false
     },
     {
       "id": "farmers_structures",
@@ -1882,7 +1928,8 @@
       },
       "reason": "License All Right Reserved allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "FarmersStructures-1.0.6-1.21.1_neoforge.jar"
+      "fileName": "FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+      "extra": false
     },
     {
       "id": "ferritecore",
@@ -1912,7 +1959,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/ferrite-core",
-      "fileName": "ferritecore-7.0.3-neoforge.jar"
+      "fileName": "ferritecore-7.0.3-neoforge.jar",
+      "extra": false
     },
     {
       "id": "footstepstrail",
@@ -1960,7 +2008,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/footsteps-trail",
-      "fileName": "footsteps-trail-1.5.6-1.21.1-neoforge.jar"
+      "fileName": "footsteps-trail-1.5.6-1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "fabric_api",
@@ -1987,7 +2036,8 @@
       },
       "reason": "License Apache-2.0 allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
+      "fileName": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "extra": false
     },
     {
       "id": "framework",
@@ -2014,7 +2064,8 @@
       },
       "reason": "License LGPLv2.1 allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "framework-neoforge-1.21.1-0.13.11.jar"
+      "fileName": "framework-neoforge-1.21.1-0.13.11.jar",
+      "extra": false
     },
     {
       "id": "fzzy_config",
@@ -2064,7 +2115,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/fzzy-config",
-      "fileName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
+      "fileName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "extra": false
     },
     {
       "id": "geckolib",
@@ -2103,7 +2155,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/geckolib",
-      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar"
+      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "extra": false
     },
     {
       "id": "handcrafted",
@@ -2150,7 +2203,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/handcrafted",
-      "fileName": "handcrafted-neoforge-1.21.1-4.0.3.jar"
+      "fileName": "handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "extra": false
     },
     {
       "id": "immediatelyfast",
@@ -2179,7 +2233,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/immediatelyfast",
-      "fileName": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
+      "fileName": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "extra": false
     },
     {
       "id": "inventoryessentials",
@@ -2212,7 +2267,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/inventory-essentials",
-      "fileName": "inventoryessentials-neoforge-1.21.1-21.1.20.jar"
+      "fileName": "inventoryessentials-neoforge-1.21.1-21.1.20.jar",
+      "extra": false
     },
     {
       "id": "inventory_particles",
@@ -2251,7 +2307,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/inventory-particles",
-      "fileName": "InventoryParticles-4.0.0-1.21.1-neoforge.jar"
+      "fileName": "InventoryParticles-4.0.0-1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "jade",
@@ -2297,7 +2354,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/jade",
-      "fileName": "Jade-1.21.1-NeoForge-15.10.6.jar"
+      "fileName": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "extra": false
     },
     {
       "id": "jei",
@@ -2347,7 +2405,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/jei",
-      "fileName": "jei-1.21.1-neoforge-19.76.1.484.jar"
+      "fileName": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "extra": false
     },
     {
       "id": "kotlin-for-forge",
@@ -2379,7 +2438,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/kotlin-for-forge",
-      "fileName": "kotlinforforge-5.13.0-all.jar"
+      "fileName": "kotlinforforge-5.13.0-all.jar",
+      "extra": false
     },
     {
       "id": "cataclysm",
@@ -2419,7 +2479,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/l_enders-cataclysm",
-      "fileName": "L_Ender's Cataclysm 1.21.1-3.33.jar"
+      "fileName": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "extra": false
     },
     {
       "id": "lionfishapi",
@@ -2454,7 +2515,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/lionfish-api",
-      "fileName": "lionfishapi-3.1.jar"
+      "fileName": "lionfishapi-3.1.jar",
+      "extra": false
     },
     {
       "id": "lootr",
@@ -2503,7 +2565,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/lootr",
-      "fileName": "lootr-neoforge-1.21.1-1.11.38.127.jar"
+      "fileName": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "extra": false
     },
     {
       "id": "mezzconfig",
@@ -2532,7 +2595,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mezzconfig",
-      "fileName": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
+      "fileName": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "extra": false
     },
     {
       "id": "the_sift",
@@ -2580,7 +2644,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mielons-the-sift",
-      "fileName": "mielon-s-the-sift-2.0.6-mc1.21.1-neo.jar"
+      "fileName": "mielon-s-the-sift-2.0.6-mc1.21.1-neo.jar",
+      "extra": false
     },
     {
       "id": "moonlight",
@@ -2609,7 +2674,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/moonlight",
-      "fileName": "moonlight-1.21.1-3.9.4-neoforge.jar"
+      "fileName": "moonlight-1.21.1-3.9.4-neoforge.jar",
+      "extra": false
     },
     {
       "id": "mossylib",
@@ -2646,7 +2712,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mossylib",
-      "fileName": "MossyLib-2.0.0-1.21.1-neoforge.jar"
+      "fileName": "MossyLib-2.0.0-1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "mousetweaks",
@@ -2676,7 +2743,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mouse-tweaks",
-      "fileName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+      "fileName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "extra": false
     },
     {
       "id": "refurbished_furniture",
@@ -2703,7 +2771,8 @@
       },
       "reason": "License MIT allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+      "fileName": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "extra": false
     },
     {
       "id": "mru",
@@ -2740,7 +2809,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/mru",
-      "fileName": "mru-1.0.41+1.21.1-neoforge.jar"
+      "fileName": "mru-1.0.41+1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "naturescompass",
@@ -2784,7 +2854,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/natures-compass",
-      "fileName": "NaturesCompass-1.21.1-3.4.0-neoforge.jar"
+      "fileName": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+      "extra": false
     },
     {
       "id": "platform",
@@ -2814,7 +2885,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/platform",
-      "fileName": "Platform-neoforge-1.21.1-1.4.2.jar"
+      "fileName": "Platform-neoforge-1.21.1-1.4.2.jar",
+      "extra": false
     },
     {
       "id": "polymorph",
@@ -2848,7 +2920,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/polymorph",
-      "fileName": "polymorph-neoforge-1.1.0+1.21.1.jar"
+      "fileName": "polymorph-neoforge-1.1.0+1.21.1.jar",
+      "extra": false
     },
     {
       "id": "prickle",
@@ -2882,7 +2955,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/prickle",
-      "fileName": "prickle-neoforge-1.21.1-21.1.11.jar"
+      "fileName": "prickle-neoforge-1.21.1-21.1.11.jar",
+      "extra": false
     },
     {
       "id": "resourcefullib",
@@ -2914,7 +2988,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/resourceful-lib",
-      "fileName": "resourcefullib-neoforge-1.21-3.0.12.jar"
+      "fileName": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "extra": false
     },
     {
       "id": "ritchiesprojectilelib",
@@ -2943,7 +3018,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/rpl",
-      "fileName": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
+      "fileName": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "sable",
@@ -2992,7 +3068,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/sable",
-      "fileName": "sable-neoforge-1.21.1-2.0.6.jar"
+      "fileName": "sable-neoforge-1.21.1-2.0.6.jar",
+      "extra": false
     },
     {
       "id": "sabletrees",
@@ -3022,7 +3099,8 @@
       },
       "reason": "License MIT allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "sabletrees-neoforge-1.21.1-0.8.2.jar"
+      "fileName": "sabletrees-neoforge-1.21.1-0.8.2.jar",
+      "extra": false
     },
     {
       "id": "voicechat",
@@ -3073,7 +3151,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/simple-voice-chat",
-      "fileName": "voicechat-neoforge-1.21.1-2.6.22.jar"
+      "fileName": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "extra": false
     },
     {
       "id": "sound_physics_remastered",
@@ -3103,7 +3182,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/sound-physics-remastered",
-      "fileName": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+      "fileName": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "extra": false
     },
     {
       "id": "sounds",
@@ -3145,7 +3225,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/sound",
-      "fileName": "sounds-2.4.22+lts+1.21.1-neoforge.jar"
+      "fileName": "sounds-2.4.22+lts+1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "spark",
@@ -3177,7 +3258,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/spark",
-      "fileName": "spark-1.10.124-neoforge.jar"
+      "fileName": "spark-1.10.124-neoforge.jar",
+      "extra": false
     },
     {
       "id": "railways",
@@ -3208,7 +3290,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/create-steam-n-rails-1.21.1",
-      "fileName": "railways-0.2.1+neoforge-mc1.21.1.jar"
+      "fileName": "railways-0.2.1+neoforge-mc1.21.1.jar",
+      "extra": false
     },
     {
       "id": "storagedrawers",
@@ -3235,7 +3318,8 @@
       },
       "reason": "License MIT allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "StorageDrawers-neoforge-1.21.1-13.11.4.jar"
+      "fileName": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+      "extra": false
     },
     {
       "id": "streamsreflowing",
@@ -3282,7 +3366,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/streams-reflowing",
-      "fileName": "StreamsReflowing-1.21.1-neoforge-2.17.5.jar"
+      "fileName": "StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
+      "extra": false
     },
     {
       "id": "struts",
@@ -3312,7 +3397,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/strut-your-stuff",
-      "fileName": "struts-1.3.1.jar"
+      "fileName": "struts-1.3.1.jar",
+      "extra": false
     },
     {
       "id": "supplementaries",
@@ -3363,7 +3449,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/supplementaries",
-      "fileName": "supplementaries-1.21.1-4.1.6-neoforge.jar"
+      "fileName": "supplementaries-1.21.1-4.1.6-neoforge.jar",
+      "extra": false
     },
     {
       "id": "terrablender",
@@ -3393,7 +3480,8 @@
       },
       "reason": "License LGPLv3 allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+      "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "extra": false
     },
     {
       "id": "twilightforest",
@@ -3420,7 +3508,8 @@
       },
       "reason": "License GNU LESSER GENERAL PUBLIC LICENSE Version 2.1 allows bundling the jar in overrides.",
       "projectUrl": null,
-      "fileName": "twilightforest-1.21.1-4.8.3345-universal.jar"
+      "fileName": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "extra": false
     },
     {
       "id": "t_and_t",
@@ -3471,7 +3560,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/towns-and-towers",
-      "fileName": "t_and_t-fabric-neoforge-1.13.11.jar"
+      "fileName": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "extra": false
     },
     {
       "id": "txnilib",
@@ -3505,7 +3595,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/txnilib",
-      "fileName": "txnilib-2.0.0-1.21.1-neoforge.jar"
+      "fileName": "txnilib-2.0.0-1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "vanillabackport",
@@ -3556,7 +3647,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/vanillabackport",
-      "fileName": "VanillaBackport-neoforge-1.21.1-1.2.2.jar"
+      "fileName": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "extra": false
     },
     {
       "id": "veil",
@@ -3595,7 +3687,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/veil",
-      "fileName": "veil-neoforge-1.21.1-4.5.2.jar"
+      "fileName": "veil-neoforge-1.21.1-4.5.2.jar",
+      "extra": false
     },
     {
       "id": "waystones",
@@ -3642,7 +3735,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/waystones",
-      "fileName": "waystones-neoforge-1.21.1-21.1.48.jar"
+      "fileName": "waystones-neoforge-1.21.1-21.1.48.jar",
+      "extra": false
     },
     {
       "id": "xaerominimap",
@@ -3673,7 +3767,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/xaeros-minimap",
-      "fileName": "xaerominimap-neoforge-1.21.1-26.6.0.jar"
+      "fileName": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "extra": false
     },
     {
       "id": "yet_another_config_lib_v3",
@@ -3712,7 +3807,8 @@
       },
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/yacl",
-      "fileName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
+      "fileName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "biomesoplenty",
@@ -3739,7 +3835,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
+      "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+      "extra": false
     },
     {
       "id": "glitchcore",
@@ -3766,7 +3863,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
+      "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "extra": false
     },
     {
       "id": "handyphone",
@@ -3793,7 +3891,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "handyphone-1.7.0-neoforge-1.21.1.jar"
+      "fileName": "handyphone-1.7.0-neoforge-1.21.1.jar",
+      "extra": false
     },
     {
       "id": "siftsdelight",
@@ -3820,7 +3919,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "siftsdelight-0.0.2.2-mc1.21.1-neoforge.jar"
+      "fileName": "siftsdelight-0.0.2.2-mc1.21.1-neoforge.jar",
+      "extra": false
     },
     {
       "id": "sophisticatedbackpacks",
@@ -3847,7 +3947,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+      "fileName": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "extra": false
     },
     {
       "id": "sophisticatedcore",
@@ -3874,7 +3975,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "sophisticatedcore-1.21.1-1.5.49.2524.jar"
+      "fileName": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "extra": false
     },
     {
       "id": "sophisticatedstorage",
@@ -3901,7 +4003,8 @@
       },
       "reason": "All-Rights-Reserved and not on Modrinth. Not redistributed.",
       "projectUrl": null,
-      "fileName": "sophisticatedstorage-1.21.1-1.6.28.2278.jar"
+      "fileName": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+      "extra": false
     }
   ]
 }

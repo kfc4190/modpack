@@ -1,6 +1,74 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-12T11:00:11.490Z",
+      "finishedAt": "2026-12-12T11:00:21.632Z",
+      "durationMs": 10142,
+      "result": "updated",
+      "changes": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0,
+        "manual": 7
+      },
+      "download": {
+        "bytes": 0,
+        "seconds": 0,
+        "bytesPerSecond": null,
+        "note": "Remote bytes are counted when a live source is used."
+      },
+      "eta": {
+        "seconds": 169,
+        "label": "about 3 minutes",
+        "basis": "Measured dathost speed 17.3 MB/s from 2 sample(s), plus 138s overhead."
+      },
+      "errors": [],
+      "theme": {
+        "applied": "chill",
+        "needsConfirmation": false,
+        "detectionAmbiguous": true,
+        "dominant": "chill",
+        "selection": "config",
+        "sharePercent": {
+          "chill": 32.8,
+          "tech": 23.4,
+          "pvp": 13.6,
+          "adventure": 13,
+          "magic": 10.8,
+          "horror": 5.1,
+          "christmas": 1.3,
+          "cosmic": 0
+        },
+        "scores": {
+          "pvp": 40.5,
+          "tech": 69.5,
+          "horror": 15,
+          "adventure": 38.5,
+          "magic": 32,
+          "chill": 97.5,
+          "christmas": 4,
+          "cosmic": 0
+        },
+        "modOnlySharePercent": {
+          "chill": 32.8,
+          "tech": 23.4,
+          "pvp": 13.6,
+          "adventure": 13,
+          "magic": 10.8,
+          "horror": 5.1,
+          "christmas": 1.3,
+          "cosmic": 0
+        },
+        "identity": null,
+        "identityPage": null,
+        "dns": {
+          "host": "baka.dat.gg",
+          "resolves": true,
+          "warningShown": false
+        }
+      }
+    },
+    {
       "startedAt": "2026-12-12T07:34:52.052Z",
       "finishedAt": "2026-12-12T07:35:07.147Z",
       "durationMs": 15095,
