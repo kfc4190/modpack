@@ -19,6 +19,8 @@ on:
       - "public/**"
       - "pipeline/**"
       - "site.config.json"
+      # Client-side extras saved from the hidden admin page (the pipeline only reads this file).
+      - "admin/**"
       - "astro.config.mjs"
       - "package.json"
       - ".github/workflows/update.yml"

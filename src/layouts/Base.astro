@@ -157,7 +157,7 @@ const manual = mods.mods.filter((mod) => mod.manual);
         (pack as any).packLinks?.curseforge || (pack as any).packLinks?.modrinth ? (
           <ol class="steps">
             <li>
-              Installe le modpack « {(pack as any).identity?.name ?? "Modpack"} » depuis{" "}
+              Installe le modpack « {(pack as any).name ?? "Custom Modpack"} » depuis{" "}
               {(pack as any).packLinks?.curseforge && <a href={(pack as any).packLinks.curseforge} target="_blank" rel="noopener">CurseForge</a>}
               {(pack as any).packLinks?.curseforge && (pack as any).packLinks?.modrinth ? " ou " : ""}
               {(pack as any).packLinks?.modrinth && <a href={(pack as any).packLinks.modrinth} target="_blank" rel="noopener">Modrinth</a>}

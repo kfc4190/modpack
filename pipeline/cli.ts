@@ -1,6 +1,7 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { loadClientMods } from "./client-mods.ts";
+import { EXTRAS_PATH, loadExtras, mergeExtras } from "./extras.ts";
 import { DatHostClient } from "./dathost.ts";
 import { connectFtp, downloadToBuffer, listTree } from "./ftp.ts";
 import { HttpModrinth } from "./modrinth.ts";
@@ -154,11 +155,15 @@ async function evaluate(dryRun: boolean): Promise<RunResult> {
       if (scan.detection.identity) scan.detection.identity.reason += ` Source: ${identity.source}${identity.pageUrl ? ` (${identity.pageUrl})` : ""}.`;
     }
   }
+  // Owner's client-side extras (hidden admin page). Read only: the pipeline never writes admin/extra-mods.json.
+  const extras = loadExtras(join(root, EXTRAS_PATH));
+  for (const warning of extras.warnings) console.error(warning);
+  const withExtras = mergeExtras(scan.mods, extras.mods).mods;
   // Domain check for the warning banner. Skipped for the offline snapshot.
   const dnsResolves = mode === "export" ? null : await domainResolves(config.serverHost);
   const linkCachePath = join(root, "src", "data", "links.json");
   const linkCache = readLinkCache(linkCachePath);
-  const linkInputs = scan.mods.map((mod) => ({
+  const linkInputs = withExtras.map((mod) => ({
     sha1: mod.sha1,
     fileName: mod.fileName,
     name: mod.name,
@@ -172,7 +177,7 @@ async function evaluate(dryRun: boolean): Promise<RunResult> {
     links = await resolveLinks(linkInputs, linkCache, now, fetch, config.curseforgeProjectIds ?? {});
     writeLinkCache(linkCachePath, linkCache);
     await fetchIcons(
-      scan.mods.map((mod) => ({
+      withExtras.map((mod) => ({
         name: mod.name,
         slug: slugify(mod.name),
         hasIcon: Boolean(mod.bytes && jarAssetsForIcons(mod.bytes, scan.minecraft).icon),
@@ -186,6 +191,7 @@ async function evaluate(dryRun: boolean): Promise<RunResult> {
     packMeta,
     identity,
     dnsResolves,
+    extras: extras.mods,
     config,
     scan,
     exportDir,

@@ -87,5 +87,7 @@ describe("pack download links", () => {
     assert.deepEqual(packLinks({ curseforge: "auto", modrinth: "auto" }, { ...identity, modrinthUrl: null }), { curseforge: identity.curseforgeUrl, modrinth: null });
     assert.deepEqual(packLinks({ curseforge: "auto", modrinth: "auto" }, null), { curseforge: null, modrinth: null });
     assert.deepEqual(packLinks({ curseforge: "", modrinth: "https://modrinth.com/modpack/y" }, identity), { curseforge: null, modrinth: "https://modrinth.com/modpack/y" });
+    // Custom pack with no public page: both buttons hidden even when an old lookup found pages.
+    assert.deepEqual(packLinks({ curseforge: "", modrinth: "" }, identity), { curseforge: null, modrinth: null });
   });
 });

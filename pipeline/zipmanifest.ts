@@ -9,6 +9,8 @@ import type { Decision } from "./types.ts";
 export type ZipManifestFile = {
   name: string;
   modName: string;
+  /** True for a client-side extra added on the admin page. */
+  extra?: boolean;
   url: string;
   sha1: string;
   sha512: string;
@@ -18,7 +20,10 @@ export type ZipManifestFile = {
 export type ZipManifest = {
   formatVersion: 1;
   packVersion: string;
+  packName: string;
   zipName: string;
+  /** Client-side extras from the admin page (counted in included). */
+  extras: number;
   minecraft: string;
   loader: string;
   loaderVersion: string;
@@ -28,7 +33,7 @@ export type ZipManifest = {
   included: number;
   /** Server-only mods: useless in a player's mods folder, left out on purpose. */
   serverOnly: number;
-  /** Everything else that is not on Modrinth or not redistributable: found in the full pack pages. */
+  /** Everything else that is not on Modrinth: bundled in the .mrpack when the license allows, otherwise installed by hand. */
   notOnModrinth: number;
   /** Mods listed in excludeMods. */
   excluded: number;
@@ -42,8 +47,10 @@ function safeName(name: string): string {
   return base.replace(/[\u0000-\u001f:*?"<>|]+/g, "_").replace(/^\.+/, "_");
 }
 
-export function zipName(version: string): string {
-  return `Modpack-mods-${version.replace(/[^\w.+-]+/g, "_")}.zip`;
+/** "Custom Modpack" + "3.4.55" -> "Custom-Modpack-mods-3.4.55.zip". */
+export function zipName(version: string, packName = "Modpack"): string {
+  const stem = packName.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w.+-]+/g, "-").replace(/^[-.]+|-+$/g, "") || "Modpack";
+  return `${stem}-mods-${version.replace(/[^\w.+-]+/g, "_")}.zip`;
 }
 
 export function buildZipManifest(input: {
@@ -52,6 +59,7 @@ export function buildZipManifest(input: {
   loader: string;
   loaderVersion: string;
   decisions: Decision[];
+  packName?: string;
 }): ZipManifest {
   const files: ZipManifestFile[] = [];
   const seen = new Set<string>();
@@ -67,6 +75,7 @@ export function buildZipManifest(input: {
       files.push({
         name,
         modName: decision.mod.name,
+        ...(decision.mod.origin === "admin" ? { extra: true } : {}),
         url,
         sha1: decision.mod.sha1,
         sha512: decision.mod.sha512,
@@ -80,7 +89,9 @@ export function buildZipManifest(input: {
   return {
     formatVersion: 1,
     packVersion: input.version,
-    zipName: zipName(input.version),
+    packName: input.packName ?? "Modpack",
+    zipName: zipName(input.version, input.packName),
+    extras: files.filter((file) => file.extra).length,
     minecraft: input.minecraft,
     loader: input.loader,
     loaderVersion: input.loaderVersion,

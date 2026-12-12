@@ -31,6 +31,7 @@ export type ClientModSpec = {
 };
 
 export type SiteConfig = {
+  /** Display name of the pack (site, mrpack index, zip name). The site itself stays "Modpack". */
   packName: string;
   summary: string;
   serverHost: string;
@@ -91,6 +92,8 @@ export type ModRecord = {
   /** Path relative to the export or server root, when an icon file exists. */
   iconPath: string | null;
   source: "modrinth" | "jar";
+  /** "admin": a client-side extra added on the hidden admin page (admin/extra-mods.json). Absent: found on the server. */
+  origin?: "server" | "admin";
   /** Jar bytes, present only when we have the file locally. */
   bytes?: Buffer;
 };

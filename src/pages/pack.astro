@@ -7,14 +7,17 @@ import pack from "../data/pack.json";
 import mods from "../data/mods.json";
 
 const base = import.meta.env.BASE_URL;
-const included = mods.mods.filter((mod) => mod.inPack);
+const included = (mods.mods as any[]).filter((mod) => mod.inPack);
+const packName = (pack as any).name || "Custom Modpack";
+const links = ((pack as any).packLinks ?? {}) as { curseforge?: string | null; modrinth?: string | null };
+const hasPackPages = Boolean(links.curseforge || links.modrinth);
 ---
 
-<Base title="Modpack" description="Download Modpack and see every mod on the server.">
-  <p class="eyebrow">Pack {pack.version}</p>
-  <h1 class="page-title">Download Modpack</h1>
+<Base title={packName} description={`Télécharge ${packName} et vois tous les mods du serveur.`}>
+  <p class="eyebrow">{packName} · v{pack.version}</p>
+  <h1 class="page-title">Télécharger {packName}</h1>
   <p class="lede">Mis à jour le {pack.updatedLabel}.</p>
-  <p><DownloadButtons big /></p>
+  {hasPackPages && <p><DownloadButtons big /></p>}
   <DownloadAll />
   <p><button class="btn secondary" type="button" data-open-join>Comment rejoindre</button></p>
   <section>
@@ -32,14 +35,17 @@ const included = mods.mods.filter((mod) => mod.inPack);
             </span>
             <div>
               <h3>
-                <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a>{" "}
+                {mod.extra
+                  ? <a href={mod.projectUrl} target="_blank" rel="noopener">{mod.name}</a>
+                  : <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a>}{" "}
                 <span class="muted">{mod.version}</span>
+                {mod.extra && <span class="tag-client" title="Ajouté par l'admin : s'installe seulement chez les joueurs, pas sur le serveur">client uniquement</span>}
               </h3>
               <p>{mod.description}</p>
               <ModLinks links={mod.links} />
               <p class="muted">
                 Client {mod.clientSide} · Server {mod.serverSide}
-                {mod.serverSide === "unsupported" ? " · Client only" : ""}
+                {mod.serverSide === "unsupported" && !mod.extra ? " · Client only" : ""}
               </p>
             </div>
           </article>
@@ -47,6 +53,9 @@ const included = mods.mods.filter((mod) => mod.inPack);
       }
     </div>
   </section>
+  <style>
+    .tag-client { display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.45rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; vertical-align: middle; background: color-mix(in srgb, var(--link, #6cc) 22%, transparent); border: 1px solid color-mix(in srgb, var(--link, #6cc) 55%, transparent); }
+  </style>
   <script>
     const input = document.getElementById("mod-filter");
     const rows = Array.from(document.querySelectorAll("#mod-list .mod-row"));

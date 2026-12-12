@@ -1,5 +1,5 @@
 {
-  "packName": "Modpack",
+  "packName": "Custom Modpack",
   "summary": "",
   "serverHost": "baka.dat.gg",
   "serverPort": 17094,
@@ -45,17 +45,14 @@
     "voicechat": 416089
   },
   "identity": {
-    "name": "Cave Horror Project 1",
+    "name": "",
     "description": "",
-    "modrinthSlug": "cave-horror-project-modpack",
-    "curseforgeSlug": "cave-horror-project",
-    "curseforgeId": 952976,
-    "lookup": true
+    "lookup": false
   },
   "fallbackAddress": "cosmos.dathost.net:17094",
   "dnsWarning": "auto",
   "downloadLinks": {
-    "curseforge": "auto",
-    "modrinth": "auto"
+    "curseforge": "",
+    "modrinth": ""
   }
 }

@@ -14,6 +14,7 @@ import { resolveTheme } from "./theme.ts";
 import { faviconPng, formatDate, formatEta, genericMobPng, includedPath, sha1, sha256, slugify } from "./util.ts";
 import { bump, classifyBump } from "./version.ts";
 import { buildZipManifest } from "./zipmanifest.ts";
+import { mergeExtras, type ExtraMod } from "./extras.ts";
 import { buildJarWiki } from "./wikibuild.ts";
 import { loadSources } from "./extwiki.ts";
 import { loadLang, wikiFromLang, type TextureFile, type WikiEntry } from "./wiki.ts";
@@ -42,6 +43,8 @@ export type RunOptions = {
   identity?: import("./identity.ts").Identity | null;
   /** Whether config.serverHost resolves in DNS right now. null when unknown or not checked. */
   dnsResolves?: boolean | null;
+  /** Client-side extras from admin/extra-mods.json (read-only; see extras.ts). Merged after the server mods. */
+  extras?: ExtraMod[];
 };
 
 export type StatusFile = {
@@ -100,7 +103,7 @@ function snaps(decisions: Decision[], actions: Array<Decision["action"]>): ModSn
  * transient file under config/ (a spark profiler temp file, a log) must never start a release.
  * Timestamps, download URLs and display names are left out for the same reason.
  */
-export function packFingerprintInput(input: { scan: ScanResult; decisions: Decision[] }) {
+export function packFingerprintInput(input: { scan: ScanResult; decisions: Decision[]; config?: Pick<SiteConfig, "packName"> }) {
   const byKey = (a: { id: string; file: string }, b: { id: string; file: string }) =>
     a.id < b.id ? -1 : a.id > b.id ? 1 : a.file < b.file ? -1 : a.file > b.file ? 1 : 0;
   const row = (decision: Decision) => ({
@@ -110,12 +113,14 @@ export function packFingerprintInput(input: { scan: ScanResult; decisions: Decis
     sha512: decision.mod.sha512,
   });
   return {
+    // The pack name is written into modrinth.index.json, so renaming the pack is a real (one-off) change.
+    name: input.config?.packName ?? null,
     mc: input.scan.minecraft,
     loader: input.scan.loader,
     loaderVersion: input.scan.loaderVersion,
     mods: input.decisions
       .filter((decision) => decision.action === "cdn" || decision.action === "override")
-      .map((decision) => ({ ...row(decision), action: decision.action }))
+      .map((decision) => ({ ...row(decision), action: decision.action, ...(decision.mod.origin === "admin" ? { extra: true, env: [decision.mod.clientSide, decision.mod.serverSide] } : {}) }))
       .sort(byKey),
     manual: input.decisions
       .filter((decision) => decision.action === "manual")
@@ -305,7 +310,10 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   const keptConfigs = scan.configs.filter((file) =>
     includedPath(file.path, config.configInclude, config.configExclude),
   );
-  const decisions = scan.mods.map((mod) => decideMod(mod, config));
+  // Server mods first, then the owner's client-side extras (a mod on both keeps the server version).
+  const merged = mergeExtras(scan.mods, options.extras ?? []);
+  const allMods = merged.mods;
+  const decisions = allMods.map((mod) => decideMod(mod, config));
   const showDnsWarning = config.dnsWarning === "on" ? true : config.dnsWarning === "off" ? false : options.dnsResolves === false;
   const prints = fingerprints({
     scan,
@@ -341,7 +349,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
   const etaSource = history.samples.some((sample) => sample.source === "dathost") ? "dathost" : options.sourceKind;
   const eta = estimateEta({
     source: etaSource,
-    bytes: bytes || scan.mods.reduce((sum, mod) => sum + mod.size, 0),
+    bytes: bytes || allMods.reduce((sum, mod) => sum + mod.size, 0),
     mods: Math.max(1, decisions.filter((decision) => decision.action === "cdn" || decision.action === "override").length),
     history,
   });
@@ -451,7 +459,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     iconFor.set(mod.modId, destRel);
   }
   // Icons downloaded from the verified Modrinth/CurseForge page (see links.ts fetchIcons) when the jar has none.
-  for (const mod of scan.mods) {
+  for (const mod of allMods) {
     if (iconFor.has(mod.modId)) continue;
     for (const ext of [".png", ".webp", ".jpg", ".jpeg", ".gif"]) {
       const rel = `mod-icons/${slugify(mod.name)}${ext}`;
@@ -527,6 +535,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
       reason: decision.reason,
       projectUrl: decision.mod.modrinth ? `https://modrinth.com/mod/${decision.mod.modrinth.slug}` : null,
       fileName: decision.mod.fileName,
+      extra: decision.mod.origin === "admin",
     }))
     .sort((a, b) => Number(a.manual) - Number(b.manual) || a.name.localeCompare(b.name));
 
@@ -593,6 +602,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     // Unchanged pack: keep the SHA1 of the published asset (zip timestamps differ between builds).
     mrpackSha1: packChanged ? sha1(mrpack) : readJson<{ mrpackSha1?: string }>(join(out.dataDir, "pack.json"), {}).mrpackSha1 ?? sha1(mrpack),
     modCountInPack: included.length,
+    extraCount: merged.added.length,
     manualCount: manual.length,
     theme: theme.applied,
   });
@@ -618,6 +628,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     loader: scan.loader,
     loaderVersion: scan.loaderVersion,
     decisions,
+    packName: config.packName,
   });
   writeJson(join(out.dataDir, "zip-manifest.json"), zipManifest);
   writeJson(join(out.publicDir, "mods-manifest.json"), zipManifest);
@@ -700,6 +711,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     ...(diff.removed.length ? ["**Removed**", ...diff.removed.map((m) => `- ${m.name} ${m.version}`), ""] : []),
     ...(diff.updated.length ? ["**Updated**", ...diff.updated.map((m) => `- ${m.name} ${m.from} → ${m.version}`), ""] : []),
     ...(manual.length ? ["**Install by hand** (not redistributable)", ...manual.map((d) => `- ${d.mod.name} ${d.mod.version}${options.links?.get(d.mod.sha1)?.curseforge ? ` · ${options.links.get(d.mod.sha1)!.curseforge}` : ""}`), ""] : []),
+    ...(merged.added.length ? ["**Client-only extras** (added on the admin page, installed on the client only)", ...merged.added.map((m) => `- ${m.name} ${m.version}`), ""] : []),
     `**Site theme:** ${theme.applied} (${theme.selection}${scan.detection?.ambiguous ? ", scores ambiguous" : ""}; top score: ${scan.detection?.dominant ?? "none"})`,
     "",
     `Theme scores: ${share.map(([name, pct]) => `${name} ${pct}%`).join(", ") || "none"}`,

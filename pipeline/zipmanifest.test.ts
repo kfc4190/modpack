@@ -72,5 +72,7 @@ describe("zip manifest", () => {
 
   it("names the zip after the pack version", () => {
     assert.equal(zipName("3.1.0"), "Modpack-mods-3.1.0.zip");
+    assert.equal(zipName("3.4.55", "Custom Modpack"), "Custom-Modpack-mods-3.4.55.zip");
+    assert.equal(zipName("1.0.0", "Mon pack / été"), "Mon-pack-ete-mods-1.0.0.zip");
   });
 });

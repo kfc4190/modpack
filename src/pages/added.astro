@@ -20,8 +20,8 @@ const list = added.added.map((slug) => bySlug.get(slug)).filter(Boolean) as any[
             <article class="card added-item">
               {mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="44" height="44" loading="lazy" /> : <img src={`${base}favicon.png`} alt="" width="44" height="44" />}
               <div>
-                <b><a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a></b>
-                <small>{mod.version}{mod.manual ? " · à installer à la main" : ""}</small>
+                <b>{mod.extra ? <a href={mod.projectUrl} target="_blank" rel="noopener">{mod.name}</a> : <a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a>}</b>
+                <small>{mod.version}{mod.manual ? " · à installer à la main" : ""}{mod.extra ? " · client uniquement" : ""}</small>
                 <ModLinks links={mod.links} wiki={mod.wiki?.url} />
               </div>
             </article>

@@ -1,0 +1,462 @@
+---
+// Unlisted admin page: client-side extra mods. Not linked anywhere, noindex, and disallowed in robots.txt
+// (it lives under the adminPath of site.config.json). The page is static; every change is a commit made
+// with the owner's own GitHub token, so only someone with write access to the repo can change anything.
+import Base from "../../layouts/Base.astro";
+import pack from "../../data/pack.json";
+import mods from "../../data/mods.json";
+import config from "../../../site.config.json";
+
+const serverMods = (mods.mods as any[])
+  .filter((mod) => !mod.extra)
+  .map((mod) => {
+    const url: string = mod.links?.modrinth || mod.projectUrl || "";
+    return { name: mod.name, id: mod.id, slug: (url.match(/modrinth\.com\/(?:mod|project|plugin|datapack|resourcepack|shader)\/([^/?#]+)/)?.[1] ?? "").toLowerCase() };
+  });
+const settings = {
+  repo: config.githubRepo,
+  branch: "main",
+  path: "admin/extra-mods.json",
+  minecraft: (pack as any).minecraft,
+  loader: (pack as any).loaderId,
+  loaderLabel: (pack as any).loader,
+  packName: (pack as any).name,
+  serverMods,
+};
+---
+
+<Base title="Admin · mods client" description="Page admin non listée." robots="noindex, nofollow">
+  <h1 class="page-title">Mods côté client (admin)</h1>
+  <p class="lede">
+    Ajoute ici des mods qui s'installent seulement chez les joueurs (minimap, zoom, shaders…) et qui ne peuvent pas aller sur le serveur.
+    Ils sont ajoutés au <strong>.mrpack</strong> et au <strong>.zip</strong> de {settings.packName}, à côté des mods synchronisés depuis le serveur,
+    et la mise à jour automatique toutes les 5 minutes ne les efface jamais.
+  </p>
+
+  <section class="callout" id="adm-help">
+    <h2>Comment ça marche</h2>
+    <ol>
+      <li>
+        Crée un jeton GitHub « fine-grained » :
+        <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.
+      </li>
+      <li>
+        <strong>Repository access</strong> : « Only select repositories », puis <code>{settings.repo}</code>.
+        <strong>Permissions</strong> → <strong>Repository permissions</strong> → <strong>Contents : Read and write</strong>
+        (« Metadata : Read-only » est ajouté tout seul). Rien d'autre. Choisis une date d'expiration.
+      </li>
+      <li>Colle le jeton ci-dessous. Il reste uniquement dans ce navigateur (localStorage) et n'est envoyé qu'à l'API de GitHub.</li>
+    </ol>
+    <p class="small-note">
+      La page est publique mais ne fait rien sans jeton : elle vérifie auprès de GitHub que le jeton a le droit d'écrire dans le dépôt,
+      et chaque enregistrement est un commit de <code>{settings.path}</code> fait avec ce jeton. Sans accès en écriture au dépôt, impossible de modifier quoi que ce soit.
+      Un enregistrement lance la mise à jour : une nouvelle version du pack sort en quelques minutes.
+    </p>
+    <p class="small-note">
+      Seul <strong>Modrinth</strong> est pris en charge : les fichiers sont téléchargés depuis cdn.modrinth.com et vérifiés par empreinte, rien n'est hébergé ici.
+      CurseForge n'est pas pris en charge (son API demande une clé, et beaucoup d'auteurs y interdisent le téléchargement par des outils tiers).
+    </p>
+  </section>
+
+  <section class="card" id="adm-auth">
+    <h2>Connexion GitHub</h2>
+    <form id="adm-token-form" class="adm-row" autocomplete="off">
+      <label class="adm-grow">
+        Jeton GitHub
+        <input id="adm-token" type="password" placeholder="github_pat_…" spellcheck="false" />
+      </label>
+      <button class="btn" type="submit">Vérifier</button>
+      <button class="btn secondary" type="button" id="adm-forget">Oublier le jeton</button>
+    </form>
+    <p class="small-note" id="adm-auth-status" role="status" aria-live="polite">Pas connecté.</p>
+  </section>
+
+  <section class="card" id="adm-editor" hidden>
+    <h2>Mods en plus ({settings.loaderLabel} {settings.minecraft})</h2>
+    <form id="adm-add-form" class="adm-row" autocomplete="off">
+      <label class="adm-grow">
+        Lien ou slug Modrinth
+        <input id="adm-add" type="text" placeholder="https://modrinth.com/mod/xaeros-minimap" spellcheck="false" />
+      </label>
+      <button class="btn" type="submit">Ajouter</button>
+    </form>
+    <p class="small-note" id="adm-add-status" role="status" aria-live="polite"></p>
+    <div class="adm-table-wrap">
+      <table class="adm-table">
+        <thead>
+          <tr><th>Mod</th><th>Version</th><th>Client</th><th>Serveur</th><th>Épinglé</th><th></th></tr>
+        </thead>
+        <tbody id="adm-list"></tbody>
+      </table>
+    </div>
+    <p class="small-note" id="adm-empty">Aucun mod en plus pour l'instant.</p>
+    <div class="adm-row">
+      <button class="btn secondary" type="button" id="adm-refresh-all">Chercher des mises à jour (mods non épinglés)</button>
+      <button class="btn big-join" type="button" id="adm-save" disabled>Enregistrer (commit)</button>
+    </div>
+    <p class="small-note" id="adm-save-status" role="status" aria-live="polite"></p>
+  </section>
+
+  <div id="adm-settings" data-settings={JSON.stringify(settings)} hidden></div>
+
+  <style>
+    .adm-row { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: flex-end; margin: 0.6rem 0; }
+    .adm-grow { flex: 1 1 18rem; display: flex; flex-direction: column; gap: 0.3rem; }
+    .adm-grow input { width: 100%; }
+    .adm-table-wrap { overflow-x: auto; }
+    .adm-table { width: 100%; border-collapse: collapse; margin-top: 0.6rem; font-size: 0.95rem; }
+    .adm-table th, .adm-table td { text-align: left; padding: 0.45rem 0.5rem; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); vertical-align: middle; }
+    .adm-table td small { display: block; opacity: 0.75; word-break: break-all; }
+    .adm-table select { padding: 0.15rem 0.3rem; }
+    .adm-actions { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    #adm-auth-status.ok, #adm-save-status.ok { color: #7fdc9a; }
+    #adm-auth-status.err, #adm-save-status.err, #adm-add-status.err { color: #ff8a8a; }
+    [hidden] { display: none !important; }
+  </style>
+
+  <script>
+    type Side = "required" | "optional" | "unsupported";
+    type Extra = {
+      slug: string; name: string; projectId?: string; versionId: string; versionNumber?: string;
+      fileName: string; url: string; sha1: string; sha512: string; size: number;
+      env: { client: Side; server: Side }; pinned?: boolean; addedAt?: string;
+    };
+    type Settings = {
+      repo: string; branch: string; path: string; minecraft: string; loader: string; loaderLabel: string; packName: string;
+      serverMods: Array<{ name: string; id: string; slug: string }>;
+    };
+
+    const TOKEN_KEY = "modpack-admin-github-token";
+    const settings = JSON.parse(document.getElementById("adm-settings")!.dataset.settings || "{}") as Settings;
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const tokenInput = $<HTMLInputElement>("adm-token");
+    const authStatus = $("adm-auth-status");
+    const editor = $("adm-editor");
+    const list = $("adm-list");
+    const empty = $("adm-empty");
+    const addInput = $<HTMLInputElement>("adm-add");
+    const addStatus = $("adm-add-status");
+    const saveBtn = $<HTMLButtonElement>("adm-save");
+    const saveStatus = $("adm-save-status");
+
+    let token = "";
+    let fileSha: string | null = null;
+    let saved: Extra[] = [];
+    let extras: Extra[] = [];
+
+    function status(el: HTMLElement, text: string, kind: "" | "ok" | "err" = "") {
+      el.textContent = text;
+      el.classList.toggle("ok", kind === "ok");
+      el.classList.toggle("err", kind === "err");
+    }
+
+    async function gh(path: string, init: RequestInit = {}): Promise<Response> {
+      return fetch("https://api.github.com" + path, {
+        ...init,
+        headers: {
+          accept: "application/vnd.github+json",
+          authorization: "Bearer " + token,
+          "x-github-api-version": "2022-11-28",
+          ...(init.body ? { "content-type": "application/json" } : {}),
+        },
+        cache: "no-store",
+      });
+    }
+
+    function b64encode(text: string): string {
+      const bytes = new TextEncoder().encode(text);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+      return btoa(bin);
+    }
+    function b64decode(b64: string): string {
+      const bin = atob(b64.replace(/\s+/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    async function verify(): Promise<boolean> {
+      status(authStatus, "Vérification du jeton auprès de GitHub…");
+      try {
+        const [repoRes, userRes] = await Promise.all([gh("/repos/" + settings.repo), gh("/user")]);
+        if (repoRes.status === 401) throw new Error("jeton refusé par GitHub (invalide ou expiré)");
+        if (repoRes.status === 404 || repoRes.status === 403) throw new Error("ce jeton n'a pas accès au dépôt " + settings.repo);
+        if (!repoRes.ok) throw new Error("GitHub a répondu " + repoRes.status);
+        const repo = await repoRes.json();
+        const user = userRes.ok ? await userRes.json() : null;
+        if (!repo.permissions?.push) throw new Error("ce compte n'a pas le droit d'écrire dans " + settings.repo);
+        status(authStatus, "Connecté" + (user?.login ? " en tant que " + user.login : "") + ", accès en écriture à " + settings.repo + " confirmé.", "ok");
+        return true;
+      } catch (error) {
+        status(authStatus, "Accès refusé : " + (error instanceof Error ? error.message : String(error)) + ".", "err");
+        return false;
+      }
+    }
+
+    async function load() {
+      const res = await gh("/repos/" + settings.repo + "/contents/" + settings.path + "?ref=" + settings.branch);
+      if (res.status === 404) {
+        fileSha = null;
+        saved = [];
+      } else if (!res.ok) {
+        throw new Error("lecture de " + settings.path + " impossible (HTTP " + res.status + ")");
+      } else {
+        const body = await res.json();
+        fileSha = body.sha;
+        const parsed = JSON.parse(b64decode(body.content || "")) as { mods?: Extra[] };
+        saved = Array.isArray(parsed.mods) ? parsed.mods : [];
+      }
+      extras = structuredClone(saved);
+      render();
+    }
+
+    async function connect() {
+      if (!token) return;
+      if (!(await verify())) {
+        editor.hidden = true;
+        return;
+      }
+      try {
+        await load();
+        editor.hidden = false;
+      } catch (error) {
+        status(authStatus, "Connecté, mais " + (error instanceof Error ? error.message : String(error)) + ".", "err");
+      }
+    }
+
+    function slugFrom(input: string): string | null {
+      const text = input.trim();
+      const url = text.match(/modrinth\.com\/(?:mod|project|plugin|shader|resourcepack|datapack)\/([^/?#\s]+)/i);
+      if (url) return decodeURIComponent(url[1]);
+      if (/curseforge\.com/i.test(text)) return null;
+      return /^[\w.-]+$/.test(text) ? text : null;
+    }
+
+    async function mr(path: string): Promise<any> {
+      const res = await fetch("https://api.modrinth.com/v2" + path, { headers: { accept: "application/json" } });
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error("Modrinth a répondu " + res.status);
+      return res.json();
+    }
+
+    /** The newest version for the pack's Minecraft version and loader (a release when there is one). */
+    async function latestFor(slug: string): Promise<{ project: any; version: any; file: any }> {
+      const project = await mr("/project/" + encodeURIComponent(slug));
+      if (!project) throw new Error("projet « " + slug + " » introuvable sur Modrinth");
+      if (project.project_type !== "mod") throw new Error("« " + project.title + " » n'est pas un mod (" + project.project_type + ")");
+      const q = "?loaders=" + encodeURIComponent(JSON.stringify([settings.loader])) + "&game_versions=" + encodeURIComponent(JSON.stringify([settings.minecraft]));
+      const versions = ((await mr("/project/" + project.id + "/version" + q)) ?? []) as any[];
+      const version = versions.find((v) => v.version_type === "release") ?? versions[0];
+      if (!version) throw new Error("« " + project.title + " » n'a pas de version pour " + settings.loaderLabel + " " + settings.minecraft);
+      const file = version.files.find((f: any) => f.primary) ?? version.files[0];
+      if (!file || !/\.jar$/i.test(file.filename) || !String(file.url).startsWith("https://cdn.modrinth.com/")) throw new Error("pas de fichier .jar sur cdn.modrinth.com pour cette version");
+      if (!file.hashes?.sha512 || !file.hashes?.sha1) throw new Error("empreintes manquantes sur Modrinth");
+      return { project, version, file };
+    }
+
+    function fromModrinth(found: { project: any; version: any; file: any }, previous?: Extra): Extra {
+      const { project, version, file } = found;
+      return {
+        slug: project.slug,
+        name: project.title,
+        projectId: project.id,
+        versionId: version.id,
+        versionNumber: version.version_number,
+        fileName: file.filename,
+        url: file.url,
+        sha1: file.hashes.sha1,
+        sha512: file.hashes.sha512,
+        size: file.size,
+        env: previous?.env ?? { client: "required", server: "unsupported" },
+        pinned: previous?.pinned ?? false,
+        addedAt: previous?.addedAt ?? new Date().toISOString(),
+      };
+    }
+
+    function onServer(extra: { slug: string; projectId?: string }) {
+      return settings.serverMods.find((mod) => mod.slug === extra.slug.toLowerCase() || mod.id.toLowerCase() === extra.slug.toLowerCase());
+    }
+
+    function dirty(): boolean {
+      return JSON.stringify(extras) !== JSON.stringify(saved);
+    }
+
+    function render() {
+      list.replaceChildren();
+      empty.hidden = extras.length > 0;
+      extras.forEach((extra, index) => {
+        const row = document.createElement("tr");
+        const server = onServer(extra);
+        const mb = (extra.size / 1e6).toFixed(1);
+        const cell = (child: Node | string) => { const td = document.createElement("td"); td.append(child); row.append(td); return td; };
+        const name = document.createElement("div");
+        const link = document.createElement("a");
+        link.href = "https://modrinth.com/mod/" + extra.slug;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = extra.name;
+        const small = document.createElement("small");
+        small.textContent = extra.fileName + " · " + mb + " Mo" + (server ? " · déjà sur le serveur : la version du serveur sera gardée" : "");
+        name.append(link, small);
+        cell(name);
+        cell(extra.versionNumber || extra.versionId);
+        const side = (key: "client" | "server", options: Side[]) => {
+          const select = document.createElement("select");
+          for (const value of options) {
+            const option = document.createElement("option");
+            option.value = value;
+            option.textContent = value;
+            option.selected = extra.env[key] === value;
+            select.append(option);
+          }
+          select.addEventListener("change", () => { extra.env[key] = select.value as Side; render(); });
+          return select;
+        };
+        cell(side("client", ["required", "optional"]));
+        cell(side("server", ["unsupported", "optional", "required"]));
+        const pin = document.createElement("input");
+        pin.type = "checkbox";
+        pin.checked = Boolean(extra.pinned);
+        pin.title = "Épinglé : la version ne change pas quand tu cherches des mises à jour";
+        pin.addEventListener("change", () => { extra.pinned = pin.checked; render(); });
+        cell(pin);
+        const actions = document.createElement("div");
+        actions.className = "adm-actions";
+        const refresh = document.createElement("button");
+        refresh.type = "button";
+        refresh.className = "btn small secondary";
+        refresh.textContent = "Mettre à jour";
+        refresh.addEventListener("click", async () => {
+          refresh.disabled = true;
+          try {
+            const found = await latestFor(extra.projectId || extra.slug);
+            extras[index] = fromModrinth(found, extra);
+            status(addStatus, found.version.id === extra.versionId ? extra.name + " est déjà à jour." : extra.name + " : " + found.version.version_number + " (pas encore enregistré).");
+          } catch (error) {
+            status(addStatus, String(error instanceof Error ? error.message : error), "err");
+          }
+          render();
+        });
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "btn small secondary";
+        remove.textContent = "Retirer";
+        remove.addEventListener("click", () => { extras.splice(index, 1); render(); });
+        actions.append(refresh, remove);
+        cell(actions);
+        list.append(row);
+      });
+      saveBtn.disabled = !dirty();
+      if (dirty()) status(saveStatus, "Modifications non enregistrées.");
+    }
+
+    function commitMessage(): string {
+      const before = new Map(saved.map((m) => [m.slug, m]));
+      const after = new Map(extras.map((m) => [m.slug, m]));
+      const added = extras.filter((m) => !before.has(m.slug)).map((m) => m.name + " " + (m.versionNumber || m.versionId));
+      const removed = saved.filter((m) => !after.has(m.slug)).map((m) => m.name);
+      const changed = extras.filter((m) => before.has(m.slug) && JSON.stringify(before.get(m.slug)) !== JSON.stringify(m)).map((m) => m.name);
+      const parts = [
+        added.length ? "add " + added.join(", ") : "",
+        removed.length ? "remove " + removed.join(", ") : "",
+        changed.length ? "update " + changed.join(", ") : "",
+      ].filter(Boolean);
+      return "Admin client mods: " + (parts.join("; ") || "save list");
+    }
+
+    async function save() {
+      saveBtn.disabled = true;
+      status(saveStatus, "Enregistrement…");
+      const body = { formatVersion: 1, mods: extras };
+      try {
+        const res = await gh("/repos/" + settings.repo + "/contents/" + settings.path, {
+          method: "PUT",
+          body: JSON.stringify({
+            message: commitMessage(),
+            content: b64encode(JSON.stringify(body, null, 2) + "\n"),
+            branch: settings.branch,
+            ...(fileSha ? { sha: fileSha } : {}),
+          }),
+        });
+        if (res.status === 409 || res.status === 422) throw new Error("le fichier a changé entre-temps. Recharge la page puis refais la modification");
+        if (res.status === 403 || res.status === 404) throw new Error("GitHub refuse l'écriture : le jeton doit avoir « Contents : Read and write » sur " + settings.repo);
+        if (!res.ok) throw new Error("GitHub a répondu " + res.status);
+        const out = await res.json();
+        fileSha = out.content?.sha ?? fileSha;
+        saved = structuredClone(extras);
+        render();
+        status(saveStatus, "Enregistré (commit " + String(out.commit?.sha ?? "").slice(0, 7) + "). La mise à jour automatique publie la nouvelle version du pack dans quelques minutes.", "ok");
+      } catch (error) {
+        status(saveStatus, "Échec : " + (error instanceof Error ? error.message : String(error)) + ".", "err");
+        saveBtn.disabled = !dirty();
+      }
+    }
+
+    $<HTMLFormElement>("adm-token-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      token = tokenInput.value.trim() || token;
+      if (!token) return status(authStatus, "Colle d'abord un jeton.", "err");
+      if (await verify()) {
+        localStorage.setItem(TOKEN_KEY, token);
+        tokenInput.value = "";
+        try { await load(); editor.hidden = false; } catch (error) { status(authStatus, String(error instanceof Error ? error.message : error), "err"); }
+      } else {
+        editor.hidden = true;
+      }
+    });
+    $("adm-forget").addEventListener("click", () => {
+      localStorage.removeItem(TOKEN_KEY);
+      token = "";
+      tokenInput.value = "";
+      editor.hidden = true;
+      status(authStatus, "Jeton effacé de ce navigateur.");
+    });
+    $<HTMLFormElement>("adm-add-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const raw = addInput.value;
+      const slug = slugFrom(raw);
+      if (!slug) {
+        status(addStatus, /curseforge/i.test(raw) ? "CurseForge n'est pas pris en charge : cherche le même mod sur Modrinth." : "Colle un lien modrinth.com/mod/… ou un slug.", "err");
+        return;
+      }
+      status(addStatus, "Recherche sur Modrinth…");
+      try {
+        const found = await latestFor(slug);
+        if (extras.some((m) => m.slug === found.project.slug || m.projectId === found.project.id)) {
+          status(addStatus, found.project.title + " est déjà dans la liste.", "err");
+          return;
+        }
+        const extra = fromModrinth(found);
+        if (found.project.client_side === "unsupported") throw new Error(found.project.title + " ne s'installe pas côté client");
+        extras.push(extra);
+        addInput.value = "";
+        const server = onServer(extra);
+        status(addStatus, found.project.title + " " + found.version.version_number + " ajouté" + (server ? " (déjà sur le serveur : la version du serveur restera dans le pack)" : "") + ". Pense à enregistrer.", server ? "err" : "");
+        render();
+      } catch (error) {
+        status(addStatus, String(error instanceof Error ? error.message : error) + ".", "err");
+      }
+    });
+    $("adm-refresh-all").addEventListener("click", async () => {
+      let updated = 0;
+      for (let i = 0; i < extras.length; i++) {
+        const extra = extras[i];
+        if (extra.pinned) continue;
+        try {
+          const found = await latestFor(extra.projectId || extra.slug);
+          if (found.version.id !== extra.versionId) { extras[i] = fromModrinth(found, extra); updated++; }
+        } catch (error) {
+          status(addStatus, extra.name + " : " + String(error instanceof Error ? error.message : error), "err");
+        }
+      }
+      render();
+      status(addStatus, updated ? updated + " mod(s) mis à jour (pas encore enregistré)." : "Tout est à jour.");
+    });
+    saveBtn.addEventListener("click", () => { void save(); });
+    window.addEventListener("beforeunload", (event) => { if (dirty()) event.preventDefault(); });
+
+    token = localStorage.getItem(TOKEN_KEY) || "";
+    if (token) void connect();
+  </script>
+</Base>

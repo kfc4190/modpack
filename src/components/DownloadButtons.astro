@@ -12,6 +12,6 @@ const buttons = [
   {
     buttons.length > 0
       ? buttons.map((b, i) => <a class:list={["btn", { "big-join": big, secondary: secondary && i > 0 }]} data-dl={b.kind} href={b.url} target="_blank" rel="noopener">{b.label} ↗</a>)
-      : <a class:list={["btn", { "big-join": big, secondary }]} data-dl="mrpack" href={(pack as any).downloadUrl}>Télécharger Modpack.mrpack</a>
+      : <a class:list={["btn", { "big-join": big, secondary }]} data-dl="mrpack" href={(pack as any).downloadUrl}>Télécharger {(pack as any).name || "le pack"} (.mrpack)</a>
   }
 </span>

@@ -6,7 +6,7 @@ Minecraft **1.20.1**, Forge **47.4.29**, Java **17** (read from the server on ev
 
 ## How it runs
 
-- `.github/workflows/update.yml` runs every 5 minutes (`*/5`), on manual dispatch (with a `force` checkbox), and on pushes that touch `src/`, `public/`, `pipeline/`, `site.config.json`, `astro.config.mjs`, `package.json` or the workflow.
+- `.github/workflows/update.yml` runs every 5 minutes (`*/5`), on manual dispatch (with a `force` checkbox), and on pushes that touch `src/`, `public/`, `pipeline/`, `site.config.json`, `astro.config.mjs`, `package.json`, `admin/` (client-side extras saved from the admin page) or the workflow.
 - Pages source: **GitHub Actions** (artifact deploy). Nothing built is committed. `dist/` is uploaded and deployed.
 - A run with no change exits after the detect step. A pack change builds `Modpack.mrpack`, publishes release `modpack-vMAJOR.MINOR.PATCH` (asset always `Modpack.mrpack`, so `/releases/latest/download/Modpack.mrpack` is stable), regenerates the whole site (wiki, "Mods ajoutés", changelog, theme), commits `src/data`, and deploys.
 - The pipeline only reads from DatHost (GET). It never writes to the server.
@@ -35,9 +35,13 @@ Rebuilt from the jars on every run that rebuilds the site (`pipeline/wikibuild.t
 - Mod galleries: the author's own Modrinth gallery images (`public/wiki-gallery/`).
 - Counts for the last build: `src/data/wiki-stats.json`.
 
+## Pack name
+
+The site is called **Modpack**. The pack itself is the owner's own custom pack: its display name is `packName` in `site.config.json` (default `"Custom Modpack"`). It is used on the site (home page, pack page, changelog headers, join dialog), as `name` in the `.mrpack`'s `modrinth.index.json`, in the release notes, and in the zip file name (`Custom-Modpack-mods-<version>.zip`). The release asset stays `Modpack.mrpack` so the download link never changes. Renaming the pack publishes exactly one new release, since the name is inside the `.mrpack`. The online identity lookup is off (`identity.lookup: false`): the pack has no public page.
+
 ## Download buttons
 
-`site.config.json` → `downloadLinks`: `{ "curseforge": "auto", "modrinth": "auto" }`. `auto` uses the pack pages found by the identity lookup (checked against CFWidget and the Modrinth API), a URL is used as is, `""` hides that button. CurseForge is shown first. With neither page, the `.mrpack` button stays. The `.mrpack` is still built and released on every pack change.
+`site.config.json` → `downloadLinks`: currently `{ "curseforge": "", "modrinth": "" }` (custom pack, no public page, so both buttons are hidden and the direct `.mrpack` and zip downloads remain). `auto` uses the pack pages found by the identity lookup (checked against CFWidget and the Modrinth API), a URL is used as is, `""` hides that button. CurseForge is shown first. With neither page, the `.mrpack` button stays. The `.mrpack` is still built and released on every pack change.
 
 ## Enable GitHub Pages
 
@@ -93,6 +97,15 @@ The chill skin has a **Calm sounds** button. It is off until someone presses it.
 The log lives at `/ops-b07e98bc8513b7cfdf2aa89affa8eb49/` (full URL `https://kfc4190.github.io/modpack/ops-b07e98bc8513b7cfdf2aa89affa8eb49/`). It is omitted from the header, the sitemap, and `robots.txt` disallows it. The page sends `noindex`.
 
 GitHub Pages cannot password-protect a file. If the repo is public, anyone can read `adminPath` in `site.config.json`. The page file must be named to match that path (`src/pages/ops-b07e98bc8513b7cfdf2aa89affa8eb49.astro`). This is not access control. Logs never store the DatHost email, password, server id, SSH host, usernames, or server filesystem paths.
+
+## Client-side extras (admin page)
+
+Hidden page: `/ops-b07e98bc8513b7cfdf2aa89affa8eb49/mods/` (not linked, `noindex`, covered by the `robots.txt` disallow). The owner pastes a Modrinth link or slug; the page resolves the newest version for the pack's Minecraft version and loader, and saves `admin/extra-mods.json` as a commit through the GitHub contents API.
+
+- Access: the page asks for a fine-grained GitHub token (only `KFC4190/modpack`, **Contents: Read and write**), keeps it in that browser's localStorage, checks with the API that the account can push, and only then shows the editor. Without write access nothing can be changed.
+- The pipeline only reads `admin/extra-mods.json` (`pipeline/extras.ts`); it never rewrites or deletes it. Extras are merged after the server scan: in the `.mrpack` with their `env` (default `client: required`, `server: unsupported`), in the zip manifest, and on the pack page with a "client uniquement" label. A mod that is also on the server keeps the server version. Extras have no wiki pages.
+- The extras are part of the pack fingerprint, so adding, removing, updating or changing the env of one publishes exactly one release. A push to `admin/**` starts the workflow.
+- Only Modrinth is supported (files come from `cdn.modrinth.com`, checked by hash).
 
 ## Pack file and licenses
 

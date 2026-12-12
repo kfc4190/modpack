@@ -29,26 +29,25 @@ const reasons = [
   <p class="small-note" role="status" aria-live="polite" data-zip-status></p>
   <ul class="dl-all-notes small-note">
     <li>
-      <strong>.mrpack</strong> : le pack complet (v{pack.version}), à ouvrir avec Prism Launcher, ATLauncher, Modrinth App ou un autre lanceur compatible. Il installe aussi la configuration.
+      <strong>.mrpack</strong> : {(pack as any).name || "le pack"} complet (v{pack.version}), à ouvrir avec Prism Launcher, ATLauncher, Modrinth App ou un autre lanceur compatible. Il installe aussi la configuration.
     </li>
     <li>
-      <strong>.zip</strong> : {zip.included} {pl(zip.included, "mod", "mods")} sur {zip.total} ({mb} Mo environ), en fichiers <code>.jar</code> à glisser dans le dossier <code>mods</code> de Minecraft {zip.minecraft} ({pack.loader} {zip.loaderVersion}). Le zip est assemblé dans ton navigateur : chaque fichier vient directement de Modrinth, rien n'est hébergé ici, et l'intégrité de chaque mod est vérifiée.
+      <strong>.zip</strong> : {zip.included} {pl(zip.included, "mod", "mods")} sur {zip.total} ({mb} Mo environ), en fichiers <code>.jar</code> à glisser dans le dossier <code>mods</code> de Minecraft {zip.minecraft} ({pack.loader} {zip.loaderVersion}){(zip as any).extras ? `, dont ${(zip as any).extras} ${pl((zip as any).extras, "mod côté client ajouté", "mods côté client ajoutés")} en plus des mods du serveur` : ""}. Le zip est assemblé dans ton navigateur : chaque fichier vient directement de Modrinth, rien n'est hébergé ici, et l'intégrité de chaque mod est vérifiée.
     </li>
     {
       rest > 0 && (
         <li>
           {rest} {pl(rest, "mod n'est pas dans le zip", "mods ne sont pas dans le zip")}
           {reasons.length ? ` (${reasons.join(" ; ")})` : ""}.
-          {(links.curseforge || links.modrinth) ? (
+          {zip.serverOnly > 0 ? " Les mods serveur uniquement restent sur le serveur, rien à installer." : ""}{" "}Les mods absents de Modrinth viennent avec le serveur et sont inclus dans le .mrpack quand leur licence le permet{(pack as any).manualCount ? " ; ceux à licence restreinte sont listés dans « Comment rejoindre »" : ""}.
+          {(links.curseforge || links.modrinth) && (
             <>
-              {" "}Ils sont fournis avec le pack complet :{" "}
+              {" "}Pages du pack :{" "}
               {links.curseforge && <a href={links.curseforge} target="_blank" rel="noopener">page CurseForge ↗</a>}
               {links.curseforge && links.modrinth ? " ou " : ""}
               {links.modrinth && <a href={links.modrinth} target="_blank" rel="noopener">page Modrinth ↗</a>}
               .
             </>
-          ) : (
-            <> Utilise le .mrpack pour les obtenir.</>
           )}
         </li>
       )

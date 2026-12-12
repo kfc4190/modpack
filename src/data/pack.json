@@ -1,15 +1,7 @@
 {
-  "name": "Modpack",
+  "name": "Custom Modpack",
   "summary": "A friends' NeoForge 1.21.1 server with 103 mods, leaning horror.",
-  "identity": {
-    "name": "Cave Horror Project 1",
-    "description": "Forge 1.20.1 | Chapter 6 is out! | Best horror modpack with quests and story! PLAY NOW!",
-    "pageUrl": "https://modrinth.com/modpack/cave-horror-project-modpack",
-    "modrinthUrl": "https://modrinth.com/modpack/cave-horror-project-modpack",
-    "curseforgeUrl": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
-    "source": "modrinth",
-    "verified": true
-  },
+  "identity": null,
   "fallbackAddress": "cosmos.dathost.net:17094",
   "domainResolves": true,
   "showDnsWarning": false,
@@ -28,8 +20,8 @@
   "updatedLabel": "12 December 2026",
   "downloadUrl": "https://github.com/KFC4190/modpack/releases/latest/download/Modpack.mrpack",
   "packLinks": {
-    "curseforge": "https://www.curseforge.com/minecraft/modpacks/cave-horror-project",
-    "modrinth": "https://modrinth.com/modpack/cave-horror-project-modpack"
+    "curseforge": null,
+    "modrinth": null
   },
   "mrpackSha1": "bb7976f4cb8b6c0eefd18d307475157ad54cf2f0",
   "modCountInPack": 96,

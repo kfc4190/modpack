@@ -41,9 +41,16 @@ const voice = all.find((mod) => /voice ?chat/i.test(mod.name));
         <button class="btn big-join" type="button" data-open-join>Comment rejoindre</button>
       </div>
       {
-        identity && (
+        (pack as any).name && (
           <p class="identity">
-            Modpack : <strong>{identity.pageUrl ? <a href={identity.pageUrl} target="_blank" rel="noopener">{identity.name}</a> : identity.name}</strong>
+            Modpack : <strong>{(pack as any).name}</strong>
+          </p>
+        )
+      }
+      {
+        identity && identity.pageUrl && (
+          <p class="identity">
+            Page du pack : <strong><a href={identity.pageUrl} target="_blank" rel="noopener">{identity.name}</a></strong>
             {identity.description ? <> — {identity.description}</> : null}
             {identity.verified && (identity.modrinthUrl || identity.curseforgeUrl) && (
               <span class="links" style="margin-left:0.4rem">
