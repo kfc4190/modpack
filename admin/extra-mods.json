@@ -1,4 +1,239 @@
 {
   "formatVersion": 1,
-  "mods": []
+  "mods": [
+    {
+      "slug": "sodium",
+      "name": "Sodium",
+      "projectId": "AANobbMI",
+      "versionId": "uMOpc5uV",
+      "versionNumber": "mc1.21.1-0.8.13-neoforge",
+      "fileName": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+      "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+      "size": 1292934,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:21:49.493Z"
+    },
+    {
+      "slug": "sodium-extra",
+      "name": "Sodium Extra",
+      "projectId": "PtjYWJkn",
+      "versionId": "T819dLGI",
+      "versionNumber": "mc1.21.1-0.9.5+neoforge",
+      "fileName": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar",
+      "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+      "sha512": "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076",
+      "size": 483373,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:22:10.366Z"
+    },
+    {
+      "slug": "sodium-extras",
+      "name": "Sodium Extras",
+      "projectId": "vqqx0QiE",
+      "versionId": "RQGEM3tb",
+      "versionNumber": "2.0.0+1.21.1-neoforge",
+      "fileName": "sodium_extras-2.0.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/RQGEM3tb/sodium_extras-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "fc4e6789cf46d5e4865c107e02bd0a54a08ef1fb",
+      "sha512": "950bfef4a37a64372fb2e732ea152b15bb72bba51e8b63e780b1f684df6336613ab7f59d86d4db249390d0ff1a0cc4fb1d42be70ebeea97ab5e48e4fe4536d98",
+      "size": 259674,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:24:21.323Z"
+    },
+    {
+      "slug": "cool-rain-reforged",
+      "name": "Cool Rain Reforged",
+      "projectId": "IgftU6Mn",
+      "versionId": "SwSSfJQQ",
+      "versionNumber": "1.0.2",
+      "fileName": "coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/IgftU6Mn/versions/SwSSfJQQ/coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "sha1": "2f41f15cb7b6c46aeeae95c29c1f3a9c1d53f327",
+      "sha512": "bd463f60ac2ab9f22bc7b7c35656e3e174b2db5bde95f3c7d404b07f085bdbd550774e9bf7ff81310a0f4eea5348398d2a8f617a1d1644db6e38c8eb83245328",
+      "size": 4151295,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:25:56.339Z"
+    },
+    {
+      "slug": "sodium-dynamic-lights",
+      "name": "Sodium Dynamic Lights",
+      "projectId": "PxQSWIcD",
+      "versionId": "k3rOTzbL",
+      "versionNumber": "2.0.0+1.21.1-neoforge",
+      "fileName": "sodium_dynamic_lights-2.0.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/k3rOTzbL/sodium_dynamic_lights-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "d793984cdb897fca50fe8e63457ab95d32bacb44",
+      "sha512": "d4930c57927d3ee4361cf2004cfd986900829dc822667d37e4b22238301b2a7fe351498b8ea53dbd205e49c7314ba97ab8d677d729b37a5d70b9d566f2d23f40",
+      "size": 510293,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:03.491Z"
+    },
+    {
+      "slug": "sodium-options-api",
+      "name": "Sodium Options API",
+      "projectId": "Es5v4eyq",
+      "versionId": "EAPDyOJZ",
+      "versionNumber": "2.0.0+1.21.1-neoforge",
+      "fileName": "sodium_options_api-2.0.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/EAPDyOJZ/sodium_options_api-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "d5dd256b2dad4860366a9712a31c9531c3f1ebab",
+      "sha512": "0000f7b7bd5d27cfa8ea36929fc60aeb570e80c271a2d485f1bcfd5624197f42b65a25962fda52e59d30d0dd0273caecbd053b9ee3fc63193bc70279743d7fe9",
+      "size": 404846,
+      "env": {
+        "client": "optional",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:09.428Z"
+    },
+    {
+      "slug": "pf-neoforge",
+      "name": "Presence Footsteps (NeoForge)",
+      "projectId": "JIEwmDVI",
+      "versionId": "f3SxKzof",
+      "versionNumber": "1.21.1-1.12.0-beta.1",
+      "fileName": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "sha1": "71bd6de2b01441d92be1e109879b76b7750bd787",
+      "sha512": "a3726621e16dc4724ac62e60c329490025df54c5f545ae26fb867b5ac5daa19cba7620d06fcbb451528b1d9368481f8e410545cd4730f73b7a2f6f21b1b589bf",
+      "size": 7096988,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:16.854Z"
+    },
+    {
+      "slug": "punchy-fpa",
+      "name": "Punchy!",
+      "projectId": "8aoMKplv",
+      "versionId": "UdhuOSin",
+      "versionNumber": "3.2c",
+      "fileName": "punchy-3.2c-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar",
+      "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+      "sha512": "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e",
+      "size": 4196618,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:24.381Z"
+    },
+    {
+      "slug": "punchymoves",
+      "name": "Punchy! Moves",
+      "projectId": "mzgtK8pY",
+      "versionId": "v5lZ9SXt",
+      "versionNumber": "1.1",
+      "fileName": "punchy-moves-1.1-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar",
+      "sha1": "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00",
+      "sha512": "07b9a5856b5b02ef6b6516125d4add6c95ef13e715939ce155c500761d40569abf0b83062ec191a8481dd7bd9e77fbed4d76fe30e6692a5762c603a63ae2140a",
+      "size": 1283500,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:29.575Z"
+    },
+    {
+      "slug": "gui-tween",
+      "name": "GUI Tween",
+      "projectId": "6aRXFBGk",
+      "versionId": "odzGb2aK",
+      "versionNumber": "3.4.5",
+      "fileName": "guitween-3.4.5-1.21.1+neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/6aRXFBGk/versions/odzGb2aK/guitween-3.4.5-1.21.1%2Bneoforge.jar",
+      "sha1": "8a025120458b7b5aad9926c8a93f45f952031feb",
+      "sha512": "dd1a373962dcb55ac8148951d9e156e25f0ef7451dc4b9c3ccb7eae6076b12319cf85615de4da66b628e891873d3e94b0d1257278e5c399474617e60c408cbbe",
+      "size": 173384,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:36.739Z"
+    },
+    {
+      "slug": "iris",
+      "name": "Iris Shaders",
+      "projectId": "YL57xq9U",
+      "versionId": "KduFYu4t",
+      "versionNumber": "1.8.14-beta.1+1.21.1-neoforge",
+      "fileName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
+      "size": 2540723,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:41.937Z"
+    },
+    {
+      "slug": "sodiumleafculling",
+      "name": "Sodium Leaf Culling",
+      "projectId": "M25bkObt",
+      "versionId": "R0HN4YsJ",
+      "versionNumber": "2.0.0+1.21.1-neoforge",
+      "fileName": "sodium_leaf_culling-2.0.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/M25bkObt/versions/R0HN4YsJ/sodium_leaf_culling-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "d9b919eee2a2546ee01b56636942abd4d70a6897",
+      "sha512": "125f632af4590ba924ec5759168c781384b1689d46e22cffcbb57494ffa84711df2785c9b51c38840ae39593d956220b734404bb376afd24be261ae0da301f42",
+      "size": 230343,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:47.676Z"
+    },
+    {
+      "slug": "euphoria-patches",
+      "name": "Euphoria Patches",
+      "projectId": "4H6sumDB",
+      "versionId": "f3XBhmT4",
+      "versionNumber": "1.11.7-r5.10.1-neoforge",
+      "fileName": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+      "sha1": "3fba01a41d084248dd77c7f38a01804000b389b1",
+      "sha512": "1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208",
+      "size": 4077885,
+      "env": {
+        "client": "required",
+        "server": "optional"
+      },
+      "pinned": true,
+      "addedAt": "2026-12-12T12:29:54.420Z"
+    }
+  ]
 }
