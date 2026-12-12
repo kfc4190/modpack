@@ -1,11 +1,18 @@
 ---
-interface Props { links?: { modrinth: string | null; curseforge: string | null } | null; wiki?: string | null }
-const { links, wiki } = Astro.props;
+interface Props { links?: { modrinth: string | null; curseforge: string | null } | null; wiki?: string | null; source?: string | null }
+const { links, wiki, source } = Astro.props;
+const badge = source === "curseforge" ? { cls: "src-cf", text: "via CurseForge", title: "Le fichier du pack vient de CurseForge (l'auteur autorise le téléchargement par des tiers)" } : source === "modrinth" ? { cls: "src-mr", text: "via Modrinth", title: "Le fichier du pack vient de Modrinth" } : null;
 ---
-{((links && (links.modrinth || links.curseforge)) || wiki) && (
+{(badge || (links && (links.modrinth || links.curseforge)) || wiki) && (
   <span class="links">
+    {badge && <span class:list={["src-badge", badge.cls]} title={badge.title}>{badge.text}</span>}
     {links?.modrinth && <a class="mr" href={links.modrinth} target="_blank" rel="noopener">Modrinth</a>}
     {links?.curseforge && <a class="cf" href={links.curseforge} target="_blank" rel="noopener">CurseForge</a>}
     {wiki && <a class="wk" href={wiki} target="_blank" rel="noopener">Wiki</a>}
   </span>
 )}
+<style>
+  .src-badge { display: inline-block; padding: 0.05rem 0.45rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; margin-right: 0.35rem; vertical-align: middle; border: 1px solid currentColor; opacity: 0.9; }
+  .src-mr { color: #1bd96a; }
+  .src-cf { color: #f16436; }
+</style>

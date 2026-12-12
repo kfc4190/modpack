@@ -42,12 +42,20 @@ export function buildIndex(input: {
 }): MrpackIndex {
   const files: MrpackFile[] = [];
   for (const decision of input.decisions) {
-    if (decision.action !== "cdn" || !decision.mod.modrinth) continue;
+    if (decision.action !== "cdn") continue;
+    // Modrinth first. A CurseForge file is referenced by its official forgecdn URLs (never bundled):
+    // Prism Launcher, the Modrinth App and ATLauncher download any https URL in "downloads" and check the hash.
+    const downloads = decision.mod.modrinth?.downloadUrl
+      ? [decision.mod.modrinth.downloadUrl]
+      : decision.mod.curseforge?.allowDistribution
+        ? decision.mod.curseforge.downloads
+        : [];
+    if (!downloads.length) continue;
     files.push({
       path: `mods/${decision.mod.fileName}`,
       hashes: { sha1: decision.mod.sha1, sha512: decision.mod.sha512 },
       env: { client: side(decision.mod.clientSide), server: side(decision.mod.serverSide) },
-      downloads: [decision.mod.modrinth.downloadUrl],
+      downloads,
       fileSize: decision.mod.size,
     });
   }

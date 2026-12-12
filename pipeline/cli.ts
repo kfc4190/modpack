@@ -3,6 +3,7 @@ import { join, resolve } from "node:path";
 import { loadClientMods } from "./client-mods.ts";
 import { EXTRAS_PATH, loadExtras, mergeExtras } from "./extras.ts";
 import { DatHostClient } from "./dathost.ts";
+import { HttpCurseForge, readCfCache, resolveCurseForge, writeCfCache } from "./curseforge.ts";
 import { connectFtp, downloadToBuffer, listTree } from "./ftp.ts";
 import { HttpModrinth } from "./modrinth.ts";
 import { jarAssets } from "./jarassets.ts";
@@ -155,6 +156,14 @@ async function evaluate(dryRun: boolean): Promise<RunResult> {
       if (scan.detection.identity) scan.detection.identity.reason += ` Source: ${identity.source}${identity.pageUrl ? ` (${identity.pageUrl})` : ""}.`;
     }
   }
+  // CurseForge for jars Modrinth does not know (official API, needs CURSEFORGE_API_KEY; skipped without it).
+  const cfKey = process.env.CURSEFORGE_API_KEY?.trim();
+  if (mode !== "export") {
+    const cfCachePath = join(root, "src", "data", "curseforge.json");
+    const cfCache = readCfCache(cfCachePath);
+    await resolveCurseForge({ mods: scan.mods, client: cfKey ? new HttpCurseForge(cfKey) : null, cache: cfCache, now, log: (line) => console.error(redact(line, secrets)) });
+    if (cfKey) writeCfCache(cfCachePath, cfCache);
+  } else console.error("CurseForge step skipped for the offline snapshot.");
   // Owner's client-side extras (hidden admin page). Read only: the pipeline never writes admin/extra-mods.json.
   const extras = loadExtras(join(root, EXTRAS_PATH));
   for (const warning of extras.warnings) console.error(warning);

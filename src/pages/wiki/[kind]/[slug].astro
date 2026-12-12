@@ -46,7 +46,7 @@ const shortDesc = description.length > 260 ? `${description.slice(0, 257)}…` :
         <article class="panel wk-mod-hero">
           <span class:list={["wk-hero-img", { ph: !entry.icon }]}>{entry.icon ? <img src={`${base}${entry.icon}`} alt="" width="128" height="128" /> : <span class="wk-none">?</span>}</span>
           <div class="wk-info">
-            <p class="eyebrow">Mod · {mod.version}{mod.manual ? " · à installer à la main" : " · dans le pack"}</p>
+            <p class="eyebrow">Mod · {mod.version}{mod.manual ? " · à installer à la main" : (mod as any).source === "curseforge" ? " · dans le pack, via CurseForge" : " · dans le pack"}</p>
             <h1 class="page-title">{entry.title}</h1>
             {shortDesc && <p class="wk-lede">{shortDesc}</p>}
             <div class="ext">

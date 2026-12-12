@@ -68,6 +68,27 @@ export type SiteConfig = {
   configExclude: string[];
 };
 
+/** A jar identified on CurseForge (official API, by fingerprint). See curseforge.ts. */
+export type CurseForgeFile = {
+  projectId: number;
+  fileId: number;
+  name: string;
+  slug: string;
+  /** Project page on curseforge.com. */
+  url: string;
+  fileName: string;
+  size: number;
+  sha1: string | null;
+  md5: string | null;
+  /** The author allows third-party downloads (allowModDistribution and a downloadUrl on forgecdn). */
+  allowDistribution: boolean;
+  available: boolean;
+  /** Official forgecdn URLs (mediafilez first), empty when distribution is not allowed. */
+  downloads: string[];
+  summary: string | null;
+  iconUrl: string | null;
+};
+
 export type ModRecord = {
   fileName: string;
   modId: string;
@@ -89,6 +110,8 @@ export type ModRecord = {
     versionId: string;
     downloadUrl: string;
   };
+  /** Set when Modrinth did not know the jar but CurseForge did (only with CURSEFORGE_API_KEY). */
+  curseforge?: CurseForgeFile | null;
   /** Path relative to the export or server root, when an icon file exists. */
   iconPath: string | null;
   source: "modrinth" | "jar";

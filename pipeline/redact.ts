@@ -7,6 +7,8 @@ export type SecretBag = {
   serverDir?: string;
   privateKey?: string;
   ftpPassword?: string;
+  /** CurseForge Core API key. */
+  apiKey?: string;
 };
 
 function variants(value: string): string[] {
@@ -25,6 +27,7 @@ export function redact(text: string, secrets: SecretBag): string {
   let out = text;
   const pairs: Array<[string | undefined, string]> = [
     [secrets.privateKey, "[redacted-key]"],
+    [secrets.apiKey, "[redacted-key]"],
     [secrets.password, "[redacted]"],
     [secrets.ftpPassword, "[redacted]"],
     [secrets.email, "[user]"],
@@ -54,5 +57,6 @@ export function secretsFromEnv(extra: SecretBag = {}): SecretBag {
     serverDir: process.env.MC_SERVER_DIR || extra.serverDir,
     privateKey: process.env.MC_SSH_KEY || extra.privateKey,
     ftpPassword: process.env.MC_FTP_PASSWORD || process.env.MC_SSH_PASSWORD || extra.ftpPassword,
+    apiKey: process.env.CURSEFORGE_API_KEY || extra.apiKey,
   };
 }

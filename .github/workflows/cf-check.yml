@@ -21,3 +21,19 @@ jobs:
           head -c 200 body.json | tr -d '\n'; echo
           nokey=$(curl -s -o /dev/null -w '%{http_code}' https://api.curseforge.com/v1/games/432)
           echo "without key: HTTP $nokey"
+
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Dry run of the CurseForge step against the live server listing (read-only, writes nothing)
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+          DATHOST_EMAIL: ${{ secrets.DATHOST_EMAIL }}
+          DATHOST_PASSWORD: ${{ secrets.DATHOST_PASSWORD }}
+          DATHOST_SERVER_ID: ${{ secrets.DATHOST_SERVER_ID }}
+        run: node --experimental-strip-types pipeline/cf-probe.ts

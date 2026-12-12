@@ -120,7 +120,7 @@ export function packFingerprintInput(input: { scan: ScanResult; decisions: Decis
     loaderVersion: input.scan.loaderVersion,
     mods: input.decisions
       .filter((decision) => decision.action === "cdn" || decision.action === "override")
-      .map((decision) => ({ ...row(decision), action: decision.action, ...(decision.mod.origin === "admin" ? { extra: true, env: [decision.mod.clientSide, decision.mod.serverSide] } : {}) }))
+      .map((decision) => ({ ...row(decision), action: decision.action, ...(decision.action === "cdn" && !decision.mod.modrinth && decision.mod.curseforge ? { via: "cf" } : {}), ...(decision.mod.origin === "admin" ? { extra: true, env: [decision.mod.clientSide, decision.mod.serverSide] } : {}) }))
       .sort(byKey),
     manual: input.decisions
       .filter((decision) => decision.action === "manual")
@@ -510,7 +510,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
       version: decision.mod.version.includes("${")
         ? (decision.mod.fileName.replace(/\.jar$/, "").match(/[-_](v?\d[\w.+-]*)$/)?.[1] ?? "?")
         : decision.mod.version,
-      description: options.links?.get(decision.mod.sha1)?.summary || decision.mod.description,
+      description: options.links?.get(decision.mod.sha1)?.summary || decision.mod.curseforge?.summary || decision.mod.description,
       descriptionSource: options.links?.get(decision.mod.sha1)?.summary ? options.links?.get(decision.mod.sha1)?.metaSource : decision.mod.description ? "jar" : null,
       wiki: options.links?.get(decision.mod.sha1)?.wiki
         ? { url: options.links?.get(decision.mod.sha1)?.wiki, from: options.links?.get(decision.mod.sha1)?.wikiFrom }
@@ -530,8 +530,10 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
         (decision.action === "manual" ? options.links?.get(decision.mod.sha1)?.curseforge || options.links?.get(decision.mod.sha1)?.modrinth || "" : ""),
       links: {
         modrinth: options.links?.get(decision.mod.sha1)?.modrinth ?? (decision.mod.modrinth ? `https://modrinth.com/mod/${decision.mod.modrinth.slug}` : null),
-        curseforge: options.links?.get(decision.mod.sha1)?.curseforge ?? null,
+        curseforge: decision.mod.curseforge?.url ?? options.links?.get(decision.mod.sha1)?.curseforge ?? null,
       },
+      // Where the pack (or the player) gets the file: Modrinth, CurseForge, or the server's jar.
+      source: decision.mod.modrinth ? "modrinth" : decision.mod.curseforge ? "curseforge" : "jar",
       reason: decision.reason,
       projectUrl: decision.mod.modrinth ? `https://modrinth.com/mod/${decision.mod.modrinth.slug}` : null,
       fileName: decision.mod.fileName,
@@ -710,7 +712,7 @@ export async function runPipeline(options: RunOptions): Promise<RunResult> {
     ...(diff.added.length ? ["**Added**", ...diff.added.map((m) => `- ${m.name} ${m.version}`), ""] : []),
     ...(diff.removed.length ? ["**Removed**", ...diff.removed.map((m) => `- ${m.name} ${m.version}`), ""] : []),
     ...(diff.updated.length ? ["**Updated**", ...diff.updated.map((m) => `- ${m.name} ${m.from} → ${m.version}`), ""] : []),
-    ...(manual.length ? ["**Install by hand** (not redistributable)", ...manual.map((d) => `- ${d.mod.name} ${d.mod.version}${options.links?.get(d.mod.sha1)?.curseforge ? ` · ${options.links.get(d.mod.sha1)!.curseforge}` : ""}`), ""] : []),
+    ...(manual.length ? ["**Install by hand** (not redistributable)", ...manual.map((d) => { const cf = d.mod.curseforge?.url ?? options.links?.get(d.mod.sha1)?.curseforge; return `- ${d.mod.name} ${d.mod.version}${cf ? ` · ${cf}` : ""}`; }), ""] : []),
     ...(merged.added.length ? ["**Client-only extras** (added on the admin page, installed on the client only)", ...merged.added.map((m) => `- ${m.name} ${m.version}`), ""] : []),
     `**Site theme:** ${theme.applied} (${theme.selection}${scan.detection?.ambiguous ? ", scores ambiguous" : ""}; top score: ${scan.detection?.dominant ?? "none"})`,
     "",

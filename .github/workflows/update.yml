@@ -66,6 +66,8 @@ jobs:
           DATHOST_EMAIL: ${{ secrets.DATHOST_EMAIL }}
           DATHOST_PASSWORD: ${{ secrets.DATHOST_PASSWORD }}
           DATHOST_SERVER_ID: ${{ secrets.DATHOST_SERVER_ID }}
+          # Optional: CurseForge Core API key. Without it the CurseForge step is skipped.
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
           MC_SSH_HOST: ${{ secrets.MC_SSH_HOST }}
           MC_SSH_PORT: ${{ secrets.MC_SSH_PORT }}
           MC_SSH_USER: ${{ secrets.MC_SSH_USER }}
@@ -137,6 +139,8 @@ jobs:
           DATHOST_EMAIL: ${{ secrets.DATHOST_EMAIL }}
           DATHOST_PASSWORD: ${{ secrets.DATHOST_PASSWORD }}
           DATHOST_SERVER_ID: ${{ secrets.DATHOST_SERVER_ID }}
+          # Optional: CurseForge Core API key. Without it the CurseForge step is skipped.
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
           MC_SSH_HOST: ${{ secrets.MC_SSH_HOST }}
           MC_SSH_PORT: ${{ secrets.MC_SSH_PORT }}
           MC_SSH_USER: ${{ secrets.MC_SSH_USER }}

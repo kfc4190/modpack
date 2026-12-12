@@ -8,6 +8,7 @@ import mods from "../data/mods.json";
 
 const base = import.meta.env.BASE_URL;
 const included = (mods.mods as any[]).filter((mod) => mod.inPack);
+const manual = (mods.mods as any[]).filter((mod) => mod.manual);
 const packName = (pack as any).name || "Custom Modpack";
 const links = ((pack as any).packLinks ?? {}) as { curseforge?: string | null; modrinth?: string | null };
 const hasPackPages = Boolean(links.curseforge || links.modrinth);
@@ -42,7 +43,7 @@ const hasPackPages = Boolean(links.curseforge || links.modrinth);
                 {mod.extra && <span class="tag-client" title="Ajouté par l'admin : s'installe seulement chez les joueurs, pas sur le serveur">client uniquement</span>}
               </h3>
               <p>{mod.description}</p>
-              <ModLinks links={mod.links} />
+              <ModLinks links={mod.links} source={mod.source} />
               <p class="muted">
                 Client {mod.clientSide} · Server {mod.serverSide}
                 {mod.serverSide === "unsupported" && !mod.extra ? " · Client only" : ""}
@@ -53,6 +54,25 @@ const hasPackPages = Boolean(links.curseforge || links.modrinth);
       }
     </div>
   </section>
+  {manual.length > 0 && (
+    <section>
+      <h2>À installer à la main</h2>
+      <p class="muted">Ces mods sont sur le serveur mais ne sont ni dans le .mrpack ni dans le zip (licence, ou l'auteur n'autorise pas le téléchargement par des tiers). Télécharge le fichier <code>.jar</code> indiqué depuis sa page et mets-le dans le dossier <code>mods</code>.</p>
+      <div class="mod-list">
+        {manual.map((mod) => (
+          <article class="mod-row">
+            <span class="sprite">{mod.icon ? <img src={`${base}${mod.icon}`} alt="" width="64" height="64" /> : <span />}</span>
+            <div>
+              <h3><a href={`${base}wiki/mod/${mod.slug}/`}>{mod.name}</a> <span class="muted">{mod.version}</span></h3>
+              <p class="muted">Fichier : <code>{mod.fileName}</code></p>
+              <ModLinks links={mod.links} />
+              {!mod.links?.curseforge && !mod.links?.modrinth && mod.manualLink && <p><a href={mod.manualLink} target="_blank" rel="noopener">Page de téléchargement ↗</a></p>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
   <style>
     .tag-client { display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.45rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; vertical-align: middle; background: color-mix(in srgb, var(--link, #6cc) 22%, transparent); border: 1px solid color-mix(in srgb, var(--link, #6cc) 55%, transparent); }
   </style>
