@@ -1,9 +1,9 @@
-## Custom Modpack 3.7.0
+## Custom Modpack 3.8.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268
 
 **Added**
-- Simple Homes 1.0.0
+- Chunk Loaders 1.2.9
 
 **Install by hand** (not redistributable)
 - Create: Structures Arise 176.49.50 · https://www.curseforge.com/minecraft/mc-mods/create-structures-arise
@@ -25,7 +25,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268
 
 **Site theme:** chill (config, scores ambiguous; top score: chill)
 
-Theme scores: chill 32.8%, tech 23.4%, pvp 13.6%, adventure 13%, magic 10.8%, horror 5.1%, christmas 1.3%, cosmic 0%
+Theme scores: chill 32.5%, tech 24.2%, pvp 13.5%, adventure 12.8%, magic 10.7%, horror 5%, christmas 1.3%, cosmic 0%
 
 
 Server: `baka.dat.gg:17094` (fallback `cosmos.dathost.net:17094`)

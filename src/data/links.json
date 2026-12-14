@@ -4686,6 +4686,35 @@
       "gallery": [],
       "checkedAt": "2026-12-14T15:43:09.117Z",
       "v": 3
+    },
+    "2023e5176f180e56a6769c7f5518ff3dd2c6ade6": {
+      "modrinth": "https://modrinth.com/mod/chunk-loaders",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chunk-loaders",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders!",
+      "iconUrl": "https://cdn.modrinth.com/data/t1VgucWo/98c8980d1520fb86238f05e6964b18105221d56a_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/t1VgucWo/images/d2f231bea82d9345679fb3f9b5f912be0401fdb0.png",
+          "title": "Map of loaded chunks"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/t1VgucWo/images/9ecee7a0c4b2c0e57662a766de74e824a32305da.png",
+          "title": "Basic Chunk Loader"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/t1VgucWo/images/2fc96c9d5d5f6bec4e6a9f74feeff81ae63f542c_350.webp",
+          "title": "Single Chunk Loader"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/t1VgucWo/images/37c20acae0006f61cbbbb8059d80272bb7a30e6c.png",
+          "title": "Advanced Chunk Loader"
+        }
+      ],
+      "checkedAt": "2026-12-14T22:01:42.861Z",
+      "v": 3
     }
   }
 }

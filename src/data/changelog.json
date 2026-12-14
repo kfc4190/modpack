@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "version": "3.8.0",
+      "date": "2026-12-14",
+      "added": [
+        {
+          "id": "chunkloaders",
+          "name": "Chunk Loaders",
+          "version": "1.2.9",
+          "slug": "chunk-loaders"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        }
+      ]
+    },
+    {
       "version": "3.7.0",
       "date": "2026-12-14",
       "added": [

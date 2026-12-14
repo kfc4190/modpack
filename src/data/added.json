@@ -1,8 +1,8 @@
 {
-  "version": "3.7.0",
-  "previousVersion": "3.6.1",
-  "comparedAt": "2026-12-14T15:43:09.117Z",
+  "version": "3.8.0",
+  "previousVersion": "3.7.0",
+  "comparedAt": "2026-12-14T22:01:42.861Z",
   "added": [
-    "simple-homes"
+    "chunk-loaders"
   ]
 }
