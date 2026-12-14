@@ -3536,6 +3536,35 @@
       "extra": false
     },
     {
+      "id": "simplehomes",
+      "slug": "simple-homes",
+      "name": "Simple Homes",
+      "version": "1.0.0",
+      "description": "Simple Homes adds lightweight /home, /sethome, /delhome, and /homegui commands for quick player teleportation.",
+      "descriptionSource": "jar",
+      "wiki": null,
+      "authors": [],
+      "license": "All Rights Reserved",
+      "icon": null,
+      "gallery": [],
+      "categories": [],
+      "clientSide": "unknown",
+      "serverSide": "unknown",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": null,
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-homes-home"
+      },
+      "source": "curseforge",
+      "reason": "CurseForge CDN file (the author allows third-party downloads).",
+      "projectUrl": null,
+      "fileName": "simplehomes-neoforge-1.21.1-1.0.0.jar",
+      "extra": false
+    },
+    {
       "id": "voicechat",
       "slug": "simple-voice-chat",
       "name": "Simple Voice Chat",

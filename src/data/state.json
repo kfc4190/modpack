@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.6.1",
-  "packFingerprint": "694e49f26397dfe7d630398eb35cd023bdc3a223a89215ff915d37d5a3b3766b",
-  "siteFingerprint": "8ffb9fd054d3754bbca1f0f51c2593bb4bb2f003e35807ba1cdea06f8d37a74d",
+  "packVersion": "3.7.0",
+  "packFingerprint": "943b63bfab4ffca73ce9ebf2aef18657e9174cd495b0037a11953ad77163beae",
+  "siteFingerprint": "08f7444b2290d84c2e24d02209e1ffa8c105d64e48696b1ca8890aaaef34a8ce",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -505,6 +505,12 @@
       "version": "0.8.2",
       "slug": "sable-trees"
     },
+    "simplehomes": {
+      "id": "simplehomes",
+      "name": "Simple Homes",
+      "version": "1.0.0",
+      "slug": "simple-homes"
+    },
     "simulatedcoasters": {
       "id": "simulatedcoasters",
       "name": "Create: Coasters Simulated",
@@ -692,5 +698,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-12T14:55:54.441Z"
+  "packUpdatedAt": "2026-12-14T15:43:09.117Z"
 }

@@ -1,6 +1,8 @@
 {
-  "version": "3.6.1",
-  "previousVersion": "3.6.0",
-  "comparedAt": "2026-12-12T14:55:54.441Z",
-  "added": []
+  "version": "3.7.0",
+  "previousVersion": "3.6.1",
+  "comparedAt": "2026-12-14T15:43:09.117Z",
+  "added": [
+    "simple-homes"
+  ]
 }

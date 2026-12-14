@@ -4674,6 +4674,18 @@
       ],
       "checkedAt": "2026-12-12T12:39:30.186Z",
       "v": 3
+    },
+    "eea86ade823904a22e23997242554aa5644f9cf3": {
+      "modrinth": null,
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": null,
+      "iconUrl": null,
+      "metaSource": null,
+      "gallery": [],
+      "checkedAt": "2026-12-14T15:43:09.117Z",
+      "v": 3
     }
   }
 }

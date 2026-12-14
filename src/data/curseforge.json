@@ -328,6 +328,28 @@
       },
       "checkedAt": "2026-12-12T12:03:09.916Z"
     },
+    "eea86ade823904a22e23997242554aa5644f9cf3": {
+      "file": {
+        "projectId": 1595926,
+        "fileId": 8359884,
+        "name": "Simple Homes (/home)",
+        "slug": "simple-homes-home",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/simple-homes-home",
+        "fileName": "simplehomes-neoforge-1.21.1-1.0.0.jar",
+        "size": 11593,
+        "sha1": "eea86ade823904a22e23997242554aa5644f9cf3",
+        "md5": "3fecabeff309ab1ba676cca6e6be775e",
+        "allowDistribution": true,
+        "available": true,
+        "downloads": [
+          "https://mediafilez.forgecdn.net/files/8359/884/simplehomes-neoforge-1.21.1-1.0.0.jar",
+          "https://edge.forgecdn.net/files/8359/884/simplehomes-neoforge-1.21.1-1.0.0.jar"
+        ],
+        "summary": "Simple Homes adds lightweight /home, /sethome, /delhome, and /homegui commands for quick player teleportation.",
+        "iconUrl": "https://media.forgecdn.net/avatars/thumbnails/1897/775/256/256/639186174904696871.png"
+      },
+      "checkedAt": "2026-12-14T15:43:09.117Z"
+    },
     "fdfe305b58df9a4dd2aa4294800d91c3836b7acc": {
       "file": {
         "projectId": 1010066,

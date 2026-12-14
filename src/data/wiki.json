@@ -946,6 +946,18 @@
     },
     {
       "kind": "mod",
+      "slug": "simple-homes",
+      "title": "Simple Homes",
+      "modId": "simplehomes",
+      "modName": "Simple Homes",
+      "modSlug": "simple-homes",
+      "description": "Small server-side /home, /sethome, /delhome, and /homegui commands.",
+      "icon": null,
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "create-coasters-simulated",
       "title": "Create: Coasters Simulated",
       "modId": "simulatedcoasters",

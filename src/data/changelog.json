@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "version": "3.7.0",
+      "date": "2026-12-14",
+      "added": [
+        {
+          "id": "simplehomes",
+          "name": "Simple Homes",
+          "version": "1.0.0",
+          "slug": "simple-homes"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        }
+      ]
+    },
+    {
       "version": "3.6.1",
       "date": "2026-12-12",
       "added": [],
