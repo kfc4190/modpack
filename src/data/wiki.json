@@ -1102,6 +1102,30 @@
     },
     {
       "kind": "mod",
+      "slug": "supermartijn642s-config-lib",
+      "title": "SuperMartijn642's Config Lib",
+      "modId": "supermartijn642configlib",
+      "modName": "SuperMartijn642's Config Lib",
+      "modSlug": "supermartijn642s-config-lib",
+      "description": "Config Lib makes dealing with config files just a bit easier.",
+      "icon": "mod-icons/supermartijn642s-config-lib.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
+      "slug": "supermartijn642s-core-lib",
+      "title": "SuperMartijn642's Core Lib",
+      "modId": "supermartijn642corelib",
+      "modName": "SuperMartijn642's Core Lib",
+      "modSlug": "supermartijn642s-core-lib",
+      "description": "SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions!",
+      "icon": "mod-icons/supermartijn642s-core-lib.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "supplementaries",
       "title": "Supplementaries",
       "modId": "supplementaries",

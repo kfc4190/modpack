@@ -910,6 +910,26 @@
     "x": 0
   },
   {
+    "t": "SuperMartijn642's Config Lib",
+    "k": "mod",
+    "m": "SuperMartijn642's Config Lib",
+    "h": "wiki/mod/supermartijn642s-config-lib/",
+    "d": "Config Lib makes dealing with config files just a bit easier.",
+    "i": "mod-icons/supermartijn642s-config-lib.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "SuperMartijn642's Core Lib",
+    "k": "mod",
+    "m": "SuperMartijn642's Core Lib",
+    "h": "wiki/mod/supermartijn642s-core-lib/",
+    "d": "SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Mi",
+    "i": "mod-icons/supermartijn642s-core-lib.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Supplementaries",
     "k": "mod",
     "m": "Supplementaries",

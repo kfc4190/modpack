@@ -4715,6 +4715,30 @@
       ],
       "checkedAt": "2026-12-14T22:01:42.861Z",
       "v": 3
+    },
+    "07452242e389975e8a88b97066f4bae6a4ebe574": {
+      "modrinth": "https://modrinth.com/mod/supermartijn642s-config-lib",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Config Lib makes dealing with config files just a bit easier.",
+      "iconUrl": "https://cdn.modrinth.com/data/LN9BxssP/ad25597dd1b10b49cdfbc97c70d401e3158000f7_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-14T22:48:08.242Z",
+      "v": 3
+    },
+    "292529a45b87eb3191196752cb1b9694b634ab57": {
+      "modrinth": "https://modrinth.com/mod/supermartijn642s-core-lib",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions!",
+      "iconUrl": "https://cdn.modrinth.com/data/rOUBggPv/e745e719d7fe2aa0335d819ca9c97defbf2e0bcb_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-14T22:48:08.242Z",
+      "v": 3
     }
   }
 }

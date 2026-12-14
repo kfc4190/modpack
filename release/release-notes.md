@@ -1,9 +1,10 @@
-## Custom Modpack 3.8.0
+## Custom Modpack 3.9.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268
 
 **Added**
-- Chunk Loaders 1.2.9
+- SuperMartijn642's Config Lib 1.1.8
+- SuperMartijn642's Core Lib 1.1.28
 
 **Install by hand** (not redistributable)
 - Create: Structures Arise 176.49.50 · https://www.curseforge.com/minecraft/mc-mods/create-structures-arise

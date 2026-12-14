@@ -4224,6 +4224,68 @@
       "extra": false
     },
     {
+      "id": "supermartijn642configlib",
+      "slug": "supermartijn642s-config-lib",
+      "name": "SuperMartijn642's Config Lib",
+      "version": "1.1.8",
+      "description": "Config Lib makes dealing with config files just a bit easier.",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All rights reserved",
+      "icon": "mod-icons/supermartijn642s-config-lib.png",
+      "gallery": [],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/supermartijn642s-config-lib",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/supermartijn642s-config-lib",
+      "fileName": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "extra": false
+    },
+    {
+      "id": "supermartijn642corelib",
+      "slug": "supermartijn642s-core-lib",
+      "name": "SuperMartijn642's Core Lib",
+      "version": "1.1.28",
+      "description": "SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All rights reserved",
+      "icon": "mod-icons/supermartijn642s-core-lib.png",
+      "gallery": [],
+      "categories": [
+        "library"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/supermartijn642s-core-lib",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/supermartijn642s-core-lib",
+      "fileName": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "extra": false
+    },
+    {
       "id": "supplementaries",
       "slug": "supplementaries",
       "name": "Supplementaries",

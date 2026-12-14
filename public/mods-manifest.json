@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.8.0",
+  "packVersion": "3.9.0",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.8.0.zip",
+  "zipName": "Custom-Modpack-mods-3.9.0.zip",
   "extras": 13,
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "total": 117,
-  "included": 101,
+  "total": 119,
+  "included": 103,
   "curseforgeFiles": [
     {
       "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
@@ -119,7 +119,7 @@
   "serverOnly": 0,
   "notOnModrinth": 16,
   "excluded": 0,
-  "totalBytes": 487413506,
+  "totalBytes": 488215153,
   "files": [
     {
       "name": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -853,6 +853,22 @@
       "sha1": "131663d29e0dd944e03299b35bda18aefacd1932",
       "sha512": "f7c9c3b66c926c163a8c747d3b50c45589f1796711bc9de0e3bb3f024cb18a552e9b7df6e667b813d12aba50377a39a1cd80a493925f164deb89c8a9dc709f49",
       "size": 216678
+    },
+    {
+      "name": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "modName": "SuperMartijn642's Config Lib",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574",
+      "sha512": "768d8ca178c5e653986f5131b7aeb7fa57ce7d32c16ed399ced01b273565a2b640130c55c7092747efeff40dbb0348876b18b415f59b0d16dd2c7f32f1798ce2",
+      "size": 207514
+    },
+    {
+      "name": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "modName": "SuperMartijn642's Core Lib",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/64HIDKO1/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "sha1": "292529a45b87eb3191196752cb1b9694b634ab57",
+      "sha512": "197cd2ce281683d6010cfc7b8a115562528b6cf0893e526214314d97371ec1405d77f51d425e3a479db42dd4f3aa720304af76655c0e2d24768f8020e11be330",
+      "size": 594133
     },
     {
       "name": "supplementaries-1.21.1-4.1.6-neoforge.jar",

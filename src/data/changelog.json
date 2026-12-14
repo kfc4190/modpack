@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "version": "3.9.0",
+      "date": "2026-12-14",
+      "added": [
+        {
+          "id": "supermartijn642configlib",
+          "name": "SuperMartijn642's Config Lib",
+          "version": "1.1.8",
+          "slug": "supermartijn642s-config-lib"
+        },
+        {
+          "id": "supermartijn642corelib",
+          "name": "SuperMartijn642's Core Lib",
+          "version": "1.1.28",
+          "slug": "supermartijn642s-core-lib"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        }
+      ]
+    },
+    {
       "version": "3.8.0",
       "date": "2026-12-14",
       "added": [

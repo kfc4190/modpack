@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.8.0",
-  "packFingerprint": "d0adb84a4f6d7ae79787aabe96c0e60655b755152a87b88ba5ddd48a19d88556",
-  "siteFingerprint": "6b02ae85edbd70dbd5964b22c6164fc21b91c4245a08dc33b4ed03b9ef591eed",
+  "packVersion": "3.9.0",
+  "packFingerprint": "08f372f366ce0f6880660baf9c360914681fff6ca8ee85165ec67384424f27b0",
+  "siteFingerprint": "de0c7644a6c3439982d68b1f06ed3357c14075296564f988489cf66b97c6a350",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -619,6 +619,18 @@
       "version": "1.3.1",
       "slug": "strut-your-stuff-struts"
     },
+    "supermartijn642configlib": {
+      "id": "supermartijn642configlib",
+      "name": "SuperMartijn642's Config Lib",
+      "version": "1.1.8",
+      "slug": "supermartijn642s-config-lib"
+    },
+    "supermartijn642corelib": {
+      "id": "supermartijn642corelib",
+      "name": "SuperMartijn642's Core Lib",
+      "version": "1.1.28",
+      "slug": "supermartijn642s-core-lib"
+    },
     "supplementaries": {
       "id": "supplementaries",
       "name": "Supplementaries",
@@ -704,5 +716,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-14T22:01:42.861Z"
+  "packUpdatedAt": "2026-12-14T22:48:08.242Z"
 }
