@@ -1,10 +1,10 @@
-## Custom Modpack 3.9.0
+## Custom Modpack 3.10.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268
 
 **Added**
-- SuperMartijn642's Config Lib 1.1.8
-- SuperMartijn642's Core Lib 1.1.28
+- Trade Cycling 1.21.1-1.0.23
+- Visible Traders 0.0.7.1
 
 **Install by hand** (not redistributable)
 - Create: Structures Arise 176.49.50 · https://www.curseforge.com/minecraft/mc-mods/create-structures-arise

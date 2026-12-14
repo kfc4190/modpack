@@ -970,6 +970,16 @@
     "x": 0
   },
   {
+    "t": "Trade Cycling",
+    "k": "mod",
+    "m": "Trade Cycling",
+    "h": "wiki/mod/trade-cycling/",
+    "d": "Refresh villager trades without needing to break workstations",
+    "i": "mod-icons/trade-cycling.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Create: Trading floor",
     "k": "mod",
     "m": "Create: Trading floor",
@@ -1016,6 +1026,16 @@
     "h": "wiki/mod/veil/",
     "d": "Upgrade your modding potential with cutting-edge rendering and game-engine features. Built for modders, by mod",
     "i": "mod-icons/veil.png",
+    "r": 0,
+    "x": 0
+  },
+  {
+    "t": "Visible Traders",
+    "k": "mod",
+    "m": "Visible Traders",
+    "h": "wiki/mod/visible-traders/",
+    "d": "A mod that allows the player to view locked villager trades",
+    "i": "mod-icons/visible-traders.png",
     "r": 0,
     "x": 0
   },

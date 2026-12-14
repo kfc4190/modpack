@@ -1,9 +1,9 @@
 {
-  "version": "3.9.0",
-  "previousVersion": "3.8.0",
-  "comparedAt": "2026-12-14T22:48:08.242Z",
+  "version": "3.10.0",
+  "previousVersion": "3.9.0",
+  "comparedAt": "2026-12-14T23:32:15.474Z",
   "added": [
-    "supermartijn642s-config-lib",
-    "supermartijn642s-core-lib"
+    "trade-cycling",
+    "visible-traders"
   ]
 }

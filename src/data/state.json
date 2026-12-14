@@ -1,7 +1,7 @@
 {
-  "packVersion": "3.9.0",
-  "packFingerprint": "08f372f366ce0f6880660baf9c360914681fff6ca8ee85165ec67384424f27b0",
-  "siteFingerprint": "de0c7644a6c3439982d68b1f06ed3357c14075296564f988489cf66b97c6a350",
+  "packVersion": "3.10.0",
+  "packFingerprint": "b6cd4316b3e9a6622b0631cbc9ef790ac6465654cbb23ae8841c979e44fddfbe",
+  "siteFingerprint": "abeaa65ae4e8fb05a836005a249aced1c707d5ae2fc9e4787c5d36c68bb083db",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -661,6 +661,12 @@
       "version": "2.0.6",
       "slug": "mielons-the-sift-2-0"
     },
+    "trade_cycling": {
+      "id": "trade_cycling",
+      "name": "Trade Cycling",
+      "version": "1.21.1-1.0.23",
+      "slug": "trade-cycling"
+    },
     "trading_floor": {
       "id": "trading_floor",
       "name": "Create: Trading floor",
@@ -691,6 +697,12 @@
       "version": "4.5.2",
       "slug": "veil"
     },
+    "visibletraders": {
+      "id": "visibletraders",
+      "name": "Visible Traders",
+      "version": "0.0.7.1",
+      "slug": "visible-traders"
+    },
     "voicechat": {
       "id": "voicechat",
       "name": "Simple Voice Chat",
@@ -716,5 +728,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-14T22:48:08.242Z"
+  "packUpdatedAt": "2026-12-14T23:32:15.474Z"
 }

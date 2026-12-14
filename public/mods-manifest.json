@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.9.0",
+  "packVersion": "3.10.0",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.9.0.zip",
+  "zipName": "Custom-Modpack-mods-3.10.0.zip",
   "extras": 13,
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "total": 119,
-  "included": 103,
+  "total": 121,
+  "included": 105,
   "curseforgeFiles": [
     {
       "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
@@ -119,7 +119,7 @@
   "serverOnly": 0,
   "notOnModrinth": 16,
   "excluded": 0,
-  "totalBytes": 488215153,
+  "totalBytes": 488338674,
   "files": [
     {
       "name": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -895,6 +895,14 @@
       "size": 4924243
     },
     {
+      "name": "trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "modName": "Trade Cycling",
+      "url": "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "sha1": "e72bceb0d118839658f3eda9a60301b50fcef01c",
+      "sha512": "0a9b440da43f6946299fe69627969e5403a79a3d7b5ce8da3effde905d3acb179da4c2d86d32f2eeda33df2574cc908323c4f884e1e762956bbfd66d153a48bc",
+      "size": 86678
+    },
+    {
       "name": "trading_floor-3.0.16.jar",
       "modName": "Create: Trading floor",
       "url": "https://cdn.modrinth.com/data/WROfLLvn/versions/K3nIvcWT/trading_floor-3.0.16.jar",
@@ -925,6 +933,14 @@
       "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
       "sha512": "046de1b45b94431c4faba4dd16b559491a433644a1ea1aa7e1edf2a5c37bde85d192bbf362297d4a4a04b8ab24ba9b6f9ec72a84f8de3affdb87bc72d52aa8c1",
       "size": 3402614
+    },
+    {
+      "name": "visibletraders-0.0.7.1.jar",
+      "modName": "Visible Traders",
+      "url": "https://cdn.modrinth.com/data/AhllI99f/versions/OXoi6R1p/visibletraders-0.0.7.1.jar",
+      "sha1": "35bb6de95801bfce099f029528b6b09043c852e8",
+      "sha512": "6c63fbae2e2edad6d8befce58384a380ec6f368800098153185762f678de3833e6c8ddd64cbde3c42bd71b2e455ce1201b88321b2dece8b3e67101d107f40a72",
+      "size": 36843
     },
     {
       "name": "voicechat-neoforge-1.21.1-2.6.22.jar",

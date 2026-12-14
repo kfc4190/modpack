@@ -4739,6 +4739,35 @@
       "gallery": [],
       "checkedAt": "2026-12-14T22:48:08.242Z",
       "v": 3
+    },
+    "e72bceb0d118839658f3eda9a60301b50fcef01c": {
+      "modrinth": "https://modrinth.com/mod/trade-cycling",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/trade-cycling",
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "Refresh villager trades without needing to break workstations",
+      "iconUrl": "https://cdn.modrinth.com/data/qpPoAL6m/91dcbfba1d821a7a9248ec8191359d842332cc97.png",
+      "metaSource": "modrinth",
+      "gallery": [],
+      "checkedAt": "2026-12-14T23:32:15.474Z",
+      "v": 3
+    },
+    "35bb6de95801bfce099f029528b6b09043c852e8": {
+      "modrinth": "https://modrinth.com/mod/visible-traders",
+      "curseforge": null,
+      "wiki": null,
+      "wikiFrom": null,
+      "summary": "A mod that allows the player to view locked villager trades",
+      "iconUrl": "https://cdn.modrinth.com/data/AhllI99f/dba9c9307ecf529c142fbf213a865a10888246e0_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/AhllI99f/images/40c8d455f563f8645d18b7e3c028644e902a91c5_350.webp",
+          "title": "Showcase"
+        }
+      ],
+      "checkedAt": "2026-12-14T23:32:15.474Z",
+      "v": 3
     }
   }
 }

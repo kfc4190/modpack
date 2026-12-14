@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "version": "3.10.0",
+      "date": "2026-12-14",
+      "added": [
+        {
+          "id": "trade_cycling",
+          "name": "Trade Cycling",
+          "version": "1.21.1-1.0.23",
+          "slug": "trade-cycling"
+        },
+        {
+          "id": "visibletraders",
+          "name": "Visible Traders",
+          "version": "0.0.7.1",
+          "slug": "visible-traders"
+        }
+      ],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        }
+      ]
+    },
+    {
       "version": "3.9.0",
       "date": "2026-12-14",
       "added": [

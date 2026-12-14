@@ -4453,6 +4453,37 @@
       "extra": false
     },
     {
+      "id": "trade_cycling",
+      "slug": "trade-cycling",
+      "name": "Trade Cycling",
+      "version": "1.21.1-1.0.23",
+      "description": "Refresh villager trades without needing to break workstations",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All rights reserved",
+      "icon": "mod-icons/trade-cycling.png",
+      "gallery": [],
+      "categories": [
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/trade-cycling",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/trade-cycling"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/trade-cycling",
+      "fileName": "trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "extra": false
+    },
+    {
       "id": "txnilib",
       "slug": "txnilib",
       "name": "TxniLib",
@@ -4580,6 +4611,44 @@
       "reason": "Modrinth CDN file.",
       "projectUrl": "https://modrinth.com/mod/veil",
       "fileName": "veil-neoforge-1.21.1-4.5.2.jar",
+      "extra": false
+    },
+    {
+      "id": "visibletraders",
+      "slug": "visible-traders",
+      "name": "Visible Traders",
+      "version": "0.0.7.1",
+      "description": "A mod that allows the player to view locked villager trades",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "MIT",
+      "icon": "mod-icons/visible-traders.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/visible-traders-1.webp",
+          "title": "Showcase"
+        }
+      ],
+      "categories": [
+        "economy",
+        "game-mechanics",
+        "mobs"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/visible-traders",
+        "curseforge": null
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/visible-traders",
+      "fileName": "visibletraders-0.0.7.1.jar",
       "extra": false
     },
     {
