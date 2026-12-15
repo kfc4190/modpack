@@ -1,6 +1,30 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-15T08:39:30.882Z",
+      "finishedAt": "2026-12-15T08:39:30.882Z",
+      "durationMs": 0,
+      "result": "error",
+      "changes": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0,
+        "manual": 0
+      },
+      "download": {
+        "bytes": 0,
+        "seconds": 0,
+        "bytesPerSecond": null,
+        "note": "Failed before a measured download."
+      },
+      "errors": [
+        "Modrinth version_files returned 500"
+      ],
+      "theme": {
+        "needsConfirmation": false
+      }
+    },
+    {
       "startedAt": "2026-12-14T23:32:15.474Z",
       "finishedAt": "2026-12-14T23:32:31.749Z",
       "durationMs": 16275,
