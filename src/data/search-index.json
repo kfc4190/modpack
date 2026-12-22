@@ -790,16 +790,6 @@
     "x": 0
   },
   {
-    "t": "Simple Homes",
-    "k": "mod",
-    "m": "Simple Homes",
-    "h": "wiki/mod/simple-homes/",
-    "d": "Small server-side /home, /sethome, /delhome, and /homegui commands.",
-    "i": null,
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Create: Coasters Simulated",
     "k": "mod",
     "m": "Create: Coasters Simulated",

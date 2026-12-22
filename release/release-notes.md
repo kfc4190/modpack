@@ -1,6 +1,9 @@
-## Custom Modpack 3.10.1
+## Custom Modpack 3.11.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268
+
+**Removed**
+- Simple Homes 1.0.0
 
 **Install by hand** (not redistributable)
 - Create: Structures Arise 176.49.50 · https://www.curseforge.com/minecraft/mc-mods/create-structures-arise
