@@ -1,10 +1,6 @@
-## Custom Modpack 3.10.0
+## Custom Modpack 3.10.1
 
 Minecraft 1.21.1 · NeoForge 21.1.268
-
-**Added**
-- Trade Cycling 1.21.1-1.0.23
-- Visible Traders 0.0.7.1
 
 **Install by hand** (not redistributable)
 - Create: Structures Arise 176.49.50 · https://www.curseforge.com/minecraft/mc-mods/create-structures-arise
@@ -26,7 +22,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268
 
 **Site theme:** chill (config, scores ambiguous; top score: chill)
 
-Theme scores: chill 32.5%, tech 24.2%, pvp 13.5%, adventure 12.8%, magic 10.7%, horror 5%, christmas 1.3%, cosmic 0%
+Theme scores: chill 32.2%, tech 24.9%, pvp 13.4%, adventure 12.7%, magic 10.6%, horror 5%, christmas 1.3%, cosmic 0%
 
 
 Server: `baka.dat.gg:17094` (fallback `cosmos.dathost.net:17094`)

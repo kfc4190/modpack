@@ -1,9 +1,6 @@
 {
-  "version": "3.10.0",
-  "previousVersion": "3.9.0",
-  "comparedAt": "2026-12-14T23:32:15.474Z",
-  "added": [
-    "trade-cycling",
-    "visible-traders"
-  ]
+  "version": "3.10.1",
+  "previousVersion": "3.10.0",
+  "comparedAt": "2026-12-22T02:42:20.443Z",
+  "added": []
 }

@@ -2972,20 +2972,24 @@
       "license": "All Rights Reserved",
       "icon": "mod-icons/migzus-handyphone.png",
       "gallery": [],
-      "categories": [],
-      "clientSide": "unknown",
-      "serverSide": "unknown",
+      "categories": [
+        "social",
+        "technology",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
       "inPack": true,
       "packAction": "cdn",
       "manual": false,
       "manualLink": "",
       "links": {
-        "modrinth": null,
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/handyphone"
+        "modrinth": "https://modrinth.com/mod/handyphone",
+        "curseforge": null
       },
-      "source": "curseforge",
-      "reason": "CurseForge CDN file (the author allows third-party downloads).",
-      "projectUrl": null,
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/handyphone",
       "fileName": "handyphone-1.7.0-neoforge-1.21.1.jar",
       "extra": false
     },

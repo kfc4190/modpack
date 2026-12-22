@@ -651,7 +651,7 @@
       "modId": "handyphone",
       "modName": "Migzu's HandyPhone",
       "modSlug": "migzus-handyphone",
-      "description": "A real phone in Minecraft: messages, photos, location, calls and more.",
+      "description": "A real phone in your hand: chat, photos, maps and voice calls for servers.",
       "icon": "mod-icons/migzus-handyphone.png",
       "sheet": false,
       "extra": []
@@ -11400,7 +11400,7 @@
       "modId": "biomesoplenty",
       "modName": "Biomes O' Plenty",
       "modSlug": "biomes-o-plenty",
-      "description": "",
+      "description": "Blood is a that naturally generates in the Visceral Heap in small pools or on the sides of walls. A dense red fog will appear when fully submerged in the liquid.",
       "icon": "wiki-icons/biomesoplenty__item__blood_bucket.png",
       "sheet": false,
       "extra": [],
@@ -11409,7 +11409,14 @@
       "facts": [],
       "image": null,
       "sheetImage": null,
-      "wiki": null
+      "wiki": {
+        "url": "https://biomesoplenty.fandom.com/wiki/Blood",
+        "title": "Blood",
+        "source": "Biomes O' Plenty Wiki",
+        "sourceId": "biomes-o-plenty",
+        "license": "CC BY-SA",
+        "licenseUrl": "https://www.fandom.com/licensing"
+      }
     },
     {
       "kind": "item",
@@ -257453,7 +257460,7 @@
       "modId": "biomesoplenty",
       "modName": "Biomes O' Plenty",
       "modSlug": "biomes-o-plenty",
-      "description": "",
+      "description": "Glowworm Silk is a vine-like, slightly luminous block that can be broken with shears to obtain its item form. It generates naturally in Glowing Grottos.",
       "icon": "wiki-icons/biomesoplenty__item__glowworm_silk.png",
       "sheet": false,
       "extra": [],
@@ -257462,7 +257469,14 @@
       "facts": [],
       "image": null,
       "sheetImage": null,
-      "wiki": null
+      "wiki": {
+        "url": "https://biomesoplenty.fandom.com/wiki/Glowworm_Silk_(Block)",
+        "title": "Glowworm Silk (Block)",
+        "source": "Biomes O' Plenty Wiki",
+        "sourceId": "biomes-o-plenty",
+        "license": "CC BY-SA",
+        "licenseUrl": "https://www.fandom.com/licensing"
+      }
     },
     {
       "kind": "block",
@@ -295841,7 +295855,7 @@
       "modId": "biomesoplenty",
       "modName": "Biomes O' Plenty",
       "modSlug": "biomes-o-plenty",
-      "description": "",
+      "description": "Flowers are non-solid plants that are able to be pollinated and usually have vibrant colors along with a stem and leaves.",
       "icon": "wiki-icons/biomesoplenty__block__lavender.png",
       "sheet": false,
       "extra": [],
@@ -295850,7 +295864,14 @@
       "facts": [],
       "image": null,
       "sheetImage": null,
-      "wiki": null
+      "wiki": {
+        "url": "https://biomesoplenty.fandom.com/wiki/Flowers",
+        "title": "Flowers",
+        "source": "Biomes O' Plenty Wiki",
+        "sourceId": "biomes-o-plenty",
+        "license": "CC BY-SA",
+        "licenseUrl": "https://www.fandom.com/licensing"
+      }
     },
     {
       "kind": "block",

@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.10.0",
+  "packVersion": "3.10.1",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.10.0.zip",
+  "zipName": "Custom-Modpack-mods-3.10.1.zip",
   "extras": 13,
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
   "total": 121,
-  "included": 105,
+  "included": 106,
   "curseforgeFiles": [
     {
       "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
@@ -44,13 +44,6 @@
       "page": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
       "filePage": "https://www.curseforge.com/minecraft/mc-mods/glitchcore/files/8109792",
       "size": 90717
-    },
-    {
-      "name": "handyphone-1.7.0-neoforge-1.21.1.jar",
-      "modName": "Migzu's HandyPhone",
-      "page": "https://www.curseforge.com/minecraft/mc-mods/handyphone",
-      "filePage": "https://www.curseforge.com/minecraft/mc-mods/handyphone/files/10207563",
-      "size": 2920481
     },
     {
       "name": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
@@ -117,9 +110,9 @@
     }
   ],
   "serverOnly": 0,
-  "notOnModrinth": 16,
+  "notOnModrinth": 15,
   "excluded": 0,
-  "totalBytes": 488338674,
+  "totalBytes": 491259155,
   "files": [
     {
       "name": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -523,6 +516,14 @@
       "sha1": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52",
       "sha512": "4ff5fb2aa9582b886d03f647fe9b8c12a828d29a1787e9c9b463be18192ea798e6a4ac83479623042791bce0bacbf6e3e2c2e9ef086640aeeb6970d3404e7ee4",
       "size": 7132842
+    },
+    {
+      "name": "handyphone-1.7.0-neoforge-1.21.1.jar",
+      "modName": "Migzu's HandyPhone",
+      "url": "https://cdn.modrinth.com/data/8r8H1yFB/versions/Np3DDNlO/handyphone-1.7.0-neoforge-1.21.1.jar",
+      "sha1": "2b0c5742a8936a14d3a415cbcbbeaafb62f20278",
+      "sha512": "01c6d57248e39ee19099d2a9ca3992945c6a8947ac30b86311c271a4f79e1365aac0e31dcefd22e51745901093ed1fca5d18aed39821c3e9db68c6a62c11ce1c",
+      "size": 2920481
     },
     {
       "name": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",

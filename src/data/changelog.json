@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "version": "3.10.1",
+      "date": "2026-12-22",
+      "added": [],
+      "removed": [],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        }
+      ]
+    },
+    {
       "version": "3.10.0",
       "date": "2026-12-14",
       "added": [

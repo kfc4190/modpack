@@ -1,6 +1,6 @@
 {
  "id": "biomes-o-plenty",
- "titlesAt": "2026-12-08T11:59:09.723Z",
+ "titlesAt": "2026-12-22T02:43:46.207Z",
  "titles": [
   "ACHIEVEMENTS Biomes O' Plenty",
   "Acacia Tree",
@@ -1691,19 +1691,61 @@
     "credit": "https://biomesoplenty.fandom.com/wiki/File%3AConiferous_Forest_New.png"
    },
    "fetchedAt": "2026-12-08T12:06:16.457Z"
+  },
+  "Blood Bucket": {
+   "title": "Blood",
+   "url": "https://biomesoplenty.fandom.com/wiki/Blood",
+   "extract": "Blood is a that naturally generates in the Visceral Heap in small pools or on the sides of walls. A dense red fog will appear when fully submerged in the liquid.",
+   "facts": [],
+   "image": {
+    "file": "File:Blood_fluid.gif",
+    "local": "wiki-ext/biomes-o-plenty/blood.webp",
+    "width": 609,
+    "height": 623,
+    "kind": "render",
+    "credit": "https://biomesoplenty.fandom.com/wiki/File%3ABlood_fluid.gif"
+   },
+   "fetchedAt": "2026-12-22T02:43:47.312Z"
+  },
+  "Glowworm Silk Strand": {
+   "title": "Glowworm Silk (Block)",
+   "url": "https://biomesoplenty.fandom.com/wiki/Glowworm_Silk_(Block)",
+   "extract": "Glowworm Silk is a vine-like, slightly luminous block that can be broken with shears to obtain its item form. It generates naturally in Glowing Grottos.",
+   "facts": [],
+   "image": {
+    "file": "File:Glowworm_silk_(Block).png",
+    "local": "wiki-ext/biomes-o-plenty/glowwormsilkblock.webp",
+    "width": 600,
+    "height": 600,
+    "kind": "render",
+    "credit": "https://biomesoplenty.fandom.com/wiki/File%3AGlowworm_silk_(Block).png"
+   },
+   "fetchedAt": "2026-12-22T02:43:47.312Z"
+  },
+  "Lavender": {
+   "title": "Flowers",
+   "url": "https://biomesoplenty.fandom.com/wiki/Flowers",
+   "extract": "Flowers are non-solid plants that are able to be pollinated and usually have vibrant colors along with a stem and leaves.",
+   "facts": [],
+   "image": {
+    "file": "File:Flowers.gif",
+    "local": "wiki-ext/biomes-o-plenty/flowers.webp",
+    "width": 300,
+    "height": 300,
+    "kind": "render",
+    "credit": "https://biomesoplenty.fandom.com/wiki/File%3AFlowers.gif"
+   },
+   "fetchedAt": "2026-12-22T02:43:47.312Z"
   }
  },
  "misses": {
-  "Blood Bucket": "2026-12-08T12:03:52.113Z",
-  "Burning Blossom": "2026-12-08T12:03:52.113Z",
-  "Glowflower": "2026-12-08T12:03:52.113Z",
-  "Glowworm Silk Strand": "2026-12-08T12:03:52.113Z",
-  "Icy Iris": "2026-12-08T12:03:52.113Z",
-  "Lavender": "2026-12-08T12:03:52.113Z",
-  "Orange Cosmos": "2026-12-08T12:03:52.113Z",
-  "Pink Daffodil": "2026-12-08T12:03:52.113Z",
-  "Pink Hibiscus": "2026-12-08T12:03:52.113Z",
-  "Violet": "2026-12-08T12:03:52.113Z",
-  "Wildflower": "2026-12-08T12:03:52.113Z"
+  "Burning Blossom": "2026-12-22T02:43:46.207Z",
+  "Glowflower": "2026-12-22T02:43:46.207Z",
+  "Icy Iris": "2026-12-22T02:43:46.207Z",
+  "Orange Cosmos": "2026-12-22T02:43:46.207Z",
+  "Pink Daffodil": "2026-12-22T02:43:46.207Z",
+  "Pink Hibiscus": "2026-12-22T02:43:46.207Z",
+  "Violet": "2026-12-22T02:43:46.207Z",
+  "Wildflower": "2026-12-22T02:43:46.207Z"
  }
 }
