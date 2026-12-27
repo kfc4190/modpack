@@ -1,6 +1,30 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-27T18:43:58.681Z",
+      "finishedAt": "2026-12-27T18:43:58.681Z",
+      "durationMs": 0,
+      "result": "error",
+      "changes": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0,
+        "manual": 0
+      },
+      "download": {
+        "bytes": 0,
+        "seconds": 0,
+        "bytesPerSecond": null,
+        "note": "Failed before a measured download."
+      },
+      "errors": [
+        "DatHost download failed (502) for spark-bd3304f6f889d-profile-data.jfr.tmp"
+      ],
+      "theme": {
+        "needsConfirmation": false
+      }
+    },
+    {
       "startedAt": "2026-12-24T07:06:10.901Z",
       "finishedAt": "2026-12-24T07:06:10.901Z",
       "durationMs": 0,
