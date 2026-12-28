@@ -1,9 +1,6 @@
 {
-  "version": "4.0.0",
-  "previousVersion": "3.11.0",
-  "comparedAt": "2026-12-28T09:12:03.896Z",
-  "added": [
-    "controlify-controller-support",
-    "papyrus-config-library"
-  ]
+  "version": "4.1.0",
+  "previousVersion": "4.0.0",
+  "comparedAt": "2026-12-28T09:38:25.591Z",
+  "added": []
 }

@@ -613,57 +613,6 @@
       "extra": false
     },
     {
-      "id": "controlify",
-      "slug": "controlify-controller-support",
-      "name": "Controlify (Controller support)",
-      "version": "3.0.1+lts+1.21.1-neoforge",
-      "description": "Adds the best controller support to Minecraft Java edition!",
-      "descriptionSource": "modrinth",
-      "wiki": {
-        "url": "https://controlify.isxander.dev",
-        "from": "modrinth wiki_url"
-      },
-      "authors": [],
-      "license": "LGPL-3.0-or-later",
-      "icon": "mod-icons/controlify-controller-support.png",
-      "gallery": [
-        {
-          "src": "wiki-gallery/controlify-controller-support-1.webp",
-          "title": "In-game screenshot"
-        },
-        {
-          "src": "wiki-gallery/controlify-controller-support-2.webp",
-          "title": "Button guides in the pause menu"
-        },
-        {
-          "src": "wiki-gallery/controlify-controller-support-3.webp",
-          "title": "Inventory management"
-        },
-        {
-          "src": "wiki-gallery/controlify-controller-support-4.webp",
-          "title": "Controller vibration"
-        }
-      ],
-      "categories": [
-        "utility"
-      ],
-      "clientSide": "required",
-      "serverSide": "optional",
-      "inPack": true,
-      "packAction": "cdn",
-      "manual": false,
-      "manualLink": "",
-      "links": {
-        "modrinth": "https://modrinth.com/mod/controlify",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/controlify"
-      },
-      "source": "modrinth",
-      "reason": "Modrinth CDN file.",
-      "projectUrl": "https://modrinth.com/mod/controlify",
-      "fileName": "controlify-3.0.1+lts+1.21.1-neoforge.jar",
-      "extra": false
-    },
-    {
       "id": "cool-rain-reforged",
       "slug": "cool-rain-reforged",
       "name": "Cool Rain Reforged",

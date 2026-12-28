@@ -202,18 +202,6 @@
     },
     {
       "kind": "mod",
-      "slug": "controlify-controller-support",
-      "title": "Controlify (Controller support)",
-      "modId": "controlify",
-      "modName": "Controlify (Controller support)",
-      "modSlug": "controlify-controller-support",
-      "description": "Adds the best controller support to Minecraft Java edition!",
-      "icon": "mod-icons/controlify-controller-support.png",
-      "sheet": false,
-      "extra": []
-    },
-    {
-      "kind": "mod",
       "slug": "create-copycats",
       "title": "Create: Copycats+",
       "modId": "copycats",

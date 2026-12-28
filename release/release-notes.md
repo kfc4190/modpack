@@ -1,8 +1,8 @@
-## Custom Modpack 4.0.0
+## Custom Modpack 4.1.0
 
 Minecraft 1.21.1 · NeoForge 21.1.269
 
-**Added**
+**Removed**
 - Controlify (Controller support) 3.0.1+lts+1.21.1-neoforge
 
 **Install by hand** (not redistributable)

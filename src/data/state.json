@@ -1,7 +1,7 @@
 {
-  "packVersion": "4.0.0",
-  "packFingerprint": "e89c3c25ad5e928868010a11db14015f39676301b64c7db835239e421dd623c5",
-  "siteFingerprint": "44b476b14a271159b4b463e4c0236031a550c37a4a316ed3cf4e26eb64c6e751",
+  "packVersion": "4.1.0",
+  "packFingerprint": "632efb002a3d622f62d02b0d26e6854d072ebdd06f7aef9abbb4bcb3a1070a51",
+  "siteFingerprint": "f718a89263b8570a25167151e7d6c6cb00c8d010f10e973c93ed8545dd32ea07",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -114,12 +114,6 @@
       "name": "Comforts",
       "version": "9.0.5+1.21.1",
       "slug": "comforts"
-    },
-    "controlify": {
-      "id": "controlify",
-      "name": "Controlify (Controller support)",
-      "version": "3.0.1+lts+1.21.1-neoforge",
-      "slug": "controlify-controller-support"
     },
     "cool-rain-reforged": {
       "id": "cool-rain-reforged",
@@ -728,5 +722,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-28T09:12:03.896Z"
+  "packUpdatedAt": "2026-12-28T09:38:25.591Z"
 }

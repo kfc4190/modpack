@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "version": "4.1.0",
+      "date": "2026-12-28",
+      "added": [],
+      "removed": [
+        {
+          "id": "controlify",
+          "name": "Controlify (Controller support)",
+          "version": "3.0.1+lts+1.21.1-neoforge",
+          "slug": "controlify-controller-support"
+        }
+      ],
+      "updated": [],
+      "manual": [
+        {
+          "name": "Create: Structures Arise",
+          "version": "176.49.50",
+          "authors": [],
+          "slug": "create-structures-arise"
+        }
+      ]
+    },
+    {
       "version": "4.0.0",
       "date": "2026-12-28",
       "added": [
