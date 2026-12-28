@@ -4768,6 +4768,35 @@
       ],
       "checkedAt": "2026-12-14T23:32:15.474Z",
       "v": 3
+    },
+    "6d904472e1c95bd9d8b5e7c5421b8db628915e20": {
+      "modrinth": "https://modrinth.com/mod/controlify",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/controlify",
+      "wiki": "https://controlify.isxander.dev",
+      "wikiFrom": "modrinth wiki_url",
+      "summary": "Adds the best controller support to Minecraft Java edition!",
+      "iconUrl": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp",
+      "metaSource": "modrinth",
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/DOUdJVEm/images/94a3c8e473345d97c08c2c9d990673efbc1a21e4_350.webp",
+          "title": "In-game screenshot"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/DOUdJVEm/images/bd388c747581e259159c0dcf89502b117f5758c9_350.webp",
+          "title": "Button guides in the pause menu"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/DOUdJVEm/images/46290c13a9426a17bb9da775f6c11043ed413390_350.webp",
+          "title": "Inventory management"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/DOUdJVEm/images/8a7809d07d9e1d9e3002007d7e5e13b73ce8fb5b.png",
+          "title": "Controller vibration"
+        }
+      ],
+      "checkedAt": "2026-12-28T09:12:03.896Z",
+      "v": 3
     }
   }
 }

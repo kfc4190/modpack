@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "packVersion": "3.11.0",
+  "packVersion": "4.0.0",
   "packName": "Custom Modpack",
-  "zipName": "Custom-Modpack-mods-3.11.0.zip",
+  "zipName": "Custom-Modpack-mods-4.0.0.zip",
   "extras": 13,
   "minecraft": "1.21.1",
   "loader": "neoforge",
-  "loaderVersion": "21.1.268",
-  "total": 120,
-  "included": 106,
+  "loaderVersion": "21.1.269",
+  "total": 121,
+  "included": 107,
   "curseforgeFiles": [
     {
       "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
@@ -105,7 +105,7 @@
   "serverOnly": 0,
   "notOnModrinth": 14,
   "excluded": 0,
-  "totalBytes": 491259155,
+  "totalBytes": 499240876,
   "files": [
     {
       "name": "advancednetherite-neoforge-2.3.1-1.21.1.jar",
@@ -226,6 +226,14 @@
       "sha1": "21d6bee3821d62fe3356c51fb1d697871a3087ff",
       "sha512": "e9de2952545e9e773a6e78fc501e8cd231ea19750c30404355b71df9928eb5bd0921a4429aeca9d0fa10e67717f77fcf7a2aae117ac953b8f7de246b0ad685e4",
       "size": 422658
+    },
+    {
+      "name": "controlify-3.0.1+lts+1.21.1-neoforge.jar",
+      "modName": "Controlify (Controller support)",
+      "url": "https://cdn.modrinth.com/data/DOUdJVEm/versions/RqsNKKLK/controlify-3.0.1%2Blts%2B1.21.1-neoforge.jar",
+      "sha1": "6d904472e1c95bd9d8b5e7c5421b8db628915e20",
+      "sha512": "cfffb25b9e62ca39cd6f54ab0b83902feda23a763ae9e345a11609f0138de1b6c3ab7a78c8fd5b7b309795e5c6d4911fd37cd7f8722a72cca6ad18e32cec461e",
+      "size": 7981721
     },
     {
       "name": "coolrain-1.21.1-NeoForge-1.0.2.jar",
@@ -850,7 +858,7 @@
     },
     {
       "name": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-      "modName": "SuperMartijn642's Config Lib",
+      "modName": "Papyrus Config Library",
       "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
       "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574",
       "sha512": "768d8ca178c5e653986f5131b7aeb7fa57ce7d32c16ed399ced01b273565a2b640130c55c7092747efeff40dbb0348876b18b415f59b0d16dd2c7f32f1798ce2",

@@ -202,6 +202,18 @@
     },
     {
       "kind": "mod",
+      "slug": "controlify-controller-support",
+      "title": "Controlify (Controller support)",
+      "modId": "controlify",
+      "modName": "Controlify (Controller support)",
+      "modSlug": "controlify-controller-support",
+      "description": "Adds the best controller support to Minecraft Java edition!",
+      "icon": "mod-icons/controlify-controller-support.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "create-copycats",
       "title": "Create: Copycats+",
       "modId": "copycats",
@@ -1090,13 +1102,13 @@
     },
     {
       "kind": "mod",
-      "slug": "supermartijn642s-config-lib",
-      "title": "SuperMartijn642's Config Lib",
+      "slug": "papyrus-config-library",
+      "title": "Papyrus Config Library",
       "modId": "supermartijn642configlib",
-      "modName": "SuperMartijn642's Config Lib",
-      "modSlug": "supermartijn642s-config-lib",
+      "modName": "Papyrus Config Library",
+      "modSlug": "papyrus-config-library",
       "description": "Config Lib makes dealing with config files just a bit easier.",
-      "icon": "mod-icons/supermartijn642s-config-lib.png",
+      "icon": "mod-icons/papyrus-config-library.png",
       "sheet": false,
       "extra": []
     },

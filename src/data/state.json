@@ -1,11 +1,11 @@
 {
-  "packVersion": "3.11.0",
-  "packFingerprint": "cf6dc0fe6974109d1194ccef30d3b16c5b5df200a313a8445c7004c778fd1e3f",
-  "siteFingerprint": "69608c3c0a21ccbde5f1ae86bff6f452ccfc3434ec3cc5459e808127b47eedc5",
+  "packVersion": "4.0.0",
+  "packFingerprint": "e89c3c25ad5e928868010a11db14015f39676301b64c7db835239e421dd623c5",
+  "siteFingerprint": "44b476b14a271159b4b463e4c0236031a550c37a4a316ed3cf4e26eb64c6e751",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
-  "loaderVersion": "21.1.268",
+  "loaderVersion": "21.1.269",
   "mods": {
     "advancednetherite": {
       "id": "advancednetherite",
@@ -114,6 +114,12 @@
       "name": "Comforts",
       "version": "9.0.5+1.21.1",
       "slug": "comforts"
+    },
+    "controlify": {
+      "id": "controlify",
+      "name": "Controlify (Controller support)",
+      "version": "3.0.1+lts+1.21.1-neoforge",
+      "slug": "controlify-controller-support"
     },
     "cool-rain-reforged": {
       "id": "cool-rain-reforged",
@@ -615,9 +621,9 @@
     },
     "supermartijn642configlib": {
       "id": "supermartijn642configlib",
-      "name": "SuperMartijn642's Config Lib",
+      "name": "Papyrus Config Library",
       "version": "1.1.8",
-      "slug": "supermartijn642s-config-lib"
+      "slug": "papyrus-config-library"
     },
     "supermartijn642corelib": {
       "id": "supermartijn642corelib",
@@ -722,5 +728,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-22T15:51:00.272Z"
+  "packUpdatedAt": "2026-12-28T09:12:03.896Z"
 }

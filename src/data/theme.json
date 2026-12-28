@@ -16,23 +16,23 @@
     "dominant": "chill",
     "runnerUp": "tech",
     "ambiguous": true,
-    "reason": "Top theme chill has 32.2% of the score, lead 7.300000000000004 points. That is not a clear winner, so the site keeps the fallback skin until the config names one.",
+    "reason": "Top theme chill has 31% of the score, lead 5.699999999999999 points. That is not a clear winner, so the site keeps the fallback skin until the config names one.",
     "scores": {
       "pvp": 40.5,
       "tech": 75.5,
       "horror": 15,
       "adventure": 38.5,
       "magic": 32,
-      "chill": 97.5,
+      "chill": 92.5,
       "christmas": 4,
       "cosmic": 0
     },
     "sharePercent": {
-      "chill": 32.2,
-      "tech": 24.9,
-      "pvp": 13.4,
-      "adventure": 12.7,
-      "magic": 10.6,
+      "chill": 31,
+      "tech": 25.3,
+      "pvp": 13.6,
+      "adventure": 12.9,
+      "magic": 10.7,
       "horror": 5,
       "christmas": 1.3,
       "cosmic": 0
@@ -43,6 +43,6 @@
     "host": "baka.dat.gg",
     "resolves": true,
     "warningShown": false,
-    "checkedAt": "2026-12-22T15:51:00.272Z"
+    "checkedAt": "2026-12-28T09:12:03.896Z"
   }
 }
