@@ -120,16 +120,6 @@
     "x": 0
   },
   {
-    "t": "Chunk Loaders",
-    "k": "mod",
-    "m": "Chunk Loaders",
-    "h": "wiki/mod/chunk-loaders/",
-    "d": "Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders!",
-    "i": "mod-icons/chunk-loaders.png",
-    "r": 0,
-    "x": 0
-  },
-  {
     "t": "Cloth Config API",
     "k": "mod",
     "m": "Cloth Config API",
@@ -75504,10 +75494,10 @@
     "k": "block",
     "m": "Biomes O' Plenty",
     "h": "wiki/block/glowflower/",
-    "d": "",
+    "d": "Flowers are non-solid plants that are able to be pollinated and usually have vibrant colors along with a stem ",
     "i": "wiki-icons/biomesoplenty__block__glowflower.png",
     "r": 0,
-    "x": 0
+    "x": 1
   },
   {
     "t": "Glowing Crimson Stem",

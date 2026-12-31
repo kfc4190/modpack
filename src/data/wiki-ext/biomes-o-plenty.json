@@ -1,6 +1,6 @@
 {
  "id": "biomes-o-plenty",
- "titlesAt": "2026-12-22T02:43:46.207Z",
+ "titlesAt": "2026-12-31T08:55:38.405Z",
  "titles": [
   "ACHIEVEMENTS Biomes O' Plenty",
   "Acacia Tree",
@@ -1736,16 +1736,30 @@
     "credit": "https://biomesoplenty.fandom.com/wiki/File%3AFlowers.gif"
    },
    "fetchedAt": "2026-12-22T02:43:47.312Z"
+  },
+  "Glowflower": {
+   "title": "Flowers",
+   "url": "https://biomesoplenty.fandom.com/wiki/Flowers",
+   "extract": "Flowers are non-solid plants that are able to be pollinated and usually have vibrant colors along with a stem and leaves.",
+   "facts": [],
+   "image": {
+    "file": "File:Flowers.gif",
+    "local": "wiki-ext/biomes-o-plenty/flowers.webp",
+    "width": 300,
+    "height": 300,
+    "kind": "render",
+    "credit": "https://biomesoplenty.fandom.com/wiki/File%3AFlowers.gif"
+   },
+   "fetchedAt": "2026-12-31T08:55:39.814Z"
   }
  },
  "misses": {
-  "Burning Blossom": "2026-12-22T02:43:46.207Z",
-  "Glowflower": "2026-12-22T02:43:46.207Z",
-  "Icy Iris": "2026-12-22T02:43:46.207Z",
-  "Orange Cosmos": "2026-12-22T02:43:46.207Z",
-  "Pink Daffodil": "2026-12-22T02:43:46.207Z",
-  "Pink Hibiscus": "2026-12-22T02:43:46.207Z",
-  "Violet": "2026-12-22T02:43:46.207Z",
-  "Wildflower": "2026-12-22T02:43:46.207Z"
+  "Burning Blossom": "2026-12-31T08:55:38.405Z",
+  "Icy Iris": "2026-12-31T08:55:38.405Z",
+  "Orange Cosmos": "2026-12-31T08:55:38.405Z",
+  "Pink Daffodil": "2026-12-31T08:55:38.405Z",
+  "Pink Hibiscus": "2026-12-31T08:55:38.405Z",
+  "Violet": "2026-12-31T08:55:38.405Z",
+  "Wildflower": "2026-12-31T08:55:38.405Z"
  }
 }
