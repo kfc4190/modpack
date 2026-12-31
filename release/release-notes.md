@@ -1,8 +1,8 @@
-## Custom Modpack 4.2.0
+## Custom Modpack 4.3.0
 
 Minecraft 1.21.1 · NeoForge 21.1.269
 
-**Removed**
+**Added**
 - Chunk Loaders 1.2.9
 
 **Install by hand** (not redistributable)
@@ -25,7 +25,7 @@ Minecraft 1.21.1 · NeoForge 21.1.269
 
 **Site theme:** chill (config, scores ambiguous; top score: chill)
 
-Theme scores: chill 31.4%, tech 24.6%, pvp 13.7%, adventure 13.1%, magic 10.8%, horror 5.1%, christmas 1.4%, cosmic 0%
+Theme scores: chill 31%, tech 25.3%, pvp 13.6%, adventure 12.9%, magic 10.7%, horror 5%, christmas 1.3%, cosmic 0%
 
 
 Server: `baka.dat.gg:17094` (fallback `cosmos.dathost.net:17094`)

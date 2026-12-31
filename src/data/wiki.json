@@ -154,6 +154,18 @@
     },
     {
       "kind": "mod",
+      "slug": "chunk-loaders",
+      "title": "Chunk Loaders",
+      "modId": "chunkloaders",
+      "modName": "Chunk Loaders",
+      "modSlug": "chunk-loaders",
+      "description": "Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders!",
+      "icon": "mod-icons/chunk-loaders.png",
+      "sheet": false,
+      "extra": []
+    },
+    {
+      "kind": "mod",
       "slug": "cloth-config-api",
       "title": "Cloth Config API",
       "modId": "cloth_config",

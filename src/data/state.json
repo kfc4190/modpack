@@ -1,7 +1,7 @@
 {
-  "packVersion": "4.2.0",
-  "packFingerprint": "f7c6f28a0a917b1e1f33b1d873a766895ea15f8d966606c4af291e4c27c8c3da",
-  "siteFingerprint": "afc6b6f369eceb81e6facec07134a48b6b17d1c2db7749cb7f176c35fe610c00",
+  "packVersion": "4.3.0",
+  "packFingerprint": "632efb002a3d622f62d02b0d26e6854d072ebdd06f7aef9abbb4bcb3a1070a51",
+  "siteFingerprint": "f718a89263b8570a25167151e7d6c6cb00c8d010f10e973c93ed8545dd32ea07",
   "appliedTheme": "chill",
   "minecraft": "1.21.1",
   "loader": "neoforge",
@@ -90,6 +90,12 @@
       "name": "Chipped",
       "version": "4.0.2",
       "slug": "chipped"
+    },
+    "chunkloaders": {
+      "id": "chunkloaders",
+      "name": "Chunk Loaders",
+      "version": "1.2.9",
+      "slug": "chunk-loaders"
     },
     "cloth_config": {
       "id": "cloth_config",
@@ -716,5 +722,5 @@
       "slug": "yetanotherconfiglib-yacl"
     }
   },
-  "packUpdatedAt": "2026-12-31T08:54:12.072Z"
+  "packUpdatedAt": "2026-12-31T09:22:56.721Z"
 }

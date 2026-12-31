@@ -441,6 +441,55 @@
       "extra": false
     },
     {
+      "id": "chunkloaders",
+      "slug": "chunk-loaders",
+      "name": "Chunk Loaders",
+      "version": "1.2.9",
+      "description": "Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders!",
+      "descriptionSource": "modrinth",
+      "wiki": null,
+      "authors": [],
+      "license": "All rights reserved",
+      "icon": "mod-icons/chunk-loaders.png",
+      "gallery": [
+        {
+          "src": "wiki-gallery/chunk-loaders-1.webp",
+          "title": "Map of loaded chunks"
+        },
+        {
+          "src": "wiki-gallery/chunk-loaders-2.webp",
+          "title": "Basic Chunk Loader"
+        },
+        {
+          "src": "wiki-gallery/chunk-loaders-3.webp",
+          "title": "Single Chunk Loader"
+        },
+        {
+          "src": "wiki-gallery/chunk-loaders-4.webp",
+          "title": "Advanced Chunk Loader"
+        }
+      ],
+      "categories": [
+        "technology",
+        "utility"
+      ],
+      "clientSide": "required",
+      "serverSide": "required",
+      "inPack": true,
+      "packAction": "cdn",
+      "manual": false,
+      "manualLink": "",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/chunk-loaders",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chunk-loaders"
+      },
+      "source": "modrinth",
+      "reason": "Modrinth CDN file.",
+      "projectUrl": "https://modrinth.com/mod/chunk-loaders",
+      "fileName": "chunkloaders-1.2.9-neoforge-mc1.21.jar",
+      "extra": false
+    },
+    {
       "id": "cloth_config",
       "slug": "cloth-config-api",
       "name": "Cloth Config API",

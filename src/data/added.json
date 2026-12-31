@@ -1,6 +1,8 @@
 {
-  "version": "4.2.0",
-  "previousVersion": "4.1.0",
-  "comparedAt": "2026-12-31T08:54:12.072Z",
-  "added": []
+  "version": "4.3.0",
+  "previousVersion": "4.2.0",
+  "comparedAt": "2026-12-31T09:22:56.721Z",
+  "added": [
+    "chunk-loaders"
+  ]
 }

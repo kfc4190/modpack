@@ -120,6 +120,16 @@
     "x": 0
   },
   {
+    "t": "Chunk Loaders",
+    "k": "mod",
+    "m": "Chunk Loaders",
+    "h": "wiki/mod/chunk-loaders/",
+    "d": "Chunk Loaders allows you keep chunks loaded with different tiers of chunk loaders!",
+    "i": "mod-icons/chunk-loaders.png",
+    "r": 0,
+    "x": 0
+  },
+  {
     "t": "Cloth Config API",
     "k": "mod",
     "m": "Cloth Config API",
